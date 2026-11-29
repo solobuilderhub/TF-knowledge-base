@@ -1,0 +1,773 @@
+code	name	table	level	parent	note
+1000	Cash and deposits	GIFI codes for current assets	summary		GIFI-Short: Include all amounts under items 1001 to 1007.
+1001	Cash	GIFI codes for current assets	detail	1000	bank drafts, bank notes, cheques, coins, currency, money orders, postal notes, and post-dated cheques
+1002	Deposits in Canadian banks and institutions – Canadian currency	GIFI codes for current assets	detail	1000	
+1003	Deposits in Canadian banks and institutions – Foreign currency	GIFI codes for current assets	detail	1000	
+1004	Deposits in foreign banks – Canadian currency	GIFI codes for current assets	detail	1000	
+1005	Deposits in foreign banks – Foreign currency	GIFI codes for current assets	detail	1000	
+1006	Credit union central deposits	GIFI codes for current assets	detail	1000	(credit unions only)
+1007	Other cash-like instruments	GIFI codes for current assets	detail	1000	gold bullion and silver bullion
+1060	Accounts receivable	GIFI codes for current assets	summary		claims, dividends, royalties, and subsidies receivable GIFI-Short: Include all amounts here that would have otherwise been reported under items 1062, 1064, 1066, 1067, 1068, 1069 and 1071, as well as claims, dividends, royalties, and subsidies receivable.
+1061	Allowance for doubtful accounts	GIFI codes for current assets	summary		GIFI-Short: Include all amounts under items 1063, 1065, 1070, and 1072.
+1062	Trade accounts receivable	GIFI codes for current assets	detail	1061	
+1063	Allowance for doubtful trade accounts receivable	GIFI codes for current assets	detail	1061	
+1064	Trade accounts receivable from related parties	GIFI codes for current assets	detail	1061	
+1065	Allowance for doubtful trade accounts receivable from related parties	GIFI codes for current assets	detail	1061	
+1066	Taxes receivable	GIFI codes for current assets	detail	1061	GST/HST, income tax refunds, and tax credits receivable
+1067	Interest receivable	GIFI codes for current assets	detail	1061	
+1068	Holdbacks receivable	GIFI codes for current assets	detail	1061	
+1069	Leases receivable	GIFI codes for current assets	detail	1061	
+1070	Allowance for doubtful amounts contained in leases receivable	GIFI codes for current assets	detail	1061	
+1071	Accounts receivable from employees	GIFI codes for current assets	detail	1061	
+1072	Allowance for doubtful accounts receivable from employees	GIFI codes for current assets	detail	1061	
+1073	Amounts receivable from members of NPOs	GIFI codes for current assets	detail	1061	This item is intended for corporations that are non-profit organizations to report amounts receivable from members.
+1120	Inventories	GIFI codes for current assets	summary		GIFI-Short: Include all amounts here that would have otherwise been reported under items 1121 to 1127.
+1121	Inventory of goods for sale	GIFI codes for current assets	detail	1120	finished goods
+1122	Inventory parts and supplies	GIFI codes for current assets	detail	1120	
+1123	Inventory properties	GIFI codes for current assets	detail	1120	This item is intended for companies whose primary activities are real estate, subdivision, or construction, and who have real estate held for sale.
+1124	Inventory of aggregates	GIFI codes for current assets	detail	1120	
+1125	Work in progress	GIFI codes for current assets	detail	1120	goods in process
+1126	Raw materials	GIFI codes for current assets	detail	1120	includes amounts reported under inventories as raw materials usually found in the manufacturing sector
+1127	Inventory of securities	GIFI codes for current assets	detail	1120	This item is intended for companies such as brokers, stockbrokers, financial institutions, and investment companies that hold securities for sale.
+1180	Short-term investments	GIFI codes for current assets	summary		short-term marketable securities GIFI-Short: Include all amounts here that would have otherwise been reported under items 1181 to 1187, as well as short term investment in joint ventures or partnerships.
+1181	Canadian term deposits	GIFI codes for current assets	detail	1180	short-term bearer deposit notes, collateral deposits, and guaranteed investment certificates
+1182	Canadian shares	GIFI codes for current assets	detail	1180	
+1183	Canadian bonds	GIFI codes for current assets	detail	1180	bond coupons, bond deposits, corporate bonds, government bonds, and debentures shown current
+1184	Canadian treasury bills	GIFI codes for current assets	detail	1180	
+1185	Securities purchased under resale agreements	GIFI codes for current assets	detail	1180	includes amounts reported as securities purchased under resale agreements found in returns filed by financial institutions, investments companies and brokers
+1186	Other short-term Canadian investments	GIFI codes for current assets	detail	1180	
+1187	Short-term foreign investments	GIFI codes for current assets	detail	1180	all types of foreign investment shown current
+1240	Loans and notes receivable	GIFI codes for current assets	summary		GIFI-Short: Include all amounts here that would have otherwise been reported under items 1241 to 1244 as well as amounts due from joint venture or partnerships.
+1241	Demand loans receivable	GIFI codes for current assets	detail	1240	amounts such as call loans, day loans, and demand loans
+1242	Other loans receivable	GIFI codes for current assets	detail	1240	
+1243	Notes receivable	GIFI codes for current assets	detail	1240	
+1244	Mortgages receivable	GIFI codes for current assets	detail	1240	
+1300	Due from shareholder(s)/director(s)	GIFI codes for current assets	summary		GIFI-Short: Include all amounts here that would have otherwise been reported under items 1301 to 1303.
+1301	Due from individual shareholder(s)	GIFI codes for current assets	detail	1300	
+1302	Due from corporate shareholder(s)	GIFI codes for current assets	detail	1300	due from parent company
+1303	Due from director(s)	GIFI codes for current assets	detail	1300	
+1310	Due from member(s)/general partner(s)	GIFI codes for current assets	summary		
+1311	Due from limited partners	GIFI codes for current assets	detail	1310	
+1312	Due from members that are partnerships	GIFI codes for current assets	detail	1310	
+1313	Due from general partners	GIFI codes for current assets	detail	1310	
+1314	Due from specified members who are not limited partners	GIFI codes for current assets	detail	1310	
+1360	Investment in joint venture(s)/partnership(s)	GIFI codes for current assets	summary		current investment or equity in joint venture(s), partnership(s), and syndicate(s)
+1380	Due from joint venture(s)/partnership(s)	GIFI codes for current assets	summary		current amounts due from joint venture(s)/partnership(s), or syndicate(s), such as advances, loans, and notes
+1400	Due from/investment in related parties	GIFI codes for current assets	summary		GIFI-Short: A current investment in a parent company should be reported at line 1400, and a current amount due from a parent company should be reported at line 1300. Include all amounts here that would have otherwise been reported under items 1401 to 1403.
+1401	Demand notes from related parties	GIFI codes for current assets	detail	1400	amounts due from related parties such as call loans, day loans, and demand loans
+1402	Interest receivable from related parties	GIFI codes for current assets	detail	1400	
+1403	Loans/advances due from related parties	GIFI codes for current assets	detail	1400	
+1460	Customers' liability under acceptances	GIFI codes for current assets	summary		This item is for financial institutions – any amount reported under this item should be equal to the amount reported in Liabilities under item 2940 – Bankers acceptances.
+1480	Other current assets	GIFI codes for current assets	summary		GIFI-Short: Include all amounts here that would have otherwise been reported under items 1481 to 1486.
+1481	Future (deferred) income taxes (corporations only)	GIFI codes for current assets	detail	1480	income taxes applicable to future years, and reserve for income taxes, shown current
+1482	Accrued investment income	GIFI codes for current assets	detail	1480	
+1483	Taxes recoverable/refundable	GIFI codes for current assets	detail	1480	
+1484	Prepaid expenses	GIFI codes for current assets	detail	1480	
+1485	Drilling advances	GIFI codes for current assets	detail	1480	for mining, quarrying, and oil and gas industries
+1486	Security/tender deposits	GIFI codes for current assets	detail	1480	
+1599	Total current assets	GIFI codes for current assets	summary		
+1600	Land	GIFI codes for capital assets	summary		GIFI-Short: Include all amounts here that would have otherwise been reported under items 1601 and 1602.
+1601	Land improvements	GIFI codes for capital assets	detail	1600	landscaping
+1602	Accumulated amortization of land improvements	GIFI codes for capital assets	detail	1600	
+1620	Depletable assets	GIFI codes for capital assets	summary		costs for mine-stripping, well drilling, and waste removal GIFI-Short: Include all amounts here that would have otherwise been reported under items 1622, 1624, 1626, 1628, 1630 and 1632, as well as cost for mine-stripping, well-drilling, waste removal, and gravel pits.
+1621	Accumulated amortization of depletable assets	GIFI codes for capital assets	summary		GIFI-Short: Include the accumulated depreciation or amortization of any of the items reported at line 1620.
+1622	Petroleum and natural gas properties	GIFI codes for capital assets	detail	1621	
+1623	Accumulated amortization of petroleum and natural gas properties	GIFI codes for capital assets	detail	1621	
+1624	Mining properties	GIFI codes for capital assets	detail	1621	
+1625	Accumulated amortization of mining properties	GIFI codes for capital assets	detail	1621	
+1626	Deferred exploration and development charges	GIFI codes for capital assets	detail	1621	
+1627	Accumulated amortization of deferred exploration and development charges	GIFI codes for capital assets	detail	1621	
+1628	Quarries	GIFI codes for capital assets	detail	1621	
+1629	Accumulated amortization of quarries	GIFI codes for capital assets	detail	1621	
+1630	Gravel pits	GIFI codes for capital assets	detail	1621	
+1631	Accumulated amortization of gravel pits	GIFI codes for capital assets	detail	1621	
+1632	Timber limits	GIFI codes for capital assets	detail	1621	
+1633	Accumulated amortization of timber limits	GIFI codes for capital assets	detail	1621	
+1680	Buildings	GIFI codes for capital assets	summary		GIFI-Short: Include all amounts here that would have otherwise been reported under items 1682 and 1684.
+1681	Accumulated amortization of buildings	GIFI codes for capital assets	summary		GIFI-Short: Include the accumulated depreciation or amortization of any of the items reported at line 1680.
+1682	Manufacturing and processing plant	GIFI codes for capital assets	detail	1681	
+1683	Accumulated amortization of manufacturing and processing plant	GIFI codes for capital assets	detail	1681	
+1684	Buildings under construction	GIFI codes for capital assets	detail	1681	
+1740	Machinery, equipment, furniture, and fixtures	GIFI codes for capital assets	summary		GIFI-Short: Include all amounts here that would have otherwise been reported under items 1742, 1744, 1746, 1748, 1750, 1752, 1754, 1756, 1758, 1760, 1762, 1764, 1766, 1768, 1770, 1772, 1774, 1776, 1778, 1780, 1782, 1783 and 1785.
+1741	Accumulated amortization of machinery, equipment, furniture, and fixtures	GIFI codes for capital assets	summary		GIFI-Short: Include the accumulated depreciation or amortization of any of the items reported at line 1740.
+1742	Motor vehicles	GIFI codes for capital assets	detail	1741	
+1743	Accumulated amortization of motor vehicles	GIFI codes for capital assets	detail	1741	
+1744	Tools and dies	GIFI codes for capital assets	detail	1741	
+1745	Accumulated amortization of tools and dies	GIFI codes for capital assets	detail	1741	
+1746	Construction and excavating equipment	GIFI codes for capital assets	detail	1741	
+1747	Accumulated amortization of construction and excavating equipment	GIFI codes for capital assets	detail	1741	
+1748	Forestry and logging equipment	GIFI codes for capital assets	detail	1741	
+1749	Accumulated amortization of forestry and logging equipment	GIFI codes for capital assets	detail	1741	
+1750	Fishing gear and nets	GIFI codes for capital assets	detail	1741	sonar equipment
+1751	Accumulated amortization of fishing gear and nets	GIFI codes for capital assets	detail	1741	
+1752	Mining equipment	GIFI codes for capital assets	detail	1741	
+1753	Accumulated amortization of mining equipment	GIFI codes for capital assets	detail	1741	
+1754	Oil and gas systems	GIFI codes for capital assets	detail	1741	pipelines and distribution systems
+1755	Accumulated amortization of oil and gas systems	GIFI codes for capital assets	detail	1741	
+1756	Production equipment for resource industries	GIFI codes for capital assets	detail	1741	
+1757	Accumulated amortization of production equipment for resource industries	GIFI codes for capital assets	detail	1741	
+1758	Production equipment for other than resource industries	GIFI codes for capital assets	detail	1741	
+1759	Accumulated amortization of production equipment for other than resource industries	GIFI codes for capital assets	detail	1741	
+1760	Exploration equipment	GIFI codes for capital assets	detail	1741	
+1761	Accumulated amortization of exploration equipment	GIFI codes for capital assets	detail	1741	
+1762	Shipping equipment	GIFI codes for capital assets	detail	1741	
+1763	Accumulated amortization of shipping equipment	GIFI codes for capital assets	detail	1741	
+1764	Ships and boats	GIFI codes for capital assets	detail	1741	
+1765	Accumulated amortization of ships and boats	GIFI codes for capital assets	detail	1741	
+1766	Aircraft	GIFI codes for capital assets	detail	1741	
+1767	Accumulated amortization of aircraft	GIFI codes for capital assets	detail	1741	
+1768	Signs	GIFI codes for capital assets	detail	1741	
+1769	Accumulated amortization of signs	GIFI codes for capital assets	detail	1741	
+1770	Small tools	GIFI codes for capital assets	detail	1741	
+1771	Accumulated amortization of small tools	GIFI codes for capital assets	detail	1741	
+1772	Radio and communication equipment	GIFI codes for capital assets	detail	1741	
+1773	Accumulated amortization of radio and communication equipment	GIFI codes for capital assets	detail	1741	
+1774	Computer equipment/software	GIFI codes for capital assets	detail	1741	
+1775	Accumulated amortization of computer equipment/software	GIFI codes for capital assets	detail	1741	
+1776	Musical instruments	GIFI codes for capital assets	detail	1741	
+1777	Accumulated amortization of musical instruments	GIFI codes for capital assets	detail	1741	
+1778	Satellites	GIFI codes for capital assets	detail	1741	
+1779	Accumulated amortization of satellites	GIFI codes for capital assets	detail	1741	
+1780	Earth stations	GIFI codes for capital assets	detail	1741	
+1781	Accumulated amortization of earth stations	GIFI codes for capital assets	detail	1741	
+1782	Machinery and equipment under construction	GIFI codes for capital assets	detail	1741	
+1783	Transportation equipment	GIFI codes for capital assets	detail	1741	
+1784	Accumulated amortization of transportation equipment	GIFI codes for capital assets	detail	1741	
+1785	Other machinery and equipment	GIFI codes for capital assets	detail	1741	
+1786	Accumulated amortization of other machinery and equipment	GIFI codes for capital assets	detail	1741	
+1787	Furniture and fixtures	GIFI codes for capital assets	detail	1741	
+1788	Accumulated amortization of furniture and fixtures	GIFI codes for capital assets	detail	1741	GIFI-Short: Include the accumulated depreciation or amortization of any of the items on line 1787.
+1900	Other tangible capital assets	GIFI codes for capital assets	summary		art, books, chinaware, cutlery, utensils, uniforms, culverts, dams, golf courses, grain elevators, grandstands, swimming pools, towers, and trailer parks GIFI-Short: Include all amounts here that would have otherwise been reported under items 1902, 1904, 1906, 1908, 1910, 1912, 1914, 1916, 1918, 1920 and 1921.
+1901	Accumulated amortization of other tangible capital assets	GIFI codes for capital assets	summary		GIFI-Short: Include the accumulated depreciation or amortization of any of the items on line 1900. Note Do not reduce amounts on lines 1900 and 1901 by government grants and investment tax credits. Report the net amount on line 3320.
+1902	Logging roads	GIFI codes for capital assets	detail	1901	
+1903	Accumulated amortization of logging roads	GIFI codes for capital assets	detail	1901	
+1904	Asphalt and parking areas	GIFI codes for capital assets	detail	1901	
+1905	Accumulated amortization of asphalt and parking areas	GIFI codes for capital assets	detail	1901	
+1906	Wharves	GIFI codes for capital assets	detail	1901	docks, float walks, and marinas
+1907	Accumulated amortization of wharves	GIFI codes for capital assets	detail	1901	
+1908	Fences	GIFI codes for capital assets	detail	1901	
+1909	Accumulated amortization of fences	GIFI codes for capital assets	detail	1901	
+1910	Capital leases – Buildings	GIFI codes for capital assets	detail	1901	
+1911	Accumulated amortization of capital leases – Buildings	GIFI codes for capital assets	detail	1901	
+1912	Capital leases – Equipment	GIFI codes for capital assets	detail	1901	
+1913	Accumulated amortization of capital leases – Equipment	GIFI codes for capital assets	detail	1901	
+1914	Capital leases – Vehicles	GIFI codes for capital assets	detail	1901	
+1915	Accumulated amortization of capital leases – Vehicles	GIFI codes for capital assets	detail	1901	
+1916	Capital leases – Others	GIFI codes for capital assets	detail	1901	rented signs
+1917	Accumulated amortization of capital leases – Others	GIFI codes for capital assets	detail	1901	
+1918	Leasehold improvements	GIFI codes for capital assets	detail	1901	
+1919	Accumulated amortization of leasehold improvements	GIFI codes for capital assets	detail	1901	
+1920	Other capital assets under construction	GIFI codes for capital assets	detail	1901	
+1921	Campsites	GIFI codes for capital assets	detail	1901	
+1922	Accumulated amortization of campsites	GIFI codes for capital assets	detail	1901	
+2008	Total tangible capital assets	GIFI codes for capital assets	summary		
+2009	Total accumulated amortization of tangible capital assets	GIFI codes for capital assets	summary		
+2010	Intangible assets	GIFI codes for capital assets	summary		concessions, formulas, franchises, and organization costs GIFI-Short: Include all amounts here that would have otherwise been reported under items 2012, 2014, 2016, 2018, 2020, 2022, 2024 and 2026, as well as concessions, formulas, franchises and organization costs.
+2011	Accumulated amortization of intangible assets	GIFI codes for capital assets	summary		GIFI-Short: Include the accumulated amortization of any items reported at line 2010.
+2012	Goodwill	GIFI codes for capital assets	detail	2011	
+2013	Accumulated amortization of goodwill	GIFI codes for capital assets	detail	2011	applies to tax years before 2002
+2014	Quota	GIFI codes for capital assets	detail	2011	
+2015	Accumulated amortization of quota	GIFI codes for capital assets	detail	2011	
+2016	Licences	GIFI codes for capital assets	detail	2011	
+2017	Accumulated amortization of licences	GIFI codes for capital assets	detail	2011	
+2018	Incorporation costs (corporations only)	GIFI codes for capital assets	detail	2011	
+2019	Accumulated amortization of incorporation costs (corporations only)	GIFI codes for capital assets	detail	2011	
+2020	Trademarks/patents	GIFI codes for capital assets	detail	2011	
+2021	Accumulated amortization of trademarks/patents	GIFI codes for capital assets	detail	2011	
+2022	Customer lists	GIFI codes for capital assets	detail	2011	
+2023	Accumulated amortization of customer lists	GIFI codes for capital assets	detail	2011	
+2024	Rights	GIFI codes for capital assets	detail	2011	
+2025	Accumulated amortization of rights	GIFI codes for capital assets	detail	2011	
+2026	Research and development	GIFI codes for capital assets	detail	2011	
+2027	Accumulated amortization of research and development	GIFI codes for capital assets	detail	2011	
+2070	Resource rights	GIFI codes for capital assets	summary		
+2071	Accumulated amortization of resource rights	GIFI codes for capital assets	summary		
+2072	Timber rights	GIFI codes for capital assets	detail	2071	
+2073	Accumulated amortization of timber rights	GIFI codes for capital assets	detail	2071	
+2074	Mining rights	GIFI codes for capital assets	detail	2071	
+2075	Accumulated amortization of mining rights	GIFI codes for capital assets	detail	2071	
+2076	Oil and gas rights	GIFI codes for capital assets	detail	2071	
+2077	Accumulated amortization of oil and gas rights	GIFI codes for capital assets	detail	2071	
+2178	Total intangible capital assets	GIFI codes for capital assets	summary		
+2179	Total accumulated amortization of intangible capital assets	GIFI codes for capital assets	summary		
+2180	Due from shareholder(s)/director(s)	GIFI codes for long-term assets	summary		GIFI-Short: Include all amounts here that would have otherwise been reported under items 2181 to 2183.
+2181	Due from individual shareholder(s)	GIFI codes for long-term assets	detail	2180	
+2182	Due from corporate shareholder(s)	GIFI codes for long-term assets	detail	2180	due from parent company
+2183	Due from director(s)	GIFI codes for long-term assets	detail	2180	
+2190	Due from members	GIFI codes for long-term assets	summary		advances, loans, and notes to members of co-operatives or credit unions. For cooperatives and credit unions.
+2200	Investment in joint venture(s)/partnership(s)	GIFI codes for long-term assets	summary		long-term investment or equity in joint venture(s), partnership(s), and syndicate(s)
+2210	Due from member(s)/general partner(s)	GIFI codes for long-term assets	summary		
+2211	Due from limited partners	GIFI codes for long-term assets	detail	2210	
+2212	Due from members that are partnerships	GIFI codes for long-term assets	detail	2210	
+2213	Due from general partners	GIFI codes for long-term assets	detail	2210	
+2214	Due from specified members who are not limited partners	GIFI codes for long-term assets	detail	2210	
+2220	Due from joint venture(s)/partnership(s)	GIFI codes for long-term assets	summary		long-term amounts due from joint venture(s)/partnership(s), or syndicate(s), such as advances, loans, and notes
+2240	Due from/investment in related parties	GIFI codes for long-term assets	summary		GIFI-Short: Related parties can refer to affiliate, associated, and subsidiary corporations. Note Long term investment in a parent company must be reported on line 2240, and long term amount due from a parent company must be reported on line 2180. Include all amounts here that would have otherwise been reported under items 2241 to 2250.
+2241	Due from/investment in Canadian related parties	GIFI codes for long-term assets	detail	2240	
+2242	Shares in Canadian related corporations	GIFI codes for long-term assets	detail	2240	
+2243	Loans/advances to Canadian related corporations	GIFI codes for long-term assets	detail	2240	
+2244	Investment in Canadian related corporations at cost	GIFI codes for long-term assets	detail	2240	
+2245	Investment in Canadian related corporations at equity	GIFI codes for long-term assets	detail	2240	
+2246	Due from/investment in foreign related parties	GIFI codes for long-term assets	detail	2240	
+2247	Shares in foreign related corporations	GIFI codes for long-term assets	detail	2240	
+2248	Loans/advances to foreign related corporations	GIFI codes for long-term assets	detail	2240	
+2249	Investment in foreign related corporations at cost	GIFI codes for long-term assets	detail	2240	
+2250	Investment in foreign related corporations at equity	GIFI codes for long-term assets	detail	2240	
+2280	Investment in co-tenancy	GIFI codes for long-term assets	summary		investment in co-ownerships
+2300	Long-term investments	GIFI codes for long-term assets	summary		GIFI-Short: Include all amounts here that would have otherwise been reported under items 2301 to 2311.
+2301	Foreign shares	GIFI codes for long-term assets	detail	2300	
+2302	Other types of foreign investments	GIFI codes for long-term assets	detail	2300	foreign investments in joint ventures, partnerships, bonds, and debentures
+2303	Canadian shares	GIFI codes for long-term assets	detail	2300	
+2304	Government of Canada debt	GIFI codes for long-term assets	detail	2300	Government of Canada long-term bonds and debentures
+2305	Canadian, provincial, and municipal government debt	GIFI codes for long-term assets	detail	2300	
+2306	Canadian corporate bonds and debentures	GIFI codes for long-term assets	detail	2300	long-term bond coupons and bond deposits
+2307	Debt securities	GIFI codes for long-term assets	detail	2300	
+2308	Equity securities	GIFI codes for long-term assets	detail	2300	
+2309	Securities purchased under resale agreements	GIFI codes for long-term assets	detail	2300	
+2310	Central credit union shares	GIFI codes for long-term assets	detail	2300	
+2311	Other Canadian long-term investments	GIFI codes for long-term assets	detail	2300	
+2360	Long-term loans	GIFI codes for long-term assets	summary		advances and notes shown long-term. GIFI-Short: Include all amounts here that would have otherwise been reported under items 2361 to 2364.
+2361	Mortgages	GIFI codes for long-term assets	detail	2360	
+2362	Personal and credit card loans	GIFI codes for long-term assets	detail	2360	
+2363	Business and government loans	GIFI codes for long-term assets	detail	2360	
+2364	Line of credit	GIFI codes for long-term assets	detail	2360	
+2420	Other long-term assets	GIFI codes for long-term assets	summary		investment tax credits, stock exchange seats, and utilities deposits GIFI-Short: Include all amounts here that would have otherwise been reported under items 2421 to 2427.
+2421	Future (deferred) income taxes (corporations only)	GIFI codes for long-term assets	detail	2420	income taxes applicable to future years, and reserve for income taxes, shown long-term
+2422	Deferred pension charges	GIFI codes for long-term assets	detail	2420	
+2423	Deferred unrealized exchange losses	GIFI codes for long-term assets	detail	2420	
+2424	Other deferred items/charges	GIFI codes for long-term assets	detail	2420	debt discount and expense, deferred development costs, deferred finance charges, deferred organization expense, lease inducements, tenant inducements, and cost on incomplete contracts
+2425	Accumulated amortization of deferred charges	GIFI codes for long-term assets	detail	2420	
+2426	Reserve fund	GIFI codes for long-term assets	detail	2420	
+2427	Cash surrender value of life insurance	GIFI codes for long-term assets	detail	2420	
+2589	Total long-term assets	GIFI codes for long-term assets	summary		
+2590	Assets held in trust	GIFI codes for long-term assets	summary		trust fund, trust assets, or funds held in escrow – Corporations such as collection agencies, funeral homes, insurance agencies, real estate agencies, travel agencies, and travel wholesalers must use this item. An amount reported under this item must have a balancing amount reported under item 3470 – Amounts held in trust, in the liabilities section.
+2599	Total assets	GIFI codes for long-term assets	summary		This item represents the total of all current, capital, long-term assets, and assets held in trust and must be reported (see Validity check items).
+2600	Bank overdraft	GIFI codes for current liabilities	summary		bank indebtedness
+2620	Amounts payable and accrued liabilities	GIFI codes for current liabilities	detail	2600	accrued liabilities, agreements payable, claims payable, rent payable, and utilities payable GIFI-Short: Include all amounts here that would have otherwise been reported under items 2621 to 2629, as well as agreements, claims, rent, and utilities payable.
+2621	Trade payables	GIFI codes for current liabilities	detail	2600	
+2622	Trade payables to related parties	GIFI codes for current liabilities	detail	2600	
+2623	Holdbacks payable	GIFI codes for current liabilities	detail	2600	
+2624	Wages payable	GIFI codes for current liabilities	detail	2600	
+2625	Management fees payable	GIFI codes for current liabilities	detail	2600	
+2626	Bonuses payable	GIFI codes for current liabilities	detail	2600	
+2627	Employee deductions payable	GIFI codes for current liabilities	detail	2600	payroll deductions for employee benefits such as employment insurance, Canada Pension Plan, Quebec Parental Insurance Plan, group insurance, and pension plans
+2628	Withholding taxes payable	GIFI codes for current liabilities	detail	2600	
+2629	Interest payable	GIFI codes for current liabilities	detail	2600	accrued interest payable
+2630	Amounts payable to members of NPOs	GIFI codes for current liabilities	detail	2600	This item is for corporations that are non-profit organizations to report amounts payable to members.
+2680	Taxes payable	GIFI codes for current liabilities	summary		capital taxes, foreign taxes, GST/HST, current income taxes, logging taxes, sales taxes, and tax credits payable
+2700	Short-term debt	GIFI codes for current liabilities	summary		corporate loans, demand loans, loans from foreign banks, and notes payable shown short-term GIFI-Short: Include all amounts here that would have otherwise been reported under items 2701 to 2706, 2840, as well as corporate or demand loans, and loans from Canadian or foreign banks.
+2701	Loans from Canadian banks	GIFI codes for current liabilities	detail	2700	
+2702	Liability for securities sold short	GIFI codes for current liabilities	detail	2700	
+2703	Liability for securities sold under repurchase agreements	GIFI codes for current liabilities	detail	2700	
+2704	Gold and silver certificates	GIFI codes for current liabilities	detail	2700	
+2705	Cheques and other items in transit	GIFI codes for current liabilities	detail	2700	
+2706	Lien notes	GIFI codes for current liabilities	detail	2700	
+2707	Credit card loans	GIFI codes for current liabilities	detail	2700	Include purchases made on your credit card for the purpose of earning business income.
+2770	Deferred income	GIFI codes for current liabilities	summary		deferred capital or book gain, unearned income, unearned interest, unearned service charges, and unrealized foreign exchange gain shown current
+2780	Due to shareholder(s)/director(s)	GIFI codes for current liabilities	summary		GIFI-Short: Include all amounts here that would have otherwise been reported under items 2781 to 2789.
+2781	Due to individual shareholder(s)	GIFI codes for current liabilities	detail	2780	
+2782	Due to corporate shareholder(s)	GIFI codes for current liabilities	detail	2780	due to parent company
+2783	Due to director(s)	GIFI codes for current liabilities	detail	2780	
+2790	Due to member(s)/general partner(s)	GIFI codes for current liabilities	summary		
+2791	Due to limited partners	GIFI codes for current liabilities	detail	2790	
+2792	Due to members that are partnerships	GIFI codes for current liabilities	detail	2790	
+2793	Due to general partners	GIFI codes for current liabilities	detail	2790	
+2794	Due to specified members who are not limited partners	GIFI codes for current liabilities	detail	2790	
+2840	Due to joint venture(s)/partnership(s)	GIFI codes for current liabilities	summary		current amounts due to joint venture(s)/partnership(s), and syndicate(s) such as advances, loans, and notes
+2860	Due to related parties	GIFI codes for current liabilities	summary		GIFI-Short: Include all amounts here that would have otherwise been reported under items 2861 to 2863.
+2861	Demand notes due to related parties	GIFI codes for current liabilities	detail	2860	
+2862	Interest payable to related parties	GIFI codes for current liabilities	detail	2860	
+2863	Advances due to related parties	GIFI codes for current liabilities	detail	2860	
+2920	Current portion of long-term liability	GIFI codes for current liabilities	summary		
+2940	Bankers' acceptances	GIFI codes for current liabilities	summary		for financial institutions – any amount reported under this item should be equal to the amount reported in Assets under item 1460 – Customers' liability under acceptances. For investment, finance, insurance, real estate and management of companies industries.
+2960	Other current liabilities	GIFI codes for current liabilities	summary		progress payments shown current GIFI-Short: Include all amounts here that would have otherwise been reported under items 2961 to 2966, as well as deferred income and unearned income shown current.
+2961	Deposits received	GIFI codes for current liabilities	detail	2960	bids, contract deposits, rental deposits, tenders, and security deposits
+2962	Dividends payable	GIFI codes for current liabilities	detail	2960	
+2963	Future (deferred) income taxes (corporations only)	GIFI codes for current liabilities	detail	2960	income taxes applicable to future years and reserve for income taxes shown current
+2964	Reserves for guarantees, warranties, or indemnities	GIFI codes for current liabilities	detail	2960	
+2965	General provisions/reserves	GIFI codes for current liabilities	detail	2960	contingent liabilities, provision for losses on loans, and pension reserves shown current
+2966	Crew shares	GIFI codes for current liabilities	detail	2960	amounts reported as crew shares in the fishing industry
+3139	Total current liabilities	GIFI codes for current liabilities	summary		
+3140	Long-term debt	GIFI codes for long-term liabilities	summary		GIFI-Short: Include all amounts here that would have otherwise been reported under items 3141 to 3149, as well as advances; loans or notes shown long term, due to joint ventures or partnerships; liability for securities sold short, liability for securities sold under repurchase agreements, and lien notes.
+3141	Mortgages	GIFI codes for long-term liabilities	detail	3140	
+3142	Farm Credit Corporation loan	GIFI codes for long-term liabilities	detail	3140	
+3143	Chartered bank loan	GIFI codes for long-term liabilities	detail	3140	
+3144	Credit Union/Caisse Populaire loan	GIFI codes for long-term liabilities	detail	3140	
+3145	Provincial or territorial government loan	GIFI codes for long-term liabilities	detail	3140	
+3146	Supply company loan	GIFI codes for long-term liabilities	detail	3140	
+3147	Private loan	GIFI codes for long-term liabilities	detail	3140	
+3148	Central, league, and federation loans	GIFI codes for long-term liabilities	detail	3140	for finance and insurance industries
+3149	Line of credit	GIFI codes for long-term liabilities	detail	3140	
+3150	Liability for securities sold short	GIFI codes for long-term liabilities	detail	3140	
+3151	Liability for securities sold under repurchase agreements	GIFI codes for long-term liabilities	detail	3140	
+3152	Lien notes	GIFI codes for long-term liabilities	detail	3140	
+3200	Deposit liabilities of financial institutions	GIFI codes for long-term liabilities	summary		This item applies to financial institutions and represents deposits made by customers. For investment, finance, insurance, real estate and management of companies industries.
+3210	Bonds and debentures	GIFI codes for long-term liabilities	summary		
+3220	Deferred income	GIFI codes for long-term liabilities	summary		deferred capital or book gain, unearned income, unearned interest, unearned service charges, and unrealized foreign exchange gain shown long-term
+3240	Future (deferred) income taxes (corporations only)	GIFI codes for long-term liabilities	summary		income taxes applicable to future years and reserve for income taxes shown long-term
+3260	Due to shareholder(s)/director(s)	GIFI codes for long-term liabilities	summary		GIFI-Short: Include all amounts here that would have otherwise been reported under items 3261 to 3263.
+3261	Due to individual shareholder(s)	GIFI codes for long-term liabilities	detail	3260	
+3262	Due to corporate shareholder(s)	GIFI codes for long-term liabilities	detail	3260	due to parent company
+3263	Due to director(s)	GIFI codes for long-term liabilities	detail	3260	
+3270	Due to members	GIFI codes for long-term liabilities	summary		advances, loans, and notes from members of co-operatives or credit unions
+3280	Due to joint venture(s)/partnership(s)	GIFI codes for long-term liabilities	summary		long-term amounts due to joint venture(s)/partnership(s), and syndicate(s) such as advances, loans, and notes
+3291	Due to member(s)/general partner(s)	GIFI codes for long-term liabilities	detail	3280	
+3292	Due to limited partners	GIFI codes for long-term liabilities	detail	3280	
+3293	Due to members that are partnerships	GIFI codes for long-term liabilities	detail	3280	
+3294	Due to general partners	GIFI codes for long-term liabilities	detail	3280	
+3295	Due to specified members who are not limited partners	GIFI codes for long-term liabilities	detail	3280	
+3300	Due to related parties	GIFI codes for long-term liabilities	summary		GIFI-Short: Include all amounts here that would have otherwise been reported under items 3301 and 3302.
+3301	Amounts owing to related Canadian parties	GIFI codes for long-term liabilities	detail	3300	
+3302	Amounts owing to related foreign parties	GIFI codes for long-term liabilities	detail	3300	
+3320	Other long-term liabilities	GIFI codes for long-term liabilities	summary		minority shareholder interest and other deferred credits shown long-term GIFI-Short: Include all amounts here that would have otherwise been reported under items 3321 to 3328.
+3321	Long-term obligations/commitments/capital leases	GIFI codes for long-term liabilities	detail	3320	
+3322	Reserves for guarantees, warranties, or indemnities	GIFI codes for long-term liabilities	detail	3320	
+3323	Provision for site restoration	GIFI codes for long-term liabilities	detail	3320	dismantlement and abandonment costs, future removal, and site restoration costs. For resource industries.
+3324	Contributions to qualifying environmental trust	GIFI codes for long-term liabilities	detail	3320	environmental trust, mine reclamation, and reclamation of waste disposal sites. For resource industries.
+3325	General provisions/reserves	GIFI codes for long-term liabilities	detail	3320	contingent liabilities, provision for losses on loans, and pension reserves shown long-term
+3326	Preference shares restated (corporations only)	GIFI codes for long-term liabilities	detail	3320	This item applies to preferred shares that have been restated as a liability and reported as a long-term liability.
+3327	Member allocations (corporations only)	GIFI codes for long-term liabilities	detail	3320	allocation to members of credit unions and co-operatives
+3328	Deferred revenue from incomplete contracts	GIFI codes for long-term liabilities	detail	3320	intended for contractors using the completion method of reporting revenue to report deferred revenue from incomplete contracts
+3450	Total long-term liabilities	GIFI codes for long-term liabilities	summary		
+3460	Subordinated debt	GIFI codes for long-term liabilities	summary		
+3470	Amounts held in trust	GIFI codes for long-term liabilities	summary		trust fund, trust liabilities, or funds held in escrow – Corporations such as collection agencies, funeral homes, insurance agencies, real estate agencies, travel agencies, and travel wholesalers would use this item. An amount reported under this item should have a balancing amount reported in item 2590 – Assets held in trust, in the assets section.
+3499	Total liabilities	GIFI codes for long-term liabilities	summary		This item represents the total of all current and long-term liabilities and must be reported (see Validity check items).
+3500	Common shares	GIFI codes for equity	summary		GIFI-Short: Include stock other than preferred stock which entitles the owner to a share of the corporation's profits and a share of the voting power in shareholder elections.
+3520	Preferred shares	GIFI codes for equity	summary		GIFI-Short: Include stock whose holders are guaranteed priority in the payment of dividends.
+3540	Contributed and other surplus	GIFI codes for equity	summary		GIFI-Short: Include all amounts here that would have otherwise appeared under items 3541 to 3543.
+3541	Contributed surplus	GIFI codes for equity	detail	3540	capital donations, capital grants, and paid-in surplus
+3542	Appraisal surplus	GIFI codes for equity	detail	3540	excess of appraisal value over cost, revaluation account, and revaluation surplus
+3543	General reserve	GIFI codes for equity	detail	3540	general reserves, inventory reserves, mortgage reserves, and security reserves
+3570	Head office account	GIFI codes for equity	summary		home office account and head office investment
+3580	Accumulated other comprehensive income	GIFI codes for equity	summary		This item is intended for use by corporations and partnerships using either the pre-changeover accounting standards (Part V of the CICA Accounting Handbook) or International Financial Reporting Standard (IFRS) (Part I of the CICA Accounting Handbook) when preparing their financial statements. Report the accumulated balance of all components of other comprehensive income. This includes revenues, expenses, gains, and losses that are recognized in comprehensive income, but are not included in net income.
+3600	Retained earnings/deficit	GIFI codes for equity	summary		
+3620	Total shareholder equity	GIFI codes for equity	summary		This item represents the sum of all shareholder equity amounts and must be reported (see Validity check items).
+3640	Total liabilities and shareholder equity	GIFI codes for equity	summary		
+3540	Contributed and other surplus	GIFI codes for capital	summary		
+3541	Contributed surplus	GIFI codes for capital	detail	3540	capital donations, capital grants, and paid-in surplus
+3542	Appraisal surplus	GIFI codes for capital	detail	3540	excess of appraisal value over cost, revaluation account, and revaluation surplus
+3543	General reserve	GIFI codes for capital	detail	3540	general reserves, inventory reserves, mortgage reserves, and security reserves
+3570	Head office account	GIFI codes for capital	summary		home office account and head office investment
+3580	Accumulated other comprehensive income	GIFI codes for capital	summary		This item is intended for use by corporations and partnerships using either the pre–changeover accounting standards (Part V of the CICA Accounting Handbook) or International Financial Reporting Standard (IFRS) (Part I of the CICA Accounting Handbook) when preparing their financial statements. Report the accumulated balance of all components of other comprehensive income. This includes revenues, expenses, gains, and losses that are recognized in comprehensive income, but are not included in net income.
+3545	Net income/loss	GIFI codes for capital	summary		Any amount reported under this item should be equal to the amount reported under item 9999 – Net income/loss after extraordinary items. Exception: If there is an amount reported under item 9998, item 3545 should be equal to item 9999 plus or minus 9998.
+3546	Prior period adjustments	GIFI codes for capital	summary		
+3547	Currency adjustments	GIFI codes for capital	summary		
+3548	Unusual revenue items	GIFI codes for capital	summary		
+3550	Total net income/loss	GIFI codes for capital	summary		
+3551	General partners' capital beginning balance	GIFI codes for capital	summary		
+3552	General partners' net income (loss)	GIFI codes for capital	summary		
+3553	General partners' drawings	GIFI codes for capital	summary		
+3554	General partners' contributions during the fiscal period	GIFI codes for capital	summary		
+3560	General partners' capital ending balance	GIFI codes for capital	summary		
+3561	Limited partners' capital beginning balance	GIFI codes for capital	summary		
+3562	Limited partners' net income (loss)	GIFI codes for capital	summary		
+3563	Limited partners' drawings	GIFI codes for capital	summary		
+3564	Limited partners' contribution during the fiscal period	GIFI codes for capital	summary		
+3571	Limited partners' capital ending balance	GIFI codes for capital	summary		
+3575	Total partners' capital	GIFI codes for capital	summary		This item is the sum of all partner capital amounts and must be reported (see Validity check items).
+3585	Total liabilities and partners' capital	GIFI codes for capital	summary		
+3660	Retained earnings/deficit – Start	GIFI codes for retained earnings/deficits	summary		
+3680	Net income/loss	GIFI codes for retained earnings/deficits	summary		Any amount reported under this item should be equal to the amount reported under item 9999 – Net income/loss after taxes and extraordinary items. Exception: If there is an amount reported under item 9998, item 3680 should be equal to item 9999 plus or minus item 9998.
+3700	Dividends declared	GIFI codes for retained earnings/deficits	summary		liquidating dividends, premium paid on redemption of shares, and stock dividends declared on shares GIFI-Short: Also include all amounts here that would have otherwise been reported under items 3701 and 3702.
+3701	Cash dividends	GIFI codes for retained earnings/deficits	detail	3700	
+3702	Patronage dividends	GIFI codes for retained earnings/deficits	detail	3700	
+3720	Prior period adjustments	GIFI codes for retained earnings/deficits	summary		
+3740	Other items affecting retained earnings dividends credited to investment account – If you choose to report dividends received in retained earnings rather than on the income statement, add the dividend back on Schedule 1, Net income (loss) for income tax purposes.	GIFI codes for retained earnings/deficits	summary		GIFI-Short: Include all amounts here that would have otherwise been reported under items 3741 to 3744, as well as prior period adjustments.
+3741	Share redemptions	GIFI codes for retained earnings/deficits	detail	3740	
+3742	Special reserves (corporations and co-ops only)	GIFI codes for retained earnings/deficits	detail	3740	
+3743	Currency adjustments	GIFI codes for retained earnings/deficits	detail	3740	
+3744	Unusual revenue items	GIFI codes for retained earnings/deficits	detail	3740	
+3745	Interfund transfer	GIFI codes for retained earnings/deficits	detail	3740	This item is intended for corporations that are non-profit organizations to report fund amounts transferred to/from retained earnings from/to the income statement.
+3849	Retained earnings/deficit – End	GIFI codes for retained earnings/deficits	summary		This item represents the sum of all retained earnings amounts and must be reported if you are reporting retained earnings (see Validity check items). An amount reported under this item should be the same amount reported under item 3600 – Retained earnings/deficit.
+7000	Revaluation surplus	GIFI codes for other comprehensive income	summary		change in carrying amount surplus as a result of revaluation of property, plant and equipment, and intangible assets
+7002	Defined benefit gains/losses	GIFI codes for other comprehensive income	summary		actuarial gains and losses on defined benefit plans recognized in the period in which they occur
+7004	Foreign operation translation gains/losses	GIFI codes for other comprehensive income	summary		gains and losses arising from translating the financial statements of a foreign operation
+7006	Equity instruments gains/losses	GIFI codes for other comprehensive income	summary		subsequent changes in the fair market value of an investment in an equity instrument that is not held for trading
+7008	Cash flow hedge effective portion gains/losses	GIFI codes for other comprehensive income	summary		effective portion of gains and losses on hedging instruments in a cash flow hedge
+7010	Income tax relating to components of other comprehensive income (corporations only)	GIFI codes for other comprehensive income	summary		tax relating to each component of other comprehensive income if reported before tax
+7020	Miscellaneous other comprehensive income	GIFI codes for other comprehensive income	summary		gains and losses relating to other comprehensive income not included in lines 7000 to 7008
+8000	Trade sales of goods and services	GIFI codes for revenue	summary		For corporations or partnerships who are not involved in the resource industry (items 8040 to 8053) or the fishing industry (items 8160 to 8166), but whose main source of income is the sale of a product or service. Amounts may be reported net of discounts allowed on sales, sales rebates, volume discounts, returns, and allowances.
+8020	Sales of goods and services to related parties	GIFI codes for revenue	summary		See the explanation for item 8000 above.
+8030	Interdivisional sales	GIFI codes for revenue	summary		
+8040	Sales from resource properties	GIFI codes for revenue	summary		
+8041	Petroleum and natural gas sales	GIFI codes for revenue	detail	8040	
+8042	Petroleum and natural gas sales to related parties	GIFI codes for revenue	detail	8040	
+8043	Gas marketing	GIFI codes for revenue	detail	8040	
+8044	Processing revenue	GIFI codes for revenue	detail	8040	
+8045	Pipeline revenue	GIFI codes for revenue	detail	8040	
+8046	Seismic sales	GIFI codes for revenue	detail	8040	
+8047	Mining revenue	GIFI codes for revenue	detail	8040	
+8048	Coal revenue	GIFI codes for revenue	detail	8040	
+8049	Oil sands revenue	GIFI codes for revenue	detail	8040	
+8050	Royalty income	GIFI codes for revenue	detail	8040	
+8051	Oil and gas partnership/joint venture income/loss	GIFI codes for revenue	detail	8040	
+8052	Mining partnership/joint venture income/loss	GIFI codes for revenue	detail	8040	
+8053	Other production revenue	GIFI codes for revenue	detail	8040	well operating fees and sulphur revenue
+8089	Total sales of goods and services	GIFI codes for revenue	summary		
+8090	Investment revenue	GIFI codes for revenue	summary		GIFI-Short: Include all amounts here that would have otherwise been reported under items 8091 to 8094.
+8091	Interest from foreign sources	GIFI codes for revenue	detail	8090	This item may be reported as gross of withholding taxes; withholding taxes would then be reported under item 9283 – Withholding taxes
+8092	Interest from Canadian bonds and debentures	GIFI codes for revenue	detail	8090	
+8093	Interest from Canadian mortgage loans	GIFI codes for revenue	detail	8090	
+8094	Interest from other Canadian sources	GIFI codes for revenue	detail	8090	finance income, guaranteed investment certificates interest, interest on overpaid taxes, and loan interest
+8095	Dividend income	GIFI codes for revenue	detail	8090	GIFI-Short: Include all amounts here that would have otherwise been reported under items 8096 and 8097.
+8096	Dividends from Canadian sources	GIFI codes for revenue	detail	8090	
+8097	Dividends from foreign sources	GIFI codes for revenue	detail	8090	may be reported gross of withholding taxes; withholding taxes would then be reported under item 9283 – Withholding taxes.
+8100	Interest income (financial institutions)	GIFI codes for revenue	summary		
+8101	Loan interest	GIFI codes for revenue	detail	8100	
+8102	Securities interest	GIFI codes for revenue	detail	8100	
+8103	Deposits with banks' interest	GIFI codes for revenue	detail	8100	
+8120	Commission revenue	GIFI codes for revenue	summary		commissions earned on the sale of products or services by businesses such as advertising agencies, brokers, insurance agents, lottery ticket sales, sales representatives, and travel agencies. Some corporations or partnerships may present sales and cost of sale on their income statement, with commission earned being the net amount. Report only the commission on the GIFI. Compensation could also be reported under this item (for example, compensation for collecting sales tax). Example of commission revenue Description Amount Lottery ticket sales $40,000 Cost of lottery tickets 25,000 Commission $15,000 This would be reported as: Item 8120 – Commission revenue 15,000 GIFI-Short: Also include all amounts under item 8121.
+8121	Commission income on real estate transactions	GIFI codes for revenue	detail	8120	
+8140	Rental revenue	GIFI codes for revenue	summary		revenue from the rental of boats, hotel or motel rooms, machinery or equipment, and storage lockers GIFI-Short: Also include all amounts here that would have otherwise been reported under items 8141 to 8150.
+8141	Real estate rental revenue	GIFI codes for revenue	detail	8140	amounts received as income from renting or leasing apartments, commercial buildings, land, office space, residential housing, and shopping centres. This item may also be used to report income from investments in co-tenancies and co-ownerships.
+8142	Film rental revenue	GIFI codes for revenue	detail	8140	
+8150	Vehicle leasing – for the automotive equipment rental and leasing sector – long-term vehicle leasing and short-term vehicle leasing.	GIFI codes for revenue	summary		
+8160	Fishing revenue	GIFI codes for revenue	summary		GIFI-Short: Include all amounts here that would have otherwise been reported under items 8161 to 8166.
+8161	Fish products	GIFI codes for revenue	detail	8160	
+8162	Other marine products	GIFI codes for revenue	detail	8160	Amounts received from the sale of flippers, herring roe, herring scales, Irish moss, kelp, seal meat, and seaweed.
+8163	Fishing grants, credits, and rebates	GIFI codes for revenue	detail	8160	
+8164	Fishing subsidies	GIFI codes for revenue	detail	8160	
+8165	Compensation for loss of fishing income or property	GIFI codes for revenue	detail	8160	Amounts received from The Atlantic Groundfish Strategy (TAGS) or insurance proceeds.
+8166	Sharesperson income	GIFI codes for revenue	detail	8160	
+8210	Realized gains/losses on disposal of assets	GIFI codes for revenue	summary		gain/loss or profit/loss on disposal/sale of capital assets GIFI-Short: Also include amounts under items 8211 and 8212, as well as book gains or losses, gain or loss on disposal of fixed assets, and recaptured depreciation.
+8211	Realized gains/losses on sale of investments	GIFI codes for revenue	detail	8210	profit/loss on disposal of investments or marketable securities
+8212	Realized gains/losses on sale of resource properties	GIFI codes for revenue	detail	8210	
+8220	NPO amounts received	GIFI codes for revenue	summary		
+8221	Membership fees	GIFI codes for revenue	detail	8220	
+8222	Assessments	GIFI codes for revenue	detail	8220	
+8223	Gifts	GIFI codes for revenue	detail	8220	
+8224	Gross sales and revenues from organizational activities	GIFI codes for revenue	detail	8220	GIFI-Short: Use field 8220 to report NPOs' amounts received other than 8221 to 8224.
+8230	Other revenue	GIFI codes for revenue	summary		gains on settlement of a debt and miscellaneous revenue GIFI-Short: Also include all amounts here that would have otherwise been reported under items 8231, 8233, 8236, 8238 to 8241, and 8243 to 8250.
+8231	Foreign exchange gains/losses	GIFI codes for revenue	detail	8230	amortization of deferred exchange gains and losses and realized gains and losses on foreign currency
+8232	Income/loss of subsidiaries/affiliates	GIFI codes for revenue	detail	8230	for corporations or partnerships that report investment in subsidiary corporations on the equity basis
+8233	Income/loss of other divisions	GIFI codes for revenue	detail	8230	
+8234	Income/loss of joint ventures	GIFI codes for revenue	detail	8230	for corporations or partnerships that report investments in joint ventures on the equity basis
+8235	Income/loss of partnerships	GIFI codes for revenue	detail	8230	for corporations or partnerships that report investments in partnerships on the equity basis Note A loss on foreign exchange, subsidiaries/affiliates, other divisions, joint ventures, or partnerships shown as an expense should be reported under the appropriate item (items 8231 to 8235) as a negative.
+8236	Realization of deferred revenues	GIFI codes for revenue	detail	8230	realization of interest income, realization of instalment payments, and realization of service charges
+8237	Royalty income other than resource	GIFI codes for revenue	detail	8230	royalty income or royalty fees from computer programs, copyrights, motion pictures, and patents * Corporations, including non-profit organizations, can use this item to report royalties received.
+8238	Alberta royalty tax credits	GIFI codes for revenue	detail	8230	
+8239	Management and administration fees	GIFI codes for revenue	detail	8230	
+8240	Telecommunications revenue	GIFI codes for revenue	detail	8230	
+8241	Consulting fees	GIFI codes for revenue	detail	8230	
+8242	Subsidies and grants	GIFI codes for revenue	detail	8230	government assistance and subsidy payments (for non-fishing corporations), federal, provincial, territorial, or municipal grants received * Corporations, including non-profit organizations, and partnerships can use this item to report federal, provincial, territorial, or municipal grants received. If COVID-19 related assistance is received, include it under item 8242.
+8243	Sale of by-products	GIFI codes for revenue	detail	8230	secondary income earned by a garage selling discarded oil or tires to be used for other than the intended use, or a restaurant selling discarded food as pig feed
+8244	Deposit services	GIFI codes for revenue	detail	8230	
+8245	Credit services	GIFI codes for revenue	detail	8230	
+8246	Card services	GIFI codes for revenue	detail	8230	
+8247	Patronage dividends	GIFI codes for revenue	detail	8230	
+8248	Insurance recoveries	GIFI codes for revenue	detail	8230	life insurance proceeds on the death of insured executives
+8249	Expense recoveries	GIFI codes for revenue	detail	8230	
+8250	Bad debt recoveries	GIFI codes for revenue	detail	8230	
+8299	Total revenue	GIFI codes for revenue	summary		This item represents the sum of all revenue amounts and must be reported if there is no farming revenue (see Validity check items).
+8300	Opening inventory	GIFI codes for cost of sales	summary		GIFI-Short: Include all amounts here that would have otherwise been reported under items 8301 to 8303.
+8301	Opening inventory – Finished goods	GIFI codes for cost of sales	detail	8300	
+8302	Opening inventory – Raw materials	GIFI codes for cost of sales	detail	8300	
+8303	Opening inventory – Goods in process	GIFI codes for cost of sales	detail	8300	opening inventory – work in progress
+8320	Purchases/cost of materials	GIFI codes for cost of sales	summary		cost of merchandise sold, fuel and purchased power, manufacturing supplies used, materials and merchandise purchased. The amounts related to this item may be reported net of discounts earned on purchases.
+8340	Direct wages	GIFI codes for cost of sales	summary		commissions, labour, production wages, and supervision when shown in cost of sales
+8350	Benefits on direct wages	GIFI codes for cost of sales	summary		
+8360	Trades and sub-contracts	GIFI codes for cost of sales	summary		contract labour, custom work, sub-contract labour, and outside labour
+8370	Production costs other than resource	GIFI codes for cost of sales	summary		
+8400	Resource production costs	GIFI codes for cost of sales	summary		gas processing, oil and gas operating expenses, oil and gas production, milling, smelting, and refining.
+8401	Pipeline operations	GIFI codes for cost of sales	detail	8400	
+8402	Drilling	GIFI codes for cost of sales	detail	8400	
+8403	Site restoration costs	GIFI codes for cost of sales	detail	8400	future removal costs
+8404	Gross overriding royalty	GIFI codes for cost of sales	detail	8400	
+8405	Freehold royalties	GIFI codes for cost of sales	detail	8400	
+8406	Other producing properties rental	GIFI codes for cost of sales	detail	8400	freehold lease rentals and freehold delay rentals.
+8407	Prospect/geological	GIFI codes for cost of sales	detail	8400	digital processing, geochemical work, geophysical work, gravity meters, magnetic playbacks, seismographs, staking, and velocity surveys
+8408	Well operating, fuel and equipment	GIFI codes for cost of sales	detail	8400	
+8409	Well abandonment and dry holes	GIFI codes for cost of sales	detail	8400	
+8410	Other lease rentals	GIFI codes for cost of sales	detail	8400	
+8411	Exploration expenses	GIFI codes for cost of sales	detail	8400	aerial surveys
+8412	Development expenses	GIFI codes for cost of sales	detail	8400	stripping costs
+8435	Crown charges	GIFI codes for cost of sales	summary		
+8436	Crown royalties	GIFI codes for cost of sales	detail	8435	
+8437	Crown lease rentals	GIFI codes for cost of sales	detail	8435	
+8438	Freehold mineral tax	GIFI codes for cost of sales	detail	8435	
+8439	Mining taxes	GIFI codes for cost of sales	detail	8435	
+8440	Oil sand leases	GIFI codes for cost of sales	detail	8435	
+8441	Saskatchewan resource surcharge	GIFI codes for cost of sales	detail	8435	
+8450	Other direct costs	GIFI codes for cost of sales	summary		GIFI-Short: Include all amounts here that would have otherwise been reported under items 8451 to 8461.
+8451	Equipment hire and operation	GIFI codes for cost of sales	detail	8450	
+8452	Log yard	GIFI codes for cost of sales	detail	8450	barker, bucking, clipper, log sorting, and sawing
+8453	Forestry costs	GIFI codes for cost of sales	detail	8450	cutting, firefighting supplies, scaling, and silviculture
+8454	Logging road costs	GIFI codes for cost of sales	detail	8450	road clearing, ploughing, and grating
+8455	Stumpage costs	GIFI codes for cost of sales	detail	8450	
+8456	Royalty costs	GIFI codes for cost of sales	detail	8450	royalties paid to holders of copyrights, movies, patents, performing rights, and trademarks, found in cost of sales
+8457	Freight-in and duty	GIFI codes for cost of sales	detail	8450	customs and excise duty
+8458	Inventory write-down	GIFI codes for cost of sales	detail	8450	revaluation of inventory and inventory adjustments
+8459	Direct cost amortization of tangible assets	GIFI codes for cost of sales	detail	8450	amortization of leasehold improvements and amounts referred to as depreciation shown in cost of sales
+8460	Direct cost amortization of natural resource assets	GIFI codes for cost of sales	detail	8450	amounts referred to as depletion shown in cost of sales
+8461	Overhead expenses allocated to cost of sales	GIFI codes for cost of sales	detail	8450	amounts reported under cost of sales that are normally considered operating expenses
+8500	Closing inventory	GIFI codes for cost of sales	summary		GIFI-Short: Include all amounts here that would have otherwise been reported under items 8501 to 8503.
+8501	Closing inventory – Finished goods	GIFI codes for cost of sales	detail	8500	
+8502	Closing inventory – Raw materials	GIFI codes for cost of sales	detail	8500	
+8503	Closing inventory – Goods in process	GIFI codes for cost of sales	detail	8500	closing inventory – work in progress
+8518	Cost of sales	GIFI codes for cost of sales	summary		This item represents the sum of all cost of sales amounts.
+8519	Gross profit/loss	GIFI codes for cost of sales	summary		This item represents the net amount of item 8089 – Total sales of goods and services, less item 8518 – Cost of sales. It may also be referred to as gross margin.
+8520	Advertising and promotion	GIFI codes for operating expenses	summary		GIFI-Short: Include all amounts here that would have otherwise been reported under items 8521 to 8524.
+8521	Advertising	GIFI codes for operating expenses	detail	8520	catalogues, media expenses, and publications
+8522	Donations	GIFI codes for operating expenses	detail	8520	charitable donations, donations to the Crown, and political donations
+8523	Meals and entertainment	GIFI codes for operating expenses	detail	8520	tickets (such as theatre, concert and athletic events.)
+8524	Promotion	GIFI codes for operating expenses	detail	8520	booths, demonstrations/presentations, displays, prospectus, samples, and seminars (given)
+8570	Amortization of intangible assets	GIFI codes for operating expenses	summary		amortization of intangible assets such as deferred charges, goodwill (before 2002), patents, franchises, copyrights, trademarks, organization costs, and research and development costs
+8571	Goodwill impairment loss	GIFI codes for operating expenses	summary		applies to 2002 and later tax years
+8590	Bad debt expense	GIFI codes for operating expenses	summary		allowance for bad debts, allowance/provision for doubtful accounts, bad debt, bad debt written-off, provision for bad debts, and reserve for bad debt
+8610	Loan losses	GIFI codes for operating expenses	summary		for loans, mortgages, and other loan-type amounts written off
+8611	Provision for loan losses	GIFI codes for operating expenses	detail	8610	provision/allowance for loan, mortgage, or credit losses
+8620	Employee benefits	GIFI codes for operating expenses	summary		association dues, clothing allowance, lodging, payroll deductions/levies/taxes, and room and board GIFI-Short: Include all amounts here that would have otherwise been reported under items 8621 to 8623.
+8621	Group insurance benefits	GIFI codes for operating expenses	detail	8620	medical, dental, and life insurance plans
+8622	Employer's portion of employee benefits	GIFI codes for operating expenses	detail	8620	Canada Pension Plan, company pension plan, employment insurance, Quebec Parental Insurance Plan, and Workers' Compensation
+8623	Contributions to deferred income plans	GIFI codes for operating expenses	detail	8620	contributions to a registered pension plan, a deferred profit sharing plan, an employee profit sharing plan, and a registered supplementary unemployment benefit plan
+8650	Amortization of natural resource assets	GIFI codes for operating expenses	summary		amounts referred to as depletion
+8670	Amortization of tangible assets	GIFI codes for operating expenses	summary		amortization of leasehold improvements and amounts referred to as depreciation
+8690	Insurance	GIFI codes for operating expenses	summary		bonding, fire insurance, liability insurance, premium expenses, property insurance, and vehicle insurance
+8691	Life insurance on executives	GIFI codes for operating expenses	detail	8690	insurance policies where the beneficiary is the corporation rather than the estate of the executive
+8710	Interest and bank charges	GIFI codes for operating expenses	summary		finance charges, bank charges, and interest payments on capital leases GIFI-Short: Include all amounts here that would have otherwise been reported under items 8711 to 8717.
+8711	Interest on short-term debt	GIFI codes for operating expenses	detail	8710	
+8712	Interest on bonds and debentures	GIFI codes for operating expenses	detail	8710	amortization of bond discounts
+8713	Interest on mortgages	GIFI codes for operating expenses	detail	8710	amortization of mortgage discount or expense
+8714	Interest on long-term debt	GIFI codes for operating expenses	detail	8710	
+8715	Bank charges	GIFI codes for operating expenses	detail	8710	
+8716	Credit card charges	GIFI codes for operating expenses	detail	8710	interest on credit cards
+8717	Collection and credit costs	GIFI codes for operating expenses	detail	8710	
+8740	Interest paid (financial institutions)	GIFI codes for operating expenses	summary		
+8741	Interest paid on deposits	GIFI codes for operating expenses	detail	8740	
+8742	Interest paid on bonds and debentures	GIFI codes for operating expenses	detail	8740	
+8760	Business taxes, licences, and memberships	GIFI codes for operating expenses	summary		municipal taxes and land transfer taxes, beverage licences, business charges, motor vehicle licences, motor vehicle registration permits, and trade licences GIFI-Short: Include all amounts here that would have otherwise been reported under items 8761 to 8764.
+8761	Memberships	GIFI codes for operating expenses	detail	8760	dues and subscriptions
+8762	Business taxes	GIFI codes for operating expenses	detail	8760	business tax, provincial capital tax (excluding Nova Scotia tax on large corporations), bridge tolls, gross receipt tax, health and education tax, hospital tax, permits, road tolls, and taxes on leases
+8763	Franchise fees	GIFI codes for operating expenses	detail	8760	
+8764	Government fees	GIFI codes for operating expenses	detail	8760	
+8790	Nova Scotia tax on large corporations	GIFI codes for operating expenses	summary		
+8810	Office expenses	GIFI codes for operating expenses	summary		GIFI-Short: Include all amounts here that would have otherwise been reported under items 8811 to 8813.
+8811	Office stationery and supplies	GIFI codes for operating expenses	detail	8810	
+8812	Office utilities	GIFI codes for operating expenses	detail	8810	utility expenses related to an office such as electricity, gas, heating, hydro, and telephone
+8813	Data processing	GIFI codes for operating expenses	detail	8810	word processing
+8860	Professional fees	GIFI codes for operating expenses	summary		engineering fees, professional services, and surveyor fees GIFI-Short: Include all amounts here that would have otherwise been reported under items 8861 to 8877.
+8861	Legal fees	GIFI codes for operating expenses	detail	8860	lawyer and notary fees
+8862	Accounting fees	GIFI codes for operating expenses	detail	8860	bookkeeping
+8863	Consulting fees	GIFI codes for operating expenses	detail	8860	
+8864	Architect fees	GIFI codes for operating expenses	detail	8860	architectural design and illustration fees, and landscape architect fees
+8865	Appraisal fees	GIFI codes for operating expenses	detail	8860	real estate and jewellery appraisal, and financial valuation services
+8866	Laboratory fees	GIFI codes for operating expenses	detail	8860	
+8867	Medical fees	GIFI codes for operating expenses	detail	8860	
+8868	Veterinary fees	GIFI codes for operating expenses	detail	8860	breeding fees
+8869	Brokerage fees	GIFI codes for operating expenses	detail	8860	
+8870	Transfer fees	GIFI codes for operating expenses	detail	8860	land and property transfer fees
+8871	Management and administration fees	GIFI codes for operating expenses	detail	8860	
+8872	Refining and assay	GIFI codes for operating expenses	detail	8860	
+8873	Registrar and transfer agent fees	GIFI codes for operating expenses	detail	8860	
+8874	Restructuring costs	GIFI codes for operating expenses	detail	8860	reorganization costs
+8875	Security commission fees	GIFI codes for operating expenses	detail	8860	
+8876	Training expense	GIFI codes for operating expenses	detail	8860	animal training, management training, and staff development
+8877	Studio and recording	GIFI codes for operating expenses	detail	8860	
+8910	Rental	GIFI codes for operating expenses	summary		rental expenses for arena, boat/vessel/ship, coal and lumberyards, railway sidings, safety deposit box/vaults, and parking charges GIFI-Short: Include all amounts here that would have otherwise been reported under items 8911 to 8918.
+8911	Real estate rental	GIFI codes for operating expenses	detail	8910	apartment, building, land, and office rentals
+8912	Occupancy costs	GIFI codes for operating expenses	detail	8910	
+8913	Condominium fees	GIFI codes for operating expenses	detail	8910	
+8914	Equipment rental	GIFI codes for operating expenses	detail	8910	rental expenses for computer equipment, film, office machines, and road and construction equipment
+8915	Motor vehicle rentals	GIFI codes for operating expenses	detail	8910	
+8916	Moorage (boat)	GIFI codes for operating expenses	detail	8910	dock and wharf space
+8917	Storage	GIFI codes for operating expenses	detail	8910	rental expense for garages and warehouses
+8918	Quota rental	GIFI codes for operating expenses	detail	8910	forestry and logging quota rental expenses
+8960	Repairs and maintenance	GIFI codes for operating expenses	summary		aircraft repairs and maintenance GIFI-Short: Include all amounts here that would have otherwise been reported under items 8961 to 8964.
+8961	Repairs and maintenance – Buildings	GIFI codes for operating expenses	detail	8960	premises upkeep
+8962	Repairs and maintenance – Vehicles	GIFI codes for operating expenses	detail	8960	
+8963	Repairs and maintenance – Boats	GIFI codes for operating expenses	detail	8960	
+8964	Repairs and maintenance – Machinery and equipment	GIFI codes for operating expenses	detail	8960	gas and power line repairs and maintenance
+9010	Other repairs and maintenance	GIFI codes for operating expenses	summary		janitorial services, landscaping, and yard maintenance
+9011	Machine shop expense	GIFI codes for operating expenses	detail	9010	
+9012	Road costs	GIFI codes for operating expenses	detail	9010	snow removal costs
+9013	Security	GIFI codes for operating expenses	detail	9010	alarm system and surveillance equipment repairs and maintenance
+9014	Garbage removal	GIFI codes for operating expenses	detail	9010	
+9060	Salaries and wages	GIFI codes for operating expenses	summary		amounts not found in cost of sales such as administrative salaries, casual labour, cost of living allowance, down time, fees to employees, minimum wage levies, payroll remuneration, severance pay, supervision, and vacation pay GIFI-Short: Include all amounts here that would have otherwise been reported under items 9061 to 9066.
+9061	Commissions	GIFI codes for operating expenses	detail	9060	
+9062	Crew share	GIFI codes for operating expenses	detail	9060	for the fishing industry
+9063	Bonuses	GIFI codes for operating expenses	detail	9060	incentive compensation
+9064	Directors fees	GIFI codes for operating expenses	detail	9060	
+9065	Management salaries	GIFI codes for operating expenses	detail	9060	officers' salaries
+9066	Employee salaries	GIFI codes for operating expenses	detail	9060	office salaries
+9110	Sub-contracts	GIFI codes for operating expenses	summary		contract labour, contract work, custom work, and hired labour
+9130	Supplies	GIFI codes for operating expenses	summary		medical supplies, veterinary drugs and supplies, wrapping and packing supplies
+9131	Small tools	GIFI codes for operating expenses	detail	9130	
+9132	Shop expense	GIFI codes for operating expenses	detail	9130	
+9133	Uniforms	GIFI codes for operating expenses	detail	9130	
+9134	Laundry	GIFI codes for operating expenses	detail	9130	dry-cleaning
+9135	Food and catering	GIFI codes for operating expenses	detail	9130	
+9136	Fishing gear	GIFI codes for operating expenses	detail	9130	
+9137	Nets and traps	GIFI codes for operating expenses	detail	9130	
+9138	Salt, bait, and ice	GIFI codes for operating expenses	detail	9130	
+9139	Camp supplies	GIFI codes for operating expenses	detail	9130	
+9150	Computer-related expenses	GIFI codes for operating expenses	summary		GIFI-Short: Include all amounts here that would have otherwise been reported under items 9151 and 9152.
+9151	Upgrade	GIFI codes for operating expenses	detail	9150	updates to computer software
+9152	Internet	GIFI codes for operating expenses	detail	9150	
+9180	Property taxes	GIFI codes for operating expenses	summary		municipal and realty taxes
+9200	Travel expenses	GIFI codes for operating expenses	summary		airfare, hotel rooms, travel allowance, travel, and accommodations
+9201	Meetings and conventions	GIFI codes for operating expenses	detail	9200	seminars attended
+9220	Utilities	GIFI codes for operating expenses	summary		
+9221	Electricity	GIFI codes for operating expenses	detail	9220	hydro
+9222	Water	GIFI codes for operating expenses	detail	9220	
+9223	Heat	GIFI codes for operating expenses	detail	9220	
+9224	Fuel costs	GIFI codes for operating expenses	detail	9220	coal, diesel, fuel, natural gas, oil, and propane for heating and cooking
+9225	Telephone and telecommunications	GIFI codes for operating expenses	detail	9220	cellular telephone, fax machine, and pager
+9270	Other expenses	GIFI codes for operating expenses	summary		GIFI-Short: Include all amounts here that would have otherwise been reported under items 9200 to 9285.
+9271	Cash over/short	GIFI codes for operating expenses	detail	9270	
+9272	Reimbursement of parent company expense (corporations only)	GIFI codes for operating expenses	detail	9270	portion of expenses owing to parent
+9273	Selling expenses	GIFI codes for operating expenses	detail	9270	
+9274	Shipping and warehouse expense	GIFI codes for operating expenses	detail	9270	
+9275	Delivery, freight and express	GIFI codes for operating expenses	detail	9270	courier, customs, delivery and installation, distribution, ferry charges, freight and cartage, freight and duty, shipping and transportation
+9276	Warranty expenses	GIFI codes for operating expenses	detail	9270	guarantee costs
+9277	Royalty expenses – Resident	GIFI codes for operating expenses	detail	9270	amounts reported as non-resource royalties paid to Canadian residents such as copyrights, movies, patents, performing rights, and trademarks
+9278	Royalty expenses – Non-resident	GIFI codes for operating expenses	detail	9270	amounts reported as non-resource royalties paid to non-residents such as copyrights, movies, patents, performing rights, and trademarks
+9279	Dumping charges	GIFI codes for operating expenses	detail	9270	
+9280	Land fill fees	GIFI codes for operating expenses	detail	9270	
+9281	Vehicle expenses	GIFI codes for operating expenses	detail	9270	automobile expenses, gas, motor vehicle fuel, tires, and vehicle washing
+9282	Research and development	GIFI codes for operating expenses	detail	9270	
+9283	Withholding taxes	GIFI codes for operating expenses	detail	9270	
+9284	General and administrative expenses	GIFI codes for operating expenses	detail	9270	marketing and administration, office and general expenses, selling and administrative expenses
+9285	Interdivisional expenses	GIFI codes for operating expenses	detail	9270	
+9286	Interfund transfer	GIFI codes for operating expenses	detail	9270	This item is for corporations or partnerships including non-profit organizations to report fund amounts transferred to or from the income statement, from or to retained earnings.
+9367	Total operating expenses	GIFI codes for operating expenses	summary		This item represents the sum of all operating expense amounts.
+9368	Total expenses	GIFI codes for operating expenses	summary		This item must be reported if there are no farming expenses (see Validity check items). Any amount reported under this item should be equal to the amount reported under item 8518 – Cost of sales, plus the amount reported under item 9367 – Total operating expenses.
+9369	Net non-farming income	GIFI codes for operating expenses	summary		The amount reported should be equal to the amount reported under item 8299 – Total revenue, minus the amount reported under item 9368 – Total expenses.
+9370	Grains and oilseeds	GIFI codes for farming revenue	summary		mustard seed, rye, and sunflower seeds GIFI-Short: Include all amounts here that would have otherwise been reported under items 9371 to 9379.
+9371	Wheat	GIFI codes for farming revenue	detail	9370	durum
+9372	Oats	GIFI codes for farming revenue	detail	9370	
+9373	Barley	GIFI codes for farming revenue	detail	9370	
+9374	Mixed grains	GIFI codes for farming revenue	detail	9370	
+9375	Corn	GIFI codes for farming revenue	detail	9370	
+9376	Canola	GIFI codes for farming revenue	detail	9370	
+9377	Flaxseed	GIFI codes for farming revenue	detail	9370	
+9378	Soya beans	GIFI codes for farming revenue	detail	9370	
+9379	Wheat Board payments	GIFI codes for farming revenue	detail	9370	
+9420	Other crop revenues	GIFI codes for farming revenue	summary		herbs, hops, and sugar beets GIFI-Short: Also include all amounts from items 9421 to 9426.
+9421	Fruit	GIFI codes for farming revenue	detail	9420	
+9422	Potatoes	GIFI codes for farming revenue	detail	9420	
+9423	Vegetables	GIFI codes for farming revenue	detail	9420	
+9424	Tobacco	GIFI codes for farming revenue	detail	9420	
+9425	Greenhouse and nursery products	GIFI codes for farming revenue	detail	9420	greenhouse or nursery products such as flowers, greenhouse vegetables, horticultural products, ornamental plants, rooted cuttings, seeds and bulbs, shrubs, sod and turf, and trees
+9426	Forage crops	GIFI codes for farming revenue	detail	9420	alfalfa, alsike, clover, clover seeds, fescue, grass seed, hay, and timothy
+9470	Livestock and animal products revenue	GIFI codes for farming revenue	summary		revenue received from animal pelts, apiary operation, bison, chinchilla, deer, dog, elk, fox, goats, honey products, mink, market livestock income, rabbit, and wool GIFI-Short: Include all amounts here that would have otherwise been reported under items 9471 to 9480.
+9471	Cattle	GIFI codes for farming revenue	detail	9470	revenue received from the sale of bulls, calves, and cows
+9472	Swine	GIFI codes for farming revenue	detail	9470	revenue received from the sale of hogs and pigs
+9473	Poultry	GIFI codes for farming revenue	detail	9470	revenue received from the sale of chicken, ducks, geese, and turkeys
+9474	Sheep and lambs	GIFI codes for farming revenue	detail	9470	
+9475	Pregnant mare urine (PMU)	GIFI codes for farming revenue	detail	9470	
+9476	Milk and cream (excluding dairy subsidies)	GIFI codes for farming revenue	detail	9470	
+9477	Eggs for consumption	GIFI codes for farming revenue	detail	9470	
+9478	Hatching eggs	GIFI codes for farming revenue	detail	9470	
+9479	Aquaculture (hatching and raising)	GIFI codes for farming revenue	detail	9470	
+9480	Horses (breeding and meat)	GIFI codes for farming revenue	detail	9470	revenue received from the sale of ponies, and other equine animals
+9520	Other commodities	GIFI codes for farming revenue	summary		revenue received from ginseng, mushrooms, ostriches, and stud services GIFI-Short: Include all amounts here that would have otherwise been reported under items 9521 to 9524.
+9521	Maple products	GIFI codes for farming revenue	detail	9520	
+9522	Artificial insemination	GIFI codes for farming revenue	detail	9520	
+9523	Semen production	GIFI codes for farming revenue	detail	9520	
+9524	Embryo production	GIFI codes for farming revenue	detail	9520	revenue received from embryo transplants
+9540	Program payment revenues	GIFI codes for farming revenue	summary		Animal Contagious Diseases Act payments, farm subsidy, farm-support payments, grants, and stabilization subsidy GIFI-Short: Also include amounts under items 9541 to 9546.
+9541	Dairy subsidies	GIFI codes for farming revenue	detail	9540	
+9542	Crop insurance	GIFI codes for farming revenue	detail	9540	insurance proceeds from federal or provincial programs for loss of crops
+9544	Disaster Assistance Program payments	GIFI codes for farming revenue	detail	9540	
+9545	AgriStability and AgriInvest benefit	GIFI codes for farming revenue	detail	9540	
+9546	Production insurance premium benefit	GIFI codes for farming revenue	detail	9540	
+9570	Rebates	GIFI codes for farming revenue	summary		GIFI-Short: Include all amounts here that would have otherwise been reported under items 9571 to 9573, as well as resales and other rebates.
+9571	Rebates – Fuel	GIFI codes for farming revenue	detail	9570	
+9572	Rebates – Interest	GIFI codes for farming revenue	detail	9570	
+9573	Rebates – Property taxes	GIFI codes for farming revenue	detail	9570	
+9600	Other farm revenues/losses	GIFI codes for farming revenue	summary		sale of land, soil or stone, payment in kind, personal consumption benefit, and quality bonus GIFI-Short: Include amounts under items 9601 to 9608, 9610 to 9614, and 9617.
+9601	Custom or contract work	GIFI codes for farming revenue	detail	9600	seed cleaning/drying/packing/treating, crop dusting or spraying, custom combining/harvesting, custom seeding, custom spraying, and custom trucking/hauling
+9602	Wood sales	GIFI codes for farming revenue	detail	9600	amounts reported as income from a farmer's woodlot such as Christmas trees, firewood, logs, lumber, and poles
+9603	Horse racing	GIFI codes for farming revenue	detail	9600	
+9604	Insurance proceeds	GIFI codes for farming revenue	detail	9600	insurance proceeds for the loss of a building to fire or the loss of livestock to disease
+9605	Patronage dividends	GIFI codes for farming revenue	detail	9600	certificate of indebtedness
+9606	Rental income	GIFI codes for farming revenue	detail	9600	building, land, machine, and pasture rental
+9607	Interest income	GIFI codes for farming revenue	detail	9600	
+9608	Dividend income	GIFI codes for farming revenue	detail	9600	
+9609	Gains/losses on disposal of assets	GIFI codes for farming revenue	detail	9600	book gains/losses, gain/loss on disposal of fixed assets, profit/loss on disposal of fixed assets, profit/loss on sale of investments, and recaptured depreciation Note Losses on disposal/sale of assets shown as a farm expense should be reported under this item as a negative.
+9610	Gravel	GIFI codes for farming revenue	detail	9600	
+9611	Trucking	GIFI codes for farming revenue	detail	9600	
+9612	Resale of commodities purchased	GIFI codes for farming revenue	detail	9600	
+9613	Leases (such as gas, oil, well, and surface)	GIFI codes for farming revenue	detail	9600	
+9614	Machine rentals	GIFI codes for farming revenue	detail	9600	
+9615	Farming partnership income/loss	GIFI codes for farming revenue	detail	9600	
+9616	Farming joint venture income/loss	GIFI codes for farming revenue	detail	9600	
+9617	Custom feeding	GIFI codes for farming revenue	detail	9600	
+9650	Non-farming income	GIFI codes for farming revenue	summary		If you are not using items 8000 to 8299, use this item to report any non-farming income of a farming corporation.
+9659	Total farm revenue	GIFI codes for farming revenue	summary		This item represents the sum of all farm revenue amounts plus any amount under item 9650 and must be reported if there are no amounts under any of items 8000 to 8299 (see Validity check items).
+9660	Crop expenses	GIFI codes for farming expenses	summary		water purchases or water rights for irrigation, seed cleaning, and crop supplies GIFI-Short: Include all amounts here that would have otherwise been reported under items 9661 to 9664.
+9661	Containers, twine, and baling wire	GIFI codes for farming expenses	detail	9660	
+9662	Fertilizers and lime	GIFI codes for farming expenses	detail	9660	chemicals
+9663	Pesticides	GIFI codes for farming expenses	detail	9660	fungicides, herbicides, and insecticides
+9664	Seeds and plants	GIFI codes for farming expenses	detail	9660	
+9710	Livestock expenses	GIFI codes for farming expenses	summary		Dairy Herd Improvement Association animal grading, dairy, or livestock supplies GIFI-Short: Include all amounts here that would have otherwise been reported under items 9711 to 9714.
+9711	Feed, supplements, straw, and bedding	GIFI codes for farming expenses	detail	9710	purchased dairy rations and forage
+9712	Livestock purchases	GIFI codes for farming expenses	detail	9710	
+9713	Veterinary fees, medicine, and breeding fees	GIFI codes for farming expenses	detail	9710	artificial insemination, disease testing, embryo transplants, neutering, semen, spaying, and stud service
+9714	Minerals and salts	GIFI codes for farming expenses	detail	9710	
+9760	Machinery expenses	GIFI codes for farming expenses	summary		GIFI-Short: Include all amounts here that would have otherwise been reported under items 9761 to 9765.
+9761	Machinery insurance	GIFI codes for farming expenses	detail	9760	
+9762	Machinery licences	GIFI codes for farming expenses	detail	9760	
+9763	Machinery repairs	GIFI codes for farming expenses	detail	9760	
+9764	Machinery fuel	GIFI codes for farming expenses	detail	9760	lubricants
+9765	Machinery lease	GIFI codes for farming expenses	detail	9760	
+9790	General farm expenses	GIFI codes for farming expenses	summary		milk testing, negative farm support payments, and silage preservation GIFI-Short: Include all amounts here that would have otherwise been reported under items 9793, 9796, 9797, 9800, 9802, 9803, 9806, 9817, 9821, 9822, 9823, 9825, 9826, 9827, 9830, 9831, and 9836.
+9791	Amortization of tangible assets	GIFI codes for farming expenses	detail	9790	amortization of leasehold improvements and amounts referred to as depreciation
+9792	Advertising, marketing costs, and promotion	GIFI codes for farming expenses	detail	9790	
+9793	Bad debt	GIFI codes for farming expenses	detail	9790	allowance for bad debts, allowance/provision for doubtful accounts, bad debt, bad debt written-off, provision for bad debts, and reserve for bad debt
+9794	Benefits related to employee salaries	GIFI codes for farming expenses	detail	9790	contributions to deferred income plans (DPSP/EPSP/RPP), employer's portion of employee benefits (CPP/EI/QPIP/WCB), group insurance benefits (dental/life/medical plans), payroll deductions, and lodging/room and board
+9795	Building repairs and maintenance	GIFI codes for farming expenses	detail	9790	
+9796	Clearing, levelling, and draining land	GIFI codes for farming expenses	detail	9790	expenses from building a road, digging/drilling a water well, installing land drainage, ploughing land, and bringing public utilities to the farm
+9797	Crop insurance, Revenue Protection Program, and stabilization premiums	GIFI codes for farming expenses	detail	9790	
+9798	Custom or contract work	GIFI codes for farming expenses	detail	9790	egg cleaning/grading/sorting/spraying, cheese aging, and contract harvesting/combining/crop dusting
+9799	Electricity	GIFI codes for farming expenses	detail	9790	
+9800	Fence repairs and maintenance	GIFI codes for farming expenses	detail	9790	
+9801	Freight and trucking	GIFI codes for farming expenses	detail	9790	delivery and distribution costs and shipping
+9802	Heating fuel and curing fuel	GIFI codes for farming expenses	detail	9790	coal, oil, natural gas, and fuel for curing tobacco/crop drying/greenhouses
+9803	Insurance program overpayment recapture	GIFI codes for farming expenses	detail	9790	
+9804	Other insurance premiums	GIFI codes for farming expenses	detail	9790	farm insurance, private crop insurance, livestock insurance, and business interruption insurance premiums
+9805	Interest and bank charges	GIFI codes for farming expenses	detail	9790	finance charges, interest on a farm loan, interest on long-term debt, and interest on a mortgage
+9806	Marketing board fees	GIFI codes for farming expenses	detail	9790	
+9807	Memberships/subscription fees	GIFI codes for farming expenses	detail	9790	association fees
+9808	Office expenses	GIFI codes for farming expenses	detail	9790	farm-related office expenses such as accounting/receipt books, invoices, and stationery
+9809	Professional fees	GIFI codes for farming expenses	detail	9790	amounts reported as farm-related expenses such as accounting/bookkeeping fees, data processing costs, and legal fees
+9810	Property taxes	GIFI codes for farming expenses	detail	9790	land, municipal, and realty taxes
+9811	Rent – Land and buildings	GIFI codes for farming expenses	detail	9790	
+9812	Rent – Machinery	GIFI codes for farming expenses	detail	9790	GIFI-Short: Include all amounts under item 9813.
+9813	Other rental expenses	GIFI codes for farming expenses	detail	9790	
+9814	Salaries and wages	GIFI codes for farming expenses	detail	9790	GIFI-Short: Include all amounts here that would have otherwise been reported under items 9815 and 9816, as well as salaries and wages paid to spouse.
+9815	Salaries and wages other than for spouse or dependants	GIFI codes for farming expenses	detail	9790	salaries for farmhand and self
+9816	Salaries and wages paid to dependants	GIFI codes for farming expenses	detail	9790	
+9817	Selling costs	GIFI codes for farming expenses	detail	9790	
+9818	Supplies	GIFI codes for farming expenses	detail	9790	
+9819	Motor vehicle expenses	GIFI codes for farming expenses	detail	9790	automobile expenses, gas, motor vehicle fuel, propane, tires, vehicle repairs and maintenance, and vehicle washing
+9820	Small tools	GIFI codes for farming expenses	detail	9790	
+9821	Soil testing	GIFI codes for farming expenses	detail	9790	
+9822	Storage/drying	GIFI codes for farming expenses	detail	9790	
+9823	Licences/permits	GIFI codes for farming expenses	detail	9790	
+9824	Telephone	GIFI codes for farming expenses	detail	9790	
+9825	Quota rental (tobacco, dairy)	GIFI codes for farming expenses	detail	9790	
+9826	Gravel	GIFI codes for farming expenses	detail	9790	
+9827	Purchases of commodities resold	GIFI codes for farming expenses	detail	9790	
+9828	Salaries and wages paid to spouse	GIFI codes for farming expenses	detail	9790	
+9829	Motor vehicle interest and leasing costs	GIFI codes for farming expenses	detail	9790	
+9830	Prepared feed	GIFI codes for farming expenses	detail	9790	
+9831	Custom feed	GIFI codes for farming expenses	detail	9790	
+9832	Amortization of intangible assets	GIFI codes for farming expenses	detail	9790	GIFI-Short: Include all amounts under item 9833.
+9833	Amortization of milk quota	GIFI codes for farming expenses	detail	9790	
+9834	Travel expenses	GIFI codes for farming expenses	detail	9790	
+9835	Capital/business taxes	GIFI codes for farming expenses	detail	9790	
+9836	Commissions and levies	GIFI codes for farming expenses	detail	9790	
+9850	Non-farming expenses	GIFI codes for farming expenses	summary		If you are not using items 8300 to 9368, use this item to report any non-farming expenses of a farming corporation.
+9870	Net inventory adjustment	GIFI codes for farming expenses	summary		This item may be used to report the farm's opening inventory less its closing inventory. Note If the closing inventory is greater than the opening inventory, this item should be reported as a negative.
+9898	Total farm expenses	GIFI codes for farming expenses	summary		This item represents the sum of all farm expense amounts including any amount under item 9850 and must be reported if there are no amounts under any of items 8300 to 9368 (see Validity check items).
+9899	Net farm income	GIFI codes for farming expenses	summary		The amount reported should be equal to the amount reported under item 9659 – Total farm revenue, minus the amount reported under item 9898 – Total farm expenses.
+9970	Net income/loss before taxes and extraordinary items	GIFI codes for farming expenses	summary		This item represents the sum of item 9369 – Net non-farming income, and item 9899 – Net farm income. For partnerships this item is called Net income/loss before extraordinary items.
+9975	Extraordinary item(s)	GIFI codes for extraordinary items and taxes	summary		This item includes gains/losses resulting from events that: are not expected to occur regularly over a period of years do not typify normal business activities do not depend primarily on decisions or determinations by management Examples include the expropriation of a corporation's or partnership's land and buildings for a highway, the destruction of a large portion of a wheat crop by a tornado, and an explosion in a nuclear reactor resulting in high-level radioactive emission.
+9976	Legal settlements	GIFI codes for extraordinary items and taxes	summary		settlement of royalties
+9980	Unrealized gains/losses	GIFI codes for extraordinary items and taxes	summary		unrealized gains/losses resulting from the adjustment of book values on the revaluation of assets
+9985	Unusual items	GIFI codes for extraordinary items and taxes	summary		asset valuation adjustments such as write-downs and write-offs to net realizable values, items to be scrapped, and gains/losses from discontinued operations or wind-up of subsidiaries/affiliates. This item represents unusual and non-recurring items that do not meet the criteria set out for extraordinary gains/losses.
+9990	Current income taxes (corporations only)	GIFI codes for extraordinary items and taxes	summary		Canadian income taxes, federal income/large corporation tax, previous year adjustment to federal income/large corporation tax, and provincial and territorial income taxes
+9995	Future (deferred) income tax provision (corporations only)	GIFI codes for extraordinary items and taxes	summary		Canadian income taxes deferred, provision for deferred income taxes, and provision for future income taxes
+9998	Total-other comprehensive income	GIFI codes for extraordinary items and taxes	summary		This item is intended for use by corporations and partnerships using either the pre-changeover accounting standards (Part V of the CICA Accounting Handbook) or the International Financial Reporting Standards (IFRS) (Part I of the CICA Accounting Handbook) when preparing their financial statements. It represents the sum of: Item 7000 – Revaluation surplus Item 7002 – Defined benefit gains/losses Item 7004 – Foreign operation translation gains/losses Item 7006 – Equity instruments gains/losses Item 7008 – Cash flow hedge effective portion gains/losses Item 7010 – Income tax relating to components of other comprehensive income Item 7020 – Miscellaneous other comprehensive income
+9999	Net income/loss after taxes and extraordinary items	GIFI codes for extraordinary items and taxes	summary		For partnerships this item is called Net income/loss after extraordinary items. This item represents the net amount of the following items: Item 9970 – Net income/loss before taxes and extraordinary items Item 9975 – Extraordinary item(s) Item 9976 – Legal settlements Item 9980 – Unrealized gains/losses Item 9985 – Unusual items Item 9990 – Current income taxes Item 9995 – Future (deferred) income tax provision Item 9998 – Total of other comprehensive income Item 9999 must be reported (see Validity check items)

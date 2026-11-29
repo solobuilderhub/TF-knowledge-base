@@ -247,6 +247,14 @@ assert they are equal. Schedule 1 and Schedule 8 cannot be done this way:
 Schedule 1's descriptions state no arithmetic, and Schedule 8 is a grid whose
 cells have no description. They need a rendered-page reading instead.
 
+**A second reading to check against.** `validation/auratax/2026-11-27-t2-calculation-formulas/` holds
+AuraTax's formula for every line it computes. `tools/cross-check-cra.py` there compares, line by line, the
+lines and lettered amounts each AuraTax formula reads with the ones CRA's own box description names, and
+writes `cra-cross-check.md`. On 2026-11-29: 576 lines compared, 280 agree, 67 differ, 229 where CRA's
+description states no arithmetic. Most of the 67 are the same arithmetic written two ways (AuraTax names
+the line a lettered amount equals, or treats a column as a line); the rest are the list to read the CRA
+page for. AuraTax is not a primary source: a difference is a question, never a fix.
+
 The rule-book adapter (emitting these rules in the AT1 rule-book row schema, so
 `knowledge-base/formulas/t2/<form>.md` exists like the AT1 pages) is not built.
 

@@ -46,6 +46,14 @@ line its calculator code computes: the formula, the conditions, and the exact
 source. `auratax/2026-11-28-at1-rules-draft/` rebuilds a Chapter-3-style rules
 document for AT1 from AuraTax's formulas, rule flags and checks, and grades it
 against the real Chapter 3, to see how far the same method can be trusted for T2.
+`auratax/2026-11-28-t2-rules-draft/` is that T2 version, until CRA's T2
+specifications replace it.
+
+`taxcycle/` holds the same kind of cross-check against **TaxCycle** (Trilogy
+Software, also CRA- and TRA-certified). `taxcycle/2026-11-29-at1-three-way-comparison/`
+compares AT1 Chapter 3, AuraTax and TaxCycle line by line, with examples. TaxCycle's
+own (decompiled) code is never kept in this repository, only what was concluded
+from it.
 Like everything here, these are pointers to the CRA/TRA document, never a source
 of line numbers or rules.
 

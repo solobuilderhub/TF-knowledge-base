@@ -126,6 +126,17 @@ for sch, rs in sorted(by_sch.items()):
                   f"{esc(r['rule']).replace(' ‖ ', '<br>') or '—'} | {esc(r['basis'])} |")
     (OUT / "schedules" / f"{sch}.md").write_text("\n".join(md) + "\n", encoding="utf-8")
 
+names = {}
+for r in read(A.lines):
+    names.setdefault(r["schedule"], r.get("schedule_name", ""))
+idx = [f"# {A.program} rules draft: schedules", "",
+       "Derived from AuraTax. Not a primary source. Counts are numbered lines.", "",
+       "| Schedule | Name | Lines | With a rule | Formula | Rule flags | Checks |", "|---|---|---|---|---|---|---|"]
+for sch, rs in sorted(by_sch.items()):
+    idx.append(f"| [{sch}](schedules/{sch}.md) | {esc(names.get(sch, ''))} | {len(rs)} | {sum(1 for r in rs if r['rule'])} | "
+               f"{sum(r['n_formula'] > 0 for r in rs)} | {sum(r['n_rule'] > 0 for r in rs)} | {sum(r['n_check'] > 0 for r in rs)} |")
+(OUT / "index.md").write_text("\n".join(idx) + "\n", encoding="utf-8")
+
 with_rule = sum(1 for r in rows if r["rule"])
 print(json.dumps({"lines": len(rows), "with_rule": with_rule, "formula": sum(r["n_formula"] > 0 for r in rows),
                   "rule_flags": sum(r["n_rule"] > 0 for r in rows), "checks": sum(r["n_check"] > 0 for r in rows),

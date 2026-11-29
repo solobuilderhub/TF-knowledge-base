@@ -1386,11 +1386,14 @@ function messagesOf(node, scope, ctx, fns, depth, conds) {
     if (prop('msg')) {
       const typeTxt = prop('type') ? (short(prop('type')) ?? raw(prop('type'))) : '';
       const tk = typeTxt.split('.').pop().replace(/['"]/g, '').toUpperCase();
-      const sev = SEVERITY[tk] ?? (typeTxt || 'unspecified');
+      // no type: AuraTax treats an untyped result as an error (t2-base withRuleMessage drops type only for ERROR)
+      const sev = SEVERITY[tk] ?? (typeTxt || 'error (untyped)');
       return [{ msgNode: prop('msg'), scope, severity: sev, focus: prop('focusField') ? render(prop('focusField'), scope, ctx) : '', conds }];
     }
     return [{ unresolved: raw(n), conds }];
   }
+  // return t('app.t2.s200.careOf'): a bare message, untyped, so an error by AuraTax's convention
+  if (n.type === 'CallExpression' && short(n.callee) === 't') return [{ msgNode: n, scope, severity: 'error (untyped)', focus: '', conds }];
   if (n.type === 'CallExpression') {
     // a helper defined in this module (warn(...), mustEqualIfSch(...)): follow it with its arguments bound
     const name = short(n.callee);

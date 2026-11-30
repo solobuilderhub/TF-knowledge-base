@@ -51,7 +51,9 @@ specifications replace it.
 
 `taxcycle/` holds the same kind of cross-check against **TaxCycle** (Trilogy
 Software, also CRA- and TRA-certified). `taxcycle/2026-11-29-at1-three-way-comparison/`
-compares AT1 Chapter 3, AuraTax and TaxCycle line by line, with examples. TaxCycle's
+compares AT1 Chapter 3, AuraTax and TaxCycle line by line, with examples.
+`taxcycle/2026-11-30-t2-two-way-comparison/` compares AuraTax and TaxCycle on T2, where
+there is no Chapter 3 to grade against. TaxCycle's
 own (decompiled) code is never kept in this repository, only what was concluded
 from it.
 Like everything here, these are pointers to the CRA/TRA document, never a source

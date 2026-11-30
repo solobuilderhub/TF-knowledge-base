@@ -11,6 +11,10 @@ same method is used for T2, which has no Chapter 3.
 - TaxCycle 16.1.16241, 2025 modules: calculation code, AT1 filing map, review rules and form layouts, decompiled
   with ILSpy.
 **Status:** analysis done. This is a report for later decisions, not a finished rule set.
+**Updated 2026-11-30:** TaxCycle figures were recomputed after two extractor fixes made for the T2 comparison
+([`../2026-11-30-t2-two-way-comparison/`](../2026-11-30-t2-two-way-comparison/README.md), "Things found along the
+way"). One fix reads table columns; the other scopes lambda parameters. Most figures moved by a few rules; the
+conclusions are unchanged.
 
 **Not a primary source.** Both products are other vendors' readings of the forms. Nothing here may be copied into
 ca-tax, the BE or the FE. Chapter 3 decides. TaxCycle's decompiled code is kept outside every repository.
@@ -33,11 +37,11 @@ ca-tax, the BE or the FE. Chapter 3 decides. TaxCycle's decompiled code is kept 
 
 | | AuraTax | TaxCycle |
 |---|---|---|
-| Chapter 3 lines the product has | 636 of 662 (96%) | 609 of 662 (92%) |
-| Lines where the product has any rule | 80% | 66% |
-| Chapter 3 rules naming fields, where the product names **all** of them | 50% | 25% |
+| Chapter 3 lines the product has | 636 of 662 (96%) | 611 of 662 (92%) |
+| Lines where the product has any rule | 80% | 68% |
+| Chapter 3 rules naming fields, where the product names **all** of them | 50% | 26% |
 | "Must equal" rules covered | 97% | 68% |
-| Arithmetic rules covered | 97% | 75% |
+| Arithmetic rules covered | 97% | 77% |
 | Constraint / presence rules covered | 82% / 74% | 20% / 9% |
 | Mandatory lines given (agreeing with Chapter 3; Chapter 3 marks 208) | 36 (35) | **154 (150)** |
 
@@ -45,22 +49,22 @@ The two together, over the **541 Chapter 3 rules that name fields**:
 
 | AuraTax | TaxCycle | Rules |
 |---|---|---|
-| all | all | **128** |
-| all | none | 123 |
-| some | none | 57 |
-| some | some | 56 |
+| all | all | **130** |
+| all | none | 121 |
+| some | some | 57 |
+| some | none | 56 |
 | all | some | 18 |
-| none | all | 9 |
-| none | some | 7 |
-| none | none | 143 |
+| none | all | 11 |
+| none | some | 10 |
+| none | none | 138 |
 
-- **At least one product names a Chapter 3 field on 398 rules (74%); both do on 202 (37%).**
-- **Where both products name fields, they share at least one on 207 of 231 lines.** On the remaining 24, each names
-  different fields; see Appendix B.
+- **At least one product names a Chapter 3 field on 403 rules (74%); both do on 205 (38%).**
+- **Where both products name fields, they share at least one on 211 of 236 lines (89%).** On the remaining 25, each
+  names different fields; see Appendix B.
 
 ## Examples, category by category
 
-### 1. Both products match Chapter 3 (128 rules)
+### 1. Both products match Chapter 3 (130 rules)
 
 The strongest evidence: two independent certified products and the specification agree.
 
@@ -77,7 +81,7 @@ same in both products:
 
 > (007 + 015 + 019 + 037 + 041) − (005 + 009 + 017 + 021 + 023 + 027 + 029 + 031 + 033 + 035 + 039)
 
-### 2. Only AuraTax matches (123 rules)
+### 2. Only AuraTax matches (121 rules)
 
 Mostly **not** a TaxCycle error. TaxCycle refers to its own internal field, which my line map doesn't translate:
 
@@ -87,7 +91,7 @@ Mostly **not** a TaxCycle error. TaxCycle refers to its own internal field, whic
 | Sch 16 line 008, sale of SR&ED assets | "Value must equal fed 032440." | Must equal T661 line 440 | `T661.Expenditures.M[23]`: a T661 field my map has no line number for |
 | Jacket line 050, final return? | "If 000039 = 3, then value must = 1. Otherwise … 1 (Yes) or 2 (No) but cannot be blank." | Checks it against line 039 | Yes if the client setup says final year before amalgamation or dissolution |
 
-### 3. Only TaxCycle matches (16 rules)
+### 3. Only TaxCycle matches (21 rules)
 
 Here the gap is on AuraTax's side, in my extractor:
 
@@ -96,7 +100,7 @@ Here the gap is on AuraTax's side, in my extractor:
 | Sch 12 line 060, taxable dividends (Alberta) | "Must equal fed 200320." | Built from a lookup table (`targetByCode['060']`) the extractor doesn't resolve | Must equal T2 line 320 |
 | Sch 12 line 062, Part VI.1 deduction (Alberta) | "Must equal fed 200325." | Same lookup table | Must equal T2 line 325 |
 
-### 4. Neither matches (143 rules)
+### 4. Neither matches (138 rules)
 
 Often **both** products handle the rule, but through screens and checks rather than line numbers:
 
@@ -108,14 +112,14 @@ Often **both** products handle the rule, but through screens and checks rather t
 Others in this group are instructions with no fields to compare, or rules neither product implements. Appendix A shows
 where they are: mostly the jacket (30), Schedule 15 (29) and Schedule 18 (29).
 
-### 5. The products name different fields (24 rules)
+### 5. The products name different fields (25 rules)
 
 Rarely a real contradiction. Usually each covers a different part of the same rule, or computes it differently:
 
 | Line | Chapter 3 | AuraTax | TaxCycle |
 |---|---|---|---|
 | Jacket line 053, date operations ceased | "If 000051=5, date operations ceased must exist. If 000050=2, field must not exist." | Checks it against line 050 (the "must not exist" half) | Checks it against line 051 (the "must exist" half) |
-| Jacket line 068, basic Alberta tax payable | Prorated by days across the rate periods (A, B, C, D …) | Adds per-period amounts G to K | Daily prorated rate × line 066 |
+| Sch 21 line 003, net capital losses deducted in the year | "Must equal 021061 x Inclusion Rate. If 021061 is blank, then field must not exist." | Inclusion rate × line 061 | Copies Sch 12 line 066 |
 
 ### Mandatory lines
 
@@ -170,9 +174,9 @@ Over the Chapter 3 rules that name fields.
 |---|---|---|---|---|---|---|
 | 000 | 47 | 1 | 9 | 0 | 17 | 30 |
 | 001 | 10 | 0 | 3 | 0 | 6 | 4 |
-| 002 | 43 | 0 | 22 | 0 | 42 | 1 |
-| 003 | 34 | 5 | 4 | 0 | 21 | 13 |
-| 004 | 5 | 0 | 0 | 0 | 1 | 4 |
+| 002 | 43 | 1 | 21 | 0 | 42 | 1 |
+| 003 | 34 | 6 | 3 | 0 | 23 | 11 |
+| 004 | 5 | 0 | 0 | 2 | 4 | 1 |
 | 010 | 30 | 0 | 16 | 0 | 28 | 2 |
 | 012 | 70 | 22 | 21 | 4 | 61 | 9 |
 | 013 | 16 | 0 | 0 | 0 | 5 | 11 |
@@ -190,14 +194,16 @@ Field codes are program, schedule and line (`T2 200 300` is T2 jacket line 300).
 most are partial coverage, not contradictions.
 
 The grader can also put a line on the wrong schedule when a product's text gives the line without its schedule. For
-example, on 003/104 AuraTax's "line 068" is the jacket's line 068, not Schedule 3's.
+example, on 003/104 AuraTax's "line 068" is the jacket's line 068, not Schedule 3's. The same happens on 004/004 and
+004/008, where AuraTax's "line 110" and "line 180" are federal Schedule 21's.
 
 | Line | Name | Chapter 3 names | AuraTax names | TaxCycle names |
 |---|---|---|---|---|
 | 000/053 | Date Operations Ceased. | AT1 000 050 AT1 000 051 | AT1 000 050 | AT1 000 051 |
-| 000/068 | Basic Alberta Tax Payable | AT1 000 030 AT1 000 062 AT1 000 064 AT1 000 065 AT1 000 066 | AT1 000 030 | AT1 000 066 |
 | 003/104 | Amount applied to current taxation year | AT1 000 068 AT1 000 070 AT1 000 071 AT1 000 072 AT1 000 074 AT1 003 126 | AT1 003 068 | AT1 000 068 AT1 000 070 AT1 000 072 |
 | 003/304 | Amount applied from current taxation year | AT1 000 068 AT1 000 070 AT1 000 072 AT1 003 104 AT1 003 204 AT1 003 306 AT1 003 308 AT1 003 310 AT1 003 336 | AT1 003 068 AT1 003 336 | AT1 000 068 AT1 000 070 AT1 000 072 AT1 003 104 AT1 003 204 |
+| 004/004 | Net Foreign investment income. | AT1 004 002 T2 021 110 | AT1 004 110 | T2 021 110 |
+| 004/008 | Federal non-business foreign tax credit. | T2 021 180 | AT1 004 180 | T2 021 180 |
 | 012/060 | Taxable dividend deductible under ITA section 112, 113  | T2 200 320 | AT1 012 061 | T2 200 320 |
 | 012/062 | Part VI.1 tax deduction for Alberta purposes | T2 200 325 | AT1 012 063 | T2 200 325 |
 | 012/072 | Limited partnership losses of preceding taxation years  | AT1 021 139 T2 200 335 | AT1 012 073 | AT1 021 139 |

@@ -128,10 +128,14 @@ def ca_tax_modules(form: str, authority: str) -> tuple[str, str, str]:
     n = schedule_number(form)
     if authority == "CRA":
         gen = t2 / "forms" / "generated" / ("T2jacket.captions.ts" if form == "T2" else f"schedule{n}.captions.ts")
-        definition = t2 / "forms" / ("jacket.ts" if form == "T2" else f"schedule{n}.ts")
-        engines = sorted(p.name for p in (t2 / "schedules").glob(f"schedule{n}*.ts") if re.match(rf"schedule{n}(\D|$)", p.name)) if n else []
-        if form == "T2":
-            engines = sorted(p.name for p in (t2 / "jacket").glob("*.ts"))[:1] if (t2 / "jacket").exists() else []
+        # A form is a folder (forms/schedule1/schedule1-definition.ts), or a flat file not moved yet.
+        stem = "jacket" if form == "T2" else "t183" if form == "T183CORP" else f"schedule{n}"
+        folder = t2 / "forms" / stem
+        definition = folder / f"{stem}-definition.ts" if folder.is_dir() else t2 / "forms" / f"{stem}.ts"
+        not_arithmetic = ("-definition.ts", "-payload.ts", "-rules.ts", "-attachments.ts")
+        engines = sorted(p.name for p in folder.glob(f"{stem}-*.ts") if not p.name.endswith(not_arithmetic))
+        if n:
+            engines += sorted(p.name for p in (t2 / "schedules").glob(f"schedule{n}*.ts") if re.match(rf"schedule{n}(\D|$)", p.name))
     elif authority == "TRA":
         gen = Path("-")
         definition = t2 / "at1" / "forms" / ("jacket.ts" if form == "AT1" else f"schedule{int(n)}.ts")

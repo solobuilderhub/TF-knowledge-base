@@ -1,0 +1,86 @@
+Corporation tax rates - Canada.ca
+https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html
+Date modified: 2026-10-21. Captured 2026-12-01.
+
+Corporation tax rates
+Federal rates
+
+The basic rate of Part I tax is 38% of your taxable income, 28% after the federal tax abatement.
+
+After the general tax reduction, the net tax rate is 15% (7.5% for manufacturers of qualifying zero-emission technology).
+
+An additional tax applies to banks and life insurers at a rate of 1.5% on taxable income (subject to a $100 million exemption to be shared by group members).
+
+For Canadian-controlled private corporations claiming the small business deduction, the net tax rate is 9% (4.5% for manufacturers of qualifying zero-emission technology).
+
+Provincial or territorial rates
+
+Generally, provinces and territories have two rates of income tax – a lower rate and a higher rate.
+
+Lower rate
+
+The lower rate applies to the income eligible for the federal small business deduction. One component of the small business deduction is the business limit. Some provinces or territories choose to use the federal business limit. Others establish their own business limit.
+
+Higher rate
+
+The higher rate applies to all other income.
+
+Provincial and territorial tax rates (except Quebec and Alberta)
+
+The following table shows the income tax rates and business limits for provinces and territories (except Quebec and Alberta, which do not have corporation tax collection agreements with the CRA). If the rate changes during the tax year, you have to base your calculation on the number of days in the year that each rate is in effect. For more information, go to Dual tax rates.
+
+Provincial and territorial lower and higher tax rates, and business limits, not including Quebec and Alberta
+Province or territory	Lower rate	Higher rate	Business limit
+British Columbia	2%	12%	$500,000
+Manitoba	nil	12%	$500,000
+New Brunswick	2.5%	14%	$500,000
+Newfoundland and Labrador	2.0%
+Footnote
+1	15%	$500,000
+Northwest Territories	2%	11.5%	$500,000
+Nova Scotia	1.5%	14%	$700,000
+Nunavut	3%	12%	$500,000
+Ontario	2.2%
+Footnote
+2	11.5%	$500,000
+Prince Edward Island	1%	15%
+Footnote
+3 	$600,000
+Footnote
+4 
+Saskatchewan	1%	12%	$600,000
+Yukon	0%	12%	$500,000
+Footnote 1
+
+Reduced from 2.5%, effective January 1, 2026
+
+Return to footnote
+1
+referrer
+
+Footnote 2
+
+Reduced from 3.2%, effective July 1, 2026
+
+Return to footnote
+2
+referrer
+
+Footnote 3
+
+Reduced from 16%, effective July 1, 2025
+
+Return to footnote
+3
+referrer
+
+Footnote 4
+
+Increased from $500,000, effective July 1, 2025
+
+Return to footnote
+4
+referrer
+
+Forms and publications
+Guide T4012, T2 Corporation – Income Tax Guide

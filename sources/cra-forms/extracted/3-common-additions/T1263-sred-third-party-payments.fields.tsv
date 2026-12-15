@@ -1,0 +1,26 @@
+page	part	field	line	kind	digits	speak
+1	Pg1_Line701_Sub	Pg1_Line_701_Name	701	text		Line 701. Name of the third party.
+1	Pg1_Line702_Sub	Pg1_Line_702_Address	702	text		Line 702. Address. Street number and name.
+1		Pg1_Identification_City		text		
+1		Pg1_Identification_Province		text		
+1		Pg1_Identification_PostalCode		text		Postal code. 6 characters.
+1	Pg1_Line_704_Sub/Pg1_Line_704	Pg1_Line_704_TotalAmount	704	numeric		Line 704. Total amount paid in the year.
+1	Pg1_Line706_SubList/Pg1_Line706_Number1_Sub	Pg1_Line706_Number1Text	706	text		Line 706. Project 1. Project title, and identification code if applicable.
+1	Pg1_Line706_SubList/Pg1_Line706_Number2_Sub	Pg1_Line706_Number2Text	706	text		Line 706. Project 2. Project title, and identification code if applicable.
+1	Pg1_Line706_SubList/Pg1_Line706_Number3_Sub	Pg1_Line706_Number3Text	706	text		Line 706. Project 3. Project title, and identification code if applicable.
+1	Pg1_Line706_SubList/Pg1_Line706_Number4_Sub	Pg1_Line706_Number4Text	706	text		Line 706. Project 4. Project title, and identification code if applicable.
+1	Pg1_Line706_SubList/Pg1_Line706_Number5_Sub	Pg1_Line706_Number5Text	706	text		Line 706. Project 5. Project title, and identification code if applicable.
+1	Pg1_Line706_SubList/Pg1_Line706_Number6_Sub	Pg1_Line706_Number6Text	706	text		Line 706. Project 6. Project title, and identification code if applicable.
+1	Pg1_Line711_to_721_Sub/Pg1_Line711_Sub	Pg1_Line_711_Checkbox	711	check		Line 711. Approved association. Yes.
+1	Pg1_Line711_to_721_Sub/Pg1_Line712_Sub	Pg1_Line_712_Checkbox	712	check		Line 712. Non-profit SR&ED corporation resident in Canada. Yes.
+1	Pg1_Line711_to_721_Sub/Pg1_Line714_Sub	Pg1_Line_714_Checkbox	714	check		Line 714. An approved university, college, research institute, or other similar institution. Yes.
+1	Pg1_Line711_to_721_Sub/Pg1_Line716_Sub	Pg1_Line_716_Checkbox	716	check		Line 716. Granting council. Yes.
+1	Pg1_Line711_to_721_Sub/Pg1_Line718_Sub	Pg1_Line_718_Checkbox	718	check		Line 718. Other corporation resident in Canada. Yes.
+1	Pg1_Line711_to_721_Sub/Pg1_Line721_Sub	Pg1_Line_721_Checkbox	721	check		Line 721. Are you dealing at arm's length with the recipient? Yes.
+1	Pg1_Line711_to_721_Sub/Pg1_Line721_Sub	Pg1_Line_721_Checkbox	721	check		Line 721. Are you dealing at arm's length with the recipient? No
+1	Pg1_NatureofPayment_Sub/Pg1_Line731_Sub	Pg1_Line_731_Checkbox	731	check		Line 731. The payment is for: Experimental development. Yes.
+1	Pg1_NatureofPayment_Sub/Pg1_Line732_Sub	Pg1_Line_732_Checkbox	732	check		Line 732. The payment is for: Applied research. Yes.
+1	Pg1_NatureofPayment_Sub/Pg1_Line734_Sub	Pg1_Line_734_Checkbox	734	check		Line 734. The payment is for: Basic research. Yes.
+1	Pg1_Line736_Sub/Pg1_Line736_Sub/TextField_Multiline	Pg1_Line736_Text	736	text		Line 736. Briefly explain what the payment is for.
+	form1/Pg2_Line738_Sub/Pg1_Line738_Sub/TextField_Multiline	Pg1_Line738_Text	738	text		Line 738. Briefly explain how the Scientific Research and Experimental Development is related to a business that you carry on.
+	form1/Pg2_Line740_Sub/TextField_Multiline	Pg1_Line740_Text	740	text		Line 740. Briefly explain how you are entitled to exploit the results of the Scientific Research and Experimental Development.

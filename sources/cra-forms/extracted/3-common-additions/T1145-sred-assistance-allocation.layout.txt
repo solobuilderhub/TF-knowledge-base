@@ -1,0 +1,122 @@
+                                                                                                                                          Clear Data
+
+                                                                                                                      Protected B when completed
+                                                                                                                                            Code 2401
+
+           Agreement to Allocate Assistance for SR&ED Between Persons Not Dealing at Arm's Length
+
+(See instructions at the end of the form)
+
+                                                                              Agreement
+
+The transferor and the transferee identified below hereby agree to allocate this amount of assistance for SR&ED to    010 $
+the transferee.
+The breakdown of the allocated assistance is:                                                                         015 $
+                                                                                                                      020 $
+  Current expenditures
+
+  Capital expenditures (Ensure that you only include expenditures made after December 15, 2024)
+
+The transferee has to report the allocated amounts (from lines 015 and 020 above) on lines 538 and 540 of Form T661.
+
+025 Is this an amended agreement?  Yes  No
+
+                                                                   Authorization of Transfer
+
+Where the transferor or the transferee is a corporation, it must file with Form T1145:
+
+· certified copies of the resolutions of the directors authorizing the agreement where its directors are legally entitled to administer its affairs; or
+· where its directors are not legally entitled to administer its affairs, a certified copy of the document by which the person legally entitled to administer its
+
+    affairs authorized the agreement.
+
+The directors' resolution will be in effect for all subsequent years until it is rescinded.
+
+If two corporations are owned exclusively by one shareholder, a T1145 signed by authorized officers of each corporation will be accepted if a signed
+confirmation by the shareholder is filed with the form stating that they are the only shareholder of both corporations, and that they have authorized the transfer
+of the assistance from one corporation to the other. A directors' resolution will not be required.
+
+030 Were copies of the resolutions/confirmation authorizing the transfer submitted in a previous year?  Yes           No
+
+035 If you answered yes to line 030, in what year was it submitted?        Year
+If you answered no to line 030:
+
+· Most corporations must file their tax return electronically. For more information about mandatory electronic filing of income tax returns see
+
+   https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-income-tax-return/completing-your-
+
+   corporation-income-tax-t2-return.html
+
+· If you are filing a paper return, attach the required documents to Form T1145.
+
+· If you are filing electronically, refer to the "Election Documentation" section of RC4018, Electronic Filers Manual, for instructions on how to file paper
+
+  documents in support of electronically filed forms.
+
+040 Name of transferor (print)                                             045 Business number, Social Insurance Number or partnership identification number
+
+Address (head office if corporation)                                       050 Tax year-end             Year          Month Day
+                                                                           060 Title
+055 Name of the individual, authorized signing officer of the corporation
+        or authorized partner                                              065 Date
+                                                                           075 Business number, Social Insurance Number or partnership identification number
+Signature of individual, authorized signing officer of the corporation
+or authorized partner
+070 Name of transferee (print)
+
+Address (head office if corporation)                                       080 Tax year-end             Year          Month Day
+                                                                           090 Title
+085 Name of the individual, authorized signing officer of the corporation  095 Date
+        or authorized partner
+
+Signature of individual, authorized signing officer of the corporation
+or authorized partner
+
+Personal information is collected pursuant to the Income Tax Act and the Income Tax Regulations and is used for verification of compliance, administration and enforcement of
+the Scientific Research and Experimental Development (SR&ED) program requirements.
+
+Information may also be used for the administration and enforcement of other provisions of the Act, including assessment, audit, enforcement, collections, and appeals, and may
+be disclosed under information-sharing agreements in accordance with the Act. Incomplete or inaccurate information may result in delays in processing SR&ED claims.
+
+The social insurance number is collected pursuant to section 237 of the Act and is used for identification purposes.
+
+Refer to Personal Information Bank CRA PPU 441 in the Canada Revenue Agency (CRA) Information about Programs and Information Holdings - Personal Information Banks -
+Canada.ca. Under the Privacy Act, individuals have a right of access to, protection, and correction of their personal information and to file a
+complaint with the Privacy Commissioner of Canada regarding our handling of their personal information.
+
+T1145 E (26)                            (Ce formulaire est disponible en français.)
+                                                                                                                                                                                                 Clear Data
+
+Instructions:
+
+This form is to be used:
+
+· by a person or a partnership (the "transferor"); and
+· to allocate an amount that is government assistance, non-government assistance or a contract payment ("assistance") received by the transferor in respect of
+
+   SR&ED, to another person or a partnership (the "transferee") at a time when the two parties were not dealing at arm's length.
+The transferor can only allocate an amount of assistance to the transferee that can reasonably be considered to be in respect of scientific research and
+experimental development, if:
+
+· subsection 127(19) of the ITA does not apply to that amount;
+· the transferee was not dealing at arm's length with the transferor; and
+· the transferor and the transferee file an agreement or amended agreement with the Minister
+
+The amount of assistance that may be allocated is limited by:
+
+· the qualified expenditures that were incurred by the transferee in its tax year that ended in the transferor's tax year; and
+· the amount of assistance received, receivable or expected to be received that was in respect of the qualified expenditures for SR&ED.
+
+The transferor and the transferee each have to file a copy of the agreement at the Tax Centre where they would normally file their return of income.
+If assistance is allocated to more than one transferee, a separate agreement must be filed for each transferee.
+The agreement must be filed:
+
+· on or before the transferor's filing-due date for the particular tax year the agreement relates to; or
+· in the period within which the transferor may serve a notice of objection to an assessment for the particular tax year; or
+· in the period within which the transferee may serve a notice of objection to an assessment for its first tax year that ends at or after the end of
+
+   the transferor's particular tax year.
+Reference: Income Tax Act subsections 127(9); 127(19); 127(20); 127(22)
+
+T1145 E (26)
+

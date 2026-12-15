@@ -1,0 +1,44 @@
+page	part	field	line	kind	digits	speak
+1	Agreement_sf/Line010	Amount	010	numeric		Line 010. The transferor and the transferee identified below hereby agree to transfer the amount of Scientific Research and Experimental Development qualified expenditures, per line 106 on page 2 of this Form, to the transferee.
+1	Agreement_sf/Line015	Amount	015	numeric		Line 015. The breakdown of the transferred amount of current expenditures.
+1	Agreement_sf/Line020	Amount	020	numeric		Line 020. The breakdown of the transferred amount of capital expenditures. Ensure that you only include expenditures made after December 15, 2024.
+1	Agreement_sf/Line025/RadioButtonGroup	Option1	025	check		Line 025. Is this an amended agreement? Yes.
+1	Agreement_sf/Line025/RadioButtonGroup	Option2	025	check		Line 025. Is this an amended agreement? No.
+1	Authorization_sf/Line030/RadioButtonGroup	Option1	030	check		Line 030. Were copies of the resolutions, confirmation authorizing the transfer submitted in a previous year? Yes.
+1	Authorization_sf/Line030/RadioButtonGroup	Option2	030	check		Line 030. Were copies of the resolutions/confirmation authorizing the transfer submitted in a previous year? No.
+1	Authorization_sf/Line035/Date_sf	Comb	035	text	4	Line 035. If you answered yes to line 030, in what tax year was it submitted? Year 4 digits.
+1	Line040	Name	040	text		Line 040. Name of transferor.
+1	Line045	Name	045	text		Line 045. Business number or Social insurance number.
+1		Address1		text		Transferor address. Head office if corporation.
+1	Line050/Date	DateYYYYMMDD_Comb	050	text		Line 050. Tax year-end. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Line055	Name	055	text		Line 055. Name of individual or authorized signing officer of the corporation.
+1	Line060	Name	060	text		Line 060. Title.
+1	Line065	Name	065	text		Line 065. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Line070	Name	070	text		Line 070. Name of transferee.
+1	Line075	Name	075	text		Line 075. Business number or Social insurance number.
+1		Address2		text		Transferee address. Head office if corporation.
+1	Line080/Date	DateYYYYMMDD_Comb	080	text		Line 080. Tax year-end. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Line085	Name	085	text		Line 085. Name of individual or authorized signing officer of the corporation.
+1	Line090	Name	090	text		Line 090. Title.
+1	Line095	Name	095	text		Line 095. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+1	PageNumbers	CurrentPage		numeric		
+1	PageNumbers	PageCount		numeric		
+2	Calculation_sf/Line100	Amount	100	numeric		Line 100. Transferor's Scientific Research and Experimental Development qualified expenditure pool at the end of the tax year, before subtracting the transferred amount.
+2	Calculation_sf/Line110	Amount	110	numeric		Line 110. Notional contract payments (NCP). The total of all amounts each of which is an amount that would be contract payments to the transferor for SR&ED performed for, or on behalf of, the transferee, if the two parties were dealing at arm's length. For a definition of contract payment and arm's length visit canada.ca/taxes-sred and go to the SR&ED Glossary under Policies and guidelines.
+2	Calculation_sf/Line112	Amount	112	numeric		Line 112. Notional contract payments on line 110 that are not paid by the transferee within 180 days of the tax year-end of the transferor.
+2	Calculation_sf/Line114	Amount	114	numeric		Line 114. Maximum notional contract payments. Line 110 minus line 112.
+2	Calculation_sf/Amount_grp1	Amount		numeric		Qualified expenditures, related to the notional contract payments, incurred and paid in the year by the transferor for the portion of Scientific Research and Experimental Development performed at non-arm's length. The expenditures must be paid by the performer on or before the day that is 180 days after the end of the tax year in which they are incurred. Do not include qualified expenditures that are not paid within that time.
+2	Calculation_sf/Amount_grp2	Amount		numeric		Amounts transferred to the transferor for qualified expenditures attributable to the Scientific Research and Experimental Development performed for the transferee. This would be the case where the transferor has subcontracted all or a portion of the Scientific Research and Experimental Development performed for the transferee to another non-arm's length subcontractor, and the subcontractor transferred its qualified expenditures attributable to that Scientific Research and Experimental Development to the transferor.
+2	Calculation_sf/LineA	Amount		numeric		Line A. Total.
+2	Calculation_sf/Amount_grp3	Amount		numeric		Qualified expenditures, related to the NCP, incurred in the year by the transferor for the portion of Scientific Research and Experimental Development performed at non-arm's length, before subtracting unpaid amounts. Unpaid amounts per subsections 127(26) and 78(4) of the ITA.
+2	Calculation_sf/Amount_grp4	Amount		numeric		Amounts transferred to the transferor for qualified expenditures attributable to the Scientific Research and Experimental Development performed for the transferee.
+2	Calculation_sf/LineB	Amount		numeric		Line B. Total.
+2	Calculation_sf/LineC	Amount		numeric		Line C. Divide amount A by amount B.
+2	Calculation_sf/LineD	Amount		numeric		Line D. Multiply amount on line 114 by amount C.
+2	Calculation_sf/Line102	Amount	102	numeric		Line 102. Enter amount calculated in D above.
+2	Calculation_sf/Line104	Amount	104	numeric		Line 104. Maximum amount that may be transferred: enter the amount from line 100 or 102, whichever is less.
+2	Calculation_sf/Line106	Amount	106	numeric		Line 106. Amount specified for the transfer. You may transfer an amount up to the amount on line 104. Carry this amount over to line 010 on page 1 of this form.
+2	PageNumbers	CurrentPage		numeric		
+2	PageNumbers	PageCount		numeric		
+3	PageNumbers	CurrentPage		numeric		
+3	PageNumbers	PageCount		numeric		

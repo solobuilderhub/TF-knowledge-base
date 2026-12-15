@@ -1,0 +1,184 @@
+                                                                                                                                                 Clear Data
+
+                                                                                                                              Protected B when completed
+                                                                                                                                                    Code 2401
+
+         Agreement to Transfer Qualified Expenditures Incurred in Respect of SR&ED Contracts
+                                      Between Persons Not Dealing at Arm's Length
+
+(See instructions at the end of the form)
+
+                                                                              Agreement
+
+The transferor and the transferee identified below hereby agree to transfer the amount of SR&ED         010 $
+qualified expenditures (per line 106 on page 2 of this Form) to the transferee.                         015 $
+
+The breakdown of the transferred amount is:
+       Current expenditures
+
+Capital expenditures (Ensure that you only include expenditures made after December 15, 2024) 020 $
+
+Carry the transferred amounts on lines 015 and 020 above over to Form T661, lines 508 and 510 for the transferee, and to lines 544 and 546 of Form T661
+for the transferor.
+
+025 Is this an amended agreement?  Yes                                    No
+
+                                                                   Authorization to Transfer
+
+Where the transferor or the transferee is a corporation, it must file with Form T1146:
+
+· certified copies of the resolutions of the directors authorizing the agreement where its directors are legally entitled to administer its affairs; or
+· where its directors are not legally entitled to administer its affairs, a certified copy of the document by which the person legally entitled to administer its affairs
+
+  authorized the agreement.
+
+The directors' resolution will be in effect for all subsequent years until it is rescinded.
+
+If two corporations are owned exclusively by one shareholder, a T1146 signed by authorized officers of each corporation will be accepted if a signed
+confirmation by the shareholder is filed with the form stating that they are the only shareholder of both corporations, and that they have authorized the transfer
+of the SR&ED qualified expenditure from one corporation to the other. A directors' resolution will not be required.
+
+030 Were copies of the resolutions/confirmation authorizing the transfer submitted in a previous year?         Yes            No
+
+035 If you answered yes to line 030, in what tax year was it submitted?           Year
+If you answered no to line 030:
+
+· Most corporations must file their tax return electronically. For more information about mandatory electronic filing of income tax returns
+
+  see https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-income-tax-return/completing-
+  your-corporation-income-tax-t2-return.html
+
+· If you are filing a paper return, attach the required documents to Form T1146.
+
+· If you are filing electronically, refer to the "Paper Documentation" section of RC4018, Electronic Filers Manual, for instructions on how to file paper
+
+  documents in support of electronically filed forms.
+
+040 Name of transferor (print)                                                045 Business number or social insurance number
+
+Address (head office if corporation)                                          050 Tax year-end                      Year Month       Day
+055 Name of individual or authorized signing officer of the corporation       060 Title
+
+Signature of individual or authorized signing officer of the corporation      065 Date
+
+070 Name of transferee (print)                                                075 Business number or social insurance number
+Address (head office if corporation)
+085 Name of individual or authorized signing officer of the corporation       080 Tax year-end                      Year      Month  Day
+Signature of individual or authorized signing officer of the corporation      090 Title
+
+                                                                              095 Date
+
+T1146 E (26)                            (Ce formulaire est disponible en français.)                            Page 1 of 3
+                                                                                                                            Clear Data
+
+                                                                                                         Protected B when completed
+
+Calculation of qualified SR&ED expenditures to be transferred for the tax year of the transferor
+
+Transferor's SR&ED qualified expenditure pool at the end of the                                   100 $
+tax year, before subtracting the transferred amount
+
+Notional contract payments (NCP) - the total of all amounts each of which is an        110 $
+amount that would be contract payments to the transferor for SR&ED performed
+for, or on behalf of, the transferee, if the two parties were dealing at arm's length
+(For a definition of contract payment and arm's length visit canada.ca/taxes-sred
+and go to the SR&ED Glossary under "Policies and guidelines".)
+
+Notional contract payments on line 110 that are not paid by the transferee             112 $ -
+within 180 days of the tax year-end of the transferor
+
+Maximum notional contract payments                                                     114 $ =
+(line 110 minus line 112)
+
+Qualified expenditures (related to the NCP) incurred and paid in the year
+
+by the transferor for the portion of SR&ED performed at non-arm's length.              $
+
+(The expenditures must be paid by the performer on or before the day that is
+
+180 days after the end of the tax year in which they are incurred. Do not include
+
+qualified expenditures that are not paid within that time.)
+
+Amounts transferred to the transferor for qualified expenditures attributable to the   +$
+
+SR&ED performed for the transferee
+
+(This would be the case where the transferor has subcontracted all or
+
+a portion of the SR&ED performed for the transferee to another non-arm's length
+
+subcontractor, and the subcontractor transferred its qualified expenditures
+
+attributable to that SR&ED to the transferor.)
+
+Total                                                                                      =$     (A)
+
+Qualified expenditures (related to the NCP) incurred in the year by the
+
+transferor for the portion of SR&ED performed at non-arm's length, before
+
+subtracting unpaid amounts.                                                            $
+
+(unpaid amounts per subsections 127(26) and 78(4) of the ITA)
+
+Amounts transferred to the transferor for qualified expenditures attributable          +$
+
+to the SR&ED performed for the transferee
+
+Total                                                                                      =$     (B)
+                                                                                                  (C)
+Divide amount (A) by amount (B)                                                            =$     (D)
+                                                                                                  102 $
+Multiply amount on line 114 by amount (C)                                                  =$     104 $
+
+Enter amount calculated in (D) above
+
+Maximum amount that may be transferred: enter the amount from line 100 or 102, whichever is less
+
+Amount specified for the transfer:                                                                106 $
+You may transfer an amount up to the amount on line 104.
+Carry this amount over to line 010 on page 1 of this form.
+
+Privacy Notice
+
+Personal information is collected pursuant to the Income Tax Act and the Income Tax Regulations and is used for verification of compliance, administration
+and enforcement of the Scientific Research and Experimental Development (SR&ED) program requirements.
+
+Information may also be used for the administration and enforcement of other provisions of the Act, including assessment, audit, enforcement, collections, and
+appeals, and may be disclosed under information-sharing agreements in accordance with the Act. Incomplete or inaccurate information may result in delays in
+processing SR&ED claims.
+
+The social insurance number is collected pursuant to section 237 of the Act and is used for identification purposes.
+
+Refer to Personal Information Bank CRA PPU 441 in the Canada Revenue Agency (CRA) Information about Programs and Information Holdings - Personal
+Information Banks - Canada.ca. Under the Privacy Act, individuals have a right of access to, protection, and correction of their personal information and to file
+a complaint with the Privacy Commissioner of Canada regarding our handling of their personal information.
+
+T1146 E (26)                                                                                             Page 2 of 3
+                                                                                                                                                                                                   Clear Data
+
+      Instructions:
+
+        This form is to be used:
+
+      · by a taxpayer who performed the SR&ED work (the "transferor"); and
+      · to transfer qualified SR&ED expenditures incurred (of the transferor) in a particular tax year, for SR&ED contract work performed for or on behalf of
+
+           another taxpayer (the "transferee") at a time when the two parties were not dealing at arm's length.
+        The amount transferred can only be added to the transferee's qualified expenditures in the first tax year that ends at or after the end of the particular
+        tax year of the transferor.
+        The transferor and the transferee each have to file a copy of the agreement at the Tax Centre where they would normally file their return of income.
+        An agreement should be filed for each transfer of qualified expenditures.
+        The agreement must be filed:
+
+      · on or before the transferor's filing-due date for the particular tax year the SR&ED work was performed; or
+      · in the period within which the transferor may serve a notice of objection to an assessment for the particular tax year; or
+      · in the period within which the transferee may serve a notice of objection to an assessment for its first tax year that ends at or after the end of
+
+           the transferor's particular tax year.
+
+Reference: Income Tax Act subsections 127(13); 127(15)
+
+T1146 E (26)  Page 3 of 3
+

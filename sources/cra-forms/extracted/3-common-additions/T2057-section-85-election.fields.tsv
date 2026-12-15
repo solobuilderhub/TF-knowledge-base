@@ -1,0 +1,437 @@
+page	part	field	line	kind	digits	speak
+1	Amended	cb	010	check		Line 010. Amended election. Yes.
+1	P1/Lntxt2	cb	025	check		Line 025. If the transferor is an individual, is the transferor or their spouse self-employed for the year of the election? Yes.
+1	P1/Lntxt3/cbGrp	cb	004	check		Line 004. Is the transferor a non-resident of Canada? Yes.
+1	P1/Lntxt3/cbGrp	cb	004	check		Line 004. Is the transferor a non-resident of Canada? No.
+1	P1/Lntxt4	txtInpt	020	text		Line 020. If yes, enter their taxpayer identification number.
+1	P1/Lntxt5	txtInpt1	002	text		Line 002. Taxpayer's name, transferor.
+1	P1/Lntxt5	txtInpt2	001	text		Line 001. Social insurance, business, or trust account number.
+1	P1/Lntxt6	txtInpt1		text		Transferor. Address.
+1	P1/Lntxt6	txtInpt2		text		Transferor. City.
+1	P1/Lntxt7	ProvState_DropDown		choice		Select the transferor's province, territory, or state from the drop down list. If it's not listed please type it in manually.
+1	P1/Lntxt7	PostalCode_ZIP		text		Transferor. Postal code, 6 characters or ZIP code, 5 digits.
+1	P1/Lntxt7	txtInpt2		text		Transferor. Country.
+1	P1/Lntxt8/grp1	FromDate	011	text		Line 011. Tax year of the taxpayer. Start date. Year 4 digits. Month 2 digits. Day 2 digits.
+1	P1/Lntxt8/grp2	ToDate	012	text		Line 012. Tax year of the taxpayer. End date. Year 4 digits. Month 2 digits. Day 2 digits.
+1	P1/Lntxt9	txtInpt1	019	text		Line 019. Name of contact person.
+1	P1/Lntxt9	txtInpt2	024	text		Line 024. Name of firm.
+1	P1/Lntxt9	IntPhoneNumber_Underlined	022	text	15	Line 022. Telephone number. 10 digits for a North American telephone number or up to 15 digits for an international number.
+1	P1/Lntxt9	txtInpt4	023	text	8	Line 023. Extension number. Maximum 8 digits.
+1	P1/table/row1	cell2	013	text		Line 013. Co-owner legal name. Row 1.
+1	P1/table/row1	cell3	014	text		Line 014. Social insurance, business, or trust account number. Row 1.
+1	P1/table/row2	cell2	013	text		Line 013. Co-owner legal name. Row 2.
+1	P1/table/row2	cell3	014	text		Line 014. Social insurance, business, or trust account number. Row 2.
+1	P1/table/row3	cell2	013	text		Line 013. Co-owner legal name. Row 3.
+1	P1/table/row3	cell3	014	text		Line 014. Social insurance, business, or trust account number. Row 3.
+1	P1/table/row4	cell2	013	text		Line 013. Co-owner legal name. Row 4.
+1	P1/table/row4	cell3	014	text		Line 014. Social insurance, business, or trust account number. Row 4.
+1	P1/Lntxt10	txtInpt	015	text		Line 015. Corporation's name, transferee.
+1	P1/Lntxt10/Account_Number_EN	RC1	016	text		Line 016. First 9 digits of the business number.
+1	P1/Lntxt10/Account_Number_EN	RC		text		
+1	P1/Lntxt10/Account_Number_EN	RC2	016	text		Line 016. Last 4 digits of the business number.
+1	P1/Lntxt11	inpt1		text		Transferee's address.
+1	P1/Lntxt11	inpt2		text		Transferee's city.
+1	P1/Lntxt11	Prov_DropDown		choice		Select the transferee's province or territory from the drop down list. If it's not listed please type it in manually.
+1	P1/Lntxt11	txtInpt4		text		Transferee's postal code. 6 characters.
+1	P1/Lntxt11/Ln4/grp1	FromDate	017	text		Line 017. Tax year of the corporation. Start date. Year 4 digits. Month 2 digits. Day 2 digits.
+1	P1/Lntxt11/Ln4/grp2	ToDate	018	text		Line 018. Tax year of the corporation. End date. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Ftr/PageNumbers	CurrentPage		numeric		
+1	Ftr/PageNumbers	PageCount		numeric		
+2	Ln1	numInpt		numeric		Total fair market values of the disposed properties from Schedule A.
+2	Ln2	numInpt		numeric		Total agreed amounts of the disposed properties from Schedule A.
+2	Ln2A	numInpt		numeric		Amount 2A. Subtotal. Total fair market values minus total agreed amounts. Instance 1.
+2	Ln2B	inpt1		numeric		Amount 2A. Instance 2.
+2	Ln2B	inpt2		numeric	4	Number of months. Instance 1.
+2	Ln2B/grp_intp3	inpt3		numeric		Amount 2B. Amount 2A multiplied by one quarter, multiplied by 1%, multiplied by the number of months.
+2	Ln2C	inpt1		numeric	4	Number of months. Instance 2.
+2	Ln2C/grp_2C	inpt3		numeric		Amount 2C. $100 multiplied by the number of months.
+2	Ln320	numInpt	320	numeric		Line 320. Late-filing penalty. Amount 2B or amount 2C, whichever is less.
+2	Ln400	numInpt	400	numeric		Line 400. Amount enclosed.
+2	Ln200/cbGrp	cb	200	check		Line 200. 1. Is there a written agreement relating to this transfer? Yes.
+2	Ln200/cbGrp	cb	200	check		Line 200. Question 1. Is there a written agreement relating to this transfer? No.
+2	Ln200/cbGrp	cb	200	check		Line 200. Question 1. Is there a written agreement relating to this transfer? Not applicable.
+2	Ln201/cbGrp	cb	201	check		Line 201. 2. Is there a valuation report for the transferred assets? Yes. A valuation report is an independent assessment of the fair market value of the transferred property.
+2	Ln201/cbGrp	cb	201	check		Line 201. 2. Is there a valuation report for the transferred assets? No. A valuation report is an independent assessment of the fair market value of the transferred property.
+2	Ln201/cbGrp	cb	201	check		Line 201. 2. Is there a valuation report for the transferred assets? Not applicable. A valuation report is an independent assessment of the fair market value of the transferred property.
+2	Ln202/cbGrp	cb	202	check		Line 202. 3. Does a price adjustment clause apply to any of the properties? Yes. See Income Tax Folio S4-F3-C1 for details.
+2	Ln202/cbGrp	cb	202	check		Line 202. 3. Does a price adjustment clause apply to any of the properties? No. See Income Tax Folio S4-F3-C1 for details.
+2	Ln202/cbGrp	cb	202	check		Line 202. 3. Does a price adjustment clause apply to any of the properties? Not applicable. See Income Tax Folio S4-F3-C1 for details.
+2	Ln203/cbGrp	cb	203	check		Line 203. 4. Do any persons other than the taxpayer own or control directly or indirectly any shares of any class of the transferee? Yes.
+2	Ln203/cbGrp	cb	203	check		Line 203. 4. Do any persons other than the taxpayer own or control directly or indirectly any shares of any class of the transferee? No.
+2	Ln203/cbGrp	cb	203	check		Line 203. 4. Do any persons other than the taxpayer own or control directly or indirectly any shares of any class of the transferee? Not applicable.
+2	Ln204/cbGrp	cb	204	check		Line 204. 5. Does a non-arm's length transfer exist between two or more corporations? Yes.
+2	Ln204/cbGrp	cb	204	check		Line 204. 5. Does a non-arm's length transfer exist between two or more corporations? No.
+2	Ln204/cbGrp	cb	204	check		Line 204. 5. Does a non-arm's length transfer exist between two or more corporations? Not applicable.
+2	Ln205/cbGrp	cb	205	check		Line 205. If yes to question 5, have all or substantially all, 90% or more, of the properties of the corporation or corporations been transferred to the transferee corporation? Yes.
+2	Ln205/cbGrp	cb	205	check		Line 205. If yes to question 5, have all or substantially all, 90% or more, of the properties of the corporation or corporations been transferred to the transferee corporation? No.
+2	Ln205/cbGrp	cb	205	check		Line 205. If yes to question 5, have all or substantially all, 90% or more, of the properties of the corporation or corporations been transferred to the transferee corporation? Not applicable.
+2	Ln206/cbGrp	cb	206	check		Line 206. 6. Where shares of a corporation are being transferred, does the transferee own more than 10% of the capital stock of the corporation after the transfer? Yes.
+2	Ln206/cbGrp	cb	206	check		Line 206. 6. Where shares of a corporation are being transferred, does the transferee own more than 10% of the capital stock of the corporation after the transfer? No.
+2	Ln206/cbGrp	cb	206	check		Line 206. 6. Where shares of a corporation are being transferred, does the transferee own more than 10% of the capital stock of the corporation after the transfer? Not applicable.
+2	Ln207/cbGrp	cb	207	check		Line 207. 7. If the transferor is a non-resident of Canada, are any of the properties transferred taxable Canadian properties? Yes.
+2	Ln207/cbGrp	cb	207	check		Line 207. 7. If the transferor is a non-resident of Canada, are any of the properties transferred taxable Canadian properties? No.
+2	Ln207/cbGrp	cb	207	check		Line 207. 7. If the transferor is a non-resident of Canada, are any of the properties transferred taxable Canadian properties? Not applicable.
+2	table/row1	cell2	216	text		Line 216. Corporation's name. Row 1.
+2	table/row1/Cell3/Account_Number_EN	RC1	217	text		Line 217. First 9 digits of the business number. Row 1.
+2	table/row1/Cell3/Account_Number_EN	RC		text		
+2	table/row1/Cell3/Account_Number_EN	RC2	217	text		Line 217. Last 4 digits of the business number. Row 1.
+2	table/row1	cell4	218	numeric		Line 218. Total paid-up capital, under the Income Tax Act. Row 1.
+2	table/row2	cell2	216	text		Line 216. Corporation's name. Row 2.
+2	table/row2/Cell3/Account_Number_EN	RC1	217	text		Line 217. First 9 digits of the business number. Row 2.
+2	table/row2/Cell3/Account_Number_EN	RC		text		
+2	table/row2/Cell3/Account_Number_EN	RC2	217	text		Line 217. Last 4 digits of the business number. Row 2.
+2	table/row2	cell4	218	numeric		Line 218. Total paid-up capital, under the Income Tax Act. Row 2.
+2	table/row3	cell2	216	text		Line 216. Corporation's name. Row 3.
+2	table/row3/Cell3/Account_Number_EN	RC1	217	text		Line 217. First 9 digits of the business number. Row 3.
+2	table/row3/Cell3/Account_Number_EN	RC		text		
+2	table/row3/Cell3/Account_Number_EN	RC2	217	text		Line 217. Last 4 digits of the business number. Row 3.
+2	table/row3	cell4	218	numeric		Line 218. Total paid-up capital, under the Income Tax Act. Row 3.
+2	table/row4	cell2	216	text		Line 216. Corporation's name. Row 4.
+2	table/row4/Cell3/Account_Number_EN	RC1	217	text		Line 217. First 9 digits of the business number. Row 4.
+2	table/row4/Cell3/Account_Number_EN	RC		text		
+2	table/row4/Cell3/Account_Number_EN	RC2	217	text		Line 217. Last 4 digits of the business number. Row 4.
+2	table/row4	cell4	218	numeric		Line 218. Total paid-up capital, under the Income Tax Act. Row 4.
+2	table/row5	cell2	216	text		Line 216. Corporation's name. Row 5.
+2	table/row5/Cell3/Account_Number_EN	RC1	217	text		Line 217. First 9 digits of the business number. Row 5.
+2	table/row5/Cell3/Account_Number_EN	RC		text		
+2	table/row5/Cell3/Account_Number_EN	RC2	217	text		Line 217. Last 4 digits of the business number. Row 4.
+2	table/row5	cell4	218	numeric		Line 218. Total paid-up capital, under the Income Tax Act. Row 5.
+2	PageNumbers	CurrentPage		numeric		
+2	PageNumbers	PageCount		numeric		
+3	P4/table/row1	cell2	250	numeric	10	Line 250. Number of shares transferor received. Row 1.
+3	P4/table/row1	cell3	251	check		Line 251. Class of shares: Common. Yes. Row 1.
+3	P4/table/row1	cell4	252	text		Line 252. Class of shares other than Common. Row 1.
+3	P4/table/row1	cell5	253	numeric		Line 253. Redemption value per share. Row 1.
+3	P4/table/row1	cell6	254	numeric		Line 254. Total paid-up capital, under the Income Tax Act. Row 1.
+3	P4/table/row1	cell7	255	check		Line 255. Voting. Yes. Row 1.
+3	P4/table/row1	cell8	256	check		Line 256. Non-voting. Yes. Row 1.
+3	P4/table/row1/Cell9/cbGrp	cb	257	check		Line 257. Are the shares redeemable at the holder's option? Yes. Row 1.
+3	P4/table/row1/Cell9/cbGrp	cb	257	check		Line 257. Are the shares redeemable at the holder's option? No. Row 1.
+3	P4/table/row2	cell2	250	numeric	10	Line 250. Number of shares transferor received. Row 2.
+3	P4/table/row2	cell3	251	check		Line 251. Class of shares: Common. Yes. Row 2.
+3	P4/table/row2	cell4	252	text		Line 252. Class of shares other than Common. Row 2.
+3	P4/table/row2	cell5	253	numeric		Line 253. Redemption value per share. Row 1.
+3	P4/table/row2	cell6	254	numeric		Line 254. Total paid-up capital, under the Income Tax Act. Row 2.
+3	P4/table/row2	cell7	255	check		Line 255. Voting. Yes. Row 2.
+3	P4/table/row2	cell8	256	check		Line 256. Non-voting. Yes. Row 2.
+3	P4/table/row2/Cell9/cbGrp	cb	257	check		Line 257. Are the shares redeemable at the holder's option? Yes. Row 2.
+3	P4/table/row2/Cell9/cbGrp	cb	257	check		Line 257. Are the shares redeemable at the holder's option? No. Row 2.
+3	P4/table/row3	cell2	250	numeric	10	Line 250. Number of shares transferor received. Row 3.
+3	P4/table/row3	cell3	251	check		Line 251. Class of shares: Common. Yes. Row 3.
+3	P4/table/row3	cell4	252	text		Line 252. Class of shares other than Common. Row 3.
+3	P4/table/row3	cell5	253	numeric		Line 253. Redemption value per share. Row 1.
+3	P4/table/row3	cell6	254	numeric		Line 254. Total paid-up capital, under the Income Tax Act. Row 3.
+3	P4/table/row3	cell7	255	check		Line 255. Voting. Yes. Row 3.
+3	P4/table/row3	cell8	256	check		Line 256. Non-voting. Yes. Row 3.
+3	P4/table/row3/Cell9/cbGrp	cb	257	check		Line 257. Are the shares redeemable at the holder's option? Yes. Row 3.
+3	P4/table/row3/Cell9/cbGrp	cb	257	check		Line 257. Are the shares redeemable at the holder's option? No. Row 3.
+3	P4/table/row4	cell2	250	numeric	10	Line 250. Number of shares transferor received. Row 4.
+3	P4/table/row4	cell3	251	check		Line 251. Class of shares: Common. Yes. Row 4.
+3	P4/table/row4	cell4	252	text		Line 252. Class of shares other than Common. Row 4.
+3	P4/table/row4	cell5	253	numeric		Line 253. Redemption value per share. Row 1.
+3	P4/table/row4	cell6	254	numeric		Line 254. Total paid-up capital, under the Income Tax Act. Row 4.
+3	P4/table/row4	cell7	255	check		Line 255. Voting. Yes. Row 4.
+3	P4/table/row4	cell8	256	check		Line 256. Non-voting. Yes. Row 4.
+3	P4/table/row4/Cell9/cbGrp	cb	257	check		Line 257. Are the shares redeemable at the holder's option? Yes. Row 4.
+3	P4/table/row4/Cell9/cbGrp	cb	257	check		Line 257. Are the shares redeemable at the holder's option? No. Row 4.
+3	P4/table/row5	cell2	250	numeric	10	Line 250. Number of shares transferor received. Row 5.
+3	P4/table/row5	cell3	251	check		Line 251. Class of shares: Common. Yes. Row 5.
+3	P4/table/row5	cell4	252	text		Line 252. Class of shares other than Common. Row 5.
+3	P4/table/row5	cell5	253	numeric		Line 253. Redemption value per share. Row 1.
+3	P4/table/row5	cell6	254	numeric		Line 254. Total paid-up capital, under the Income Tax Act. Row 5.
+3	P4/table/row5	cell7	255	check		Line 255. Voting. Yes. Row 5.
+3	P4/table/row5	cell8	256	check		Line 256. Non-voting. Yes. Row 5.
+3	P4/table/row5/Cell9/cbGrp	cb	257	check		Line 257. Are the shares redeemable at the holder's option? Yes. Row 5.
+3	P4/table/row5/Cell9/cbGrp	cb	257	check		Line 257. Are the shares redeemable at the holder's option? No. Row 5.
+3	P5/Ln1	txtInpt1	960	text		Line 960. Name of transferor, authorized officer, or authorized person.
+3	P5/Ln1	txtInpt2	961	text		Line 961. Position or title.
+3	P5/Ln2/grp	DateYYYYMMDD_Comb	963	text		Line 963. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+3	P5/Ln3	txtInpt1	970	text		Line 970. Name of authorized officer or authorized person of transferee.
+3	P5/Ln3	txtInpt2	971	text		Line 971. Position or title.
+3	P5/Ln4/grp	DateYYYYMMDD_Comb	973	text		Line 973. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+3	PageNumbers	CurrentPage		numeric		
+3	PageNumbers	PageCount		numeric		
+4	P/Ln500/lns_500/grp	P2_Ln120_grp_Comb	500	text		Line 500. Date of sale or transfer of all properties listed on Schedule A. For properties sold or transferred on different dates, use a separate Form T2057. Year 4 digits. Month 2 digits. Day 2 digits.
+4	P/table1/row1	cell2	510	text		Line 510. Brief legal description of the disposed property. Row 1.
+4	P/table1/row1	cell3	511	numeric		Line 511. Elected amount limits. Fair market value of the disposed property. Row 1.
+4	P/table1/row1	cell4	512	numeric		Line 512. Elected amount limits. Cost amount. Row 1.
+4	P/table1/row1	cell5	513	numeric		Line 513. Agreed amount, cannot be zero. Row 1.
+4	P/table1/row1	cell6	514	numeric		Line 514. Amount to be reported, line 513 minus line 512. Row 1.
+4	P/table1/row1	cell7	515	text		Line 515. Description of consideration received, non-share. Row 1.
+4	P/table1/row1	cell8	516	numeric		Line 516. Fair market value of consideration received, non-share. Row 1.
+4	P/table1/row1	cell9	517	text		Line 517. Number and class of share consideration received. Row 1.
+4	P/table1/row1	cell10	518	numeric		Line 518. Fair market value of share consideration received. Row 1.
+4	P/table1/row1	cell11	519	numeric		Line 519. Total fair market value of the consideration received, line 516 plus line 518. Row 1.
+4	P/table1/row2	cell2	510	text		Line 510. Brief legal description of the disposed property. Row 2.
+4	P/table1/row2	cell3	511	numeric		Line 511. Elected amount limits. Fair market value of the disposed property. Row 2.
+4	P/table1/row2	cell4	512	numeric		Line 512. Elected amount limits. Cost amount. Row 2.
+4	P/table1/row2	cell5	513	numeric		Line 513. Agreed amount, cannot be zero. Row 2.
+4	P/table1/row2	cell6	514	numeric		Line 514. Amount to be reported, line 513 minus line 512. Row 2.
+4	P/table1/row2	cell7	515	text		Line 515. Description of consideration received, non-share. Row 2.
+4	P/table1/row2	cell8	516	numeric		Line 516. Fair market value of consideration received, non-share. Row 2.
+4	P/table1/row2	cell9	517	text		Line 517. Number and class of share consideration received. Row 2.
+4	P/table1/row2	cell10	518	numeric		Line 518. Fair market value of share consideration received. Row 2.
+4	P/table1/row2	cell11	519	numeric		Line 519. Total fair market value of the consideration received, line 516 plus line 518. Row 2.
+4	P/table1/row3	cell2	510	text		Line 510. Brief legal description of the disposed property. Row 3.
+4	P/table1/row3	cell3	511	numeric		Line 511. Elected amount limits. Fair market value of the disposed property. Row 3.
+4	P/table1/row3	cell4	512	numeric		Line 512. Elected amount limits. Cost amount. Row 3.
+4	P/table1/row3	cell5	513	numeric		Line 513. Agreed amount, cannot be zero. Row 3.
+4	P/table1/row3	cell6	514	numeric		Line 514. Amount to be reported, line 513 minus line 512. Row 3.
+4	P/table1/row3	cell7	515	text		Line 515. Description of consideration received, non-share. Row 3.
+4	P/table1/row3	cell8	516	numeric		Line 516. Fair market value of consideration received, non-share. Row 3.
+4	P/table1/row3	cell9	517	text		Line 517. Number and class of share consideration received. Row 3.
+4	P/table1/row3	cell10	518	numeric		Line 518. Fair market value of share consideration received. Row 3.
+4	P/table1/row3	cell11	519	numeric		Line 519. Total fair market value of the consideration received, line 516 plus line 518. Row 3.
+4	P/table2/row1	cell2	520	text		Line 520. Number and class of shares. Row 1.
+4	P/table2/row1	cell3	521	numeric		Line 521. Elected amount limits. Fair market value of the disposed property. Row 1.
+4	P/table2/row1	cell4	522	numeric		Line 522. Elected amount limits. Cost amount. Row 1.
+4	P/table2/row1	cell5	523	numeric		Line 523. Agreed amount, cannot be zero. Row 1.
+4	P/table2/row1	cell6	524	numeric		Line 524. Amount to be reported, line 523 minus line 522. Row 1.
+4	P/table2/row1	cell7	525	text		Line 525. Description of consideration received, non-share. Row 1.
+4	P/table2/row1	cell8	526	numeric		Line 526. Fair market value of consideration received, non-share. Row 1.
+4	P/table2/row1	cell9	527	text		Line 527. Number and class of share consideration received. Row 1.
+4	P/table2/row1	cell10	528	numeric		Line 528. Fair market value of share consideration received. Row 1.
+4	P/table2/row1	cell11	529	numeric		Line 529. Total fair market value of the consideration received, line 526 plus line 528. Row 1.
+4	P/table2/row2	cell2	520	text		Line 520. Number and class of shares. Row 2.
+4	P/table2/row2	cell3	521	numeric		Line 521. Elected amount limits. Fair market value of the disposed property. Row 2.
+4	P/table2/row2	cell4	522	numeric		Line 522. Elected amount limits. Cost amount. Row 2.
+4	P/table2/row2	cell5	523	numeric		Line 523. Agreed amount, cannot be zero. Row 2.
+4	P/table2/row2	cell6	524	numeric		Line 524. Amount to be reported, line 523 minus line 522. Row 2.
+4	P/table2/row2	cell7	525	text		Line 525. Description of consideration received, non-share. Row 2.
+4	P/table2/row2	cell8	526	numeric		Line 526. Fair market value of consideration received, non-share. Row 2.
+4	P/table2/row2	cell9	527	text		Line 527. Number and class of share consideration received. Row 2.
+4	P/table2/row2	cell10	528	numeric		Line 528. Fair market value of share consideration received. Row 2.
+4	P/table2/row2	cell11	529	numeric		Line 529. Total fair market value of the consideration received, line 526 plus line 528. Row 2.
+4	P/table2/row3	cell2	520	text		Line 520. Number and class of shares. Row 3.
+4	P/table2/row3	cell3	521	numeric		Line 521. Elected amount limits. Fair market value of the disposed property. Row 3.
+4	P/table2/row3	cell4	522	numeric		Line 522. Elected amount limits. Cost amount. Row 3.
+4	P/table2/row3	cell5	523	numeric		Line 523. Agreed amount, cannot be zero. Row 3.
+4	P/table2/row3	cell6	524	numeric		Line 524. Amount to be reported, line 523 minus line 522. Row 3.
+4	P/table2/row3	cell7	525	text		Line 525. Description of consideration received, non-share. Row 3.
+4	P/table2/row3	cell8	526	numeric		Line 526. Fair market value of consideration received, non-share. Row 3.
+4	P/table2/row3	cell9	527	text		Line 527. Number and class of share consideration received. Row 3.
+4	P/table2/row3	cell10	528	numeric		Line 528. Fair market value of share consideration received. Row 3.
+4	P/table2/row3	cell11	529	numeric		Line 529. Total fair market value of the consideration received, line 526 plus line 528. Row 3.
+4	P/table3/row1	cell2	530	text		Line 530. Description and prescribed class of the disposed property. Row 1.
+4	P/table3/row1	cell3	531	numeric		Line 531. Elected amount limits. Fair market value of the disposed property. Row 1.
+4	P/table3/row1	cell4	532	numeric		Line 532. Elected amount limits. Amount. Row 1.
+4	P/table3/row1	cell5	533	numeric		Line 533. Agreed amount. Cannot be zero. Row 1.
+4	P/table3/row1	cell6	534	numeric		Line 534. Amount to be reported, line 533 minus line 532. Row 1.
+4	P/table3/row1	cell7	535	text		Line 535. Description of consideration received, non-share. Row 1.
+4	P/table3/row1	cell8	536	numeric		Line 536. Fair market value of consideration received, non-share. Row 1.
+4	P/table3/row1	cell9	537	text		Line 537. Number and class of share consideration received. Row 1.
+4	P/table3/row1	cell10	538	numeric		Line 538. Fair market value of share consideration received. Row 1.
+4	P/table3/row1	cell11	539	numeric		Line 539. Total fair market value of the consideration received, line 536 plus line 538. Row 1.
+4	P/table3/row2	cell2	530	text		Line 530. Description and prescribed class of the disposed property. Row 2.
+4	P/table3/row2	cell3	531	numeric		Line 531. Elected amount limits. Fair market value of the disposed property. Row 2.
+4	P/table3/row2	cell4	532	numeric		Line 532. Elected amount limits. Amount. Row 2.
+4	P/table3/row2	cell5	533	numeric		Line 533. Agreed amount. Cannot be zero. Row 2.
+4	P/table3/row2	cell6	534	numeric		Line 534. Amount to be reported, line 533 minus line 532. Row 2.
+4	P/table3/row2	cell7	535	text		Line 535. Description of consideration received, non-share. Row 2.
+4	P/table3/row2	cell8	536	numeric		Line 536. Fair market value of consideration received, non-share. Row 2.
+4	P/table3/row2	cell9	537	text		Line 537. Number and class of share consideration received. Row 2.
+4	P/table3/row2	cell10	538	numeric		Line 538. Fair market value of share consideration received. Row 2.
+4	P/table3/row2	cell11	539	numeric		Line 539. Total fair market value of the consideration received, line 536 plus line 538. Row 2.
+4	P/table3/row3	cell2	530	text		Line 530. Description and prescribed class of the disposed property. Row 3.
+4	P/table3/row3	cell3	531	numeric		Line 531. Elected amount limits. Fair market value of the disposed property. Row 3.
+4	P/table3/row3	cell4	532	numeric		Line 532. Elected amount limits. Amount. Row 3.
+4	P/table3/row3	cell5	533	numeric		Line 533. Agreed amount. Cannot be zero. Row 3.
+4	P/table3/row3	cell6	534	numeric		Line 534. Amount to be reported, line 533 minus line 532. Row 3.
+4	P/table3/row3	cell7	535	text		Line 535. Description of consideration received, non-share. Row 3.
+4	P/table3/row3	cell8	536	numeric		Line 536. Fair market value of consideration received, non-share. Row 3.
+4	P/table3/row3	cell9	537	text		Line 537. Number and class of share consideration received. Row 3.
+4	P/table3/row3	cell10	538	numeric		Line 538. Fair market value of share consideration received. Row 3.
+4	P/table3/row3	cell11	539	numeric		Line 539. Total fair market value of the consideration received, line 536 plus line 538. Row 3.
+4	PageNumbers	CurrentPage		numeric		
+4	PageNumbers	PageCount		numeric		
+5	P/table1/row1	cell2	540	text		Line 540. Description, kind of disposed property. Row 1.
+5	P/table1/row1	cell3	541	numeric		Line 541. Elected amount limits. Fair market value of the disposed property. Row 1.
+5	P/table1/row1	cell4	542	numeric		Line 542. Elected amount limits. Cost amount. Row 1.
+5	P/table1/row1	cell5	543	numeric		Line 543. Agreed amount, cannot be zero. Row 1.
+5	P/table1/row1	cell6	544	numeric		Line 544. Amount to be reported, line 543 minus line 542. Row 1.
+5	P/table1/row1	cell7	545	text		Line 545. Description of consideration received, non-share. Row 1.
+5	P/table1/row1	cell8	546	numeric		Line 546. Fair market value of consideration received, non-share. Row 1.
+5	P/table1/row1	cell9	547	text		Line 547. Number and class of share consideration received. Row 1.
+5	P/table1/row1	cell10	548	numeric		Line 548. Fair market value of share consideration received. Row 1.
+5	P/table1/row1	cell11	549	numeric		Line 549. Total fair market value of the consideration received, line 546 plus line 548. Row 1.
+5	P/table1/row2	cell2	540	text		Line 540. Description, kind of disposed property. Row 2.
+5	P/table1/row2	cell3	541	numeric		Line 541. Elected amount limits. Fair market value of the disposed property. Row 2.
+5	P/table1/row2	cell4	542	numeric		Line 542. Elected amount limits. Cost amount. Row 2.
+5	P/table1/row2	cell5	543	numeric		Line 543. Agreed amount, cannot be zero. Row 2.
+5	P/table1/row2	cell6	544	numeric		Line 544. Amount to be reported, line 543 minus line 542. Row 2.
+5	P/table1/row2	cell7	545	text		Line 545. Description of consideration received, non-share. Row 2.
+5	P/table1/row2	cell8	546	numeric		Line 546. Fair market value of consideration received, non-share. Row 2.
+5	P/table1/row2	cell9	547	text		Line 547. Number and class of share consideration received. Row 2.
+5	P/table1/row2	cell10	548	numeric		Line 548. Fair market value of share consideration received. Row 2.
+5	P/table1/row2	cell11	549	numeric		Line 549. Total fair market value of the consideration received, line 546 plus line 548. Row 2.
+5	P/table1/row3	cell2	540	text		Line 540. Description, kind of disposed property. Row 3.
+5	P/table1/row3	cell3	541	numeric		Line 541. Elected amount limits. Fair market value of the disposed property. Row 3.
+5	P/table1/row3	cell4	542	numeric		Line 542. Elected amount limits. Cost amount. Row 3.
+5	P/table1/row3	cell5	543	numeric		Line 543. Agreed amount, cannot be zero. Row 3.
+5	P/table1/row3	cell6	544	numeric		Line 544. Amount to be reported, line 543 minus line 542. Row 3.
+5	P/table1/row3	cell7	545	text		Line 545. Description of consideration received, non-share. Row 3.
+5	P/table1/row3	cell8	546	numeric		Line 546. Fair market value of consideration received, non-share. Row 3.
+5	P/table1/row3	cell9	547	text		Line 547. Number and class of share consideration received. Row 3.
+5	P/table1/row3	cell10	548	numeric		Line 548. Fair market value of share consideration received. Row 3.
+5	P/table1/row3	cell11	549	numeric		Line 549. Total fair market value of the consideration received, line 546 plus line 548. Row 3.
+5	P/table2/row1	cell2	550	text		Line 550. Brief legal description of disposed property. Row 1.
+5	P/table2/row1	cell3	551	numeric		Line 551. Elected amount limits. Fair market value of the disposed property. Row 1.
+5	P/table2/row1	Cell4		text		
+5	P/table2/row1	cell5	553	numeric		Line 553. Agreed amount. Cannot be zero. Row 1.
+5	P/table2/row1	cell6	554	numeric		Line 554. Amount to be reported, line 553 minus line 552. Row 1.
+5	P/table2/row1	cell7	555	text		Line 555. Description of consideration received, non-share. Row 1.
+5	P/table2/row1	cell8	556	numeric		Line 556. Fair market value of consideration received, non-share. Row 1.
+5	P/table2/row1	cell9	557	text		Line 557. Number and class of share consideration received. Row 1.
+5	P/table2/row1	cell10	558	numeric		Line 558. Fair market value of share consideration received. Row 1.
+5	P/table2/row1	cell11	559	numeric		Line 559. Total fair market value of the consideration received, line 556 plus line 558. Row 1.
+5	P/table2/row2	cell2	550	text		Line 550. Brief legal description of disposed property. Row 2.
+5	P/table2/row2	cell3	551	numeric		Line 551. Elected amount limits. Fair market value of the disposed property. Row 2.
+5	P/table2/row2	cell4		text		
+5	P/table2/row2	cell5	553	numeric		Line 553. Agreed amount. Cannot be zero. Row 2.
+5	P/table2/row2	cell6	554	numeric		Line 554. Amount to be reported, line 553 minus line 552. Row 2.
+5	P/table2/row2	cell7	555	text		Line 555. Description of consideration received, non-share. Row 2.
+5	P/table2/row2	cell8	556	numeric		Line 556. Fair market value of consideration received, non-share. Row 2.
+5	P/table2/row2	cell9	557	text		Line 557. Number and class of share consideration received. Row 2.
+5	P/table2/row2	cell10	558	numeric		Line 558. Fair market value of share consideration received. Row 2.
+5	P/table2/row2	cell11	559	numeric		Line 559. Total fair market value of the consideration received, line 556 plus line 558. Row 2.
+5	P/table2/row3	cell2	550	text		Line 550. Brief legal description of disposed property. Row 3.
+5	P/table2/row3	cell3	551	numeric		Line 551. Elected amount limits. Fair market value of the disposed property. Row 3.
+5	P/table2/row3	cell4		text		
+5	P/table2/row3	cell5	553	numeric		Line 553. Agreed amount. Cannot be zero. Row 3.
+5	P/table2/row3	cell6	554	numeric		Line 554. Amount to be reported, line 553 minus line 552. Row 3.
+5	P/table2/row3	cell7	555	text		Line 555. Description of consideration received, non-share. Row 3.
+5	P/table2/row3	cell8	556	numeric		Line 556. Fair market value of consideration received, non-share. Row 3.
+5	P/table2/row3	cell9	557	text		Line 557. Number and class of share consideration received. Row 3.
+5	P/table2/row3	cell10	558	numeric		Line 558. Fair market value of share consideration received. Row 3.
+5	P/table2/row3	cell11	559	numeric		Line 559. Total fair market value of the consideration received, line 556 plus line 558. Row 3.
+5	P/table3/row1	cell2	560	text		Line 560. Description of disposed property. Row 1.
+5	P/table3/row1	cell3	561	numeric		Line 561. Elected amount limits. Fair market value of the disposed property. Row 1.
+5	P/table3/row1	cell4	562	numeric		Line 562. Elected amount limits. Cost amount. Row 1.
+5	P/table3/row1	cell5	563	numeric		Line 563. Agreed amount. Cannot be zero. Row 1.
+5	P/table3/row1	cell6	564	numeric		Line 564. Amount to be reported, line 563 minus line 562. Row 1.
+5	P/table3/row1	cell7	565	text		Line 565. Description of consideration received, non-share. Row 1.
+5	P/table3/row1	cell8	566	numeric		Line 566. Fair market value of consideration received, non-share. Row 1.
+5	P/table3/row1	cell9	567	text		Line 567. Number and class of share consideration received. Row 1.
+5	P/table3/row1	cell10	568	numeric		Line 568. Fair market value of share consideration received. Row 1.
+5	P/table3/row1	cell11	569	numeric		Line 569. Total fair market value of the consideration received, line 566 plus line 568. Row 1.
+5	P/table3/row2	cell2	560	text		Line 560. Description of disposed property. Row 2.
+5	P/table3/row2	cell3	561	numeric		Line 561. Elected amount limits. Fair market value of the disposed property. Row 2.
+5	P/table3/row2	cell4	562	numeric		Line 562. Elected amount limits. Cost amount. Row 2.
+5	P/table3/row2	cell5	563	numeric		Line 563. Agreed amount. Cannot be zero. Row 2.
+5	P/table3/row2	cell6	564	numeric		Line 564. Amount to be reported, line 563 minus line 562. Row 2.
+5	P/table3/row2	cell7	565	text		Line 565. Description of consideration received, non-share. Row 2.
+5	P/table3/row2	cell8	566	numeric		Line 566. Fair market value of consideration received, non-share. Row 2.
+5	P/table3/row2	cell9	567	text		Line 567. Number and class of share consideration received. Row 2.
+5	P/table3/row2	cell10	568	numeric		Line 568. Fair market value of share consideration received. Row 2.
+5	P/table3/row2	cell11	569	numeric		Line 569. Total fair market value of the consideration received, line 566 plus line 568. Row 2.
+5	P/table3/row3	cell2	560	text		Line 560. Description of disposed property. Row 3.
+5	P/table3/row3	cell3	561	numeric		Line 561. Elected amount limits. Fair market value of the disposed property. Row 3.
+5	P/table3/row3	cell4	562	numeric		Line 562. Elected amount limits. Cost amount. Row 3.
+5	P/table3/row3	cell5	563	numeric		Line 563. Agreed amount. Cannot be zero. Row 3.
+5	P/table3/row3	cell6	564	numeric		Line 564. Amount to be reported, line 563 minus line 562. Row 3.
+5	P/table3/row3	cell7	565	text		Line 565. Description of consideration received, non-share. Row 3.
+5	P/table3/row3	cell8	566	numeric		Line 566. Fair market value of consideration received, non-share. Row 3.
+5	P/table3/row3	cell9	567	text		Line 567. Number and class of share consideration received. Row 3.
+5	P/table3/row3	cell10	568	numeric		Line 568. Fair market value of share consideration received. Row 3.
+5	P/table3/row3	cell11	569	numeric		Line 569. Total fair market value of the consideration received, line 566 plus line 568. Row 3.
+5	PageNumbers	CurrentPage		numeric		
+5	PageNumbers	PageCount		numeric		
+6	P/table1/row1	cell2	570	text		Line 570. Description. Row 1.
+6	P/table1/row1	cell3	571	numeric		Line 571. Elected amount limits. Fair market value of the disposed property. Row 1.
+6	P/table1/row1	cell4	572	numeric		Line 572. Elected amount limits. Cost amount. Row 1.
+6	P/table1/row1	cell5	573	numeric		Line 573. Agreed amount. Cannot be zero. Row 1.
+6	P/table1/row1	cell6	574	numeric		Line 574. Amount to be reported, line 573 minus line 572. Row 1.
+6	P/table1/row1	cell7	575	text		Line 575. Description of consideration received, non-share. Row 1.
+6	P/table1/row1	cell8	576	numeric		Line 576. Fair market value of consideration received, non-share. Row 1.
+6	P/table1/row1	cell9	577	text		Line 577. Number and class of share consideration received. Row 1.
+6	P/table1/row1	cell10	578	numeric		Line 578. Fair market value of share consideration received. Row 1.
+6	P/table1/row1	cell11	579	numeric		Line 579. Total fair market value of the consideration received, line 576 plus line 578. Row 1.
+6	P/table1/row2	cell2	570	text		Line 570. Description. Row 2.
+6	P/table1/row2	cell3	571	numeric		Line 571. Elected amount limits. Fair market value of the disposed property. Row 2.
+6	P/table1/row2	cell4	572	numeric		Line 572. Elected amount limits. Cost amount. Row 2.
+6	P/table1/row2	cell5	573	numeric		Line 573. Agreed amount. Cannot be zero. Row 2.
+6	P/table1/row2	cell6	574	numeric		Line 574. Amount to be reported, line 573 minus line 572. Row 2.
+6	P/table1/row2	cell7	575	text		Line 575. Description of consideration received, non-share. Row 2.
+6	P/table1/row2	cell8	576	numeric		Line 576. Fair market value of consideration received, non-share. Row 2.
+6	P/table1/row2	cell9	577	text		Line 577. Number and class of share consideration received. Row 2.
+6	P/table1/row2	cell10	578	numeric		Line 578. Fair market value of share consideration received. Row 2.
+6	P/table1/row2	cell11	579	numeric		Line 579. Total fair market value of the consideration received, line 576 plus line 578. Row 2.
+6	P/table1/row3	cell2	570	text		Line 570. Description. Row 3.
+6	P/table1/row3	cell3	571	numeric		Line 571. Elected amount limits. Fair market value of the disposed property. Row 3.
+6	P/table1/row3	cell4	572	numeric		Line 572. Elected amount limits. Cost amount. Row 3.
+6	P/table1/row3	cell5	573	numeric		Line 573. Agreed amount. Cannot be zero. Row 3.
+6	P/table1/row3	cell6	574	numeric		Line 574. Amount to be reported, line 573 minus line 572. Row 3.
+6	P/table1/row3	cell7	575	text		Line 575. Description of consideration received, non-share. Row 3.
+6	P/table1/row3	cell8	576	numeric		Line 576. Fair market value of consideration received, non-share. Row 3.
+6	P/table1/row3	cell9	577	text		Line 577. Number and class of share consideration received. Row 3.
+6	P/table1/row3	cell10	578	numeric		Line 578. Fair market value of share consideration received. Row 3.
+6	P/table1/row3	cell11	579	numeric		Line 579. Total fair market value of the consideration received, line 576 plus line 578. Row 3.
+6	P/table2/row1	cell2	580	text		Line 580. Description. Row 1.
+6	P/table2/row1	cell3	581	numeric		Line 581. Elected amount limits. Fair market value of the disposed property. Row 1.
+6	P/table2/row1	cell4	582	numeric		Line 582. Elected amount limits. Cost amount. Row 1.
+6	P/table2/row1	cell5	583	numeric		Line 583. Agreed amount. Cannot be zero. Row 1.
+6	P/table2/row1	cell6	584	numeric		Line 584. Amount to be reported, line 583 minus line 582. Row 1.
+6	P/table2/row1	cell7	585	text		Line 585. Description of consideration received, non-share. Row 1.
+6	P/table2/row1	cell8	586	numeric		Line 586. Fair market value of consideration received, non-share. Row 1.
+6	P/table2/row1	cell9	587	text		Line 587. Number and class of share consideration received. Row 1.
+6	P/table2/row1	cell10	588	numeric		Line 588. Fair market value of share consideration received. Row 1.
+6	P/table2/row1	cell11	589	numeric		Line 589. Total fair market value of the consideration received, line 586 plus line 588. Row 1.
+6	P/table2/row2	cell2	580	text		Line 580. Description. Row 2.
+6	P/table2/row2	cell3	581	numeric		Line 581. Elected amount limits. Fair market value of the disposed property. Row 2.
+6	P/table2/row2	cell4	582	numeric		Line 582. Elected amount limits. Cost amount. Row 2.
+6	P/table2/row2	cell5	583	numeric		Line 583. Agreed amount. Cannot be zero. Row 2.
+6	P/table2/row2	cell6	584	numeric		Line 584. Amount to be reported, line 583 minus line 582. Row 2.
+6	P/table2/row2	cell7	585	text		Line 585. Description of consideration received, non-share. Row 2.
+6	P/table2/row2	cell8	586	numeric		Line 586. Fair market value of consideration received, non-share. Row 2.
+6	P/table2/row2	cell9	587	text		Line 587. Number and class of share consideration received. Row 2.
+6	P/table2/row2	cell10	588	numeric		Line 588. Fair market value of share consideration received. Row 2.
+6	P/table2/row2	cell11	589	numeric		Line 589. Total fair market value of the consideration received, line 586 plus line 588. Row 2.
+6	P/table2/row3	cell2	580	text		Line 580. Description. Row 3.
+6	P/table2/row3	cell3	581	numeric		Line 581. Elected amount limits. Fair market value of the disposed property. Row 3.
+6	P/table2/row3	cell4	582	numeric		Line 582. Elected amount limits. Cost amount. Row 3.
+6	P/table2/row3	cell5	583	numeric		Line 583. Agreed amount. Cannot be zero. Row 3.
+6	P/table2/row3	cell6	584	numeric		Line 584. Amount to be reported, line 583 minus line 582. Row 3.
+6	P/table2/row3	cell7	585	text		Line 585. Description of consideration received, non-share. Row 3.
+6	P/table2/row3	cell8	586	numeric		Line 586. Fair market value of consideration received, non-share. Row 3.
+6	P/table2/row3	cell9	587	text		Line 587. Number and class of share consideration received. Row 3.
+6	P/table2/row3	cell10	588	numeric		Line 588. Fair market value of share consideration received. Row 3.
+6	P/table2/row3	cell11	589	numeric		Line 589. Total fair market value of the consideration received, line 586 plus line 588. Row 3.
+6	P/table3/row1	cell2	590	text		Line 590. Description. Row 1.
+6	P/table3/row1	cell3	591	numeric		Line 591. Elected amount limits. Fair market value of the disposed property. Row 1.
+6	P/table3/row1	cell4	592	numeric		Line 592. Elected amount limits. Cost amount. Row 1.
+6	P/table3/row1	cell5	593	numeric		Line 593. Agreed amount. Cannot be zero. Row 1.
+6	P/table3/row1	cell6	594	numeric		Line 594. Amount to be reported, line 593 minus line 592. Row 1.
+6	P/table3/row1	cell7	595	text		Line 595. Description of consideration received, non-share. Row 1.
+6	P/table3/row1	cell8	596	numeric		Line 596. Fair market value of consideration received, non-share. Row 1.
+6	P/table3/row1	cell9	597	text		Line 597. Number and class of share consideration received. Row 1.
+6	P/table3/row1	cell10	598	numeric		Line 598. Fair market value of share consideration received. Row 1.
+6	P/table3/row1	cell11	599	numeric		Line 599. Total fair market value of the consideration received, line 596 plus line 598. Row 1.
+6	P/table3/row2	cell2	590	text		Line 590. Description. Row 2.
+6	P/table3/row2	cell3	591	numeric		Line 591. Elected amount limits. Fair market value of the disposed property. Row 2.
+6	P/table3/row2	cell4	592	numeric		Line 592. Elected amount limits. Cost amount. Row 2.
+6	P/table3/row2	cell5	593	numeric		Line 593. Agreed amount. Cannot be zero. Row 2.
+6	P/table3/row2	cell6	594	numeric		Line 594. Amount to be reported, line 593 minus line 592. Row 2.
+6	P/table3/row2	cell7	595	text		Line 595. Description of consideration received, non-share. Row 2.
+6	P/table3/row2	cell8	596	numeric		Line 596. Fair market value of consideration received, non-share. Row 2.
+6	P/table3/row2	cell9	597	text		Line 597. Number and class of share consideration received. Row 2.
+6	P/table3/row2	cell10	598	numeric		Line 598. Fair market value of share consideration received. Row 2.
+6	P/table3/row2	cell11	599	numeric		Line 599. Total fair market value of the consideration received, line 596 plus line 598. Row 2.
+6	P/table3/row3	cell2	590	text		Line 590. Description. Row 3.
+6	P/table3/row3	cell3	591	numeric		Line 591. Elected amount limits. Fair market value of the disposed property. Row 3.
+6	P/table3/row3	cell4	592	numeric		Line 592. Elected amount limits. Cost amount. Row 3.
+6	P/table3/row3	cell5	593	numeric		Line 593. Agreed amount. Cannot be zero. Row 3.
+6	P/table3/row3	cell6	594	numeric		Line 594. Amount to be reported, line 593 minus line 592. Row 3.
+6	P/table3/row3	cell7	595	text		Line 595. Description of consideration received, non-share. Row 3.
+6	P/table3/row3	cell8	596	numeric		Line 596. Fair market value of consideration received, non-share. Row 3.
+6	P/table3/row3	cell9	597	text		Line 597. Number and class of share consideration received. Row 3.
+6	P/table3/row3	cell10	598	numeric		Line 598. Fair market value of share consideration received. Row 3.
+6	P/table3/row3	cell11	599	numeric		Line 599. Total fair market value of the consideration received, line 596 plus line 598. Row 3.
+6	Table4/Row1	cell3		numeric		Elected amount limits. Fair market value of the disposed property. Total of columns 511, 521, 531, 541, 551, 561, 571, 581, 591.
+6	Table4/Row1	cell5		numeric		Agreed amount. Total of columns 513, 523, 533, 543, 553, 563, 573, 583, 593.
+6	Table4/Row1	cell8		numeric		Fair market value of consideration received, non-share. Total of columns 516, 526, 536, 546, 556, 566, 576, 586, 596.
+6	Table4/Row1	cell10		numeric		Fair market value of share consideration received. Total of columns 518, 528, 538, 548, 558, 568, 578, 588, 598.
+6	Table4/Row1	cell11		numeric		Total fair market value of the consideration received. Total of columns 519, 529, 539, 549, 559, 569, 579, 589, 599.
+6	PageNumbers	CurrentPage		numeric		
+6	PageNumbers	PageCount		numeric		
+7	Ftr/PageNumbers	CurrentPage		numeric		
+7	Ftr/PageNumbers	PageCount		numeric		

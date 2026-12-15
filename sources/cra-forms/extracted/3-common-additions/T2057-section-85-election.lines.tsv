@@ -1,0 +1,21 @@
+line	caption
+025	If the transferor is an individual, is the transferor or their spouse self-employed for the year of the election?
+004	Is the transferor a non-resident of Canada?
+020	If yes, enter their taxpayer identification number (TIN)
+002	Taxpayer's name (transferor) 001 Social insurance, business, or trust account
+019	Name of contact person
+011	Year Month Day 012 Year Month Day
+022	Telephone number
+024	Name of firm
+013	account number
+015	Corporation's name (transferee) City Province or territory Postal code
+320	Late-filing penalty (amount 2B or amount 2C, whichever is less)
+200	Is there a written agreement relating to this transfer?
+201	Is there a valuation report for the transferred assets?
+203	transferee?
+204	Does a non-arm's length transfer exist between two or more corporations?
+205	If yes to question 5, have all or substantially all (90% or more) of the properties of the corporation(s) been Yes No N/A transferred to the transferee corporation?
+206	Where shares of a corporation are being transferred, does the transferee own more than 10% of the capital Yes No N/A stock of the corporation after the transfer?
+207	If the transferor is a non-resident of Canada, are any of the properties transferred taxable Yes No N/A Canadian properties?
+973	Date Year Month Day
+500	Protected B when completed Information on the property disposed of and consideration received Year Month Day Date of sale or transfer of all properties listed on Schedule A

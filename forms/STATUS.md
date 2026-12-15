@@ -7,8 +7,8 @@ CRA's list captured 2026-11-26 from https://www.canada.ca/en/revenue-agency/serv
 | Bucket | Forms | Primary document held | In ca-tax |
 |---|---|---|---|
 | 1 - Core (every return) | 8 | 8 | 6 |
-| 2 - Basic CCPC | 19 | 19 | 13 |
-| 3 - Common additions | 19 | 12 | 5 |
+| 2 - Basic CCPC | 19 | 19 | 17 |
+| 3 - Common additions | 19 | 18 | 5 |
 | 4 - Provincial | 97 | 97 | 16 |
 | 5 - Specialized | 40 | 8 | 3 |
 | Retired by the authority (archived) | 30 | 0 | 0 |
@@ -21,13 +21,13 @@ A form where the two disagree widely is a grid form: its numbers are column head
 | Form | Title | Where | PDF held | Revision | CRA updated | Lines (text / fields / both) | Captions | Form definition | Engine |
 |---|---|---|---|---|---|---|---|---|---|
 | T183CORP | Information Return for Corporations Filing Electronically | FED | yes |  | 2024-11-22 |  |  | t183-definition.ts |  |
-| T2 | Corporation Income Tax Return | FED | yes |  | 2026-10-14 | 173 / 223 / 168 | yes | jacket-definition.ts | jacket-part1-tax.ts, jacket-settlement.ts, jacket-summary.ts, jacket-taxable-income.ts |
+| T2 | Corporation Income Tax Return | FED | yes |  | 2026-10-14 | 173 / 223 / 168 | yes | jacket-definition.ts | jacket-amounts.ts, jacket-general-reduction.ts, jacket-investment-income.ts, jacket-lines.ts, jacket-part1-tax.ts, jacket-settlement.ts, jacket-small-business-income.ts, jacket-summary.ts, jacket-taxable-income.ts |
 | T2SCH1 | Net Income (Loss) for Income Tax Purposes | FED | yes | T2 SCH 1 E (25) | 2025-05-14 | 117 / 117 / 117 | yes | schedule1-definition.ts | schedule1-compute.ts |
 | T2SCH5 | Tax Calculation Supplementary - Corporations | FED | yes |  | 2026-11-17 | 160 / 153 / 153 | yes | schedule5-definition.ts | schedule5-allocation.ts, schedule5-provincial.ts |
 | T2SCH50 | Shareholder Information | FED | yes | T2 SCH 50 E (19) | 2020-01-31 | 0 / 6 / 0 | yes | schedule50-definition.ts |  |
 | T2SCH100 | Balance Sheet Information | FED | yes | T2 SCH 100 E (20) | 2021-01-26 | 2 / 0 / 0 | yes |  |  |
 | T2SCH125 | Income Statement Information | FED | yes | T2 SCH 125 E (23) | 2023-08-23 | 4 / 3 / 0 | yes |  |  |
-| T2SCH141 | General Index of Financial Information (GIFI) - Additional Information | FED | yes | T2 SCH 141 E (23) | 2023-08-23 | 32 / 36 / 32 | yes | schedule141-definition.ts |  |
+| T2SCH141 | General Index of Financial Information (GIFI) - Additional Information | FED | yes | T2 SCH 141 E (23) | 2023-08-23 | 32 / 36 / 32 | yes | schedule141-definition.ts | schedule141-answers.ts |
 
 ## 2 - Basic CCPC
 
@@ -35,40 +35,40 @@ A form where the two disagree widely is a grid form: its numbers are column head
 |---|---|---|---|---|---|---|---|---|---|
 | T2054 | Election for a Capital Dividend Under Subsection 83(2) | FED | yes |  | 2025-03-24 | 15 / 48 / 14 |  |  |  |
 | T2SCH2 | Charitable Donations and Gifts | FED | yes | T2 SCH 2 E (23) | 2023-11-27 | 28 / 38 / 28 | yes | schedule2.ts | schedule2-donations.ts |
-| T2SCH3 | Dividends Received, Taxable Dividends Paid, and Part IV Tax Calculatio | FED | yes | T2 SCH 3 E (26) | 2026-11-17 | 27 / 44 / 27 | yes | schedule3.ts | schedule3-dividends-paid.ts, schedule3-part4-rdtoh.ts |
-| T2SCH4 | Corporation Loss Continuity and Application | FED | yes | T2 SCH 4 E (25) | 2025-05-29 | 64 / 88 / 64 | yes | schedule4.ts | schedule4-losses.ts |
+| T2SCH3 | Dividends Received, Taxable Dividends Paid, and Part IV Tax Calculatio | FED | yes | T2 SCH 3 E (26) | 2026-11-17 | 27 / 44 / 27 | yes | schedule3.ts | schedule3-dividends-paid.ts, schedule3-part4-rdtoh.ts, schedule3-received.ts |
+| T2SCH4 | Corporation Loss Continuity and Application | FED | yes | T2 SCH 4 E (25) | 2025-05-29 | 64 / 88 / 64 | yes | schedule4.ts | schedule4-lines.ts, schedule4-losses.ts |
 | T2SCH6 | Summary of Dispositions of Capital Property | FED | yes | T2 SCH 6 E (24) | 2025-02-11 | 12 / 61 / 12 | yes | schedule6.ts | schedule6-capital-gains.ts |
 | T2SCH7 | Aggregate Investment Income and Income Eligible for the Small Business | FED | yes | T2 SCH 7 E (26) | 2026-11-06 | 40 / 70 / 40 | yes | schedule7.ts | schedule7.ts |
 | T2SCH8 | Capital Cost Allowance (CCA) | FED | yes | T2 SCH 8 E (26) | 2026-05-25 | 1 / 1 / 0 |  | schedule8.ts | schedule8.ts |
-| T2SCH9 | Related and Associated Corporations | FED | yes |  | 2011-10-03 | 1 / 0 / 0 | yes |  |  |
-| T2SCH11 | Transactions with Shareholders, Officers or Employees | FED | yes |  | 2001-06-15 | 0 / 1 / 0 | yes |  |  |
+| T2SCH9 | Related and Associated Corporations | FED | yes |  | 2011-10-03 | 1 / 0 / 0 | yes | schedule9-definition.ts | schedule9-compute.ts |
+| T2SCH11 | Transactions with Shareholders, Officers or Employees | FED | yes |  | 2001-06-15 | 0 / 1 / 0 | yes | schedule11-definition.ts | schedule11-compute.ts |
 | T2SCH13 | Continuity of Reserves | FED | yes | T2 SCH 13 E (22) | 2022-05-02 | 3 / 0 / 0 |  | schedule13.ts | schedule13-reserves.ts |
-| T2SCH14 | Miscellaneous Payments to Residents | FED | yes | T2 SCH 14 E (99) | 2000-01-12 |  |  |  |  |
-| T2SCH15 | Deferred Income Plans | FED | yes | T2 SCH 15 E (13) | 2014-01-24 |  |  |  |  |
-| T2SCH23 | Agreement Among Associated Canadian-Controlled Private Corporations to | FED | yes | T2 SCH 23 E (19) | 2019-12-03 | 4 / 3 / 3 | yes | schedule23.ts | schedule23-associated.ts |
-| T2SCH24 | First-time Filer After Incorporation, Amalgamation or Winding-up of a  | FED | yes | T2 SCH 24 E (23) | 2024-03-14 | 1 / 7 / 1 | yes | schedule24.ts |  |
-| T2SCH53 | General Rate Income Pool (GRIP) Calculation | FED | yes | T2 SCH 53 E (22) | 2023-02-23 | 19 / 20 / 19 | yes | schedule53.ts | schedule53-grip.ts |
-| T2SCH54 | Low Rate Income Pool (LRIP) Calculation | FED | yes | T2 SCH 54 E (24) | 2024-12-23 | 10 / 18 / 10 | yes |  | schedule54-lrip.ts |
+| T2SCH14 | Miscellaneous Payments to Residents | FED | yes | T2 SCH 14 E (99) | 2000-01-12 |  |  | schedule14-definition.ts | schedule14-compute.ts |
+| T2SCH15 | Deferred Income Plans | FED | yes | T2 SCH 15 E (13) | 2014-01-24 |  |  | schedule15-definition.ts | schedule15-compute.ts |
+| T2SCH23 | Agreement Among Associated Canadian-Controlled Private Corporations to | FED | yes | T2 SCH 23 E (19) | 2019-12-03 | 4 / 3 / 3 | yes | schedule23-definition.ts | schedule23-compute.ts, schedule23-associated.ts |
+| T2SCH24 | First-time Filer After Incorporation, Amalgamation or Winding-up of a  | FED | yes | T2 SCH 24 E (23) | 2024-03-14 | 1 / 7 / 1 | yes | schedule24-definition.ts | schedule24-compute.ts, schedule24-operation-types.ts |
+| T2SCH53 | General Rate Income Pool (GRIP) Calculation | FED | yes | T2 SCH 53 E (22) | 2023-02-23 | 19 / 20 / 19 | yes | schedule53-definition.ts | schedule53-compute.ts, schedule53-grip.ts |
+| T2SCH54 | Low Rate Income Pool (LRIP) Calculation | FED | yes | T2 SCH 54 E (24) | 2024-12-23 | 10 / 18 / 10 | yes | schedule54-definition.ts | schedule54-compute.ts |
 | T2SCH88 | Internet Business Activities | FED | yes | T2 SCH 88 E (20) | 2021-01-27 |  |  |  | schedule88-internet.ts |
-| T2SCH89 | Request for Capital Dividend Account Balance Verification | FED | yes | T2 SCH 89 E (26) | 2026-11-03 | 14 / 55 / 13 | yes |  |  |
-| T2SCH101 | Opening Balance Sheet Information | FED | yes | T2 SCH 101 E (20) | 2021-01-26 | 2 / 0 / 0 | yes |  | schedule101-first-return.ts |
+| T2SCH89 | Request for Capital Dividend Account Balance Verification | FED | yes | T2 SCH 89 E (26) | 2026-11-03 | 14 / 55 / 13 | yes | schedule89-definition.ts | schedule89-compute.ts |
+| T2SCH101 | Opening Balance Sheet Information | FED | yes | T2 SCH 101 E (20) | 2021-01-26 | 2 / 0 / 0 | yes |  |  |
 
 ## 3 - Common additions
 
 | Form | Title | Where | PDF held | Revision | CRA updated | Lines (text / fields / both) | Captions | Form definition | Engine |
 |---|---|---|---|---|---|---|---|---|---|
-| RC312 | Reportable Transaction and Notifiable Transaction Information Return ( | FED |  |  | 2025-07-21 |  |  |  |  |
+| RC312 | Reportable Transaction and Notifiable Transaction Information Return ( | FED | yes |  | 2025-07-21 | 1 / 4 / 1 |  |  |  |
 | T106 | Information Return of Non-Arm's Length Transactions with Non-Residents | FED | yes |  | 2025-07-28 |  |  |  |  |
 | T1135 | Foreign Income Verification Statement | FED | yes |  | 2024-11-14 |  |  |  |  |
-| T1145 | Agreement to Allocate Assistance for SR&ED Between Persons Not Dealing | FED |  |  | 2026-05-15 |  |  |  |  |
-| T1146 | Agreement to Transfer Qualified Expenditures Incurred in Respect of SR | FED |  |  | 2026-05-15 |  |  |  |  |
+| T1145 | Agreement to Allocate Assistance for SR&ED Between Persons Not Dealing | FED | yes |  | 2026-05-15 | 10 / 18 / 10 |  |  |  |
+| T1146 | Agreement to Transfer Qualified Expenditures Incurred in Respect of SR | FED | yes |  | 2026-05-15 | 9 / 25 / 8 |  |  |  |
 | T1174 | Agreement Between Associated Corporations to Allocate Salary or Wages  | FED |  |  | 2022-07-06 |  |  |  |  |
-| T1263 | Third-party payments for scientific research and experimental developm | FED |  |  | 2022-07-06 |  |  |  |  |
-| T2057 | Election on Disposition of Property by a Taxpayer to a Taxable Canadia | FED |  |  | 2025-08-13 |  |  |  |  |
+| T1263 | Third-party payments for scientific research and experimental developm | FED | yes |  | 2022-07-06 | 16 / 16 / 16 |  |  |  |
+| T2057 | Election on Disposition of Property by a Taxpayer to a Taxable Canadia | FED | yes |  | 2025-08-13 | 20 / 135 / 20 |  |  |  |
 | T661 | Scientific Research and Experimental Development (SR&ED) Expenditures  | FED | yes |  | 2026-05-15 | 0 / 179 / 0 |  |  |  |
-| T2SCH19 | Non-Resident Shareholder Information | FED |  |  | 2009-12-21 |  |  |  |  |
-| T2SCH21 | Federal and Provincial or Territorial Foreign Income Tax Credits and F | FED | yes | T2 SCH 21 E (26) | 2026-05-19 | 4 / 27 / 4 | yes | schedule21.ts | schedule21-foreign-tax-credit.ts |
-| T2SCH27 | Calculation of Canadian Manufacturing and Processing Profits Deduction | FED | yes | T2 SCH 27 E (22) | 2023-02-21 | 17 / 18 / 17 | yes |  | schedule27-mp.ts, schedule27-zetm.ts |
+| T2SCH19 | Non-Resident Shareholder Information | FED | yes | T2 SCH 19 E (09) | 2009-12-21 | 1 / 1 / 0 |  |  |  |
+| T2SCH21 | Federal and Provincial or Territorial Foreign Income Tax Credits and F | FED | yes | T2 SCH 21 E (26) | 2026-05-19 | 4 / 27 / 4 | yes | schedule21-definition.ts | schedule21-bases.ts, schedule21-compute.ts, schedule21-credits.ts, schedule21-jacket.ts |
+| T2SCH27 | Calculation of Canadian Manufacturing and Processing Profits Deduction | FED | yes | T2 SCH 27 E (22) | 2023-02-21 | 17 / 18 / 17 | yes |  | schedule27-mp.ts, schedule27-part9.ts, schedule27-zetm.ts |
 | T2SCH29 | Payments to Non-Residents | FED | yes |  | 2000-01-25 |  |  |  |  |
 | T2SCH31 | Investment Tax Credit - Corporations | FED | yes |  | 2026-10-14 | 76 / 105 / 76 | yes | schedule31.ts | schedule31-expenditure-limit.ts, schedule31-itc-recapture.ts, schedule31-sred-itc.ts |
 | T2SCH33 | Taxable Capital Employed in Canada - Large Corporations | FED | yes | T2 SCH33 E (15) | 2015-12-03 | 30 / 0 / 0 | yes | schedule33.ts | schedule33-taxable-capital.ts |

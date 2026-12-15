@@ -1,0 +1,397 @@
+                                                                                                                                                                                     Clear Data
+
+                                                                                                                                                                                        Protected B
+                                                                                                                                                                                     when completed
+
+              Election on Disposition of Property by a Taxpayer to a Taxable Canadian Corporation
+
+· This form is used by a taxpayer and a taxable Canadian corporation to jointly elect under subsection 85(1) where          Do not use this area.
+
+  the taxpayer has disposed of eligible property under subsection 85(1.1) to the corporation and the taxpayer
+  receives as consideration shares of capital stock of the corporation.
+
+· In order to file this election, you must have a valid Canada Revenue Agency (CRA) account number. For
+
+  information on how to obtain one, visit canada.ca.
+
+· Unless otherwise indicated, all legislative references are to the Income Tax Act.
+· To file this form electronically, please go to canada.ca/cra-special-elections-and-returns.
+
+  Or mail one copy of the election and related documents (if any), completed by the transferor as follows:
+
+  - to the tax centre of the transferor
+  - on or before the earliest date on which any party to the election has to file an income tax return for the tax year in
+
+      which the transaction occurred (due date). This due date must consider any election under subsection 25(1)
+      or 99(2), and
+
+  - separately from any other return
+
+· When many transferors elect to transfer the same property (co-ownership) or many members of the same partnership elect to transfer their partnership
+
+  interests, the elections will be processed together and should be filed:
+
+  - to the tax centre of the transferee
+
+  - on or before the due date, and
+
+  - by a designated transferor to file all of the completed forms for each transferor, together with a list of all of the electing transferors. This list must contain the
+
+      name, address and social insurance, business, or trust account number of each transferor
+
+· Find the address of the transferor and transferee's tax centre at canada.ca/tax-centres.                                  Amended election 010                                         Yes
+    Part 1 - Identification
+
+If the transferor is an individual, is the transferor or their spouse self-employed for the year of the election? . . . . . . . . . . . . . 025                                Yes
+
+Is the transferor a non-resident of Canada? . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 004  Yes   No
+
+If yes, enter their taxpayer identification number (TIN) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 020
+
+002 Taxpayer's name (transferor)                                                            001 Social insurance, business, or trust account
+                                                                                                   number
+
+Address                                                                                     City
+Province, territory, or state
+Tax year of the taxpayer             Postal or ZIP code                                     Country
+019 Name of contact person
+                                     011                          Year                      Month Day 012                                                                      Year Month Day
+                                                                                                                                     End:                                               023 Extension
+                                                          Start:
+                                                                                                              022 Telephone number
+                                     024 Name of firm
+
+                                     Co-owner legal name                                                                    Social insurance, business, or trust
+                                                013                                                                                     account number
+
+                                                                                                                                                 014
+
+ 1.                                                                                         016 Business number
+ 2.
+ 3.                                                                                                                                                                            R C
+ 4.
+015 Corporation's name (transferee)                       City                              Province or territory                                                                    Postal code
+
+Address                              017                          Year Month Day 018                                                                                           Year  Month Day
+
+Tax year of the corporation
+
+                                                          Start:                                                            End:
+
+T2057 E (25)                         (Ce formulaire est disponible en français.)                                            Page 1 of 7
+                                                                                                                                                                                                  Clear Data
+                                                                                                                                                                               Protected B when completed
+
+Part 2 - Penalty for late-filed and amended elections
+
+An election that is filed after its due date will be subject to a late-filing penalty. Form T2057 can be filed within three years after its due date if an estimate of
+the penalty is paid at the time of filing. Form T2057 can also be amended or filed after the three-year period at the minister's discretion, but a written
+explanation of the reason the election is amended or late-filed must be attached for consideration by the minister and an estimate of the applicable penalty
+must be paid at the time of filing.
+
+Calculation of late-filing penalty:
+
+Total fair market values of the disposed properties from Schedule A . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Total agreed amounts of the disposed properties from Schedule A . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+                                                                      Subtotal (total fair market values minus total agreed amounts)                                                                 2A
+
+                                                           Amount 2A  × ¼ × 1% × Number of months *                                                                                 =                2B
+
+                                                                      $100 × Number of months *                                                                                     =                2C
+
+                                                                                                                                                                    Amount 2C cannot exceed $8,000
+Late-filing penalty (amount 2B or amount 2C, whichever is less) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 320
+
+                                                                                                                                                   Amount enclosed 400
+
+If paying by cheque or money order, make payable to the Receiver General. Write "T2057", the name of the taxpayer (transferor), their social insurance,
+business, or trust account number and tax year-end on the back of your cheque or money order. **
+
+* Number of months is the sum of each month or each part of a month in the period from the filing due date to the actual date filed.
+** Daily compound interest at the prescribed rate applies to unpaid amounts, including late-filing penalties.
+
+   Part 3 - Information required
+
+On the attached Schedule A, list, describe, and state the fair market value (FMV) of the transferred properties. The description and FMV of the consideration
+received must be shown opposite of the related property transferred. In the case of depreciable property, the Minister can determine the order in which such
+properties are disposed of unless you have designated the order of disposition of each depreciable property before the filing due date for this election. It may
+be necessary for you to prepare the following material to complete the form: the calculation of the adjusted cost base of all transferred properties, a summary
+of the method of evaluating the FMV of each property transferred; schedules supporting this election; a designation concerning the order of disposition of
+depreciable property; and documentation relating to the responses to the questions below. If there is not enough space on the form, complete extra
+schedules giving similar details. This material does not need to be filed with the election, but, must be kept in case we ask to see it at a later date.
+
+1. Is there a written agreement relating to this transfer? . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 200                   Yes     No       N/A
+
+2. Is there a valuation report for the transferred assets? . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 201                   Yes     No       N/A
+
+(A valuation report is an independent assessment of the FMV of the transferred property)
+
+3. Does a price adjustment clause apply to any of the properties? (See Income Tax Folio S4-F3-C1 for details) . . . 202                                                        Yes     No       N/A
+
+4. Do any persons other than the taxpayer own or control directly or indirectly any shares of any class of the
+
+transferee? . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 203  Yes     No       N/A
+
+5. Does a non-arm's length transfer exist between two or more corporations? . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 204                                    Yes     No       N/A
+
+If yes to question 5, have all or substantially all (90% or more) of the properties of the corporation(s) been                                                                 Yes     No       N/A
+transferred to the transferee corporation? . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 205
+
+6. Where shares of a corporation are being transferred, does the transferee own more than 10% of the capital                                                                   Yes     No       N/A
+stock of the corporation after the transfer? . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 206
+
+7. If the transferor is a non-resident of Canada, are any of the properties transferred taxable                                                                                Yes     No       N/A
+Canadian properties? . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 207
+
+Where shares of the capital stock of a private corporation are included in the property disposed of, provide the following:
+
+              Corporation's name                                                                 Business number                                                                        Total paid-up capital
+                                                                                                                                                                                       (under the Income Tax
+
+                                                                                                                                                                                                   Act)
+
+                                                      216                                        217                                                                                       218
+
+1.                                                                                                              R C
+2.                                                                                                              R C
+3.                                                                                                              R C
+4.                                                                                                              R C
+5.                                                                                                              R C
+
+T2057 E (25)                                                                                                                                                                                    Page 2 of 7
+                                                                                                                                         Clear Data
+                                                                                                                      Protected B when completed
+
+   Notes
+
+· The rules for section 85 elections are complex. Essential information is contained in Information Circular IC76-19, Interpretation Bulletins IT-291 and IT-378,
+
+  and Income Tax Folio S4-F3-C1.
+
+· Complete all the information areas and answer all questions. If this form is incomplete, we may consider the election invalid and a late-filing penalty may be
+
+  applied to future submissions.
+
+· Taxable Canadian property is defined under subsection 248(1).
+
+    Part 4 - Description of shares received
+
+         Number of      Class of  Class of shares other  Redemption value              Total paid-up capital  Voting  Non-Voting           Are the shares
+     shares transferor   shares:      than Common             per share                 (under the Income      255                       redeemable at the
+                        Common
+          received                           252                  253                          Tax Act)                                   holder's option?
+                           251
+             250                                                                                 254                  256                257
+
+1.                      Yes                                                                                   Yes                   Yes  Yes No
+
+2.                      Yes                                                                                   Yes                   Yes  Yes No
+
+3.                      Yes                                                                                   Yes                   Yes  Yes No
+
+4.                      Yes                                                                                   Yes                   Yes  Yes No
+
+5.                      Yes                                                                                   Yes                   Yes  Yes No
+
+   Part 5 - Election and certification
+
+The taxpayer and the corporation jointly elect under subsection 85(1) in respect of the property specified and certify that the information given in this election
+and in any attached document is correct and complete.
+
+Transferor
+
+960                                                                               961
+
+              Print name of transferor, authorized officer, or authorized person                              Position or title
+
+962                                                                               963 Date
+              Signature of transferor, authorized officer, or authorized person
+                                                                                            Year Month Day
+
+Transferee                                                                        971                            Position or title
+                                                                                  973 Date  Year Month Day
+970
+            Print name of authorized officer or authorized person of transferee
+
+972
+             Signature of authorized officer or authorized person of transferee
+
+   Privacy notice
+
+Personal information (including the SIN) is collected and used to administer or enforce the Income Tax Act and related programs and activities including
+administering tax, benefits, audit, compliance, and collection. The information collected may be disclosed to other federal, provincial, territorial, aboriginal, or
+foreign government institutions to the extent authorized by law. Failure to provide this information may result in paying interest or penalties, or in other
+actions. Under the Privacy Act, individuals have a right of protection, access to and correction of their personal information, and to file a complaint with the
+Privacy Commissioner of Canada regarding the handling of their personal information. Refer to Personal Information Bank CRA PPU 005, PPU 015, and
+PPU 047 on Info Source at canada.ca/cra-info-source.
+
+T2057 E (25)                                                                                                                             Page 3 of 7
+                                                                                 Schedule A                                                                                                                                               Clear Data
+                                                                                                                                                                                                                     Protected B when completed
+    Information on the property disposed of and consideration received                                                                                                                                 Year
+                                                                                                                                                                                                             Month Day
+                                   Date of sale or transfer of all properties listed on Schedule A . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 500
+                                   For properties sold or transferred on different dates, use a separate Form T2057.
+
+Capital property (other than shares and depreciable property)
+
+    Brief legal description   Elected amount    Elected amount  Agreed amount     Amount to be    Description of         FMV        Number and class                                                              FMV            Total
+        of the disposed             limits 1          limits 1  (cannot be "0")       reported    consideration   of consideration        of share                                                              of share          FMV
+            property                                                                                                                                                                                         consideration       of the
+                                 FMV of the     Cost amount 2                    (line 513 minus     received         received         consideration                                                            received    consideration
+                             disposed property                                      line 512) 4    (non-share)      (non-share)           received                                                                             received
+
+                                                                                                                                                                                                                            (line 516 plus
+                                                                                                                                                                                                                               line 518)
+
+              510               511                     512            513               514            515       516                                                                             517        518                  519
+
+1.                                              Elected amount  Agreed amount     Amount to be    Description of                                                                                                                 Total
+                                                      limits 1  (cannot be "0")       reported    consideration                                                                                                                   FMV
+2.                                                                                                                                                                                                                               of the
+                                                Cost amount 2                    (line 523 minus     received                                                                                                               consideration
+3.                                                                                  line 522) 4    (non-share)                                                                                                                 received
+                                                                                                                                                                                                                            (line 526 plus
+Capital property (shares only)                                                                                                                                                                                                 line 528)
+
+    Number and class of      Elected amount                                                                              FMV        Number and class                                                              FMV
+             shares                limits 1                                                                       of consideration        of share                                                              of share
+                                                                                                                                                                                                             consideration
+                                 FMV of the                                                                           received         consideration                                                            received
+                             disposed property                                                                      (non-share)           received
+
+              520               521                     522            523               524            525       526                                                                             527        528                  529
+
+1.                                              Elected amount  Agreed amount     Amount to be    Description of                                                                                                                 Total
+2.                                                    limits 1  (cannot be "0")       reported    consideration                                                                                                                   FMV
+3.                                                                                                                                                                                                                               of the
+                                                    Amount 3                     (line 533 minus     received                                                                                                               consideration
+Depreciable property          Elected amount                                        line 532) 4    (non-share)           FMV        Number and class                                                              FMV          received
+                                    limits 1                                                                      of consideration        of share                                                              of share    (line 536 plus
+         Description and                                                                                                                                                                                     consideration     line 538)
+    prescribed class of the      FMV of the                                                                           received         consideration                                                            received
+                             disposed property                                                                      (non-share)           received
+       disposed property
+
+                 530            531             532             533              534              535             536                                                                             537        538            539
+1.
+2.
+3.
+
+T2057 E (25)                                                                                                                                                                                                                Page 4 of 7
+                                                                                                                                                                          Clear Data
+                                                                                                                                                       Protected B when completed
+
+    Information on the property disposed of and consideration received (continued)
+
+Inventory excluding real property
+
+       Description             Elected amount    Elected amount  Agreed amount     Amount to be    Description of         FMV        Number and class       FMV            Total
+    (kind of disposed                limits 1          limits 1  (cannot be "0")       reported    consideration   of consideration        of share       of share          FMV
+                                                                                                                                                       consideration       of the
+         property)                FMV of the      Cost amount                     (line 543 minus     received         received         consideration     received    consideration
+                              disposed property                                      line 542) 4    (non-share)      (non-share)           received                      received
+                                                                                                                                                                      (line 546 plus
+              540             541                        542            543               544            545       546               547               548               line 548)
+
+                                                 Elected amount  Agreed amount     Amount to be    Description of                                                           549
+                                                        limits   (cannot be "0")       reported    consideration
+1.                            Elected amount                                                                              FMV        Number and class       FMV            Total
+2.                                  limits 1                                      (line 553 minus     received     of consideration        of share       of share          FMV
+3.                                                                                   line 552) 4    (non-share)                                        consideration       of the
+Resource property                                                                                                      received         consideration     received    consideration
+                                                                                                         555         (non-share)           received                      received
+     Brief legal description                                                                                                                                          (line 556 plus
+      of disposed property                                                                         Description of                                                        line 558)
+                                                                                                   consideration
+                                  FMV of the                                                                                                                                559
+                              disposed property                                                       received
+                                                                                                    (non-share)
+              550             551                        552            553               554                      556               557               558
+                                                         nil                                             565
+1.                                                       nil     Agreed amount     Amount to be
+                                                         nil     (cannot be "0")       reported
+2.
+                                                 Elected amount                   (line 563 minus
+3.                                                     limits 1                      line 562) 4
+
+Security or debt obligation property              Cost amount
+
+    Description of disposed Elected amount                                                                                FMV        Number and class       FMV            Total
+                                                                                                                   of consideration        of share       of share          FMV
+              property        limits 1                                                                                                                 consideration       of the
+                                                                                                                       received         consideration     received    consideration
+                                  FMV of the                                                                         (non-share)           received                      received
+                              disposed property                                                                                                                       (line 566 plus
+                                                                                                                                                                         line 568)
+                  560         561                562             563              564                              566               567               568
+1.                                                                                                                                                                          569
+2.
+3.
+
+T2057 E (25)                                                                                                                                                          Page 5 of 7
+                                                                                                                                                                          Clear Data
+                                                                                                                                                       Protected B when completed
+
+    Information on the property disposed of and consideration received (continued)
+
+Specified debt obligation (for financial institutions only)
+
+        Description      Elected amount     Elected amount       Agreed amount     Amount to be    Description of         FMV        Number and class       FMV            Total
+                               limits 1           limits 1       (cannot be "0")       reported    consideration   of consideration        of share       of share          FMV
+                                                                                                                                                       consideration       of the
+                             FMV of the     Cost amount                           (line 573 minus     received         received         consideration     received    consideration
+                         disposed property                                           line 572) 4    (non-share)      (non-share)           received                      received
+                                                                                                                                                                      (line 576 plus
+              570        571                572                  573                      574            575       576               577               578               line 578)
+
+                                                                                   Amount to be    Description of                                                           579
+                                                                                       reported    consideration
+1.
+                                                                                  (line 583 minus     received
+2.                                                                                   line 582) 4    (non-share)
+
+3.                                                                                                       585
+
+Capital property (real property owned by a non-resident person)                                    Description of
+                                                                                                   consideration
+        Description      Elected amount     Elected amount       Agreed amount                                            FMV        Number and class       FMV            Total
+                               limits 1           limits 1       (cannot be "0")                      received     of consideration        of share       of share          FMV
+                                                                                                    (non-share)                                        consideration       of the
+                             FMV of the     Cost amount                                                                received         consideration     received    consideration
+                         disposed property                                                               595         (non-share)           received                      received
+                                                                                                                                                                      (line 586 plus
+                 580     581                582                         583               584                      586               587               588               line 588)
+1.
+2.                                                               Agreed amount     Amount to be                                                                             589
+3.                                                               (cannot be "0")       reported
+                          Elected amount    Elected amount                                                                FMV        Number and class       FMV            Total
+Agrilnvest fund no. 2 5         limits 1          limits 1                        (line 593 minus                  of consideration        of share       of share          FMV
+            Description                                                              line 592) 4                                                       consideration       of the
+                             FMV of the      Cost amount                                                               received         consideration     received    consideration
+                         disposed property                                                                           (non-share)           received                      received
+                                                                                                                                                                      (line 596 plus
+                  590    591                592                  593              594                              596               597               598               line 598)
+1.
+2.                                                                                                                                                                          599
+3.
+
+Totals
+
+T2057 E (25)                                                                                                                                                          Page 6 of 7
+                                                                                                                                                                                                                                                                   Clear Data
+
+    Endnotes
+
+1 For more information on limits, read Interpretation Bulletin IT-291, Transfer of Property to a Corporation Under Subsection 85(1).
+2 Adjusted cost base (subject to adjustment under section 53).
+3 The lesser of the undepreciated capital cost of all property of the class and the cost of the property.
+4 If the amount is greater than 0, it must be reported either as a capital gain or as income, whichever applies. Also, in the case of depreciable property, a portion of the amount may have to be reported as a
+
+ capital gain while another portion of the amount may have to be reported as income.
+5 Contributions made in a tax year ending after 2007, and amounts earned on those contributions, are only eligible if that property is owned by an individual.
+
+T2057 E (25)  Page 7 of 7
+

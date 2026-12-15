@@ -1,0 +1,180 @@
+page	part	field	line	kind	digits	speak
+1	Disclosure_type/RadioButtonGroup	Option1		check		This disclosure is in respect of a notifiable transaction. See Part 3.
+1	Disclosure_type/RadioButtonGroup	Option2		check		A reportable transaction. See Part 4.
+1	Disclosure_type/RadioButtonGroup	Option3		check		A reportable transaction that is also a notifiable transaction in respect of the same tax benefit. See Part 3.
+1	Disclosure_type/RadioButtonGroup	Option4		check		A reportable transaction that is also a notifiable transaction in respect of the same tax benefit. See Part 3.
+1	Disclosure_type/RadioButtonGroup	Option5		check		A reportable transaction that is also a notifiable transaction in respect of the same tax benefit. See Part 3.
+1	Late_question/RadioButtonGroup	Yes		check		Is this a late-filed return? Yes. See Part 5.
+1	Late_question/RadioButtonGroup	No		check		Is this a late-filed return? No.
+1	Amend_question/RadioButtonGroup	Yes		check		Is this an amended return? Yes.
+1	Amend_question/RadioButtonGroup	No		check		Is this an amended return? No.
+1	ATR_question/RadioButtonGroup	Yes		check		Has a favourable advance income tax ruling in respect of the disclosed transaction or series of transactions been issued by the Canada Revenue Agency? Yes. Attach a copy of the advance income tax ruling to the return and fill out Part 1 only.
+1	ATR_question/RadioButtonGroup	No		check		Has a favourable advance income tax ruling in respect of the disclosed transaction or series of transactions been issued by the Canada Revenue Agency? No.
+1	Part1_content/Part1_ID/Individual	CheckBox		check		Part 1. Identification of the person required to disclose. Individual.
+1	Part1_content/Part1_ID/Individual	First_name		text		Part 1. First name.
+1	Part1_content/Part1_ID/Individual	Last_name		text		Part 1. Last name.
+1	Part1_content/Part1_ID/Individual	Initial		text		Part 1. Initial.
+1	Part1_content/Part1_ID/Individual/SIN	SIN_Comb		text		Part 1. Social insurance number. 9 digits.
+1	Part1_content/Part1_ID/Corporation	CheckBox		check		Part 1. Corporation.
+1	Part1_content/Part1_ID/Corporation	Corp_name		text		Part 1. Corporation's name, including tax-exempt entities.
+1	Part1_content/Part1_ID/Corporation/BN	BusinessNumber		text		Part 1. Business number. 9 digits, 2 letters, and 4 digits.
+1	Part1_content/Part1_ID/Trust	CheckBox		check		Part 1. Trust.
+1	Part1_content/Part1_ID/Trust	Trust_name		text		Part 1. Trust's name.
+1	Part1_content/Part1_ID/Trust/TrustAcctNo	Identification_AccountNumber_T		text		
+1	Part1_content/Part1_ID/Trust/TrustAcctNo	Identification_AccountNumber_P1		text	2	Part 1. First part of the trust's account number. 2 digits.
+1	Part1_content/Part1_ID/Trust/TrustAcctNo	Identification_AccountNumber_P2		text		
+1	Part1_content/Part1_ID/Trust/TrustAcctNo	Identification_AccountNumber_P3		text	4	Part 1. Second part of the trust's account number. 4 digits.
+1	Part1_content/Part1_ID/Trust/TrustAcctNo	Identification_AccountNumber_P4		text		
+1	Part1_content/Part1_ID/Trust/TrustAcctNo	Identification_AccountNumber_P5		text	2	Part 1. Third part of the trust's account number. 2 digits.
+1	Part1_content/Part1_ID/Partnership	CheckBox		check		Part 1. Partnership.
+1	Part1_content/Part1_ID/Partnership	Ptnr_name		text		Part 1. Partnership's name.
+1	Part1_content/Part1_ID/Partnership/PartAcctNo/PartAcctNo	Account_Number_RT1		text		Part 1. First 9 digits of the partnership's account number.
+1	Part1_content/Part1_ID/Partnership/PartAcctNo/PartAcctNo	Account_Number_RT		text		
+1	Part1_content/Part1_ID/Partnership/PartAcctNo/PartAcctNo	Account_Number_RT2		text		Part 1. Last 4 digits of the partnership's account number.
+1	Part1_content/Part1_ID/Non-resident	CheckBox		check		Part 1. Non-resident. Tick this box if you are a non-resident and provide your tax identification number if you do not have a Canadian income tax account number.
+1	Part1_content/Part1_ID/Non-resident	TaxInfoNo		text		Part 1. Tax identification number.
+1	Part1_content/Part1_address	Addr_number		text		Part 1. Address. Number.
+1	Part1_content/Part1_address	Addr_street		text		Part 1. Address. Street.
+1	Part1_content/Part1_address	Addr_city		text		Part 1. Address. City.
+1	Part1_content/Part1_address	Addr_prov		text		Part 1. Address. Province, territory, or state.
+1	Part1_content/Part1_address	Addr_postzip		text		Part 1. Address. Postal code, 6 characters or ZIP code, 5 digits.
+1	Part1_content/Part1_address	Addr_country		choice		Part 1. Address. Country code. Select option from drop down menu.
+1	Part1_content/Part1_address	Addr_telephone		text	15	Part 1. Telephone number. 10 digits for a North American telephone number or up to 15 digits for an international number.
+1	PageNumbers	CurrentPage		numeric		
+1	PageNumbers	PageCount		numeric		
+2	part1_contd_content/Person1	CheckBoxP1C		check		Tick the box that applies to you. Person obtaining the tax benefit.
+2	part1_contd_content/Person2	CheckBoxP1C		check		Person who entered into the transaction for the benefit of the person obtaining the tax benefit.
+2	part1_contd_content/Person3	CheckBoxP1C		check		Advisor.
+2	part1_contd_content/Person3	CheckBox3_input		numeric	12	Advisor. Fees received or receivable, attributable to the transaction or series of transactions.
+2	part1_contd_content/Person4	CheckBoxP1C		check		Promoter.
+2	part1_contd_content/Person4	CheckBox4_input		numeric	12	Promoter. Fees received or receivable, attributable to the transaction or series of transactions.
+2	part1_contd_content/Person5	CheckBoxP1C		check		Person who does not deal at arm's length with the promoter or advisor.
+2	part1_contd_content/Person5	CheckBox5_input		numeric	12	Person who does not deal at arm's length with the promoter or advisor. Fees received or receivable, attributable to the transaction or series of transactions.
+2	part1_contd_content/Contact_info	contact_name	019	text		Line 019. Name of contact person.
+2	part1_contd_content/Contact_info	Firm_name	024	text		Line 024. Name of firm.
+2	part1_contd_content/Contact_info	Contact_tel	022	text	15	Line 022. Telephone number. 10 digits for a North American telephone number or up to 15 digits for an international number.
+2	part1_contd_content/Contact_info	Contact_tel_ext	023	text		Line 023. Extension.
+2	Part2_content/Part2_ID/RadioButtonGroup	Option1		check		Tick this box if you are the same person described in Part 1. In this case, do not complete this part.
+2	Part2_content/Part2_ID/Individual	CheckBoxP2		check		Part 2. Identification of the person obtaining the tax benefit. Individual.
+2	Part2_content/Part2_ID/Individual	First_name		text		Part 2. First name.
+2	Part2_content/Part2_ID/Individual	Last_name		text		Part 2. Last name.
+2	Part2_content/Part2_ID/Individual	Initial		text		Part 2. Initial.
+2	Part2_content/Part2_ID/Individual/SIN	SIN_Comb		text		Part 2. Social insurance number. 9 digits.
+2	Part2_content/Part2_ID/Corporation	CheckBoxP2		check		Part 2. Corporation.
+2	Part2_content/Part2_ID/Corporation	Corp_name		text		Part 2. Corporation's name, including tax-exempt entities.
+2	Part2_content/Part2_ID/Corporation/BN	BusinessNumber		text		Part 2. Business number. 9 digits, 2 letters, and 4 digits.
+2	Part2_content/Part2_ID/Trust	CheckBoxP2		check		Part 2. Trust.
+2	Part2_content/Part2_ID/Trust	Trust_name		text		Part 2. Trust's name.
+2	Part2_content/Part2_ID/Trust/TrustAcctNo	Identification_AccountNumber_T		text		
+2	Part2_content/Part2_ID/Trust/TrustAcctNo	Identification_AccountNumber_P1		text	2	Part 2. First part of the trust's account number. 2 digits.
+2	Part2_content/Part2_ID/Trust/TrustAcctNo	Identification_AccountNumber_P2		text		
+2	Part2_content/Part2_ID/Trust/TrustAcctNo	Identification_AccountNumber_P3		text	4	Part 2. Second part of the trust's account number. 4 digits.
+2	Part2_content/Part2_ID/Trust/TrustAcctNo	Identification_AccountNumber_P4		text		
+2	Part2_content/Part2_ID/Trust/TrustAcctNo	Identification_AccountNumber_P5		text	2	Part 2. Third part of the trust's account number. 2 digits.
+2	Part2_content/Part2_ID/Partnership	CheckBoxP2		check		Part 2. Partnership.
+2	Part2_content/Part2_ID/Partnership	Ptnr_name		text		Part 2. Partnership's name.
+2	Part2_content/Part2_ID/Partnership/PartAcctNo/PartAcctNo	Account_Number_RT1		text		Part 2. First 9 digits of the partnership's account number.
+2	Part2_content/Part2_ID/Partnership/PartAcctNo/PartAcctNo	Account_Number_RT		text		
+2	Part2_content/Part2_ID/Partnership/PartAcctNo/PartAcctNo	Account_Number_RT2		text		Part 2. Last 4 digits of the partnership's account number.
+2	Part2_content/Part2_ID/Non-resident	CheckBoxP2		check		Part 2. Non-resident. Tick this box if you are a non-resident and provide your tax identification number if you do not have a Canadian income tax account number.
+2	Part2_content/Part2_ID/Non-resident	TaxInfoNo		text		Part 2. Tax identification number.
+2	Part2_content/Part2_address	Addr_number		text		Part 2. Address. Number.
+2	Part2_content/Part2_address	Addr_street		text		Part 2. Address. Street.
+2	Part2_content/Part2_address	Addr_city		text		Part 2. Address. City.
+2	Part2_content/Part2_address	Addr_prov		text		Part 2. Address. Province, territory, or state.
+2	Part2_content/Part2_address	Addr_postzip		text		Part 2. Address. Postal code, 6 characters or ZIP code, 5 digits.
+2	Part2_content/Part2_address	Addr_country		choice		Part 2. Address. Country code. Select option from drop down menu.
+2	Part2_content/Part2_address	Addr_telephone		text	15	Part 2. Telephone number. 10 digits for a North American telephone number or up to 15 digits for an international number.
+2	PageNumbers	CurrentPage		numeric		
+2	PageNumbers	PageCount		numeric		
+3	Part3_content/NT_ref_no/NT_readonly	NT_readonly		text		
+3	Part3_content/NT_ref_no/NT_year	DateYYYY_Comb		text	4	Reference number of the transaction or the series of transactions that was designated by the Minister and in relation to which the notifiable transaction is the same or substantially similar. Year 4 digits.
+3	Part3_content/NT_ref_no/NT_number	TextField_Comb2		text		Reference number of the transaction or the series of transactions that was designated by the Minister and in relation to which the notifiable transaction is the same or substantially similar. Number. 2 characters.
+3	Part3_content/NT_discl_year	DateYYYYMMDD_Comb		text		Date the notifiable transaction is required to be disclosed. See instructions on page 7 for filing deadline. Year 4 digits. Month 2 digits. Day 2 digits.
+3	Part3_content	TaxBenefit_input		numeric	12	Tax benefit, actual or estimated, obtained or being sought.
+3	Part3_content/TB_Q3_YN	Option1		check		Part 3. Do you anticipate recurring tax benefits? Yes.
+3	Part3_content/TB_Q3_YN	Option2		check		Part 3. Do you anticipate recurring tax benefits? No.
+3	Part3_content/Date-group/DateYYYY_Comb_BordersAll	DateYYYY_Comb		text	4	Part 3. Indicate in which tax years the tax benefit, based on the tax treatment, is expected to be used. First year. 4 digits.
+3	Part3_content/Date-group/DateYYYY_Comb_BordersAll	DateYYYY_Comb		text	4	Part 3. Indicate in which tax years the tax benefit, based on the tax treatment, is expected to be used. Second year. 4 digits.
+3	Part3_content/Date-group/DateYYYY_Comb_BordersAll	DateYYYY_Comb		text	4	Part 3. Indicate in which tax years the tax benefit, based on the tax treatment, is expected to be used. Third year. 4 digits.
+3	Part3_content/Date-group/DateYYYY_Comb_BordersAll	DateYYYY_Comb		text	4	Part 3. Indicate in which tax years the tax benefit, based on the tax treatment, is expected to be used. Fourth year. 4 digits.
+3	Part3_content/RadioButtonGroup	Option1		check		Tick the box indicating the reason you are disclosing the notifiable transaction or the transaction in the series. It is the same as a transaction or series designated by the Minister.
+3	Part3_content/RadioButtonGroup	Option2		check		Tick the box indicating the reason you are disclosing the notifiable transaction or the transaction in the series. It is substantially similar to a transaction or series designated by the Minister.
+3	Part3_content/Part3_input	Part3_Input		text		It is substantially similar to a transaction or series designated by the Minister for the reasons set out below. If you need more space, attach additional sheets.
+3	Part4_content/Part4_input	Part4_Input1		text		Briefly describe the reportable transaction. For example, Briefly describe the reportable transaction, for example, the nature of the tax benefit received and the avoidance transaction(s) undertaken.
+3	Part4_content/RT_year/Year	DateYYYYMMDD_Comb		text		Date the reportable transaction is required to be disclosed. See instructions on page 7 for filing deadline. Year 4 digits. Month 2 digits. Day 2 digits.
+3	Part4_content/Hallmarks	CheckBox1		check		Tick the hallmarks that apply to this reportable transaction. See definition of reportable transaction on page 8. Fee, including contingency fees.
+3	Part4_content/Hallmarks	CheckBox2		check		Confidential protection.
+3	Part4_content/Hallmarks	CheckBox3		check		Contractual protection.
+3	Part4_content/Hallmarks	CheckBox4		check		n/a - optional disclosure pursuant to subsection 237.3(12.1)
+3	Part4_content/Hallmarks	Part4_Input3		text		Provide more information about each of the applicable hallmarks.
+3	Part4_content/Advisor-promoter-ID	CheckBox1		check		Tick the boxes that apply to this reportable transaction. Advisor. Provide the names of the advisors connected with the reportable transaction who have access to the information requested in this part.
+3	Part4_content/Advisor-promoter-ID/Part4_MultilineTextField2	Part4_Input2		text		Provide the names of advisors connected with the reportable transaction who have access to the information requested in this part.
+3	Part4_content/Advisor-promoter-ID	CheckBox2		check		Promoter. Provide the names of the promoters involved.
+3	Part4_content/Advisor-promoter-ID/Part4_MultilineTextField3	Part4_Input3		text		Provide the names of the promoters involved.
+3	Part4_content/Advisor-promoter-ID	CheckBox3		check		Promotional material is available.
+3	PageNumbers	CurrentPage		numeric		
+3	PageNumbers	PageCount		numeric		
+4	Part4_contd_content/Tax_benefit_questions	TB_Q1_input		numeric	12	Tax benefit, actual or estimated, obtained or being sought.
+4	Part4_contd_content/Tax_benefit_questions	Input		text		Nature of the tax benefit. For example, capital gain.
+4	Part4_contd_content/Tax_benefit_questions/TB_Q3_YN	Option1		check		Part 4. Do you anticipate recurring tax benefits? Yes.
+4	Part4_contd_content/Tax_benefit_questions/TB_Q3_YN	Option2		check		Part 4. Do you anticipate recurring tax benefits? No.
+4	Part4_contd_content/Tax_benefit_questions/Date-group/DateYYYY_Comb_BordersAll	DateYYYY_Comb		text	4	Part 4. Indicate in which tax years the tax benefit, based on the tax treatment, is expected to be used. First year. 4 digits.
+4	Part4_contd_content/Tax_benefit_questions/Date-group/DateYYYY_Comb_BordersAll	DateYYYY_Comb		text	4	Part 4. Indicate in which tax years the tax benefit, based on the tax treatment, is expected to be used. Second year. 4 digits.
+4	Part4_contd_content/Tax_benefit_questions/Date-group/DateYYYY_Comb_BordersAll	DateYYYY_Comb		text	4	Part 4. Indicate in which tax years the tax benefit, based on the tax treatment, is expected to be used. Third year. 4 digits.
+4	Part4_contd_content/Tax_benefit_questions/Date-group/DateYYYY_Comb_BordersAll	DateYYYY_Comb		text	4	Part 4. Indicate in which tax years the tax benefit, based on the tax treatment, is expected to be used. Fourth year. 4 digits.
+4	Part4_contd_content/Details_of_trans/Part4_MultilineTextField	Part4_Input4		text		Part 4. Details of the transactions.
+4	Part4_contd_content/Details_of_trans/Part4_contd_table/Row1	Cell1		text		Legislative provisions applied. The Act. Row 1.
+4	Part4_contd_content/Details_of_trans/Part4_contd_table/Row1	Cell2		text		Legislative provisions applied. Reg. Row 1.
+4	Part4_contd_content/Details_of_trans/Part4_contd_table/Row1	Cell3		text		Legislative provisions applied. ITAR. Row 1.
+4	Part4_contd_content/Details_of_trans/Part4_contd_table/Row1	Cell4		text		Legislative provisions applied. Treaty legislative provisions. Row 1.
+4	Part4_contd_content/Details_of_trans/Part4_contd_table/Row1	Cell5		text		Legislative provisions applied. Treaty country code. Row 1.
+4	Part4_contd_content/Details_of_trans/Part4_contd_table/Row1	Cell6		text		Legislative provisions applied. Other. Row 1.
+4	Part4_contd_content/Details_of_trans/Part4_contd_table/Row2	Cell1		text		Legislative provisions applied. The Act. Row 2.
+4	Part4_contd_content/Details_of_trans/Part4_contd_table/Row2	Cell2		text		Legislative provisions applied. Reg. Row 2.
+4	Part4_contd_content/Details_of_trans/Part4_contd_table/Row2	Cell3		text		Legislative provisions applied. ITAR. Row 2.
+4	Part4_contd_content/Details_of_trans/Part4_contd_table/Row2	Cell4		text		Legislative provisions applied. Treaty legislative provisions. Row 2.
+4	Part4_contd_content/Details_of_trans/Part4_contd_table/Row2	Cell5		text		Legislative provisions applied. Treaty country code. Row 2.
+4	Part4_contd_content/Details_of_trans/Part4_contd_table/Row2	Cell6		text		Legislative provisions applied. Other. Row 2.
+4	Part4_contd_content/Details_of_trans/Part4_contd_table/Row3	Cell1		text		Legislative provisions applied. The Act. Row 3.
+4	Part4_contd_content/Details_of_trans/Part4_contd_table/Row3	Cell2		text		Legislative provisions applied. Reg. Row 3.
+4	Part4_contd_content/Details_of_trans/Part4_contd_table/Row3	Cell3		text		Legislative provisions applied. ITAR. Row 3.
+4	Part4_contd_content/Details_of_trans/Part4_contd_table/Row3	Cell4		text		Legislative provisions applied. Treaty legislative provisions. Row 3.
+4	Part4_contd_content/Details_of_trans/Part4_contd_table/Row3	Cell5		text		Legislative provisions applied. Treaty country code. Row 3.
+4	Part4_contd_content/Details_of_trans/Part4_contd_table/Row3	Cell6		text		Legislative provisions applied. Other. Row 3.
+4	PageNumbers	CurrentPage		numeric		
+4	PageNumbers	PageCount		numeric		
+5	Part5_content/Option1	CheckBoxP5		check		Tick the box that applies to you. For person described in paragraph 237.3(2)(a) or (b), or in paragraph 237.4(4)(a) or (b).
+5	Part5_content/Option1/Amount_A	Input_A		numeric	12	Amount A. For corporations with carrying value of assets greater than or equal to $50 million, enter $2,000. In any other case, enter $500.
+5	Part5_content/Option1/Amount_B	Input_B		numeric	12	Amount B. Number of weeks.
+5	Part5_content/Option1/Amount_C	Input1_C		numeric	12	Amount C. Amount A multiplied by amount B. Instance 1.
+5	Part5_content/Option1/Amount_C	Input2_C		numeric	12	Amount C. Instance 2.
+5	Part5_content/Option1/Amount_D	Input_D		numeric	12	Amount D. For corporations with carrying value of assets greater than or equal to $50 million, enter $100,000. In any other case, enter $25,000.
+5	Part5_content/Option1/Amount_E	Input1_E		numeric	12	Amount of the tax benefit in respect of the transaction.
+5	Part5_content/Option1/Amount_E	Input2_E		numeric	12	Amount E. Amount of the tax benefit in respect of the transaction multiplied by 25%.
+5	Part5_content/Option1/Amount_F	Input_F		numeric	12	Amount F. Amount D or amount E, whichever is greater.
+5	Part5_content/Option1/Amount_G	Input_G		numeric	12	Amount G. Late-filing penalty. Amount C or amount F, whichever is less.
+5	Part5_content/Option2	CheckBoxP5		check		Tick the box that applies to you. For person described in paragraph 237.3(2)(c) or (d), or in paragraph 237.4(4)(c) or (d).
+5	Part5_content/Option2/Amount_H	Input_H		numeric		Amount H. Basic amount. $10,000.
+5	Part5_content/Option2/Amount_I	Input_I		numeric	12	Amount I. Fees charged by that person in respect of the transaction.
+5	Part5_content/Option2/Amount_J	Input1_J		numeric	3	Number of days, up to a maximum of 100 days.
+5	Part5_content/Option2/Amount_J	Input2_J		numeric	12	Amount J. Number of days, up to a maximum of 100 days, multiplied by $1,000.
+5	Part5_content/Option2/Amount_K	Input_K		numeric	12	Amount K. Late-filing penalty. Total of amounts H to J.
+5	Part5_content/Payment	CheckBoxPayment1		check		Payment enclosed.
+5	Part5_content/Payment	Input_pmt		numeric	12	Payment enclosed.
+5	Part5_content/Payment	CheckBoxPayment2		check		No payment enclosed – please attach a statement outlining the basis relied on that the late-filing penalty is not applicable, for example, an explanation of the due diligence defence, etc.
+5	Part6_content/RadioButtonGroup	Option1		check		Tick the appropriate box. I am the person filling out this return identified in Part 1, other than the person who obtained the tax benefit.
+5	Part6_content/RadioButtonGroup	Option2		check		Tick the appropriate box. I am the person who obtained the tax benefit identified in Part 2.
+5	Part6_content	Name		text		Name of person, authorized officer, or authorized person.
+5	Part6_content	Pos_office		text		Position or office.
+5	Part6_content	Date		text		Date. Year 4 digits. Month 2 digits. Day. 2 digits.
+5	PageNumbers	CurrentPage		numeric		
+5	PageNumbers	PageCount		numeric		
+6	PageNumbers	CurrentPage		numeric		
+6	PageNumbers	PageCount		numeric		
+7	PageNumbers	CurrentPage		numeric		
+7	PageNumbers	PageCount		numeric		
+8	PageNumbers	CurrentPage		numeric		
+8	PageNumbers	PageCount		numeric		
+9	PageNumbers	CurrentPage		numeric		
+9	PageNumbers	PageCount		numeric		

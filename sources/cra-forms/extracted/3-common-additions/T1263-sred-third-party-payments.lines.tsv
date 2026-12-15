@@ -1,0 +1,17 @@
+line	caption
+701	Name of the third party Required Information Postal code
+702	Address (Street number and name)
+704	Total amount paid in the year
+706	Project title (and identification code if applicable)
+711	Approved association 1 Yes
+712	Non-profit SR&ED corporation resident in Canada 1 Yes
+714	An approved university, college, research institute, or other similar institution 1 Yes
+716	Granting council 1 Yes
+718	Other corporation resident in Canada 1 Yes
+721	Are you dealing at arm's length with the recipient? 1 Yes 2 No
+731	Experimental development
+732	Applied research
+734	Basic research
+736	Briefly explain what the payment is for:
+738	Briefly explain how the SR&ED is related to a business that you carry on:
+740	Briefly explain how you are entitled to exploit the results of the SR&ED:

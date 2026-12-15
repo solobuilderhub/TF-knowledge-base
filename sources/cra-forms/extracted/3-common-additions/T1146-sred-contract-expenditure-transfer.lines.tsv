@@ -1,0 +1,10 @@
+line	caption
+025	Is this an amended agreement? Yes No
+030	Were copies of the resolutions/confirmation authorizing the transfer submitted in a previous year? Yes No
+035	If you answered yes to line 030, in what tax year was it submitted? Year
+040	Name of transferor (print) 045 Business number or social insurance number
+055	Name of individual or authorized signing officer of the corporation 060 Title
+070	Name of transferee (print) 075 Business number or social insurance number
+085	Name of individual or authorized signing officer of the corporation 080 Tax year-end Year Month Day
+095	Date
+180	days after the end of the tax year in which they are incurred. Do not include

@@ -1,0 +1,136 @@
+page	part	field	line	kind	digits	speak
+	form1/Page_1/Business_Info	Corp_Nm		text		Corporation's name.
+	form1/Page_1/Business_Info	BN		text		Business number. 9 digits, 2 letters, and 4 digits.
+	form1/Page_1/Business_Info/DateYYYYMMDD_Comb_BordersAll	DateYYYYMMDD_Comb		text		Tax year-end. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+	form1/Page_1/Eligibility_sf/P1_Ln070_sf/P1_Ln070_rdo	Option1	070	check		Line 070. Did you, at any time in the tax year, meet the conditions in the definition of a qualifying journalism organization as described above? Yes.
+	form1/Page_1/Eligibility_sf/P1_Ln070_sf/P1_Ln070_rdo	Option2	070	check		Line 070. Did you, at any time in the tax year, meet the conditions in the definition of a qualifying journalism organization as described above? No.
+	form1/Page_1/Eligibility_sf	FromDate	050	text		Line 050. From date. Year 4 digits. Month 2 digits. Day 2 digits.
+	form1/Page_1/Eligibility_sf	ToDate	060	text		Line 060. To date. Year 4 digits. Month 2 digits. Day 2 digits.
+	form1/Page_1/Designation_sf/P2_Ln095_inpt	Numeric_Without_DollarSign_BordersAll	095	numeric		Line 095. Qualified Canadian journalism organization designation number. Q plus 7 digits.
+	form1/Page_1/PageNumbers	CurrentPage		numeric		
+	form1/Page_1/PageNumbers	PageCount		numeric		
+2	Pt3/Amt_A_sf	Input1_10A		numeric	3	Number of days in the tax year that are before 2023 during which the organization was a qualifying journalism organization.
+2	Pt3/Amt_A_sf	Input2__10A		numeric	3	Number of days in the tax year during which the organization was a qualifying journalism organization.
+2	Pt3/Amt_A_sf	cell3		numeric		Amount A. Number of days in the tax year that are before 2023 during which the organization was a qualifying journalism organization divided by number of days in the tax year during which the organization was a qualifying journalism organization.
+2	Pt3/Amt_B_sf	Input1_10A		numeric	3	Number of days in the tax year that are after 2022 during which the organization was a qualifying journalism organization.
+2	Pt3/Amt_B_sf	Input2__10A		numeric	3	Number of days in the tax year during which the organization was a qualifying journalism organization.
+2	Pt3/Amt_B_sf	cell3		numeric		Amount B. Number of days in the tax year that are after 2022 during which the organization was a qualifying journalism organization divided by number of days in the tax year during which the organization was a qualifying journalism organization.
+2	Pt3/P3_table/Row1	cell1		text		Column 1. Line 100. Name of eligible newsroom employee. Row 1.
+2	Pt3/P3_table/Row1	cell2		text		Column 2. Line 105. Social insurance number of eligible newsroom employee. Row 1.
+2	Pt3/P3_table/Row1	cell3		numeric	12	Column 3. Line 110. Salary or wages payable. Row 1.
+2	Pt3/P3_table/Row1	cell4		numeric	12	Column 4. Line 115. Amount of assistance received or receivable. Row 1.
+2	Pt3/P3_table/Row1	cell5		numeric	12	Column 5. Low threshold net salary or wages payable. Column 3 minus column 4, multiplied by amount A. Row 1.
+2	Pt3/P3_table/Row1	cell6		numeric	12	Column 6. $55,000 multiplied by the number of days in the tax year that are before 2023 during which the organization was a qualifying journalism organization divided by 365. Row 1.
+2	Pt3/P3_table/Row1	cell7		numeric	12	Column 7. Line 120. Low threshold qualifying labour expenditure. The lesser of column 5 or column 6. Row 1.
+2	Pt3/P3_table/Row1	cell8		numeric	12	Column 8. Net salary or wages payable. Column 3 minus column 4 multiplied by amount B. Row 1.
+2	Pt3/P3_table/Row1	cell9		numeric	12	Column 9. $85,000 multiplied by the number of days in the tax year that are after 2022 during which the organization was a qualifying journalism organization divided by 365. Row 1.
+2	Pt3/P3_table/Row1	cell10		numeric	12	Column 10. Line 122. Qualifying labour expenditure. The lesser of column 8 or column 9. Row 1.
+2	Pt3/P3_table/Row1	cell11		numeric	12	Column 11. Line 125. Column 7 multiplied by 0.25 plus the result of column 10, multiplied by 0.35. Row 1.
+2	Pt3/P3_table/Row2	cell1		text		Column 1. Line 100. Name of eligible newsroom employee. Row 2.
+2	Pt3/P3_table/Row2	cell2		text		Column 2. Line 105. Social insurance number of eligible newsroom employee. Row 2.
+2	Pt3/P3_table/Row2	cell3		numeric	12	Column 3. Line 110. Salary or wages payable. Row 2.
+2	Pt3/P3_table/Row2	cell4		numeric	12	Column 4. Line 115. Amount of assistance received or receivable. Row 2.
+2	Pt3/P3_table/Row2	cell5		numeric	12	Column 5. Low threshold net salary or wages payable. Column 3 minus column 4, multiplied by amount A. Row 2.
+2	Pt3/P3_table/Row2	cell6		numeric	12	Column 6. $55,000 multiplied by the number of days in the tax year that are before 2023 during which the organization was a qualifying journalism organization divided by 365. Row 2.
+2	Pt3/P3_table/Row2	cell7		numeric	12	Column 7. Line 120. Low threshold qualifying labour expenditure. The lesser of column 5 or column 6. Row 2.
+2	Pt3/P3_table/Row2	cell8		numeric	12	Column 8. Net salary or wages payable. Column 3 minus column 4 multiplied by amount B. Row 2.
+2	Pt3/P3_table/Row2	cell9		numeric	12	Column 9. $85,000 multiplied by the number of days in the tax year that are after 2022 during which the organization was a qualifying journalism organization divided by 365. Row 2.
+2	Pt3/P3_table/Row2	cell10		numeric	12	Column 10. Line 122. Qualifying labour expenditure. The lesser of column 8 or column 9. Row 2.
+2	Pt3/P3_table/Row2	cell11		numeric	12	Column 11. Line 125. Column 7 multiplied by 0.25 plus the result of column 10, multiplied by 0.35. Row 2.
+2	Pt3/P3_table/Row3	cell1		text		Column 1. Line 100. Name of eligible newsroom employee. Row 3.
+2	Pt3/P3_table/Row3	cell2		text		Column 2. Line 105. Social insurance number of eligible newsroom employee. Row 3.
+2	Pt3/P3_table/Row3	cell3		numeric	12	Column 3. Line 110. Salary or wages payable. Row 3.
+2	Pt3/P3_table/Row3	cell4		numeric	12	Column 4. Line 115. Amount of assistance received or receivable. Row 3.
+2	Pt3/P3_table/Row3	cell5		numeric	12	Column 5. Low threshold net salary or wages payable. Column 3 minus column 4, multiplied by amount A. Row 3.
+2	Pt3/P3_table/Row3	cell6		numeric	12	Column 6. $55,000 multiplied by the number of days in the tax year that are before 2023 during which the organization was a qualifying journalism organization divided by 365. Row 3.
+2	Pt3/P3_table/Row3	cell7		numeric	12	Column 7. Line 120. Low threshold qualifying labour expenditure. The lesser of column 5 or column 6. Row 3.
+2	Pt3/P3_table/Row3	cell8		numeric	12	Column 8. Net salary or wages payable. Column 3 minus column 4 multiplied by amount B. Row 3.
+2	Pt3/P3_table/Row3	cell9		numeric	12	Column 9. $85,000 multiplied by the number of days in the tax year that are after 2022 during which the organization was a qualifying journalism organization divided by 365. Row 3.
+2	Pt3/P3_table/Row3	cell10		numeric	12	Column 10. Line 122. Qualifying labour expenditure. The lesser of column 8 or column 9. Row 3.
+2	Pt3/P3_table/Row3	cell11		numeric	12	Column 11. Line 125. Column 7 multiplied by 0.25 plus the result of column 10, multiplied by 0.35. Row 3.
+2	Pt3/P3_table/Row4	cell1		text		Column 1. Line 100. Name of eligible newsroom employee. Row 4.
+2	Pt3/P3_table/Row4	cell2		text		Column 2. Line 105. Social insurance number of eligible newsroom employee. Row 4.
+2	Pt3/P3_table/Row4	cell3		numeric	12	Column 3. Line 110. Salary or wages payable. Row 4.
+2	Pt3/P3_table/Row4	cell4		numeric	12	Column 4. Line 115. Amount of assistance received or receivable. Row 4.
+2	Pt3/P3_table/Row4	cell5		numeric	12	Column 5. Low threshold net salary or wages payable. Column 3 minus column 4, multiplied by amount A. Row 4.
+2	Pt3/P3_table/Row4	cell6		numeric	12	Column 6. $55,000 multiplied by the number of days in the tax year that are before 2023 during which the organization was a qualifying journalism organization divided by 365. Row 4.
+2	Pt3/P3_table/Row4	cell7		numeric	12	Column 7. Line 120. Low threshold qualifying labour expenditure. The lesser of column 5 or column 6. Row 4.
+2	Pt3/P3_table/Row4	cell8		numeric	12	Column 8. Net salary or wages payable. Column 3 minus column 4 multiplied by amount B. Row 4.
+2	Pt3/P3_table/Row4	cell9		numeric	12	Column 9. $85,000 multiplied by the number of days in the tax year that are after 2022 during which the organization was a qualifying journalism organization divided by 365. Row 4.
+2	Pt3/P3_table/Row4	cell10		numeric	12	Column 10. Line 122. Qualifying labour expenditure. The lesser of column 8 or column 9. Row 4.
+2	Pt3/P3_table/Row4	cell11		numeric	12	Column 11. Line 125. Column 7 multiplied by 0.25 plus the result of column 10, multiplied by 0.35. Row 4.
+2	Pt3/P3_table/Row5	cell1		text		Column 1. Line 100. Name of eligible newsroom employee. Row 5.
+2	Pt3/P3_table/Row5	cell2		text		Column 2. Line 105. Social insurance number of eligible newsroom employee. Row 5.
+2	Pt3/P3_table/Row5	cell3		numeric	12	Column 3. Line 110. Salary or wages payable. Row 5.
+2	Pt3/P3_table/Row5	cell4		numeric	12	Column 4. Line 115. Amount of assistance received or receivable. Row 5.
+2	Pt3/P3_table/Row5	cell5		numeric	12	Column 5. Low threshold net salary or wages payable. Column 3 minus column 4, multiplied by amount A. Row 5.
+2	Pt3/P3_table/Row5	cell6		numeric	12	Column 6. $55,000 multiplied by the number of days in the tax year that are before 2023 during which the organization was a qualifying journalism organization divided by 365. Row 5.
+2	Pt3/P3_table/Row5	cell7		numeric	12	Column 7. Line 120. Low threshold qualifying labour expenditure. The lesser of column 5 or column 6. Row 5.
+2	Pt3/P3_table/Row5	cell8		numeric	12	Column 8. Net salary or wages payable. Column 3 minus column 4 multiplied by amount B. Row 5.
+2	Pt3/P3_table/Row5	cell9		numeric	12	Column 9. $85,000 multiplied by the number of days in the tax year that are after 2022 during which the organization was a qualifying journalism organization divided by 365. Row 5.
+2	Pt3/P3_table/Row5	cell10		numeric	12	Column 10. Line 122. Qualifying labour expenditure. The lesser of column 8 or column 9. Row 5.
+2	Pt3/P3_table/Row5	cell11		numeric	12	Column 11. Line 125. Column 7 multiplied by 0.25 plus the result of column 10, multiplied by 0.35. Row 5.
+2	Pt3/P3_table/Row6	cell1		text		Column 1. Line 100. Name of eligible newsroom employee. Row 6.
+2	Pt3/P3_table/Row6	cell2		text		Column 2. Line 105. Social insurance number of eligible newsroom employee. Row 6.
+2	Pt3/P3_table/Row6	cell3		numeric	12	Column 3. Line 110. Salary or wages payable. Row 6.
+2	Pt3/P3_table/Row6	cell4		numeric	12	Column 4. Line 115. Amount of assistance received or receivable. Row 6.
+2	Pt3/P3_table/Row6	cell5		numeric	12	Column 5. Low threshold net salary or wages payable. Column 3 minus column 4, multiplied by amount A. Row 6.
+2	Pt3/P3_table/Row6	cell6		numeric	12	Column 6. $55,000 multiplied by the number of days in the tax year that are before 2023 during which the organization was a qualifying journalism organization divided by 365. Row 6.
+2	Pt3/P3_table/Row6	cell7		numeric	12	Column 7. Line 120. Low threshold qualifying labour expenditure. The lesser of column 5 or column 6. Row 6.
+2	Pt3/P3_table/Row6	cell8		numeric	12	Column 8. Net salary or wages payable. Column 3 minus column 4 multiplied by amount B. Row 6.
+2	Pt3/P3_table/Row6	cell9		numeric	12	Column 9. $85,000 multiplied by the number of days in the tax year that are after 2022 during which the organization was a qualifying journalism organization divided by 365. Row 6.
+2	Pt3/P3_table/Row6	cell10		numeric	12	Column 10. Line 122. Qualifying labour expenditure. The lesser of column 8 or column 9. Row 6.
+2	Pt3/P3_table/Row6	cell11		numeric	12	Column 11. Line 125. Column 7 multiplied by 0.25 plus the result of column 10, multiplied by 0.35. Row 6.
+2	Pt3/P3_table/Row7	cell1		text		Column 1. Line 100. Name of eligible newsroom employee. Row 7.
+2	Pt3/P3_table/Row7	cell2		text		Column 2. Line 105. Social insurance number of eligible newsroom employee. Row 7.
+2	Pt3/P3_table/Row7	cell3		numeric	12	Column 3. Line 110. Salary or wages payable. Row 7.
+2	Pt3/P3_table/Row7	cell4		numeric	12	Column 4. Line 115. Amount of assistance received or receivable. Row 7.
+2	Pt3/P3_table/Row7	cell5		numeric	12	Column 5. Low threshold net salary or wages payable. Column 3 minus column 4, multiplied by amount A. Row 7.
+2	Pt3/P3_table/Row7	cell6		numeric	12	Column 6. $55,000 multiplied by the number of days in the tax year that are before 2023 during which the organization was a qualifying journalism organization divided by 365. Row 7.
+2	Pt3/P3_table/Row7	cell7		numeric	12	Column 7. Line 120. Low threshold qualifying labour expenditure. The lesser of column 5 or column 6. Row 7.
+2	Pt3/P3_table/Row7	cell8		numeric	12	Column 8. Net salary or wages payable. Column 3 minus column 4 multiplied by amount B. Row 7.
+2	Pt3/P3_table/Row7	cell9		numeric	12	Column 9. $85,000 multiplied by the number of days in the tax year that are after 2022 during which the organization was a qualifying journalism organization divided by 365. Row 7.
+2	Pt3/P3_table/Row7	cell10		numeric	12	Column 10. Line 122. Qualifying labour expenditure. The lesser of column 8 or column 9. Row 7.
+2	Pt3/P3_table/Row7	cell11		numeric	12	Column 11. Line 125. Column 7 multiplied by 0.25 plus the result of column 10, multiplied by 0.35. Row 7.
+2	Pt3/P3_table/Row8	cell1		text		Column 1. Line 100. Name of eligible newsroom employee. Row 8.
+2	Pt3/P3_table/Row8	cell2		text		Column 2. Line 105. Social insurance number of eligible newsroom employee. Row 8.
+2	Pt3/P3_table/Row8	cell3		numeric	12	Column 3. Line 110. Salary or wages payable. Row 8.
+2	Pt3/P3_table/Row8	cell4		numeric	12	Column 4. Line 115. Amount of assistance received or receivable. Row 8.
+2	Pt3/P3_table/Row8	cell5		numeric	12	Column 5. Low threshold net salary or wages payable. Column 3 minus column 4, multiplied by amount A. Row 8.
+2	Pt3/P3_table/Row8	cell6		numeric	12	Column 6. $55,000 multiplied by the number of days in the tax year that are before 2023 during which the organization was a qualifying journalism organization divided by 365. Row 8.
+2	Pt3/P3_table/Row8	cell7		numeric	12	Column 7. Line 120. Low threshold qualifying labour expenditure. The lesser of column 5 or column 6. Row 8.
+2	Pt3/P3_table/Row8	cell8		numeric	12	Column 8. Net salary or wages payable. Column 3 minus column 4 multiplied by amount B. Row 8.
+2	Pt3/P3_table/Row8	cell9		numeric	12	Column 9. $85,000 multiplied by the number of days in the tax year that are after 2022 during which the organization was a qualifying journalism organization divided by 365. Row 8.
+2	Pt3/P3_table/Row8	cell10		numeric	12	Column 10. Line 122. Qualifying labour expenditure. The lesser of column 8 or column 9. Row 8.
+2	Pt3/P3_table/Row8	cell11		numeric	12	Column 11. Line 125. Column 7 multiplied by 0.25 plus the result of column 10, multiplied by 0.35. Row 8.
+2	Pt3/P3_table/Row9	cell1		text		Column 1. Line 100. Name of eligible newsroom employee. Row 9.
+2	Pt3/P3_table/Row9	cell2		text		Column 2. Line 105. Social insurance number of eligible newsroom employee. Row 9.
+2	Pt3/P3_table/Row9	cell3		numeric	12	Column 3. Line 110. Salary or wages payable. Row 9.
+2	Pt3/P3_table/Row9	cell4		numeric	12	Column 4. Line 115. Amount of assistance received or receivable. Row 9.
+2	Pt3/P3_table/Row9	cell5		numeric	12	Column 5. Low threshold net salary or wages payable. Column 3 minus column 4, multiplied by amount A. Row 9.
+2	Pt3/P3_table/Row9	cell6		numeric	12	Column 6. $55,000 multiplied by the number of days in the tax year that are before 2023 during which the organization was a qualifying journalism organization divided by 365. Row 9.
+2	Pt3/P3_table/Row9	cell7		numeric	12	Column 7. Line 120. Low threshold qualifying labour expenditure. The lesser of column 5 or column 6. Row 9.
+2	Pt3/P3_table/Row9	cell8		numeric	12	Column 8. Net salary or wages payable. Column 3 minus column 4 multiplied by amount B. Row 9.
+2	Pt3/P3_table/Row9	cell9		numeric	12	Column 9. $85,000 multiplied by the number of days in the tax year that are after 2022 during which the organization was a qualifying journalism organization divided by 365. Row 9.
+2	Pt3/P3_table/Row9	cell10		numeric	12	Column 10. Line 122. Qualifying labour expenditure. The lesser of column 8 or column 9. Row 9.
+2	Pt3/P3_table/Row9	cell11		numeric	12	Column 11. Line 125. Column 7 multiplied by 0.25 plus the result of column 10, multiplied by 0.35. Row 9.
+2	Pt3/P3_table/Row10	cell1		text		Column 1. Line 100. Name of eligible newsroom employee. Row 10.
+2	Pt3/P3_table/Row10	cell2		text		Column 2. Line 105. Social insurance number of eligible newsroom employee. Row 10.
+2	Pt3/P3_table/Row10	cell3		numeric	12	Column 3. Line 110. Salary or wages payable. Row 10.
+2	Pt3/P3_table/Row10	cell4		numeric	12	Column 4. Line 115. Amount of assistance received or receivable. Row 10.
+2	Pt3/P3_table/Row10	cell5		numeric	12	Column 5. Low threshold net salary or wages payable. Column 3 minus column 4, multiplied by amount A. Row 10.
+2	Pt3/P3_table/Row10	cell6		numeric	12	Column 6. $55,000 multiplied by the number of days in the tax year that are before 2023 during which the organization was a qualifying journalism organization divided by 365. Row 10.
+2	Pt3/P3_table/Row10	cell7		numeric	12	Column 7. Line 120. Low threshold qualifying labour expenditure. The lesser of column 5 or column 6. Row 10.
+2	Pt3/P3_table/Row10	cell8		numeric	12	Column 8. Net salary or wages payable. Column 3 minus column 4 multiplied by amount B. Row 10.
+2	Pt3/P3_table/Row10	cell9		numeric	12	Column 9. $85,000 multiplied by the number of days in the tax year that are after 2022 during which the organization was a qualifying journalism organization divided by 365. Row 10.
+2	Pt3/P3_table/Row10	cell10		numeric	12	Column 10. Line 122. Qualifying labour expenditure. The lesser of column 8 or column 9. Row 10.
+2	Pt3/P3_table/Row10	cell11		numeric	12	Column 11. Line 125. Column 7 multiplied by 0.25 plus the result of column 10, multiplied by 0.35. Row 10.
+2	Pt3	Total_inpt		numeric	12	Amount C. Total of column 11.
+2	Pt3/P3_Ln130_sf	P3_Ln130_inpt	130	numeric	12	Line 130. Canadian journalism labour tax credit allocated from partnerships.
+2	Pt3/Amt_D_sf	Amt_D_inpt		numeric	12	Amount D. Subtotal. Amount C plus line 130.
+2	Pt3/P3_Ln135_sf	P3_Ln135_inpt	135	numeric	12	Line 135. Amount received from the Aid to Publishers component of the Canada Periodical Fund in the year.
+2	Pt3/Amt_E_sf	AmtE_inpt		numeric	12	Amount E. Canadian journalism labour tax credit. Amount D minus line 135. If negative, enter 0. Enter amount E on line 798 of the T2 return.
+2	PageNumbers	CurrentPage		numeric		
+2	PageNumbers	PageCount		numeric		
+3	PageNumbers	CurrentPage		numeric		
+3	PageNumbers	PageCount		numeric		

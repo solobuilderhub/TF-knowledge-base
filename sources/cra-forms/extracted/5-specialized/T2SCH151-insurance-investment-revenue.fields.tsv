@@ -1,0 +1,421 @@
+page	part	field	line	kind	digits	speak
+1	Business_Info	Corp_Nm		text		Corporation's name.
+1	Business_Info	BN		text		Business number. 9 digits, 2 letters, and 4 digits.
+1	Business_Info/DateYYYYMMDD_Comb_BordersAll	DateYYYYMMDD_Comb		text		Tax year-end. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+1	P1_table/P1_table_row2	cell3		numeric	13	Element X. Line 101. Column 1. Total reserve liabilities, TRL. Insurance contract liabilities.
+1	P1_table/P1_table_row2	cell5		numeric	13	Element X. Line 131. Column 2. Canadian reserve liabilities, CRL. Insurance contract liabilities.
+1	P1_table/P1_table_row3	cell3		numeric	13	Element Y. Line 102. Column 1. Total reserve liabilities, TRL. Investment contract liabilities.
+1	P1_table/P1_table_row3	cell5		numeric	13	Element Y. Line 132. Column 2. Canadian reserve liabilities, CRL. Investment contract liabilities.
+1	P1_table/P1_table_row4	cell3		numeric	13	Element Z. Line 103. Column 1. Total reserve liabilities, TRL. Other liabilities.
+1	P1_table/P1_table_row4	cell5		numeric	13	Element Z. Line 133. Column 2. Canadian reserve liabilities, CRL. Other liabilities.
+1	P1_table/P1_table_row5	cell3		numeric	13	Column 1. Total reserve liabilities, TRL. A equals X plus Y plus Z.
+1	P1_table/P1_table_row5	cell5		numeric	13	Column 2. Canadian reserve liabilities, CRL. A equals X plus Y plus Z.
+1	P1_table/P1_table_row6	cell3	105	numeric	13	Line 105. Column 1. Total reserve liabilities, TRL. A.1: insurance contract asset amounts in respect of amount A.
+1	P1_table/P1_table_row6	cell5	135	numeric	13	Line 135. Column 2. Canadian reserve liabilities, CRL. A.1: insurance contract asset amounts in respect of amount A.
+1	P1_table/P1_table_row7	cell3	106	numeric	13	Line 106. Column 1. Total reserve liabilities, TRL. A.2: funds withheld amounts in respect of reinsurance in respect of amount A.
+1	P1_table/P1_table_row7	cell5	136	numeric	13	Line 136. Column 2. Canadian reserve liabilities, CRL. A.2: funds withheld amounts in respect of reinsurance in respect of amount A.
+1	P1_table/P1_table_row8	cell3	107	numeric	13	Line 107. Column 1. Total reserve liabilities, TRL. A.3: amounts recoverable under a funds withheld arrangement in respect of the reinsurance of a risk in respect of amount A.
+1	P1_table/P1_table_row8	cell5	137	numeric	13	Line 137. Column 2. Canadian reserve liabilities, CRL. A.3: amounts recoverable under a funds withheld arrangement in respect of the reinsurance of a risk in respect of amount A.
+1	P1_table/P1_table_row9	cell3	108	numeric	13	Line 108. Column 1. Total reserve liabilities, TRL. B: 90% of the contractual service margin in respect of amount A.
+1	P1_table/P1_table_row9	cell5	138	numeric	13	Line 138. Column 2. Canadian reserve liabilities, CRL. B: 90% of the contractual service margin in respect of amount A.
+1	P1_table/P1_table_row10	cell3	109	numeric	13	Line 109. Column 1. Total reserve liabilities, TRL. C: reinsurance contract held amount in respect of amount A.
+1	P1_table/P1_table_row10	cell5	139	numeric	13	Line 139. Column 2. Canadian reserve liabilities, CRL. C: reinsurance contract held amount in respect of amount A.
+1	P1_table/P1_table_row11	cell3	110	numeric	13	Line 110. Column 1. Total reserve liabilities, TRL. D: 90% of the contractual service margin in respect of amount C.
+1	P1_table/P1_table_row11	cell5	140	numeric	13	Line 140. Column 2. Canadian reserve liabilities, CRL. D: 90% of the contractual service margin in respect of amount C.
+1	P1_table/P1_table_row16	cell3	115	numeric	13	Line 115. Column 1. Total reserve liabilities, TRL. Subtotal, A minus A.1 plus A.2 plus A.3 minus B minus C plus D.
+1	P1_table/P1_table_row16	cell5	145	numeric	13	Line 145. Column 2. Canadian reserve liabilities, CRL. Subtotal, A minus A.1 plus A.2 plus A.3 minus B minus C plus D.
+1	P1_table/P1_table_row19	cell3	120	numeric	13	Line 120. Column 1. Total reserve liabilities, TRL. Negative reserves.
+1	P1_table/P1_table_row19	cell5	150	numeric	13	Line 150. Column 2. Canadian reserve liabilities, CRL. Negative reserves.
+1	P1_table/P1_table_row20	cell3	121	numeric	13	Line 121. Column 1. Total reserve liabilities, TRL. Reserves required by other jurisdictions.
+1	P1_table/P1_table_row21	cell3	122	numeric	13	Line 122. Column 1. Total reserve liabilities, TRL. Other.
+1	P1_table/P1_table_row21	cell5	152	numeric	13	Line 152. Column 2. Canadian reserve liabilities, CRL. Other.
+1	P1_table/P1_table_row22	cell3	124	numeric	13	Line 124. Column 1. Total reserve liabilities, TRL. Total reserve liabilities, sum of line 115 to line 122.
+1	P1_table/P1_table_row23	cell5	154	numeric	13	Line 154. Column 2. Canadian reserve liabilities, CRL. Canadian reserve liabilities, sum of line 145 to line 152.
+1	PageNumbers	CurrentPage		numeric		
+1	PageNumbers	PageCount		numeric		
+2	P1_table/P1_table_row2	cell3	201	numeric	13	Line 201. Column 1. Weighted total liabilities life, accident and sickness. C: liabilities in respect of life, accident and sickness insurance policies.
+2	P1_table/P1_table_row2	cell7	241	numeric	13	Line 241. Column 3. Weighted Canadian liabilities life, accident and sickness. C: liabilities in respect of life, accident and sickness insurance policies.
+2	P1_table/P1_table_row3	cell3	202	numeric	13	Line 202. Column 1. Weighted total liabilities life, accident and sickness. D: 90% of the contractual service margin in respect of C.
+2	P1_table/P1_table_row3	cell7	242	numeric	13	Line 242. Column 3. Weighted Canadian liabilities life, accident and sickness. D: 90% of the contractual service margin in respect of C.
+2	P1_table/P1_table_row4	cell3	203	numeric	13	Line 203. Column 1. Weighted total liabilities life, accident and sickness. E: reinsurance contract held amount in respect of C.
+2	P1_table/P1_table_row4	cell7	243	numeric	13	Line 243. Column 3. Weighted Canadian liabilities life, accident and sickness. E: reinsurance contract held amount in respect of C.
+2	P1_table/P1_table_row5	cell3	204	numeric	13	Line 204. Column 1. Weighted total liabilities life, accident and sickness. F: 90% of the contractual service margin in respect of E.
+2	P1_table/P1_table_row5	cell7	244	numeric	13	Line 244. Column 3. Weighted Canadian liabilities life, accident and sickness. F: 90% of the contractual service margin in respect of E.
+2	P1_table/P1_table_row7	cell3	215	numeric	13	Line 215. Column 1. Weighted total liabilities life, accident and sickness. A equals C minus D minus E plus F.
+2	P1_table/P1_table_row7	cell7	255	numeric	13	Line 255. Column 3. Weighted Canadian liabilities life, accident and sickness. A equals C minus D minus E plus F.
+2	P1_table/P1_table_row10	cell5	221	numeric	13	Line 221. Column 2. Weighted total liabilities annuity and other. G: liabilities in respect of insurance policies other insurance policies in respect of C.
+2	P1_table/P1_table_row10	cell9	261	numeric	13	Line 261. Column 4. Weighted Canadian liabilities annuity and other. G: liabilities in respect of insurance policies other insurance policies in respect of C.
+2	P1_table/P1_table_row11	cell5	222	numeric	13	Line 222. Column 2. Weighted total liabilities annuity and other. H: 90% of the Contractual service margin in respect of G.
+2	P1_table/P1_table_row11	cell9	262	numeric	13	Line 262. Column 4. Weighted Canadian liabilities annuity and other. H: 90% of the contractual service margin in respect of G.
+2	P1_table/P1_table_row12	cell5	223	numeric	13	Line 223. Column 2. Weighted total liabilities annuity and other. I: reinsurance contract held amount in respect of G.
+2	P1_table/P1_table_row12	cell9	263	numeric	13	Line 263. Column 4. Weighted Canadian liabilities annuity and other. I: reinsurance contract held amount in respect of G.
+2	P1_table/P1_table_row13	cell5	224	numeric	13	Line 224. Column 2. Weighted total liabilities annuity and other. J: 90% of the contractual service margin in respect of I.
+2	P1_table/P1_table_row13	cell9	264	numeric	13	Line 264. Column 4. Weighted Canadian liabilities annuity and other. J: 90% of the contractual service margin in respect of I.
+2	P1_table/P1_table_row15	cell5	235	numeric	13	Line 235. Column 2. Weighted total liabilities annuity and other. B equals G minus H minus I plus J.
+2	P1_table/P1_table_row15	cell9	275	numeric	13	Line 275. Column 4. Weighted Canadian liabilities annuity and other. B equals G minus H minus I plus J.
+2	P1_table/P1_table_row18	cell3	217	numeric	13	Line 217. Column 1. Weighted total liabilities life, accident and sickness. Subtotal, line 215 multiplied by weighting factor.
+2	P1_table/P1_table_row18	cell5	237	numeric	13	Line 237. Column 2. Weighted total liabilities annuity and other. Subtotal, line 235 multiplied by weighting factor.
+2	P1_table/P1_table_row18	cell7	257	numeric	13	Line 257. Column 3. Weighted Canadian liabilities life, accident and sickness. Subtotal, line 255 multiplied by weighting factor.
+2	P1_table/P1_table_row18	cell9	277	numeric	13	Line 277. Column 4. Weighted Canadian liabilities annuity and other. Subtotal, line 275 multiplied by weighting factor.
+2	P1_table/P1_table_row19	cell3	219	numeric	13	Line 219. Column 1. Weighted total liabilities life, accident and sickness. Total, line 217 plus line 237 in column 1.
+2	P1_table/P1_table_row19	cell7	259	numeric	13	Line 259. Column 3. Weighted Canadian liabilities life, accident and sickness. Total, line 257 plus line 277 in column 3.
+2	PageNumbers	CurrentPage		numeric		
+2	PageNumbers	PageCount		numeric		
+3	P2_table/P1_table_row2	cell3		numeric	13	Element A. Line 301. Column 1. Designated value, see note 1. Shares.
+3	P2_table/P1_table_row2	cell5		numeric	13	Element A. Line 331. Column 2. Designated investment revenue per regulation 2411(4) and 2411(4.1), see note 1. Shares.
+3	P2_table/P1_table_row2	cell7		numeric	13	Element A. Line 361. Column 3. Non-designated value. Shares.
+3	P2_table/P1_table_row2	cell9		numeric	13	Element A. Line 391. Column 4. Non-designated investment revenue per regulation 2411(4) and 2411(4.1). Shares.
+3	P2_table/P1_table_row2	cell11		numeric	13	Element A. Line 421. Column 5. Total value, column 1 plus column 3. Shares.
+3	P2_table/P1_table_row2	cell13		numeric	13	Element A. Line 451. Column 6. Total investment revenue, column 2 plus column 4, per regulation 2411(4) and 2411(4.1). Shares.
+3	P2_table/P1_table_row3	cell3		numeric	13	Element B. Line 302. Column 1. Designated value, see note 1. Income bonds and debentures.
+3	P2_table/P1_table_row3	cell5		numeric	13	Element B. Line 332. Column 2. Designated investment revenue per regulation 2411(4) and 2411(4.1), see note 1. Income bonds and debentures.
+3	P2_table/P1_table_row3	cell7		numeric	13	Element B. Line 362. Column 3. Non-designated value. Income bonds and debentures.
+3	P2_table/P1_table_row3	cell9		numeric	13	Element B. Line 392. Column 4. Non-designated investment revenue per regulation 2411(4) and 2411(4.1). Income bonds and debentures.
+3	P2_table/P1_table_row3	cell11		numeric	13	Element B. Line 422. Column 5. Total value, column 1 plus column 3. Income bonds and debentures.
+3	P2_table/P1_table_row3	cell13		numeric	13	Element B. Line 452. Column 6. Total investment revenue, column 2 plus column 4, per regulation 2411(4) and 2411(4.1). Income bonds and debentures.
+3	P2_table/P1_table_row4	cell3		numeric	13	Element C. Line 303. Column 1. Designated value, see note 1. Shares of affiliated corporations.
+3	P2_table/P1_table_row4	cell5		numeric	13	Element C. Line 333. Column 2. Designated investment revenue per regulation 2411(4) and 2411(4.1), see note 1. Shares of affiliated corporations.
+3	P2_table/P1_table_row4	cell7		numeric	13	Element C. Line 363. Column 3. Non-designated value. Shares of affiliated corporations.
+3	P2_table/P1_table_row4	cell9		numeric	13	Element C. Line 393. Column 4. Non-designated investment revenue per regulation 2411(4) and 2411(4.1). Shares of affiliated corporations.
+3	P2_table/P1_table_row4	cell11		numeric	13	Element C. Line 423. Column 5. Total value, column 1 plus column 3. Shares of affiliated corporations.
+3	P2_table/P1_table_row4	cell13		numeric	13	Element C. Line 453. Column 6. Total investment revenue, column 2 plus column 4, per regulation 2411(4) and 2411(4.1). Shares of affiliated corporations.
+3	P2_table/P1_table_row5	cell3		numeric	13	Element D. Line 304. Column 1. Designated value, see note 1. Interests in partnerships and trusts.
+3	P2_table/P1_table_row5	cell5		numeric	13	Element D. Line 334. Column 2. Designated investment revenue per regulation 2411(4) and 2411(4.1), see note 1. Interests in partnerships and trusts.
+3	P2_table/P1_table_row5	cell7		numeric	13	Element D. Line 364. Column 3. Non-designated value. Interests in partnerships and trusts.
+3	P2_table/P1_table_row5	cell9		numeric	13	Element D. Line 394. Column 4. Non-designated investment revenue per regulation 2411(4) and 2411(4.1). Interests in partnerships and trusts.
+3	P2_table/P1_table_row5	cell11		numeric	13	Element D. Line 424. Column 5. Total value, column 1 plus column 3. Interests in partnerships and trusts.
+3	P2_table/P1_table_row5	cell13		numeric	13	Element D. Line 454. Column 6. Total investment revenue, column 2 plus column 4, per regulation 2411(4) and 2411(4.1). Interests in partnerships and trusts.
+3	P2_table/P1_table_row6	cell3		numeric	13	Element E. Line 305. Column 1. Designated value, see note 1. Amounts due or accrued.
+3	P2_table/P1_table_row6	cell7		numeric	13	Element E. Line 365. Column 3. Non-designated value. Amounts due or accrued.
+3	P2_table/P1_table_row6	cell11		numeric	13	Element E. Line 425. Column 5. Total value, column 1 plus column 3. Amounts due or accrued.
+3	P2_table/P1_table_row7	cell5		numeric	13	Element F. Line 335. Column 2. Designated investment revenue per regulation 2411(4) and 2411(4.1), see note 1. Related expenses.
+3	P2_table/P1_table_row7	cell9		numeric	13	Element F. Line 395. Column 4. Non-designated investment revenue per regulation 2411(4) and 2411(4.1). Related expenses.
+3	P2_table/P1_table_row7	cell13		numeric	13	Element F. Line 455. Column 6. Total investment revenue, column 2 plus column 4, per regulation 2411(4) and 2411(4.1). Related expenses.
+3	P2_table/P1_table_row8	cell3		numeric	13	Element G. Line 306. Column 1. Designated value, see note 1. CEP value. G equals the sum of A to E.
+3	P2_table/P1_table_row8	cell7		numeric	13	Element G. Line 366. Column 3. Non-designated value. CEP value. G equals the sum of A to E.
+3	P2_table/P1_table_row8	cell11		numeric	13	Element G. Line 426. Column 5. Total value, column 1 plus column 3. CEP value. G equals the sum of A to E.
+3	P2_table/P1_table_row9	cell5		numeric	13	Element H. Line 336. Column 2. Designated investment revenue per regulation 2411(4) and 2411(4.1), see note 1. CEP investment revenue. H equals the sum of A to D minus F.
+3	P2_table/P1_table_row9	cell9		numeric	13	Element H. Line 396. Column 4. Non-designated investment revenue per regulation 2411(4) and 2411(4.1). CEP investment revenue, H equals the sum of A to D minus F.
+3	P2_table/P1_table_row9	cell13		numeric	13	Element H. Line 456. Column 6. Total investment revenue, column 2 plus column 4, per regulation 2411(4) and 2411(4.1). CEP investment revenue, H equals the sum of A to D minus F.
+3	P2_table/P1_table_row11	cell3		numeric	13	Element I. Line 307. Column 1. Designated value, see note 1. Real property.
+3	P2_table/P1_table_row11	cell5		numeric	13	Element I. Line 337. Column 2. Designated investment revenue per regulation 2411(4) and 2411(4.1), see note 1. Real property.
+3	P2_table/P1_table_row11	cell7		numeric	13	Element I. Line 367. Column 3. Non-designated value. Real property.
+3	P2_table/P1_table_row11	cell9		numeric	13	Element I. Line 397. Column 4. Non-designated investment revenue per regulation 2411(4) and 2411(4.1). Real property.
+3	P2_table/P1_table_row11	cell11		numeric	13	Element I. Line 427. Column 5. Total value, column 1 plus column 3. Real property.
+3	P2_table/P1_table_row11	cell13		numeric	13	Element I. Line 457. Column 6. Total investment revenue, column 2 plus column 4, per regulation 2411(4) and 2411(4.1). Real property.
+3	P2_table/P1_table_row12	cell3		numeric	13	Element J. Line 308. Column 1. Designated value, see note 1. Depreciable property.
+3	P2_table/P1_table_row12	cell5		numeric	13	Element J. Line 338. Column 2. Designated investment revenue per regulation 2411(4) and 2411(4.1), see note 1. Depreciable property.
+3	P2_table/P1_table_row12	cell7		numeric	13	Element J. Line 368. Column 3. Non-designated value. Depreciable property.
+3	P2_table/P1_table_row12	cell9		numeric	13	Element J. Line 398. Column 4. Non-designated investment revenue per regulation 2411(4) and 2411(4.1). Depreciable property.
+3	P2_table/P1_table_row12	cell11		numeric	13	Element J. Line 428. Column 5. Total value, column 1 plus column 3. Depreciable property.
+3	P2_table/P1_table_row12	cell13		numeric	13	Element J. Line 458. Column 6. Total investment revenue, column 2 plus column 4, per regulation 2411(4) and 2411(4.1). Depreciable property.
+3	P2_table/P1_table_row13	cell3		numeric	13	Element K. Line 309. Column 1. Designated value, see note 1. Mortgage, hypothec, other indebtedness.
+3	P2_table/P1_table_row13	cell5		numeric	13	Element K. Line 339. Column 2. Designated investment revenue per regulation 2411(4) and 2411(4.1), see note 1. Mortgage, hypothec, other indebtedness.
+3	P2_table/P1_table_row13	cell7		numeric	13	Element K. Line 369. Column 3. Non-designated value. Mortgage, hypothec, other indebtedness.
+3	P2_table/P1_table_row13	cell9		numeric	13	Element K. Line 399. Column 4. Non-designated investment revenue per regulation 2411(4) and 2411(4.1). Mortgage, hypothec, other indebtedness.
+3	P2_table/P1_table_row13	cell11		numeric	13	Element K. Line 429. Column 5. Total value, column 1 plus column 3. Mortgage, hypothec, other indebtedness.
+3	P2_table/P1_table_row13	cell13		numeric	13	Element K. Line 459. Column 6. Total investment revenue, column 2 plus column 4, per regulation 2411(4) and 2411(4.1). Mortgage, hypothec, other indebtedness.
+3	P2_table/P1_table_row14	cell3		numeric	13	Element L. Line 310. Column 1. Designated value, see note 1. Resource properties.
+3	P2_table/P1_table_row14	cell5		numeric	13	Element L. Line 340. Column 2. Designated investment revenue per regulation 2411(4) and 2411(4.1), see note 1. Resource properties.
+3	P2_table/P1_table_row14	cell7		numeric	13	Element L. Line 370. Column 3. Non-designated value. Resource properties.
+3	P2_table/P1_table_row14	cell9		numeric	13	Element L. Line 400. Column 4. Non-designated investment revenue per regulation 2411(4) and 2411(4.1). Resource properties.
+3	P2_table/P1_table_row14	cell11		numeric	13	Element L. Line 430. Column 5. Total value, column 1 plus column 3. Resource properties.
+3	P2_table/P1_table_row14	cell13		numeric	13	Element L. Line 460. Column 6. Total investment revenue, column 2 plus column 4, per regulation 2411(4) and 2411(4.1). Resource properties.
+3	P2_table/P1_table_row15	cell3		numeric	13	Element M. Line 311. Column 1. Designated value, see note 1. Deposit balances.
+3	P2_table/P1_table_row15	cell5		numeric	13	Element M. Line 341. Column 2. Designated investment revenue per regulation 2411(4) and 2411(4.1), see note 1. Deposit balances.
+3	P2_table/P1_table_row15	cell7		numeric	13	Element M. Line 371. Column 3. Non-designated value. Deposit balances.
+3	P2_table/P1_table_row15	cell9		numeric	13	Element M. Line 401. Column 4. Non-designated investment revenue per regulation 2411(4) and 2411(4.1). Deposit balances.
+3	P2_table/P1_table_row15	cell11		numeric	13	Element M. Line 431. Column 5. Total value, column 1 plus column 3. Deposit balances.
+3	P2_table/P1_table_row15	cell13		numeric	13	Element M. Line 461. Column 6. Total investment revenue, column 2 plus column 4, per regulation 2411(4) and 2411(4.1). Deposit balances.
+3	P2_table/P1_table_row16	cell3		numeric	13	Element N. Line 312. Column 1. Designated value, see note 1. Bonds, debentures and other indebtedness.
+3	P2_table/P1_table_row16	cell5		numeric	13	Element N. Line 342. Column 2. Designated investment revenue per regulation 2411(4) and 2411(4.1), see note 1. Bonds, debentures and other indebtedness.
+3	P2_table/P1_table_row16	cell7		numeric	13	Element N. Line 372. Column 3. Non-designated value. Bonds, debentures and other indebtedness.
+3	P2_table/P1_table_row16	cell9		numeric	13	Element N. Line 402. Column 4. Non-designated investment revenue per regulation 2411(4) and 2411(4.1). Bonds, debentures and other indebtedness.
+3	P2_table/P1_table_row16	cell11		numeric	13	Element N. Line 432. Column 5. Total value, column 1 plus column 3. Bonds, debentures and other indebtedness.
+3	P2_table/P1_table_row16	cell13		numeric	13	Element N. Line 462. Column 6. Total investment revenue, column 2 plus column 4, per regulation 2411(4) and 2411(4.1). Bonds, debentures and other indebtedness.
+3	P2_table/P1_table_row17	cell3		numeric	13	Element O. Line 313. Column 1. Designated value, see note 1. Shares of affiliated corporations.
+3	P2_table/P1_table_row17	cell5		numeric	13	Element O. Line 343. Column 2. Designated investment revenue per regulation 2411(4) and 2411(4.1), see note 1. Shares of affiliated corporations.
+3	P2_table/P1_table_row17	cell7		numeric	13	Element O. Line 373. Column 3. Non-designated value. Shares of affiliated corporations.
+3	P2_table/P1_table_row17	cell9		numeric	13	Element O. Line 403. Column 4. Non-designated investment revenue per regulation 2411(4) and 2411(4.1). Shares of affiliated corporations.
+3	P2_table/P1_table_row17	cell11		numeric	13	Element O. Line 433. Column 5. Total value, column 1 plus column 3. Shares of affiliated corporations.
+3	P2_table/P1_table_row17	cell13		numeric	13	Element O. Line 463. Column 6. Total investment revenue, column 2 plus column 4, per regulation 2411(4) and 2411(4.1). Shares of affiliated corporations.
+3	P2_table/P1_table_row18	cell3		numeric	13	Element P. Line 314. Column 1. Designated value, see note 1. Interests in partnerships and trusts.
+3	P2_table/P1_table_row18	cell5		numeric	13	Element P. Line 344. Column 2. Designated investment revenue per regulation 2411(4) and 2411(4.1), see note 1. Interests in partnerships and trusts.
+3	P2_table/P1_table_row18	cell7		numeric	13	Element P. Line 374. Column 3. Non-designated value. Interests in partnerships and trusts.
+3	P2_table/P1_table_row18	cell9		numeric	13	Element P. Line 404. Column 4. Non-designated investment revenue per regulation 2411(4) and 2411(4.1). Interests in partnerships and trusts.
+3	P2_table/P1_table_row18	cell11		numeric	13	Element P. Line 434. Column 5. Total value, column 1 plus column 3. Interests in partnerships and trusts.
+3	P2_table/P1_table_row18	cell13		numeric	13	Element P. Line 464. Column 6. Total investment revenue, column 2 plus column 4, per regulation 2411(4) and 2411(4.1). Interests in partnerships and trusts.
+3	P2_table/P1_table_row19	cell3		numeric	13	Element Q. Line 315. Column 1. Designated value, see note 1. Amounts due or accrued.
+3	P2_table/P1_table_row19	cell7		numeric	13	Element Q. Line 375. Column 3. Non-designated value. Amounts due or accrued.
+3	P2_table/P1_table_row19	cell11		numeric	13	Element Q. Line 435. Column 5. Total value, column 1 plus column 3. Amounts due or accrued.
+3	P2_table/P1_table_row20	cell5		numeric	13	Element R. Line 345. Column 2. Designated investment revenue per regulation 2411(4) and 2411(4.1), see note 1. Related expenses.
+3	P2_table/P1_table_row20	cell9		numeric	13	Element R. Line 405. Column 4. Non-designated investment revenue per regulation 2411(4) and 2411(4.1). Related expenses.
+3	P2_table/P1_table_row20	cell13		numeric	13	Element R. Line 465. Column 6. Total investment revenue, column 2 plus column 4, per regulation 2411(4) and 2411(4.1). Related expenses.
+3	P2_table/P1_table_row21	cell3		numeric	13	Element S. Line 316. Column 1. Designated value, see note 1. CIP value. S equals the sum of I to Q.
+3	P2_table/P1_table_row21	cell7		numeric	13	Element S. Line 376. Column 3. Non-designated value. CIP value. S equals the sum of I to Q.
+3	P2_table/P1_table_row21	cell11		numeric	13	Element S. Line 436. Column 5. Total value, column 1 plus column 3. CIP value. S equals the sum of I to Q.
+3	P2_table/P1_table_row22	cell5		numeric	13	Element T. Line 346. Column 2. Designated investment revenue per regulation 2411(4) and 2411(4.1), see note 1. CIP investment revenue. T equals the sum of I to P minus R.
+3	P2_table/P1_table_row22	cell9		numeric	13	Element T. Line 406. Column 4. Non-designated investment revenue per regulation 2411(4) and 2411(4.1). CIP investment revenue. T equals the sum of I to P minus R.
+3	P2_table/P1_table_row22	cell13		numeric	13	Element T. Line 466. Column 6. Total investment revenue, column 2 plus column 4, per regulation 2411(4) and 2411(4.1). CIP investment revenue. T equals the sum of I to P minus R.
+3	PageNumbers	CurrentPage		numeric		
+3	PageNumbers	PageCount		numeric		
+4	P2_table/P1_table_row2	cell3		numeric	13	Element U. Line 317. Column 1. Designated value, see note 1. Shares.
+4	P2_table/P1_table_row2	Cell5		numeric	13	Element U. Line 347. Column 2. Designated investment revenue per regulation 2411(4) and 2411(4.1), see note 1. Shares.
+4	P2_table/P1_table_row2	Cell7		numeric	13	Element U. Line 377. Column 3. Non-designated value. Shares.
+4	P2_table/P1_table_row2	Cell9		numeric	13	Element U. Line 407. Column 4. Non-designated investment revenue per regulation 2411(4) and 2411(4.1). Shares.
+4	P2_table/P1_table_row2	Cell11		numeric	13	Element U. Line 437. Column 5. Total value, column 1 plus column 3. Shares.
+4	P2_table/P1_table_row2	Cell13		numeric	13	Element U. Line 467. Column 6. Total investment revenue, column 2 plus column 4, per regulation 2411(4) and 2411(4.1). Shares.
+4	P2_table/P1_table_row3	cell3		numeric	13	Element V. Line 318. Column 1. Designated value, see note 1. Income bonds and debentures.
+4	P2_table/P1_table_row3	Cell5		numeric	13	Element V. Line 348. Column 2. Designated investment revenue per regulation 2411(4) and 2411(4.1), see note 1. Income bonds and debentures.
+4	P2_table/P1_table_row3	Cell7		numeric	13	Element V. Line 378. Column 3. Non-designated value. Income bonds and debentures.
+4	P2_table/P1_table_row3	Cell9		numeric	13	Element V. Line 408. Column 4. Non-designated investment revenue per regulation 2411(4) and 2411(4.1). Income bonds and debentures.
+4	P2_table/P1_table_row3	Cell11		numeric	13	Element V. Line 438. Column 5. Total value, column 1 plus column 3. Income bonds and debentures.
+4	P2_table/P1_table_row3	Cell13		numeric	13	Element V. Line 468. Column 6. Total investment revenue, column 2 plus column 4, per regulation 2411(4) and 2411(4.1). Income bonds and debentures.
+4	P2_table/P1_table_row4	cell3		numeric	13	Element W. Line 319. Column 1. Designated value, see note 1. Shares of affiliated corporations.
+4	P2_table/P1_table_row4	cell5		numeric	13	Element W. Line 349. Column 2. Designated investment revenue per regulation 2411(4) and 2411(4.1), see note 1. Shares of affiliated corporations.
+4	P2_table/P1_table_row4	cell7		numeric	13	Element W. Line 379. Column 3. Non-designated value. Shares of affiliated corporations.
+4	P2_table/P1_table_row4	cell9		numeric	13	Element W. Line 409. Column 4. Non-designated investment revenue per regulation 2411(4) and 2411(4.1). Shares of affiliated corporations.
+4	P2_table/P1_table_row4	cell11		numeric	13	Element W. Line 439. Column 5. Total value, column 1 plus column 3. Shares of affiliated corporations.
+4	P2_table/P1_table_row4	cell13		numeric	13	Element W. Line 469. Column 6. Total investment revenue, column 2 plus column 4, per regulation 2411(4) and 2411(4.1). Shares of affiliated corporations.
+4	P2_table/P1_table_row5	cell3		numeric	13	Element X. Line 320. Column 1. Designated value, see note 1. Interests in partnerships and trusts.
+4	P2_table/P1_table_row5	cell5		numeric	13	Element X. Line 350. Column 2. Designated investment revenue per regulation 2411(4) and 2411(4.1), see note 1. Interests in partnerships and trusts.
+4	P2_table/P1_table_row5	cell7		numeric	13	Element X. Line 380. Column 3. Non-designated value. Interests in partnerships and trusts.
+4	P2_table/P1_table_row5	cell9		numeric	13	Element X. Line 410. Column 4. Non-designated investment revenue per regulation 2411(4) and 2411(4.1). Interests in partnerships and trusts.
+4	P2_table/P1_table_row5	cell11		numeric	13	Element X. Line 440. Column 5. Total value, column 1 plus column 3. Interests in partnerships and trusts.
+4	P2_table/P1_table_row5	cell13		numeric	13	Element X. Line 470. Column 6. Total investment revenue, column 2 plus column 4, per regulation 2411(4) and 2411(4.1). Interests in partnerships and trusts.
+4	P2_table/P1_table_row6	cell3		numeric	13	Element Y. Line 321. Column 1. Designated value, see note 1. Real property.
+4	P2_table/P1_table_row6	cell5		numeric	13	Element Y. Line 351. Column 2. Designated investment revenue per regulation 2411(4) and 2411(4.1), see note 1. Real property.
+4	P2_table/P1_table_row6	cell7		numeric	13	Element Y. Line 381. Column 3. Non-designated value. Real property.
+4	P2_table/P1_table_row6	cell9		numeric	13	Element Y. Line 411. Column 4. Non-designated investment revenue per regulation 2411(4) and 2411(4.1). Real property.
+4	P2_table/P1_table_row6	cell11		numeric	13	Element Y. Line 441. Column 5. Total value, column 1 plus column 3. Real property.
+4	P2_table/P1_table_row6	cell13		numeric	13	Element Y. Line 471. Column 6. Total investment revenue, column 2 plus column 4, per regulation 2411(4) and 2411(4.1). Real property.
+4	P2_table/P1_table_row7	cell3		numeric	13	Element Z. Line 322. Column 1. Designated value, see note 1. Depreciable property.
+4	P2_table/P1_table_row7	cell5		numeric	13	Element Z. Line 352. Column 2. Designated investment revenue per regulation 2411(4) and 2411(4.1), see note 1. Depreciable property.
+4	P2_table/P1_table_row7	cell7		numeric	13	Element Z. Line 382. Column 3. Non-designated value. Depreciable property.
+4	P2_table/P1_table_row7	cell9		numeric	13	Element Z. Line 412. Column 4. Non-designated investment revenue per regulation 2411(4) and 2411(4.1). Depreciable property.
+4	P2_table/P1_table_row7	cell11		numeric	13	Element Z. Line 442. Column 5. Total value, column 1 plus column 3. Depreciable property.
+4	P2_table/P1_table_row7	cell13		numeric	13	Element Z. Line 472. Column 6. Total investment revenue, column 2 plus column 4, per regulation 2411(4) and 2411(4.1). Depreciable property.
+4	P2_table/P1_table_row8	cell3		numeric	13	Element AA. Line 323. Column 1. Designated value, see note 1. Mortgage, hypothec, other indebtedness.
+4	P2_table/P1_table_row8	cell5		numeric	13	Element AA. Line 353. Column 2. Designated investment revenue per regulation 2411(4) and 2411(4.1), see note 1. Mortgage, hypothec, other indebtedness.
+4	P2_table/P1_table_row8	cell7		numeric	13	Element AA. Line 383. Column 3. Non-designated value. Mortgage, hypothec, other indebtedness.
+4	P2_table/P1_table_row8	cell9		numeric	13	Element AA. Line 413. Column 4. Non-designated investment revenue per regulation 2411(4) and 2411(4.1). Mortgage, hypothec, other indebtedness.
+4	P2_table/P1_table_row8	cell11		numeric	13	Element AA. Line 443. Column 5. Total value, column 1 plus column 3. Mortgage, hypothec, other indebtedness.
+4	P2_table/P1_table_row8	cell13		numeric	13	Element AA. Line 473. Column 6. Total investment revenue, column 2 plus column 4, per regulation 2411(4) and 2411(4.1). Mortgage, hypothec, other indebtedness.
+4	P2_table/P1_table_row9	cell3		numeric	13	Element BB. Line 324. Column 1. Designated value, see note 1. Resource properties.
+4	P2_table/P1_table_row9	cell5		numeric	13	Element BB. Line 354. Column 2. Designated investment revenue per regulation 2411(4) and 2411(4.1), see note 1. Resource properties.
+4	P2_table/P1_table_row9	cell7		numeric	13	Element BB. Line 384. Column 3. Non-designated value. Resource properties.
+4	P2_table/P1_table_row9	cell9		numeric	13	Element BB. Line 414. Column 4. Non-designated investment revenue per regulation 2411(4) and 2411(4.1). Resource properties.
+4	P2_table/P1_table_row9	cell11		numeric	13	Element BB. Line 444. Column 5. Total value, column 1 plus column 3. Resource properties.
+4	P2_table/P1_table_row9	cell13		numeric	13	Element BB. Line 474. Column 6. Total investment revenue, column 2 plus column 4, per regulation 2411(4) and 2411(4.1). Resource properties.
+4	P2_table/P1_table_row10	cell3		numeric	13	Element CC. Line 325. Column 1. Designated value, see note 1. Deposit balances.
+4	P2_table/P1_table_row10	cell5		numeric	13	Element CC. Line 355. Column 2. Designated investment revenue per regulation 2411(4) and 2411(4.1), see note 1. Deposit balances.
+4	P2_table/P1_table_row10	cell7		numeric	13	Element CC. Line 385. Column 3. Non-designated value. Deposit balances.
+4	P2_table/P1_table_row10	cell9		numeric	13	Element CC. Line 415. Column 4. Non-designated investment revenue per regulation 2411(4) and 2411(4.1). Deposit balances.
+4	P2_table/P1_table_row10	cell11		numeric	13	Element CC. Line 445. Column 5. Total value, column 1 plus column 3. Deposit balances.
+4	P2_table/P1_table_row10	cell13		numeric	13	Element CC. Line 475. Column 6. Total investment revenue, column 2 plus column 4, per regulation 2411(4) and 2411(4.1). Deposit balances.
+4	P2_table/P1_table_row11	cell3		numeric	13	Element DD. Line 326. Column 1. Designated value, see note 1. Bonds, debentures, or other indebtedness.
+4	P2_table/P1_table_row11	cell5		numeric	13	Element DD. Line 356. Column 2. Designated investment revenue per regulation 2411(4) and 2411(4.1), see note 1. Bonds, debentures, or other indebtedness.
+4	P2_table/P1_table_row11	cell7		numeric	13	Element DD. Line 386. Column 3. Non-designated value. Bonds, debentures, or other indebtedness.
+4	P2_table/P1_table_row11	cell9		numeric	13	Element DD. Line 416. Column 4. Non-designated investment revenue per regulation 2411(4) and 2411(4.1). Bonds, debentures, or other indebtedness.
+4	P2_table/P1_table_row11	cell11		numeric	13	Element DD. Line 446. Column 5. Total value, column 1 plus column 3. Bonds, debentures, or other indebtedness.
+4	P2_table/P1_table_row11	cell13		numeric	13	Element DD. Line 476. Column 6. Total investment revenue, column 2 plus column 4, per regulation 2411(4) and 2411(4.1). Bonds, debentures, or other indebtedness.
+4	P2_table/P1_table_row12	cell3		numeric	13	Element EE. Line 327. Column 1. Designated value, see note 1. Other property acquired to earn gross investment income.
+4	P2_table/P1_table_row12	cell5		numeric	13	Element EE. Line 357. Column 2. Designated investment revenue per regulation 2411(4) and 2411(4.1), see note 1. Other property acquired to earn gross investment income.
+4	P2_table/P1_table_row12	cell7		numeric	13	Element EE. Line 387. Column 3. Non-designated value. Other property acquired to earn gross investment income.
+4	P2_table/P1_table_row12	cell9		numeric	13	Element EE. Line 417. Column 4. Non-designated investment revenue per regulation 2411(4) and 2411(4.1). Other property acquired to earn gross investment income.
+4	P2_table/P1_table_row12	cell11		numeric	13	Element EE. Line 447. Column 5. Total value, column 1 plus column 3. Other property acquired to earn gross investment income.
+4	P2_table/P1_table_row12	cell13		numeric	13	Element EE. Line 477. Column 6. Total investment revenue, column 2 plus column 4, per regulation 2411(4) and 2411(4.1). Other property acquired to earn gross investment income.
+4	P2_table/P1_table_row13	cell3		numeric	13	Element FF. Line 328. Column 1. Designated value, see note 1. Amounts due or accrued.
+4	P2_table/P1_table_row13	cell7		numeric	13	Element FF. Line 388. Column 3. Non-designated value. Amounts due or accrued.
+4	P2_table/P1_table_row13	cell11		numeric	13	Element FF. Line 448. Column 5. Total value, column 1 plus column 3. Amounts due or accrued.
+4	P2_table/P1_table_row14	cell5		numeric	13	Element GG. Line 358. Column 2. Designated investment revenue per regulation 2411(4) and 2411(4.1), see note 1. Related expenses.
+4	P2_table/P1_table_row14	cell9		numeric	13	Element GG. Line 418. Column 4. Non-designated investment revenue per regulation 2411(4) and 2411(4.1). Related expenses.
+4	P2_table/P1_table_row14	cell13		numeric	13	Element GG. Line 478. Column 6. Total investment revenue, column 2 plus column 4, per regulation 2411(4) and 2411(4.1). Related expenses.
+4	P2_table/P1_table_row15	cell3		numeric	13	Element HH. Line 329. Column 1. Designated value, see note 1. FIP value. HH equals the sum of U to FF.
+4	P2_table/P1_table_row15	cell7		numeric	13	Element HH. Line 389. Column 3. Non-designated value. FIP value. HH equals the sum of U to FF.
+4	P2_table/P1_table_row15	cell11		numeric	13	Element HH. Line 449. Column 5. Total value, column 1 plus column 3. FIP value. HH equals the sum of U to FF.
+4	P2_table/P1_table_row16	cell5		numeric	13	Element II. Line 359. Column 2. Designated investment revenue per regulation 2411(4) and 2411(4.1), see note 1. FIP investment revenue. II equals the sum of U to EE minus GG.
+4	P2_table/P1_table_row16	cell9		numeric	13	Element II. Line 419. Column 4. Non-designated investment revenue per regulation 2411(4) and 2411(4.1). FIP investment revenue. II equals the sum of U to EE minus GG.
+4	P2_table/P1_table_row16	cell13		numeric	13	Element II. Line 479. Column 6. Total investment revenue, column 2 plus column 4, per regulation 2411(4) and 2411(4.1). FIP investment revenue. II equals the sum of U to EE minus GG.
+4	P2_table/P1_table_row17	cell3		numeric	13	Element JJ. Line 330. Column 1. Designated value, see note 1. Total value. JJ equals G plus S plus HH.
+4	P2_table/P1_table_row17	cell7		numeric	13	Element JJ. Line 390. Column 3. Non-designated value. Total value. JJ equals G plus S plus HH.
+4	P2_table/P1_table_row17	cell11		numeric	13	Element JJ. Line 450. Column 5. Total value, column 1 plus column 3. Total value. JJ equals G plus S plus HH.
+4	P2_table/P1_table_row18	cell5		numeric	13	Element KK. Line 360. Column 2. Designated investment revenue per regulation 2411(4) and 2411(4.1), see note 1. Total investment revenue. KK equals H plus T plus II.
+4	P2_table/P1_table_row18	cell9		numeric	13	Element KK. Line 420. Column 4. Non-designated investment revenue per regulation 2411(4) and 2411(4.1). Total investment revenue. KK equals H plus T plus II.
+4	P2_table/P1_table_row18	cell13		numeric	13	Element KK. Line 480. Column 6. Total investment revenue, column 2 plus column 4, per regulation 2411(4) and 2411(4.1). Total investment revenue. KK equals H plus T plus II.
+4	PageNumbers	CurrentPage		numeric		
+4	PageNumbers	PageCount		numeric		
+5	P3_table/P3_table_row2	cell3	501	numeric	13	Line 501. Column 1. Prior year. Canadian reserve liabilities, current year from line 145.
+5	P3_table/P3_table_row2	cell5	531	numeric	13	Line 531. Column 2. Current year. Canadian reserve liabilities, current year from line 145.
+5	P3_table/P3_table_row8	cell3	502	numeric	13	Line 502. Column 1. Prior year. C: 8% of liability component, line 501 for prior year or line 531 for current year.
+5	P3_table/P3_table_row8	cell5	532	numeric	13	Line 532. Column 2. Current year. C: 8% of liability component, line 501 for prior year or line 531 for current year.
+5	P3_table/P3_table_row9	cell3	503	numeric	13	Line 503. Column 1. Prior year. D: deferred realized net gains or deferred realized net losses.
+5	P3_table/P3_table_row9	cell5	533	numeric	13	Line 533. Column 2. Current year. D: deferred realized net gains or deferred realized net losses.
+5	P3_table/P3_table_row10	cell3	504	numeric	13	Line 504. Column 1. Prior year. E: investments in capital stock and debt of affiliated financial institutions.
+5	P3_table/P3_table_row10	cell5	534	numeric	13	Line 534. Column 2. Current year. E: investments in capital stock and debt of affiliated financial institutions.
+5	P3_table/P3_table_row11	cell3	505	numeric	13	Line 505. Column 1. Prior year. F: debt in respect of the acquisition of asset from amount E.
+5	P3_table/P3_table_row11	cell5	535	numeric	13	Line 535. Column 2. Current year. F: debt in respect of the acquisition of asset from amount E.
+5	P3_table/P3_table_row12	cell3	506	numeric	13	Line 506. Column 1. Prior year. G: weighted Canadian liabilities, current year amount from line 259.
+5	P3_table/P3_table_row12	cell5	536	numeric	13	Line 536. Column 2. Current year. G: weighted Canadian liabilities, current year amount from line 259.
+5	P3_table/P3_table_row13	cell3	507	numeric	13	Line 507. Column 1. Prior year. H: weighted total liabilities, current year amount from line 219.
+5	P3_table/P3_table_row13	cell5	537	numeric	13	Line 537. Column 2. Current year. H: weighted total liabilities, current year amount from line 219.
+5	P3_table/P3_table_row15	cell3	510	numeric	13	Line 510. Column 1. Prior year. Total [C plus, D minus E plus F, multiplied by, G divided by H].
+5	P3_table/P3_table_row15	cell5	540	numeric	13	Line 540. Column 2. Current year. Total [C plus, D minus E plus F, multiplied by, G divided by H].
+5	P3_table/P3_table_row17	cell3	511	numeric	13	Line 511. Column 1. Prior year. I: insurance business assets.
+5	P3_table/P3_table_row17	cell5	541	numeric	13	Line 541. Column 2. Current year. I: insurance business assets.
+5	P3_table/P3_table_row18	cell3	512	numeric	13	Line 512. Column 1. Prior year. I.1: 90% of the contractual service margin in respect of reinsurance contract held amount.
+5	P3_table/P3_table_row18	cell5	542	numeric	13	Line 542. Column 2. Current year. I.1: 90% of the contractual service margin in respect of reinsurance contract held amount.
+5	P3_table/P3_table_row19	cell3	513	numeric	13	Line 513. Column 1. Prior year. J: insurance business liabilities.
+5	P3_table/P3_table_row19	cell5	543	numeric	13	Line 543. Column 2. Current year. J: insurance business liabilities.
+5	P3_table/P3_table_row20	cell3	514	numeric	13	Line 514. Column 1. Prior year. J.1: 90% of the contractual service margin in respect of insurance contracts.
+5	P3_table/P3_table_row20	cell5	544	numeric	13	Line 544. Column 2. Current year. J.1: 90% of the contractual service margin in respect of insurance contracts.
+5	P3_table/P3_table_row21	cell3	515	numeric	13	Line 515. Column 1. Prior year. K: deferred realized net gains or deferred realized net losses.
+5	P3_table/P3_table_row21	cell5	545	numeric	13	Line 545. Column 2. Current year. K: deferred realized net gains or deferred realized net losses.
+5	P3_table/P3_table_row22	cell3	516	numeric	13	Line 516. Column 1. Prior year. L: general provisions and allowances for impairment of investment property.
+5	P3_table/P3_table_row22	cell5	546	numeric	13	Line 546. Column 2. Current year. L: general provisions and allowances for impairment of investment property.
+5	P3_table/P3_table_row23	cell3	517	numeric	13	Line 517. Column 1. Prior year. M: weighted Canadian liabilities, current year amount from line 259.
+5	P3_table/P3_table_row23	cell5	547	numeric	13	Line 547. Column 2. Current year. M: weighted Canadian liabilities, current year amount from line 259.
+5	P3_table/P3_table_row24	cell3	518	numeric	13	Line 518. Column 1. Prior year. N: weighted total liabilities, current year amount from line 219.
+5	P3_table/P3_table_row24	cell5	548	numeric	13	Line 548. Column 2. Current year. N: weighted total liabilities, current year amount from line 219.
+5	P3_table/P3_table_row25	cell3	520	numeric	13	Line 520. Column 1. Prior year. Total [I minus I.1 minus J plus J.1 plus K plus L, multiplied by, M divided by N].
+5	P3_table/P3_table_row25	cell5	550	numeric	13	Line 550. Column 2. Current year. Total [I minus I.1 minus J plus J.1 plus K plus L, multiplied by, M divided by N].
+5	P3_table/P3_table_row26	cell3	525	numeric	13	Line 525. Column 1. Prior year. The greater amount of, line 510 and line 520 in column 1.
+5	P3_table/P3_table_row26	cell5	555	numeric	13	Line 555. Column 2. Current year. The greater amount of, line 540 and line 550 in column 2.
+5	P3_table/P3_table_row27	cell3	530	numeric	13	Line 530. Column 1. Prior year. CIF at the end of the year, line 501 plus line 525 in column 1.
+5	P3_table/P3_table_row27	cell5	560	numeric	13	Line 560. Column 2. Current year. CIF at the end of the year, line 531 plus line 555 in column 2.
+5	P3_table/P3_table_row28	cell5	570	numeric	13	Line 570. Column 2. Current year. 50% multiplied by, line 530 plus line 560.
+5	P3_table/P3_table_row29	cell5	580	numeric	13	Line 580. Column 2. Current year. Cash-flow adjustment for the year.
+5	P3_table/P3_table_row30	cell5	590	numeric	13	Line 590. Column 2. Current year. Total: mean CIF for the year, line 570 plus line 580.
+5	PageNumbers	CurrentPage		numeric		
+5	PageNumbers	PageCount		numeric		
+6	P4-frm_sf/P4_table/P4_table_row2	cell3	601	numeric	13	Line 601. Column 1. Prior year. Canadian reserve liabilities, CRL, line 154 for the current year.
+6	P4-frm_sf/P4_table/P4_table_row2	cell5	651	numeric	13	Line 651. Column 2. Current year. Canadian reserve liabilities, CRL, line 154 for the current year.
+6	P4-frm_sf/P4_table/P4_table_row5	cell3	602	numeric	13	Line 602. Column 1. Prior year. 8% of liability component, line 601 for prior year.
+6	P4-frm_sf/P4_table/P4_table_row5	cell5	652	numeric	13	Line 652. Column 2. Current year. 8% of liability component, line 651 for current year.
+6	P4-frm_sf/P4_table/P4_table_row6	cell3	603	numeric	13	Line 603. Column 1. Prior year. Canadian deferred realized net gains or deferred realized net losses.
+6	P4-frm_sf/P4_table/P4_table_row6	cell5	653	numeric	13	Line 653. Column 2. Current year. Canadian deferred realized net gains or deferred realized net losses.
+6	P4-frm_sf/P4_table/P4_table_row7	cell3	604	numeric	13	Line 604. Column 1. Prior year. Amount AA, line 602 plus line 603 in column 1.
+6	P4-frm_sf/P4_table/P4_table_row7	cell5	654	numeric	13	Line 654. Column 2. Current year. Amount AA, line 652 plus line 653 in column 2.
+6	P4-frm_sf/P4_table/P4_table_row9	cell3	605	numeric	13	Line 605. Column 1. Prior year. Surplus funds derived from operations at the end of the preceding year.
+6	P4-frm_sf/P4_table/P4_table_row9	cell5	655	numeric	13	Line 655. Column 2. Current year. Surplus funds derived from operations at the end of the preceding year.
+6	P4-frm_sf/P4_table/P4_table_row10	cell3	606	numeric	13	Line 606. Column 1. Prior year. Amount on line 603 to the extent not included on line 605.
+6	P4-frm_sf/P4_table/P4_table_row11	cell5	656	numeric	13	Line 656. Column 2. Current year. Amount on line 653 to the extent not included on line 655.
+6	P4-frm_sf/P4_table/P4_table_row12	cell3	607	numeric	13	Line 607. Column 1. Prior year. Amounts under subparagraph 219(4)(a)(i.1) at the end of the preceding year, see note 2.
+6	P4-frm_sf/P4_table/P4_table_row12	cell5	657	numeric	13	Line 657. Column 2. Current year. Amounts under subparagraph 219(4)(a)(i.1) at the end of the preceding year, see note 2.
+6	P4-frm_sf/P4_table/P4_table_row13	cell3	608	numeric	13	Line 608. Column 1. Prior year. Amounts under subparagraphs 219(4)(a)(ii), (iii), (iv), and (v) at the end of the year, see note 2.
+6	P4-frm_sf/P4_table/P4_table_row13	cell5	658	numeric	13	Line 658. Column 2. Current year. Amounts under subparagraphs 219(4)(a)(ii), (iii), (iv), and (v) at the end of the year, see note 2.
+6	P4-frm_sf/P4_table/P4_table_row14	cell3	610	numeric	13	Line 610. Column 1. Prior year. Amount BB, sum of line 605 to line 607 minus line 608 in column 1.
+6	P4-frm_sf/P4_table/P4_table_row14	cell5	660	numeric	13	Line 660. Column 2. Current year. Amount BB, sum of line 655 to line 657 minus line 658 in column 2.
+6	P4-frm_sf/P4_table/P4_table_row17	cell5	661	numeric	13	Line 661. Column 2. Current year. A: liability for remaining coverage at end of the taxation year.
+6	P4-frm_sf/P4_table/P4_table_row18	cell5	662	numeric	13	Line 662. Column 2. Current year. B: liability for remaining coverage at end of the preceding taxation year.
+6	P4-frm_sf/P4_table/P4_table_row19	cell5	663	numeric	13	Line 663. Column 2. Current year. C: liability for incurred claims at end of the taxation year.
+6	P4-frm_sf/P4_table/P4_table_row20	cell5	664	numeric	13	Line 664. Column 2. Current year. D: liability for incurred claims at end of the preceding taxation year.
+6	P4-frm_sf/P4_table/P4_table_row21	cell5	665	numeric	13	Line 665. Column 2. Current year. E: reinsurance contract held amount at the end of the taxation year.
+6	P4-frm_sf/P4_table/P4_table_row22	cell5	666	numeric	13	Line 666. Column 2. Current year. F: reinsurance contract held amount at the end of the preceding taxation year.
+6	P4-frm_sf/P4_table/P4_table_row23	cell5	667	numeric	13	Line 667. Column 2. Current year. G: investment valuation reserve at the end of the taxation year.
+6	P4-frm_sf/P4_table/P4_table_row24	cell5	668	numeric	13	Line 668. Column 2. Current year. H: investment valuation reserve at the end of the preceding taxation year.
+6	P4-frm_sf/P4_table/P4_table_row25	cell5	670	numeric	13	Line 670. Column 2. Current year. Property and casualty surplus: 7.5% multiplied by, A plus B plus C plus D minus E minus F, plus 50% multiplied by, G plus H.
+6	P4-frm_sf/P4_table/P4_table_row28	cell5		numeric	13	Element V. Line 671. Column 2. Current year. 120% of the margin of assets over liabilities at end of the taxation year.
+6	P4-frm_sf/P4_table/P4_table_row29	cell5		numeric	13	Element W. Line 672. Column 2. Current year. 120% of the margin of assets over liabilities at end of the preceding taxation year.
+6	P4-frm_sf/P4_table/P4_table_row30	cell5	673	numeric	13	Line 673. Column 2. Current year. If no election made under subparagraph (b)(i) of the definition of attributed surplus: 50% x, V + W.
+6	P4-frm_sf/P4_table/P4_table_row31	cell5	674	numeric	13	Line 674. Column 2. Current year. Line 653 in column 2. Subclause (b)(ii)(C)(II). of definition of Canadian investment fund.
+6	P4-frm_sf/P4_table/P4_table_row32	cell5	675	numeric	13	Line 675. Column 2. Current year. Amount CC, line 670 plus line 673 plus line 674.
+6	P4-frm_sf/P4_table/P4_table_row35	cell3		numeric	13	Element X. Line 636. Column 1. Prior year. Line 525, if election made under subparagraph (b)(i) of the definition of attributed surplus.
+6	P4-frm_sf/P4_table/P4_table_row36	cell5		numeric	13	Element Y. Line 676. Column 2. Current year. Line 555, if election made under subparagraph (b)(i) of the definition of attributed surplus.
+6	P4-frm_sf/P4_table/P4_table_row37	cell5	677	numeric	13	Line 677. Column 2. Current year. If election made under subparagraph (b)(i) of the definition of attributed surplus: 50% multiplied by, X plus Y.
+6	P4-frm_sf/P4_table/P4_table_row38	cell5	678	numeric	13	Line 678. Column 2. Current year. Amount DD, line 670 plus line 677.
+6	P4-frm_sf/P4_table/P4_table_row41	cell3	639	numeric	13	Line 639. Column 1. Prior year. The greater of AA, BB or CC.
+6	P4-frm_sf/P4_table/P4_table_row41	cell5	679	numeric	13	Line 679. Column 2. Current year. The greater of AA, BB or CC.
+6	P4-frm_sf/P4_table/P4_table_row42	cell3	640	numeric	13	Line 640. Column 1. Prior year. The greater of AA, BB or DD.
+6	P4-frm_sf/P4_table/P4_table_row42	cell5	680	numeric	13	Line 680. Column 2. Current year. The greater of AA, BB or DD.
+6	P4-frm_sf/P4_table/P4_table_row44	cell3	641	numeric	13	Line 641. Column 1. Prior year. CIF at the end of the year if no election under subparagraph (b)(i) of attributed surplus definition, line 601 plus line 639 in column 1.
+6	P4-frm_sf/P4_table/P4_table_row44	cell5	681	numeric	13	Line 681. Column 2. Current year. CIF at the end of the year if no election under subparagraph (b)(i) of attributed surplus definition, line 651 plus line 679 in column 2.
+6	P4-frm_sf/P4_table/P4_table_row45	cell3	642	numeric	13	Line 642. Column 1. Prior year. CIF at the end of the year if election under subparagraph (b)(i) of attributed surplus definition, line 601 plus line 640 in column 1.
+6	P4-frm_sf/P4_table/P4_table_row45	cell5	682	numeric	13	Line 682. Column 2. Current year. CIF at the end of the year if election under subparagraph (b)(i) of attributed surplus definition, line 651 plus line 680 in column 2.
+6	P4-frm_sf/P4_table/P4_table_row46	cell5	683	numeric	13	Line 683. Column 2. Current year. 50% multiplied by, line 641 plus line 681, or 50% multiplied by, line 642 plus line 682.
+6	P4-frm_sf/P4_table/P4_table_row47	cell5	684	numeric	13	Line 684. Column 2. Current year. Cash-flow adjustment for the year.
+6	P4-frm_sf/P4_table/P4_table_row48	cell5	685	numeric	13	Line 685. Column 2. Current year. Mean CIF for the year, line 683 plus line 684.
+6	PageNumbers	CurrentPage		numeric		
+6	PageNumbers	PageCount		numeric		
+7	P5_table/P5_table_row2	cell3	701	numeric	13	Line 701. Column 1. Prior year. Canadian reserve liability test–life insurance business in Canada.
+7	P5_table/P5_table_row2	cell5	731	numeric	13	Line 731. Column 2. Current year. Canadian reserve liability test–life insurance business in Canada.
+7	P5_table/P5_table_row2	cell7	761	numeric	13	Line 761. Column 3. Mean. Canadian reserve liability test–life insurance business in Canada.
+7	P5_table/P5_table_row3	cell3	702	numeric	13	Line 702. Column 1. Prior year. Canadian reserve liability test–accident and sickness insurance business in Canada.
+7	P5_table/P5_table_row3	cell5	732	numeric	13	Line 732. Column 2. Current year. Canadian reserve liability test–accident and sickness insurance business in Canada.
+7	P5_table/P5_table_row3	cell7	762	numeric	13	Line 762. Column 3. Mean. Canadian reserve liability test–accident and sickness insurance business in Canada.
+7	P5_table/P5_table_row4	cell3	703	numeric	13	Line 703. Column 1. Prior year. Canadian reserve liability test–other insurance businesses in Canada.
+7	P5_table/P5_table_row4	cell5	733	numeric	13	Line 733. Column 2. Current year. Canadian reserve liability test–other insurance businesses in Canada.
+7	P5_table/P5_table_row4	cell7	763	numeric	13	Line 763. Column 3. Mean. Canadian reserve liability test–other insurance businesses in Canada.
+7	P5_table/P5_table_row5	cell7	770	numeric	13	Line 770. Column 3. Mean. Minimum value for the year of property required to be designated, sum of line 761 to line 763.
+7	P5_table/P5_table_row8	cell5	741	numeric	13	Line 741. Column 2. Current year. Value for the year of all equity property.
+7	P5_table/P5_table_row9	cell5	742	numeric	13	Line 742. Column 2. Current year. Equity limit for the year, line 741 multiplied by line 259 divided by line 219.
+7	P5_table/P5_table_row10	cell5	743	numeric	13	Line 743. Column 2. Current year. Value for the year of Canadian equity property designated for the year.
+7	P5_table/P5_table_row11	cell5	744	numeric	13	Line 744. Column 2. Current year. Line 742 minus line 743, amount must not be less than zero.
+7	P5_table/P5_table_row14	cell3	715	numeric	13	Line 715. Column 1. Prior year. Canadian reserve liabilities, CRL, line 154 for current year.
+7	P5_table/P5_table_row14	cell5	745	numeric	13	Line 745. Column 2. Current year. Canadian reserve liabilities, CRL, line 154 for current year.
+7	P5_table/P5_table_row14	cell7	775	numeric	13	Line 775. Column 3. Mean. Canadian reserve liabilities, CRL, line 154 for current year.
+7	P5_table/P5_table_row15	cell7	776	numeric	13	Line 776. Column 3. Mean. 25% of the mean Canadian reserve liabilities for the year, 25% multiplied by line 775.
+7	P5_table/P5_table_row16	cell5	747	numeric	13	Line 747. Column 2. Current year. 25% of property and casualty surplus for the year, 25% multiplied by line 670.
+7	P5_table/P5_table_row17	cell5	748	numeric	13	Line 748. Column 2. Current year. Equity limit for the year, line 747 plus line 776.
+7	P5_table/P5_table_row20	cell5	749	numeric	13	Line 749. Column 2. Current year. Value for the year of all equity property, if election filed under subparagraph (b)(i) of the definition of attributed surplus.
+7	P5_table/P5_table_row21	cell5	751	numeric	13	Line 751. Column 2. Current year. Equity limit for the year, line 749 multiplied by line 259 divided by line 219.
+7	P5_table/P5_table_row22	cell5	752	numeric	13	Line 752. Column 2. Current year. 8% of mean CIF for the yaer, 8% of line 685.
+7	P5_table/P5_table_row23	cell5	753	numeric	13	Line 753. Column 2. Current year. The greater amount of line 751 and line 752.
+7	P5_table/P5_table_row24	cell5	754	numeric	13	Line 754. Column 2. Current year. If no election filed under subparagraph (b)(i) of the definition of attributed surplus, line 752.
+7	P5_table/P5_table_row25	cell3	725	numeric	13	Line 725. Column 1. Prior year. Canadian reserve liabilities, CRL, line 154 for current year, see note 5.
+7	P5_table/P5_table_row25	cell5	755	numeric	13	Line 755. Column 2. Current year. Canadian reserve liabilities, CRL, line 154 for current year, see note 5.
+7	P5_table/P5_table_row25	cell7	785	numeric	13	Line 785. Column 3. Mean. Canadian reserve liabilities, CRL, line 154 for current year, see note 5.
+7	P5_table/P5_table_row26	cell7	786	numeric	13	Line 786. Column 3. Mean. 25% of the mean Canadian reserve liabilities for the year, 25% multiplied by line 785.
+7	P5_table/P5_table_row27	cell5	757	numeric	13	Line 757. Column 2. Current year. 25% of property and casualty surplus for the year, 25% multiplied by line 670.
+7	P5_table/P5_table_row28	cell5	758	numeric	13	Line 758. Column 2. Current year. Equity limit, if election filed under subparagraph (b)(i) of the definition of attributed surplus, line 753 plus line 786 plus line 757.
+7	P5_table/P5_table_row29	cell5	759	numeric	13	Line 759. Column 2. Current year. Equity limit, if no election filed under subparagraph (b)(i) of the definition of attributed surplus, line 754 plus line 786 plus line 757.
+7	P5_table/P5_table_row30	cell5	760	numeric	13	Line 760. Column 2. Current year. Equity limit minus Value for the year of CEP designated, line 758 or 759 minus line 306, cannot be less than 0.
+7	PageNumbers	CurrentPage		numeric		
+7	PageNumbers	PageCount		numeric		
+8	P8-frm_sf/P8_table1/P6_table1_row2	cell3	801	numeric	13	Line 801. Column 1. Total investment revenue, see note 7. Canadian equity property.
+8	P8-frm_sf/P8_table1/P6_table1_row2	cell5	811	numeric	13	Line 811. Column 2. Total value of property, see note 8. Canadian equity property.
+8	P8-frm_sf/P8_table1/P6_table1_row2	cell7	821	numeric		Line 821. Column 3. Average yield per category, column 1 divided by column 2. Canadian equity property.
+8	P8-frm_sf/P8_table1/P6_table1_row2	cell9	831	numeric	13	Line 831. Column 4. Value of property designated, see note 9. Canadian equity property.
+8	P8-frm_sf/P8_table1/P6_table1_row2	cell11	841	numeric	13	Line 841. Column 5. Minimum requirement per category, column 3 multiplied by column 4. Canadian equity property.
+8	P8-frm_sf/P8_table1/P6_table1_row3	cell3	802	numeric	13	Line 802. Column 1. Total investment revenue, see note 7. Other Canadian investment property.
+8	P8-frm_sf/P8_table1/P6_table1_row3	cell5	812	numeric	13	Line 812. Column 2. Total value of property, see note 8. Other Canadian investment property.
+8	P8-frm_sf/P8_table1/P6_table1_row3	cell7	822	numeric		Line 822. Column 3. Average yield per category, column 1 divided by column 2. Other Canadian investment property.
+8	P8-frm_sf/P8_table1/P6_table1_row3	cell9	832	numeric	13	Line 832. Column 4. Value of property designated, see note 9. Other Canadian investment property.
+8	P8-frm_sf/P8_table1/P6_table1_row3	cell11	842	numeric	13	Line 842. Column 5. Minimum requirement per category, column 3 multiplied by column 4. Other Canadian investment property.
+8	P8-frm_sf/P8_table1/P6_table1_row4	cell3	803	numeric	13	Line 803. Column 1. Total investment revenue, see note 7. Foreign investment property.
+8	P8-frm_sf/P8_table1/P6_table1_row4	cell5	813	numeric	13	Line 813. Column 2. Total value of property, see note 8. Foreign investment property.
+8	P8-frm_sf/P8_table1/P6_table1_row4	cell7	823	numeric		Line 823. Column 3. Average yield per category, column 1 divided by column 2. Foreign investment property.
+8	P8-frm_sf/P8_table1/P6_table1_row4	cell9	833	numeric	13	Line 833. Column 4. Value of property designated, see note 9. Foreign investment property.
+8	P8-frm_sf/P8_table1/P6_table1_row4	cell11	843	numeric	13	Line 843. Column 5. Minimum requirement per category, column 3 multiplied by column 4. Foreign investment property.
+8	P8-frm_sf/P8_table1/P6_table1_row6	cell3	804	numeric	13	Line 804. Column 1. Total investment revenue, see note 7. Canadian equity property.
+8	P8-frm_sf/P8_table1/P6_table1_row6	cell5	814	numeric	13	Line 814. Column 2. Total value of property, see note 8. Canadian equity property.
+8	P8-frm_sf/P8_table1/P6_table1_row6	cell7	824	numeric		Line 824. Column 3. Average yield per category, column 1 divided by column 2. Canadian equity property.
+8	P8-frm_sf/P8_table1/P6_table1_row6	cell9	834	numeric	13	Line 834. Column 4. Value of property designated, see note 9. Canadian equity property.
+8	P8-frm_sf/P8_table1/P6_table1_row6	cell11	844	numeric	13	Line 844. Column 5. Minimum requirement per category, column 3 multiplied by column 4. Canadian equity property.
+8	P8-frm_sf/P8_table1/P6_table1_row7	cell3	805	numeric	13	Line 805. Column 1. Total investment revenue, see note 7. Other Canadian investment property.
+8	P8-frm_sf/P8_table1/P6_table1_row7	cell5	815	numeric	13	Line 815. Column 2. Total value of property, see note 8. Other Canadian investment property.
+8	P8-frm_sf/P8_table1/P6_table1_row7	cell7	825	numeric		Line 825. Column 3. Average yield per category, column 1 divided by column 2. Other Canadian investment property.
+8	P8-frm_sf/P8_table1/P6_table1_row7	cell9	835	numeric	13	Line 835. Column 4. Value of property designated, see note 9. Other Canadian investment property.
+8	P8-frm_sf/P8_table1/P6_table1_row7	cell11	845	numeric	13	Line 845. Column 5. Minimum requirement per category, column 3 multiplied by column 4. Other Canadian investment property.
+8	P8-frm_sf/P8_table1/P6_table1_row8	cell7	826	numeric		Line 826. Column 3. Average yield per category, column 1 divided by column 2. Foreign investment property, see note 10.
+8	P8-frm_sf/P8_table1/P6_table1_row8	cell9	836	numeric	13	Line 836. Column 4. Value of property designated, see note 9. Foreign investment property, see note 10.
+8	P8-frm_sf/P8_table1/P6_table1_row8	cell11	846	numeric	13	Line 846. Column 5. Minimum requirement per category, column 3 multiplied by column 4. Foreign investment property, see note 10.
+8	P8-frm_sf/P8_table1/P6_table1_row9	cell11	847	numeric	13	Line 847. Column 5. Minimum requirement per category, column 3 multiplied by column 4. Total minimum required investment revenue, sum line 841 to line 843 or sum of line 844 to line 846.
+8	P8-frm_sf/P8_table1/P6_table1_row10	cell11	848	numeric	13	Line 848. Column 5. Minimum requirement per category, column 3 multiplied by column 4. Less: total investment revenue from designated investment property, see note 11.
+8	P8-frm_sf/P8_table1/P6_table1_row11	cell11	849	numeric	13	Line 849. Column 5. Minimum requirement per category, column 3 multiplied by column 4. Less: amount of cumulative excess account claimed for the tax year.
+8	P8-frm_sf/P8_table1/P6_table1_row12	cell11	850	numeric	13	Line 850. Column 5. Minimum requirement per category, column 3 multiplied by column 4. Additional inclusion per paragraph 138(9)(b), if positive, enter amount on line 439, part 5 of T2 SCH 150, see note 12.
+8	P8-frm_sf/P8_table1/P6_table1_row14	cell3	861	numeric	13	Line 861. Column 1. Total investment revenue, see note 7. Cumulative excess amount at end of the preceding tax year.
+8	P8-frm_sf/P8_table1/P6_table1_row15	cell3	862	numeric	13	Line 862. Column 1. Total investment revenue, see note 7. Less: amount claimed for the tax year.
+8	P8-frm_sf/P8_table1/P6_table1_row16	cell3	863	numeric	13	Line 863. Column 1. Total investment revenue, see note 7. Less: amount expired after seven tax years.
+8	P8-frm_sf/P8_table1/P6_table1_row17	cell3	864	numeric	13	Line 864. Column 1. Total investment revenue, see note 7. Add: current tax year excess amount.
+8	P8-frm_sf/P8_table1/P6_table1_row18	cell3	865	numeric	13	Line 865. Column 1. Total investment revenue, see note 7. Cumulative excess account at end of the current tax year, see note 13.
+8	P6_table2/P6_table2_row1	cell3	871	numeric	13	Line 871. Analysis of balance of account by year of origin. Amount, sixth previous tax year.
+8	P6_table2/P6_table2_row2	cell3	872	numeric	13	Line 872. Analysis of balance of account by year of origin. Amount, fifth previous tax year.
+8	P6_table2/P6_table2_row3	cell3	873	numeric	13	Line 873. Analysis of balance of account by year of origin. Amount, fourth previous tax year.
+8	P6_table2/P6_table2_row4	cell3	873	numeric	13	Line 873. Analysis of balance of account by year of origin. Amount, third previous tax year.
+8	P6_table2/P6_table2_row5	cell3	875	numeric	13	Line 875. Analysis of balance of account by year of origin. Amount, second previous tax year.
+8	P6_table2/P6_table2_row6	cell3	876	numeric	13	Line 876. Analysis of balance of account by year of origin. Amount, first previous tax year.
+8	P6_table2/P6_table2_row7	cell3	877	numeric	13	Line 877. Analysis of balance of account by year of origin. Amount, Current tax year.
+8	P6_table2/P6_table2_row8	cell3	880	numeric	13	Line 880. Total amount of analysis of balance of amount by year of origin.
+8	PageNumbers	CurrentPage		numeric		
+8	PageNumbers	PageCount		numeric		

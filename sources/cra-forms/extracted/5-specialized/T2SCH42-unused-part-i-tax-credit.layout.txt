@@ -1,0 +1,64 @@
+                              Calculation of Unused Part I Tax Credit                                                                                                                Clear Data
+                                       (2011 and later tax years)
+                                                                                                                                                                                      Schedule 42
+                                                                                                    Business number
+                                                                                                                                                                                            Code 1102
+                                                                                                                                                                                       Protected B
+                                                                                                                                                                                     when completed
+
+Name of corporation                                                                                                                                                            Tax year-end
+
+                                                                                                                                                                               Year  Month Day
+
+· Use this schedule if you are a corporation that is a financial institution to calculate the unused Part I tax credit or to ask for a carryback of unused
+
+  Part I tax credit
+
+· Any unused Part I tax credit can be carried back three years and carried forward seven years. Unused Part I tax credits must be applied in order of
+
+  the oldest first
+
+· Refer to subsection 190.1(6) of the federal Income Tax Act when calculating the amount deductible for a corporation's unused Part I tax credit
+
+  where control of the corporation has been acquired between the year in which the credits arose and the year in which you want to claim them
+
+· Attach this schedule to the T2 Corporation Income Tax Return or mail it separately to the tax centre where the return is filed
+
+Part 1 - Calculation of closing balance of unused Part I tax credit
+
+Unused Part I tax credit at the end of the previous tax year. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                A
+
+Unused Part I tax credit expired after seven tax years. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 115
+
+Unused Part I tax credit at the beginning of the tax year (amount A minus line 115) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 120
+
+Unused Part I tax credit transferred on an amalgamation or the windup of a subsidiary . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 220
+
+                                                                                      Subtotal (line 120 plus line 220)                                                                      B
+
+Amount of unused Part I tax credit carried forward from previous years and applied to reduce Part VI tax
+payable in the current year (amount from line 884 of Schedule 38) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 420
+
+Unused Part I tax credit balance (amount B minus line 420) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                     C
+
+Current-year unused Part I tax credit (amount from line 870 of Schedule 38) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 600
+
+                                                                     Subtotal (amount C plus line 600)                                                                                       D
+
+Unused Part I tax credit carried back to previous tax year(s) (complete Part 2 below) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                E
+
+Closing balance of unused Part I tax credit (amount D minus amount E) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 820
+
+Part 2 - Request for carryback of unused Part I tax credit
+
+                        Year  Month Day
+
+ 1st previous tax year                   . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Credit to be applied 901
+2nd previous tax year
+3rd previous tax year                    . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Credit to be applied 902
+                                         . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Credit to be applied 903
+
+                                         Total (enter this amount at line E in Part 1 above)                                                                                                 F
+
+T2 SCH 42 E (21)                         (Ce formulaire est disponible en français.)
+

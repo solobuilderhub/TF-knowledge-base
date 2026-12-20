@@ -1,0 +1,25 @@
+line	caption
+095	If you are a tax exempt corporation, did you file Form T2018, Agreement for tax exempt corporations claiming Yes No the clean electricity investment tax credit?
+099	Did you receive a system evaluation from NRCan?
+160	Clean electricity ITC allocated from partnerships (amount from box 298 of each T5013 slip or from each letter)
+165	Clean electricity ITC (amount A plus line 160)
+200	Last name 202 Position, office, or title
+203	Date (yyyy/mm/dd) Signature of authorized signing officer 204 Telephone number
+300	deemed reasonable efforts under subsection 127.46(16)) in respect of that clean electricity ITC claim? If yes, the rest of this Yes No part does not apply to you. If no, fill out the rest of this part to calculate your labour requirements addition to tax
+305	Wage requirements (subsection 127.46(6)) Number of covered workers paid below the prevailing wage requirements
+310	Total number of days that covered workers were paid below the prevailing wage requirements 6
+315	Wage requirements addition to tax (line 310 multiplied by $20 7)
+320	Total hours of labour required to be performed by apprentices registered in a Red Seal trade
+325	apprenticeship requirements in paragraph 127.46(5)(a) or (b)
+330	Apprenticeship requirements addition to tax (line 320 minus line 325, multiplied by $50 7)
+340	Labour requirements addition to tax (total of lines 315, 330, and 335)
+490	If your compliance period has started, when did you submit your last annual emission intensity compliance report (see subsection 127.491(19))?
+545	Clean electricity ITC recapture allocated from partnerships (amount from box 301 of each T5013 slip or from each letter)
+550	Clean electricity ITC recapture (amount B plus line 545)
+600	Expected emission intensity as documented in the most recent qualified natural gas energy system plan
+605	Date compliance period ended
+610	Average actual emission intensity (see subsection 127.491(1))
+625	subsection 127.491(17) minus
+640	column 6D)
+665	Clean electricity ITC recovery tax (amount C plus line 660)
+760	Total 750 755

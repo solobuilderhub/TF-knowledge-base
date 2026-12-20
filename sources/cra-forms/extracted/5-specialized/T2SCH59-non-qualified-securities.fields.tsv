@@ -1,0 +1,81 @@
+page	part	field	line	kind	digits	speak
+1	Info_sf	Info_inpt-Name		text		Corporation's name.
+1	Info_sf	Info_inpt-Number		text		Business number. 9 digits, 2 letters, and 4 digits.
+1	Info_sf	Info_grp		text		Tax year-end. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Tbl_sf/Table/Row1	Cell1		text		Column 1. Line 100. Name of employee. Row 1.
+1	Tbl_sf/Table/Row1/Cell2/Acq_Date	Date		text		Column 2. Line 200. Date of agreement. Year 4 digits. Month 2 digits. Day 2 digits. Row 1.
+1	Tbl_sf/Table/Row1	Cell3		choice		Column 3. Line 300. Deemed non-qualified securities. Select your option from the drop down menu. Row 1.
+1	Tbl_sf/Table/Row1	Cell4		text	4	Column 4. Line 400. Vesting year. Year 4 digits. Row 1.
+1	Tbl_sf/Table/Row1	Cell5		numeric		Column 5. Line 500. Number of non-qualified securities. Row 1.
+1	Tbl_sf/Table/Row1	Cell6		numeric		Column 6. Line 600. Exercise price per security. Row 1.
+1	Tbl_sf/Table/Row1	Cell7		numeric	12	Column 7. Line 700. Exercise price of non-qualified securities. Column 5 multiplied by column 6. Row 1.
+1	Tbl_sf/Table/Row2	Cell1		text		Column 1. Line 100. Name of employee. Row 2.
+1	Tbl_sf/Table/Row2/Cell2/Acq_Date	Date		text		Column 2. Line 200. Date of agreement. Year 4 digits. Month 2 digits. Day 2 digits. Row 2.
+1	Tbl_sf/Table/Row2	Cell3		choice		Column 3. Line 300. Deemed non-qualified securities. Select your option from the drop down menu. Row 2.
+1	Tbl_sf/Table/Row2	Cell4		text	4	Column 4. Line 400. Vesting year. Year 4 digits. Row 2.
+1	Tbl_sf/Table/Row2	Cell5		numeric		Column 5. Line 500. Number of non-qualified securities. Row 2.
+1	Tbl_sf/Table/Row2	Cell6		numeric		Column 6. Line 600. Exercise price per security. Row 2.
+1	Tbl_sf/Table/Row2	Cell7		numeric	12	Column 7. Line 700. Exercise price of non-qualified securities. Column 5 multiplied by column 6. Row 2.
+1	Tbl_sf/Table/Row3	Cell1		text		Column 1. Line 100. Name of employee. Row 3.
+1	Tbl_sf/Table/Row3/Cell2/Acq_Date	Date		text		Column 2. Line 200. Date of agreement. Year 4 digits. Month 2 digits. Day 2 digits. Row 3.
+1	Tbl_sf/Table/Row3	Cell3		choice		Column 3. Line 300. Deemed non-qualified securities. Select your option from the drop down menu. Row 3.
+1	Tbl_sf/Table/Row3	Cell4		text	4	Column 4. Line 400. Vesting year. Year 4 digits. Row 3.
+1	Tbl_sf/Table/Row3	Cell5		numeric		Column 5. Line 500. Number of non-qualified securities. Row 3.
+1	Tbl_sf/Table/Row3	Cell6		numeric		Column 6. Line 600. Exercise price per security. Row 3.
+1	Tbl_sf/Table/Row3	Cell7		numeric	12	Column 7. Line 700. Exercise price of non-qualified securities. Column 5 multiplied by column 6. Row 3.
+1	Tbl_sf/Table/Row4	Cell1		text		Column 1. Line 100. Name of employee. Row 4.
+1	Tbl_sf/Table/Row4/Cell2/Acq_Date	Date		text		Column 2. Line 200. Date of agreement. Year 4 digits. Month 2 digits. Day 2 digits. Row 4.
+1	Tbl_sf/Table/Row4	Cell3		choice		Column 3. Line 300. Deemed non-qualified securities. Select your option from the drop down menu. Row 4.
+1	Tbl_sf/Table/Row4	Cell4		text	4	Column 4. Line 400. Vesting year. Year 4 digits. Row 4.
+1	Tbl_sf/Table/Row4	Cell5		numeric		Column 5. Line 500. Number of non-qualified securities. Row 4.
+1	Tbl_sf/Table/Row4	Cell6		numeric		Column 6. Line 600. Exercise price per security. Row 4.
+1	Tbl_sf/Table/Row4	Cell7		numeric	12	Column 7. Line 700. Exercise price of non-qualified securities. Column 5 multiplied by column 6. Row 4.
+1	Tbl_sf/Table/Row5	Cell1		text		Column 1. Line 100. Name of employee. Row 5.
+1	Tbl_sf/Table/Row5/Cell2/Acq_Date	Date		text		Column 2. Line 200. Date of agreement. Year 4 digits. Month 2 digits. Day 2 digits. Row 5.
+1	Tbl_sf/Table/Row5	Cell3		choice		Column 3. Line 300. Deemed non-qualified securities. Select your option from the drop down menu. Row 5.
+1	Tbl_sf/Table/Row5	Cell4		text	4	Column 4. Line 400. Vesting year. Year 4 digits. Row 5.
+1	Tbl_sf/Table/Row5	Cell5		numeric		Column 5. Line 500. Number of non-qualified securities. Row 5.
+1	Tbl_sf/Table/Row5	Cell6		numeric		Column 6. Line 600. Exercise price per security. Row 5.
+1	Tbl_sf/Table/Row5	Cell7		numeric	12	Column 7. Line 700. Exercise price of non-qualified securities. Column 5 multiplied by column 6. Row 5.
+1	Tbl_sf/Table/Row6	Cell1		text		Column 1. Line 100. Name of employee. Row 6.
+1	Tbl_sf/Table/Row6/Cell2/Acq_Date	Date		text		Column 2. Line 200. Date of agreement. Year 4 digits. Month 2 digits. Day 2 digits. Row 6.
+1	Tbl_sf/Table/Row6	Cell3		choice		Column 3. Line 300. Deemed non-qualified securities. Select your option from the drop down menu. Row 6.
+1	Tbl_sf/Table/Row6	Cell4		text	4	Column 4. Line 400. Vesting year. Year 4 digits. Row 6.
+1	Tbl_sf/Table/Row6	Cell5		numeric		Column 5. Line 500. Number of non-qualified securities. Row 6.
+1	Tbl_sf/Table/Row6	Cell6		numeric		Column 6. Line 600. Exercise price per security. Row 6.
+1	Tbl_sf/Table/Row6	Cell7		numeric	12	Column 7. Line 700. Exercise price of non-qualified securities. Column 5 multiplied by column 6. Row 6.
+1	Tbl_sf/Table/Row7	Cell1		text		Column 1. Line 100. Name of employee. Row 7.
+1	Tbl_sf/Table/Row7/Cell2/Acq_Date	Date		text		Column 2. Line 200. Date of agreement. Year 4 digits. Month 2 digits. Day 2 digits. Row 7.
+1	Tbl_sf/Table/Row7	Cell3		choice		Column 3. Line 300. Deemed non-qualified securities. Select your option from the drop down menu. Row 7.
+1	Tbl_sf/Table/Row7	Cell4		text	4	Column 4. Line 400. Vesting year. Year 4 digits. Row 7.
+1	Tbl_sf/Table/Row7	Cell5		numeric		Column 5. Line 500. Number of non-qualified securities. Row 7.
+1	Tbl_sf/Table/Row7	Cell6		numeric		Column 6. Line 600. Exercise price per security. Row 7.
+1	Tbl_sf/Table/Row7	Cell7		numeric	12	Column 7. Line 700. Exercise price of non-qualified securities. Column 5 multiplied by column 6. Row 7.
+1	Tbl_sf/Table/Row8	Cell1		text		Column 1. Line 100. Name of employee. Row 8.
+1	Tbl_sf/Table/Row8/Cell2/Acq_Date	Date		text		Column 2. Line 200. Date of agreement. Year 4 digits. Month 2 digits. Day 2 digits. Row 8.
+1	Tbl_sf/Table/Row8	Cell3		choice		Column 3. Line 300. Deemed non-qualified securities. Select your option from the drop down menu. Row 8.
+1	Tbl_sf/Table/Row8	Cell4		text	4	Column 4. Line 400. Vesting year. Year 4 digits. Row 8.
+1	Tbl_sf/Table/Row8	Cell5		numeric		Column 5. Line 500. Number of non-qualified securities. Row 8.
+1	Tbl_sf/Table/Row8	Cell6		numeric		Column 6. Line 600. Exercise price per security. Row 8.
+1	Tbl_sf/Table/Row8	Cell7		numeric	12	Column 7. Line 700. Exercise price of non-qualified securities. Column 5 multiplied by column 6. Row 8.
+1	Tbl_sf/Table/Row9	Cell1		text		Column 1. Line 100. Name of employee. Row 9.
+1	Tbl_sf/Table/Row9/Cell2/Acq_Date	Date		text		Column 2. Line 200. Date of agreement. Year 4 digits. Month 2 digits. Day 2 digits. Row 9.
+1	Tbl_sf/Table/Row9	Cell3		choice		Column 3. Line 300. Deemed non-qualified securities. Select your option from the drop down menu. Row 9.
+1	Tbl_sf/Table/Row9	Cell4		text	4	Column 4. Line 400. Vesting year. Year 4 digits. Row 9.
+1	Tbl_sf/Table/Row9	Cell5		numeric		Column 5. Line 500. Number of non-qualified securities. Row 9.
+1	Tbl_sf/Table/Row9	Cell6		numeric		Column 6. Line 600. Exercise price per security. Row 9.
+1	Tbl_sf/Table/Row9	Cell7		numeric	12	Column 7. Line 700. Exercise price of non-qualified securities. Column 5 multiplied by column 6. Row 9.
+1	Tbl_sf/Table/Row10	Cell1		text		Column 1. Line 100. Name of employee. Row 10.
+1	Tbl_sf/Table/Row10/Cell2/Acq_Date	Date		text		Column 2. Line 200. Date of agreement. Year 4 digits. Month 2 digits. Day 2 digits. Row 10.
+1	Tbl_sf/Table/Row10	Cell3		choice		Column 3. Line 300. Deemed non-qualified securities. Select your option from the drop down menu. Row 10.
+1	Tbl_sf/Table/Row10	Cell4		text	4	Column 4. Line 400. Vesting year. Year 4 digits. Row 10.
+1	Tbl_sf/Table/Row10	Cell5		numeric		Column 5. Line 500. Number of non-qualified securities. Row 10.
+1	Tbl_sf/Table/Row10	Cell6		numeric		Column 6. Line 600. Exercise price per security. Row 10.
+1	Tbl_sf/Table/Row10	Cell7		numeric	12	Column 7. Line 700. Exercise price of non-qualified securities. Column 5 multiplied by column 6. Row 10.
+1	Tbl_sf/Table/Row11	Cell1		text		Column 1. Line 100. Name of employee. Row 11.
+1	Tbl_sf/Table/Row11/Cell2/Acq_Date	Date		text		Column 2. Line 200. Date of agreement. Year 4 digits. Month 2 digits. Day 2 digits. Row 11.
+1	Tbl_sf/Table/Row11	Cell3		choice		Column 3. Line 300. Deemed non-qualified securities. Select your option from the drop down menu. Row 11.
+1	Tbl_sf/Table/Row11	Cell4		text	4	Column 4. Line 400. Vesting year. Year 4 digits. Row 11.
+1	Tbl_sf/Table/Row11	Cell5		numeric		Column 5. Line 500. Number of non-qualified securities. Row 11.
+1	Tbl_sf/Table/Row11	Cell6		numeric		Column 6. Line 600. Exercise price per security. Row 11.
+1	Tbl_sf/Table/Row11	Cell7		numeric	12	Column 7. Line 700. Exercise price of non-qualified securities. Column 5 multiplied by column 6. Row 11.

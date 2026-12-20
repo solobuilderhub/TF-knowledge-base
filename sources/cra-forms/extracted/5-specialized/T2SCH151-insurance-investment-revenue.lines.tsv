@@ -1,0 +1,12 @@
+line	caption
+115	Subtotal (A minus A.1 plus A.2 plus A.3 minus B minus C plus D)
+124	Total reserve liabilities (sum of line 115 to line 122)
+257	Subtotal (lines 215, 235, 255, 275 multiplied by weighting factor) 217 237
+219	Total (line 217 plus line 237 in column 1)
+450	Total Value (JJ equals G plus S plus HH) 330 390
+480	Total Investment Revenue (KK equals H plus T plus II) 360 420
+510	Total [C plus ((D minus E plus F) multiplied by (G divided by H))]
+520	Total [(I minus I.1 minus J plus J.1 plus K plus L) multiplied by (M divided by N)]
+580	Total: Mean CIF for the year (line 570 plus line
+847	Total minimum required investment revenue
+880	Total

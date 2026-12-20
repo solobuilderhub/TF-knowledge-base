@@ -1,0 +1,574 @@
+                                                                                                                                          Clear Data
+
+                                                                                                                                                                      Schedule 151
+                                                                                                                                                                                                Code 2303
+
+                                                                                                                                                                        Protected B
+                                                                                                                                                                                         when completed
+
+       Investment Revenue From Designated Insurance Property for Insurance Companies
+                                                (2023 and later tax years)
+
+Corporation's name                                                                            Business number                                 Tax year-end
+                                                                                                                                          Year Month Day
+
+· Use this schedule to calculate amounts for the mean Canadian investment fund, gross investment revenue from designated investment property, and the
+
+  minimum revenue test for income tax purposes from an insurance business carried on in Canada by non-resident insurers, all resident life insurance
+  companies carrying on an insurance business in Canada and a country other than Canada and resident fraternal benefit societies carrying on an insurance
+  business in Canada and a country other than Canada.
+
+· This schedule constitutes prescribed information in prescribed form as required to be filed with the Minister as part of the return of income for the tax year as
+
+  set out in subsection 150(1) of the Income Tax Act.
+
+· As of 2023, net income or loss from Canadian operations is reported on page 70.022 of the Life Supervisory Quarterly return or page 92.22 of the P&C
+
+  Supervisory Quarterly return (find more information about this return at osfi-bsif.gc.ca). Fraternal benefit societies should only include net income or loss from
+  the insurance funds. Activity in fraternal and other funds should be omitted.
+
+· All insurance companies and fraternal benefit societies carrying on business in Canada need to complete Schedule 150, Net Income (loss) for Income Tax
+
+  Purposes for Insurance Companies.
+
+· All resident companies and fraternal benefit societies operating a life insurance business in Canada and a country other than Canada, and all non-resident
+
+  companies operating an insurance business in Canada need to complete Schedule 151.
+
+· All legislative references are to the Income Tax Act or where appropriate, the Income Tax Regulations.
+· File the following documents with your T2 Corporation Income Tax Return:
+
+ - a copy of this schedule
+ - a copy of schedule T2 SCH 150
+
+Part 1 - Total reserve liabilities and Canadian reserve                                                           1                       2
+           liabilities - Regulations 2400(1) and 8600
+
+                                                                                                             Line Total reserve Line Canadian reserve
+
+                                                                                                                  liabilities (TRL)       liabilities (CRL)
+
+A: Liabilities in respect of insurance policies
+
+Insurance contract liabilities                                                                               101                     131                     X
+
+Investment contract liabilities                                                                              102                     132                     Y
+
+Other liabilities                                                                                            103                     133                     Z
+
+                                                                 A equals X plus Y plus Z
+
+A.1: Insurance contract asset amounts in respect of amount A                                                 105                     135
+
+A.2: Funds withheld amounts in respect of reinsurance in respect of amount A                                 106                     136
+
+A.3: Amounts recoverable under a funds withheld arrangement in respect of the reinsurance of a risk in 107 137
+      respect of amount A
+
+B: 90% of the Contractual service margin in respect of amount A                                              108                     138
+
+C: Reinsurance contract held amount in respect of amount A                                                   109                     139
+
+D: 90% of the Contractual service margin in respect of amount C                                              110                     140
+
+                                 Subtotal (A minus A.1 plus A.2 plus A.3 minus B minus C plus D) 115                                 145
+
+Appropriations of surplus
+
+Negative reserves                                                                                            120                     150
+
+Reserves required by other jurisdictions                                                                     121
+
+Other                                                                                                        122                     152
+
+                                                 Total reserve liabilities (sum of line 115 to line 122) 124
+
+                                                 Canadian reserve liabilities (sum of line 145 to line 152)                          154
+
+T2 SCH 151 E (25)                                (Ce formulaire est disponible en français.)                      Page 1 of 8
+                                                                                                                                                Clear Data
+                                                                                                                            Protected B when completed
+
+Part 1 - Weighted total liabilities and                                 1                        2                       3                        4
+           weighted Canadian liabilities
+           Regulation 2400(1) (continued)                 Line Weighted total Line Weighted total Line Weighted Line Weighted
+
+                                                                        liabilities              liabilities             Canadian                 Canadian
+
+                                                                        Life, accident and       Annuity and other       liabilities              liabilities
+
+                                                                        sickness                                         Life, accident and       Annuity and other
+
+                                                                                                                         sickness
+
+A: Liabilities in respect of life, accident and sickness
+
+   insurance policies
+C: Liabilities in respect of life, accident and sickness
+
+   insurance policies 201 241
+
+D: 90% of the Contractual service margin in respect of C 202                                                        242
+
+E: Reinsurance contract held amount in respect of C       203                                                       243
+
+F: 90% of the Contractual service margin in respect of E 204                                                        244
+
+                   A equals C minus D minus E plus F 215                                                            255
+
+B: Liabilities in respect of insurance policies other
+
+than liabilities in respect of A
+
+G: Liabilities in respect of insurance policies other                                       221                                              261
+
+insurance policies in respect of C
+
+H: 90% of the Contractual service margin in respect of G                                    222                                              262
+
+I: Reinsurance contract held amount in respect of G                                         223                                              263
+
+J: 90% of the Contractual service margin in respect of I                                    224                                              264
+
+                   B equals G minus H minus I plus J                                        235                                              275
+
+Weighting factor                                                        3                        1                       3                        1
+
+Subtotal (lines 215, 235, 255, 275 multiplied by weighting factor) 217                      237                     257                      277
+
+                   Total (line 217 plus line 237 in column 1) 219 259
+                           (line 257 plus line 277 in column 3)
+
+T2 SCH 151 E (25)                                                                                                                                 Page 2 of 8
+                                                                                                                                                                                              Clear Data
+                                                                                                                                                                          Protected B when completed
+
+Part 2 - Summary of investment                             1                  2                                 3                         4               5                                  6
+           property - Regulations                                                                      Non-designated  Line Non-designated Line    Total value            Line Total investment
+           2400(1), 2401 and 2411         Line Designated value Line Designated Line                                                             (column 1 plus
+                                                                                                              value          investment revenue     column 3)                           revenue
+                                                           (see note 1)       investment revenue                                 per Regulation                                    (column 2 plus
+                                                                                                                                  2411(4) and                                       column 4) per
+                                                                              per Regulation                                        2411(4.1)                                    Regulation 2411(4)
+                                                                                                                                                                                    and 2411(4.1)
+                                                                              2411(4) and
+
+                                                                              2411(4.1)
+
+                                                                              (see note 1)
+
+Canadian equity property (CEP)
+
+Shares                                    301                            331                      361                  391  421                                           451                        A
+
+Income bonds and debentures               302                            332                      362                  392  422                                           452                        B
+
+Shares of affiliated corporations         303                            333                      363                  393  423                                           453                        C
+
+Interests in partnerships and trusts      304                            334                      364                  394  424                                           454                        D
+
+Amounts due or accrued                    305                                                     365                       425                                                                      E
+
+Related expenses                                                         335                                           395                                                455                        F
+
+               CEP Value (G equals the sum of A to E) 306                                         366                       426                                                                      G
+
+                                 CEP Investment Revenue 336 396 456 H
+                   (H equals the sum of A to D minus F)
+
+Other Canadian investment property (CIP)
+
+Real property                             307                            337                      367                  397  427                                           457                        I
+
+Depreciable property                      308                            338                      368                  398  428                                           458                        J
+
+Mortgage, hypothec, other indebtedness    309                            339                      369                  399  429                                           459                        K
+
+Resource properties                       310                            340                      370                  400  430                                           460                        L
+
+Deposit balances                          311                            341                      371                  401  431                                           461                        M
+
+Bonds, debentures and other indebtedness  312                            342                      372                  402  432                                           462                        N
+
+Shares of affiliated corporations         313                            343                      373                  403  433                                           463                        O
+
+Interests in partnerships and trusts      314                            344                      374                  404  434                                           464                        P
+
+Amounts due or accrued                    315                                                     375                       435                                                                      Q
+
+Related expenses                                                         345                                           405                                                465                        R
+
+               CIP Value (S equals the sum of I to Q) 316                                         376                       436                                                                      S
+
+                                CIP Investment Revenue 346 406 466 T
+                   (T equals the sum of I to P minus R)
+
+Note 1: Non-investment property deemed to be designated by regulation 2401(6) is not included in Part 2. Report income from these properties in T2 SCH 150, on line 438.
+
+T2 SCH 151 E (25)                                                                                                                                                              Page 3 of 8
+                                                                                                                                                                                              Clear Data
+                                                                                                                                                                          Protected B when completed
+
+Part 2 - Summary of investment                                      1                  2                                 3                         4               5                         6
+           property - Regulations                                                                               Non-designated  Line Non-designated Line    Total value   Line Total investment
+           2400(1), 2401 and 2411                              Line Designated value Line Designated Line                                                 (column 1 plus
+           (continued)                                                                                                 value          investment revenue     column 3)                  revenue
+                                                                    (see note 1)       investment revenue                                 per Regulation                           (column 2 plus
+                                                                                                                                           2411(4) and                              column 4) per
+                                                                                       per Regulation                                        2411(4.1)                           Regulation 2411(4)
+                                                                                                                                                                                    and 2411(4.1)
+                                                                                       2411(4) and
+
+                                                                                       2411(4.1)
+
+                                                                                       (see note 1)
+
+Foreign investment property (FIP)
+
+Shares                                                         317                347                      377                  407  437                                  467                        U
+
+Income bonds and debentures                                    318                348                      378                  408  438                                  468                        V
+
+Shares of affiliated corporations                              319                349                      379                  409  439                                  469                        W
+
+Interests in partnerships and trusts                           320                350                      380                  410  440                                  470                        X
+
+Real property                                                  321                351                      381                  411  441                                  471                        Y
+
+Depreciable property                                           322                352                      382                  412  442                                  472                        Z
+
+Mortgage, hypothec, other indebtedness                         323                353                      383                  413  443                                  473                        AA
+
+Resource properties                                            324                354                      384                  414  444                                  474                        BB
+
+Deposit balances                                               325                355                      385                  415  445                                  475                        CC
+
+Bonds, debentures, or other indebtedness                       326                356                      386                  416  446                                  476                        DD
+
+Other property acquired to earn gross investment income 327                       357                      387                  417  447                                  477                        EE
+
+Amounts due or accrued                                         328                                         388                       448                                                             FF
+
+Related expenses                                                                  358                                           418                                       478                        GG
+
+        FIP Value (HH equals the sum of U to FF) 329                                                       389                       449                                                             HH
+
+                            FIP Investment Revenue 359 419 479 II
+        (II equals the sum of U to EE minus GG)
+
+        Total Value (JJ equals G plus S plus HH) 330                                                       390                       450                                                             JJ
+
+        Total Investment Revenue (KK equals H plus T plus II)                     360                                           420                                       480                        KK
+
+Note 1: Non-investment property deemed to be designated by regulation 2401(6) is not included in Part 2. Report income from these properties in T2 SCH 150, on line 438.
+
+T2 SCH 151 E (25)                                                                                                                                                              Page 4 of 8
+                                                                                                                                           Clear Data
+                                                                                                                       Protected B when completed
+
+Part 3 - Mean Canadian investment fund (CIF)                                                                                1                         2
+           Regulations 2400(1) and 2412 Line                                                                           Prior year  Line Current year
+           Life insurer resident in Canada
+
+Liability component amount
+
+Canadian reserve liabilities (current year from line 145)                                                         501              531
+
+Equity component amount
+
+C: 8% of liability component (line 501 for prior year or line 531 for current year)                               502              532
+                                                                                                                                   533
+D: Deferred realized net gains or deferred realized net losses                                                    503              534
+                                                                                                                                   535
+E: Investments in capital stock and debt of affiliated financial institutions                                     504              536
+                                                                                                                                   537
+F: Debt in respect of the acquisition of asset from amount E                                                      505              540
+
+G: Weighted Canadian liabilities (current year amount from line 259)                                              506              541
+                                                                                                                                   542
+H: Weighted total liabilities (current year amount from line 219)                                                 507              543
+                                                                                                                                   544
+                                   Total [C plus ((D minus E plus F) multiplied by (G divided by H))] 510                          545
+                                                                                                                                   546
+I: Insurance business assets                                                                                      511              547
+                                                                                                                                   548
+I.1: 90% of the Contractual service margin in respect of Reinsurance Contract Held Amount                         512              550
+                                                                                                                                   555
+J: Insurance business liabilities                                                                                 513              560
+                                                                                                                                   570
+J.1: 90% of the Contractual service margin in respect of insurance contracts                                      514              580
+                                                                                                                                   590
+K: Deferred realized net gains or deferred realized net losses                                                    515
+
+L: General provisions and allowances for impairment of investment property                                        516
+
+M: Weighted Canadian liabilities (current year amount from line 259)                                              517
+
+N: Weighted total liabilities (current year amount from line 219)                                                 518
+
+                   Total [(I minus I.1 minus J plus J.1 plus K plus L) multiplied by (M divided by N)] 520
+
+The greater amount of: (line 510 and line 520 in column 1) (line 540 and line 550 in column 2) 525
+
+CIF at the end of the year (line 501 plus line 525 in column 1) (line 531 plus line 555 in column 2) 530
+
+                                                                   50% multiplied by (line 530 plus line 560)
+
+Cash-flow adjustment for the year
+
+                                                           Total: Mean CIF for the year (line 570 plus line 580)
+
+T2 SCH 151 E (25)                                                                                                                       Page 5 of 8
+                                                                                                                                                                 Clear Data
+                                                                                                                                             Protected B when completed
+
+    Part 4 - Mean Canadian investment fund - Regulations                                                                         1                2
+                2400(1) and 2412 - Non-resident insurer
+                                                                                                                           Line  Prior year  Line Current year
+Liability component amount
+Canadian reserve liabilities (CRL) (line 154 for the current year)                                                         601               651
+
+Equity component amount
+
+8% of liability component (line 601 for prior year or line 651 for current year)                                           602               652
+
+Canadian deferred realized net gains or deferred realized net losses                                                       603               653
+
+                   Amount AA (line 602 plus line 603 in column 1) (line 652 plus line 653 in column 2) 604                                   654                     AA
+
+Surplus funds derived from operations at the end of the preceding year                                                     605               655
+
+Amount on line 603 to the extent not included on line 605                                                                  606
+
+Amount on line 653 to the extent not included on line 655                                                                                    656
+                                                                                                                                             657
+Amounts under subparagraph 219(4)(a)(i.1) at the end of the preceding year (see note 2)                                    607               658
+
+Amounts under subparagraphs 219(4)(a)(ii), (iii), (iv), and (v) at the end of the year (see note 2)                        608
+
+                                   Amount BB (sum of line 605 to line 607 minus line 608 in column 1) 610                                    660                     BB
+                                                    (sum of line 655 to line 657 minus line 658 in column 2)
+
+Attributed surplus for the year (see note 3)
+
+A: Liability for remaining coverage at end of the taxation year                                                                              661
+
+B: Liability for remaining coverage at end of the preceding taxation year                                                                    662
+
+C: Liability for incurred claims at end of the taxation year                                                                                 663
+
+D: Liability for incurred claims at end of the preceding taxation year                                                                       664
+
+E: Reinsurance contract held amount at the end of the taxation year                                                                          665
+
+F: Reinsurance contract held amount at the end of the preceding taxation year                                                                666
+
+G: Investment valuation reserve at the end of the taxation year                                                                              667
+
+H: Investment valuation reserve at the end of the preceding taxation year                                                                    668
+
+                                                                           Property and casualty surplus:                                    670
+
+7.5% multiplied by (A plus B plus C plus D minus E minus F) plus 50% multiplied by (G plus H)
+
+If no election made under subparagraph (b)(i) of attributed surplus definition                                                               671                     V
+120% of the margin of assets over liabilities at end of the taxation year
+120% of the margin of assets over liabilities at end of the preceding taxation year                                                          672                     W
+If no election made under subparagraph (b)(i) of the definition of attributed surplus: 50% x (V + W)
+Line 653 in column 2 (subclause (b)(ii)(C)(II) of definition of Canadian Investment Fund)                                                    673
+
+                                                                         Amount CC (line 670 plus line 673 plus line 674)                    674
+
+                                                                                                                                             675                     CC
+
+If election made under subparagraph (b)(i) of attributed surplus definition (see note 4)
+
+Line 525, if election made under subparagraph (b)(i) of the definition of attributed surplus                               636                                       X
+
+Line 555, if election made under subparagraph (b)(i) of the definition of attributed surplus                                                 676                     Y
+
+If election made under subparagraph (b)(i) of the definition of attributed surplus: 50% multiplied by (X plus Y)                             677
+
+                                                                        Amount DD (line 670 plus line 677)                                   678                     DD
+
+Equity component (see note 3)                                                                                              639               679
+  The greater of AA, BB or CC
+  The greater of AA, BB or DD                                                                                              640               680
+
+CIF at the end of the year if no election under subparagraph (b)(i) of attributed surplus definition 641 681
+(line 601 plus line 639 in column 1) (line 651 plus line 679 in column 2)
+
+CIF at the end of the year if election under subparagraph (b)(i) of attributed surplus definition 642 682
+(line 601 plus line 640 in column 1) (line 651 plus line 680 in column 2)
+
+                   50% multiplied by (line 641 plus line 681) or 50% multiplied by (line 642 plus line 682)                                  683
+
+Cash-flow adjustment for the year                                                                                                            684
+
+                                                              Mean CIF for the year (line 683 plus line 684)                                 685
+
+Note 2: If an election is filed under subsection 219(4) or 219(5.2).
+
+Note 3: Reg 2412(1)(a)(ii)(B) - CIF at end of prior tax year determined as if attributed surplus for preceding year were its attributed surplus for current year.
+
+Note 4: If an election is filed under subparagraph (b)(i) of the definition of attributed surplus, insurers must also complete line 502 to line 525 and line 532 to
+           line 555 of Part 3.
+
+T2 SCH 151 E (25)                                                                                                                                 Page 6 of 8
+                                                                                                                                                 Clear Data
+                                                                                                                             Protected B when completed
+
+Part 5 - Designation tests - Regulations 2400(1),                                                        1                2                    3
+           2401(2) and 2401(4)                                                                                                               Mean
+                                                                                                   Line  Prior year  Line Current year Line
+
+Canadian reserve liability test
+
+Canadian reserve liability test-life insurance business in Canada                                  701               731     761
+
+Canadian reserve liability test-Accident and sickness insurance business in Canada                 702               732     762
+
+Canadian reserve liability test-Other insurance businesses in Canada                               703               733     763
+
+Minimum value for the year of property required to be designated 770
+(sum of line 761 to line 763)
+
+Equity Limit Test-life insurer resident in Canada
+
+Value for the year of all equity property                                                                            741
+
+Equity limit for the year (line 741 multiplied by line 259 divided by line 219)                                      742
+
+Value for the year of Canadian equity property designated for the year                                               743
+
+                   Line 742 minus line 743 (amount must not be less than zero)                                       744
+
+Equity limit test-non-resident insurer
+
+Canadian reserve liabilities (CRL) (line 154 for current year)                                     715               745     775
+
+                   25% of the mean Canadian reserve liabilities for the year 776
+                                                             (25% multiplied by line 775)
+
+                   25% of property and casualty surplus for the year 747
+                                                   (25% multiplied by line 670)
+
+                                 Equity limit for the year (line 747 plus line 776)                                  748
+
+Equity limit test-non-resident life insurer
+
+Value for the year of all equity property, if election filed under subparagraph (b)(i) 749
+of the definition of attributed surplus
+
+Equity limit for the year (line 749 multiplied by line 259 divided by line 219)                                      751
+
+                                 8% of mean CIF for the year (8% of line 685)                                        752
+
+                                 The greater amount of line 751 and line 752                                         753
+
+If no election filed under subparagraph (b)(i) of the definition of attributed surplus (line 752)                    754
+
+Canadian reserve liabilities (CRL) (line 154 for current year) (see note 5)                        725               755     785
+
+                   25% of the mean Canadian reserve liabilities for the year 786
+                                                             (25% multiplied by line 785)
+
+                   25% of property and casualty surplus for the year 757
+                                                   (25% multiplied by line 670)
+
+Equity limit, if election filed under subparagraph (b)(i) of the definition of attributed 758
+surplus (line 753 plus line 786 plus line 757)
+
+Equity limit, if no election filed under subparagraph (b)(i) of the definition of 759
+attributed surplus (line 754 plus line 786 plus line 757)
+
+                   Equity limit minus Value for the year of CEP designated 760
+                        (line 758 or 759 minus line 306) (cannot be less than 0)
+
+Note 5: Line 725 and line 755 are to be calculated on the assumption that the insurer carried on only a property and casualty (P&C) insurance business
+           during the year.
+
+T2 SCH 151 E (25)                                                                                                                            Page 7 of 8
+                                                                                                                                                                                       Clear Data
+
+                                                                                                                                                                       Protected B when completed
+
+Part 6 - Minimum revenue test - Regulation 2411                                                      1                2            3                                4                          5
+                                                                                  Line Total investment Line  Total value of                                                              Minimum
+                                                                                                                              Line Average yield Line Value of property Line            requirement
+                                                                                                revenue          property                                                              per category
+                                                                                             (see note 7)     (see note 8)         per category                     designated           (column 3
+                                                                                                                                                                                       multiplied by
+                                                                                                                                   (column 1 divided                (see note 9)         column 4)
+
+                                                                                                                                   by column 2)
+
+Method 1
+
+Canadian equity property                                                          801  811                                    821                     831                         841
+
+Other Canadian investment property                                                802  812                                    822                     832                         842
+
+Foreign investment property                                                       803  813                                    823                     833                         843
+
+Method 2 (see note 6)
+
+Canadian equity property                                                          804  814                                    824                     834                         844
+
+Other Canadian investment property                                                805  815                                    825                     835                         845
+
+Foreign investment property (see note 10)                                                                                     826                     836                         846
+
+                                   Total minimum required investment revenue 847
+                          (sum line 841 to line 843 or sum of line 844 to line 846)
+
+Less: Total investment revenue from designated investment property (see note 11)                                                                                                  848
+
+Less: Amount of cumulative excess account claimed for the tax year                                                                                                                849
+
+Additional inclusion per paragraph 138(9)(b)(if positive, enter amount on line 439, 850
+Part 5 of T2 SCH 150) (see note 12)
+
+Cumulative excess amount
+
+Cumulative excess amount at end of the preceding tax year                         861
+
+Less: Amount claimed for the tax year                                             862
+
+Less: Amount expired after seven tax years                                        863
+
+Add: Current tax year excess amount                                               864
+
+Cumulative excess account at end of the current tax year (see note 13)            865
+
+Analysis of balance of account by year of origin
+
+Year of origin                         Amount
+
+6th previous tax year 871
+
+5th previous tax year 872
+
+4th previous tax year 873
+
+3rd previous tax year 874
+
+2nd previous tax year 875
+
+1st previous tax year 876
+
+Current tax year       877
+
+                   Total 880
+
+Note 6: Method 2 may be used if the value for the year of designated foreign investment property is not greater than 5% of the mean CIF and the insurer so elects.
+Note 7: Amounts from Part 2, column 6, lines 456, 466 and 479 respectively.
+Note 8: Amounts from Part 2, column 5, lines 426, 436 and 449 respectively.
+Note 9: Amounts from Part 2, column 1, lines 306, 316 and 329 respectively.
+Note 10: Apply the average yield for other Canadian investment property to the value of designated foreign investment property.
+Note 11: Amount from Part 2, column 2, line 360.
+Note 12: If line 850 is a negative amount, add the absolute value of this amount to the current year excess amount at line 864.
+Note 13: Line 865 is the total of line 861 minus line 862, minus line 863, plus line 864.
+
+T2 SCH 151 E (25)                                                                                                                                                                      Page 8 of 8
+

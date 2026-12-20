@@ -1,0 +1,18 @@
+page	part	field	line	kind	digits	speak
+1	Ident	Corp_name		text		Corporation's name.
+1	Ident	BN		text		Business number. 9 digits, 2 letters, and 4 digits.
+1	Ident/Tax_y-e	DateYYYYMMDD_Comb		text		Tax year-end. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Content/Line_200	Input_200	200	numeric	12	Line 200. Total fair market value, FMV, of your equity, other than substantive debt, that you redeemed, acquired or cancelled in the tax year. See note 1.
+1	Content/Amount_A	Input_A		numeric	12	Amount A. Total FMV of your equity, other than substantive debt, redeemed, acquired or cancelled in a reorganization transaction, see note 2, in the tax year.
+1	Content/Amount_B	Input_B		numeric	12	Amount B. Total FMV of any equity consideration received by the equity holder for the equity that was redeemed, acquired or cancelled in a reorganization transaction in the tax year. See note 3.
+1	Content/Line_205	Input1_205	205	numeric	12	Line 205. Subtotal. Amount A minus amount B. If negative, enter 0. Instance 1.
+1	Content/Line_205	Input2_205	205	numeric	12	Line 205. Instance 2.
+1	Content/Amount_C	Input_C		numeric	12	Amount C. Subtotal. Line 200 plus line 205.
+1	Content/Amount_D	Input_D		numeric	12	Amount D. Total FMV of your equity, other than substantive debt, issued in a qualifying issuance in the tax year.
+1	Content/Amount_E	Input_E		numeric	12	Amount E. Total FMV of your equity, other than substantive debt, disposed of in the tax year by a specified affiliate. See note 4.
+1	Content/Line_210	Input1_210	210	numeric	12	Line 210. Subtotal. Amount D plus amount E. Instance 1.
+1	Content/Line_210	Input2_210	210	numeric	12	Line 210. Instance 2.
+1	Content/Amount_F	Input_F		numeric	12	Amount F. Subtotal. Amount C minus line 210. If negative, enter 0.
+1	Content/Amount_G	Input_G		numeric	12	Amount G. Part II.2 tax on repurchases of equity. Amount F multiplied by 2%. See note 5. Enter amount G on line 705 of the T2 return.
+1	PageNumbers	CurrentPage		numeric		
+1	PageNumbers	PageCount		numeric		

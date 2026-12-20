@@ -1,0 +1,375 @@
+                                 Clean Hydrogen Investment Tax Credit                                                                                       Clear Data
+                                          (2023 and later tax years)
+                                                                                                                                                              Schedule 74
+                                                                                                        Business number                                            Code 2302
+
+                                                                                                                                                               Protected B
+                                                                                                                                                            when completed
+
+Corporation's name                                                                                                                               Tax year-end
+
+                                                                                                                                                 Year       Month Day
+
+· Use this schedule to calculate your clean hydrogen investment tax credit (ITC) if you are a taxable Canadian corporation or a taxable Canadian corporation that
+
+  is a member of a partnership that acquired eligible clean hydrogen property after March 27, 2023, and before January 1, 2035, that became available for use in
+
+  respect of a qualified clean hydrogen project during that period.
+
+· File a separate schedule for each project that is assigned a project code by Natural Resources Canada (NRCan).
+
+· The terms average actual carbon intensity, carbon dioxide equivalent, carbon intensity, clean ammonia, clean ammonia equipment, clean hydrogen,
+
+  clean hydrogen project plan, compliance period, dual-use electricity and heat equipment, dual-use hydrogen and ammonia equipment,
+  eligible clean hydrogen property, eligible pathway, expected carbon intensity, first day of the compliance period, government assistance,
+  non-government assistance, non-hydrogen or ammonia use, operating year, project support equipment, qualified clean hydrogen project,
+  and specified percentage are defined in subsection 127.48(1).
+
+· The terms apprenticeship requirements, covered worker, designated work site, installation taxation year, prevailing wage requirements,
+
+  Red Seal trade, Red Seal worker, reduced tax credit rate, and regular tax credit rate are defined in subsection 127.46(1).
+
+· The clean hydrogen ITC is based on the production of clean hydrogen (hydrogen produced, whether solely or in conjunction with other gases, with a carbon
+
+  intensity of less than four kilograms of carbon dioxide equivalent per kilogram of hydrogen produced) and, if applicable, the production of clean ammonia that
+
+  uses a feedstock of clean hydrogen produced by the same qualified clean hydrogen project.
+
+· The clean hydrogen ITC is a specified percentage of the capital cost of the corporation's eligible clean hydrogen property based on when it was acquired and
+
+  became available for use, and the expected carbon intensity of the hydrogen to be produced by the qualified clean hydrogen project:
+
+Expected carbon intensity 1      After March 27, 2023,          In 2034  After 2034
+Less than 0.75                      and before 2034               20%         0%
+0.75 or greater and less than 2              40%                12.5%         0%
+2 or greater and less than 4                 25%                 7.5%         0%
+                                             15%
+
+1 For property acquired after the compliance period of a qualified clean hydrogen project, the expected carbon intensity of the project is the greater of the
+  expected carbon intensity otherwise determined and the average actual carbon intensity for the compliance period.
+
+  This table does not apply to clean ammonia equipment. For clean ammonia equipment or certain other equipment used solely in connection with clean
+  ammonia equipment, the specified percentage is 15% after March 27, 2023, and before 2034, 7.5% in 2034, and 0% after 2034. These rates apply provided
+  the expected carbon intensity of the clean hydrogen to be produced is less than 4.
+
+· Labour requirements apply to eligible clean hydrogen property prepared or installed after November 27, 2023. If you do not elect to meet the labour
+
+  requirements in Part 2, you can only claim the clean hydrogen ITC at the reduced tax credit rate, which equals the regular tax credit rate (specified
+
+  percentage) minus 10 percentage points.
+
+· You cannot claim the clean hydrogen ITC for an amount for which a clean hydrogen ITC was previously deducted by any person, or for which any other
+
+  clean economy tax credit (as defined in subsection 127.47(1)) is deducted by any person. You may claim the clean hydrogen ITC and the ITCs in section 127
+
+  (for example, the Atlantic ITC) for the same eligible property.
+
+· All legislative references are to the Income Tax Act.
+
+· File this schedule with your corporation income tax return (T2 return) on or before the later of December 31, 2026, and one year after your filing due date for
+
+  the tax year in which the property became available for use. In the case of a recapture or recovery of the ITC, you must file this schedule no later than
+  your filing due date for the tax year in which the recapture or recovery occurs (see parts 5 and 6).
+
+· For more information, go to canada.ca/clean-economy-credits.
+· If you need more space, attach additional sheets.
+
+NRCan project code 099                                                                         Eligible pathway 100
+                                                                First day that hydrogen was produced 101
+
+Did you submit final detailed engineering designs of the clean hydrogen project to NRCan? . . . . . . . . . . . . 102               Year         Month Day
+Are you making a first election to delay the first day of the compliance period by one year?. . . . . . . . . . . . . 103           Yes            No
+Are you making a second election to delay the first day of the compliance period by one more year? . . . . . 104                    Yes            No
+                                                                                                                                    Yes            No
+                                                                                            First day of the compliance period 105
+
+                                                                                                                                    Year Month Day
+
+T2 SCH 74 E (26)                 (Ce formulaire est disponible en français.)                                                        Page 1 of 6
+Part 1 - Clean hydrogen ITC calculation                                                                                                                                                  Clear Data
+                                                                                                                                                                     Protected B when completed
+
+1A                  1B                                   1C                      1D                                    1E              1F                  1G               1H                                                                                             1I
+                                                                       Province or territory                                                         Capital cost 3  Adjustments 4
+Capital cost      Eligible clean hydrogen property     Eligible clean                                         Available-for-use  Designated                                                                                                                          Assistance
+ allowance                      description         hydrogen property            115                         date (yyyy/mm/dd)   work sites 2                                                                                                                          repaid 5
+(CCA) class
+                                                        asset code
+  number                                            (see descriptions
+
+                                                         on page 6)
+
+106                 108                             110                                                      120                 125                 130             135                                                                                             140
+
+           1J                    1K                          1L                 1M                 1N                1O                  1P                            1Q                       1R
+                                                                                                                                     Specified
+       Amount       Percentage of property          Clean hydrogen       Percentage of      Percentage of        Specified       percentage for       Clean hydrogen ITC amount         Electing under
+  eligible for ITC     used for qualified                 portion      property used for  property used for  percentage for      clean ammonia       ((column 1L multiplied by 1M   subsection 127.46(2)
+(column 1G minus         clean hydrogen                                 clean hydrogen     clean ammonia     clean hydrogen
+                             project 6                 (column 1J                                                                       175                  multiplied by 1O)        to meet the labour
+     1H plus 1I)                                     multiplied by        production 7       production 8                                                             plus          requirements for the
+                                                       column 1K)                                                                                                                  designated work sites?
+                                                                                                                                                     (column 1L multiplied by 1N
+     145            150                             155                160                165                170                                            multiplied by 1P))        Yes (Y) or no (N)
+
+                                                                                                                                                                      180                      185
+
+                                                                                                                                 Total of column 1Q                                A
+
+Clean hydrogen ITC allocated from partnerships (amount from box 294 of each T5013 slip or from each letter) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 190
+Clean hydrogen ITC (amount A plus line 190) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 195
+Enter the amount from line 195 on line 140 of Schedule 31, Investment Tax Credit - Corporations.
+
+2 Assign a number to each designated work site and keep a record in case the Canada Revenue Agency (CRA) asks to see it later. If there is more than one designated work site associated with the property
+  and you elect to meet the labour requirements, you must meet them at each of your designated work sites to claim at the regular tax credit rate.
+
+3 Exclude any part of the capital cost of the eligible clean hydrogen property that is unpaid on the 180th day after the end of the tax year in which the property became available for use. Include this unpaid
+  amount in the capital cost of a separate eligible clean hydrogen property that is deemed to be acquired at the time the amount is paid (see subsection 127.48(13)).
+
+4 Include government and non-government assistance that you received, that you are entitled to receive, or that you can reasonably expect to receive in respect of the property (see subsection 127.48(10)).
+
+5 Include government and non-government assistance that you repaid (or that you have not received and can no longer reasonably expect to receive) that was applied to reduce the capital cost of a property for
+  a previous tax year. Add this amount to the cost of a separate eligible clean hydrogen property that is deemed to be acquired in the year (see subsection 127.48(11)).
+
+6 If the property is dual-use electricity and heat equipment, project support equipment, or certain supporting equipment that is not used all or substantially all (ASA) to support the qualified clean hydrogen
+  project, enter the percentage for the proportion of the capital cost to be included. For any other property, or the described equipment that is used ASA to support the project, enter 100%. For more information,
+  see paragraph 127.48(10)(f).
+
+7 If the property is dual-use hydrogen and ammonia equipment, dual-use electricity and heat equipment, project support equipment, or certain supporting equipment and is used in the production of hydrogen
+  and ammonia, enter the percentage of the expected use of the equipment that is attributable to hydrogen production. For any property that is used only in hydrogen production, enter 100%.
+  Otherwise, enter 0%. For more information, see paragraph 127.48(10)(g).
+
+8 If the property is dual-use hydrogen and ammonia equipment, dual-use electricity and heat equipment, project support equipment, or certain supporting equipment and is used in the production of hydrogen
+  and ammonia, enter the percentage of the expected use of the equipment that is attributable to ammonia production. For any property that is used only in ammonia production, enter 100%.
+  Otherwise, enter 0%. For more information, see paragraph 127.48(10)(g).
+
+T2 SCH 74 E (26)                                                                                                                                                                                                                                                     Page 2 of 6
+                                                                                                                                                     Clear Data
+                                                                                                                                 Protected B when completed
+
+    Part 2 - Attestation and election to meet labour requirements
+
+By responding yes in column 1R in Part 1, the corporation elects, under subsection 127.46(2), to meet the prevailing wage requirements under
+subsection 127.46(3) and the apprenticeship requirements under subsection 127.46(5) for each installation taxation year in respect of the
+clean hydrogen ITC claimed. There is no means under the Income Tax Act by which the corporation can revoke this election.
+
+I,                     201 First name                                                                                    ,
+    200 Last name                                               202 Position, office, or title
+
+am an authorized signing officer of the corporation. I attest that I have sufficient information and knowledge that, in each installation taxation year in respect of
+the clean hydrogen ITC, the corporation has met the prevailing wage requirements in subparagraph 127.46(3)(b)(i) for its own employees who are covered
+workers, if any, at the designated work sites, has taken reasonable steps to meet those requirements for any other covered worker employed by another
+person or partnership at the designated work sites, and has met the apprenticeship requirements in paragraph 127.46(5)(a) or (b) in respect of Red Seal
+workers at the designated work sites. I understand that the corporation is expected to maintain documentation to support this attestation and any
+failure to provide it to the CRA upon request may result in application of the gross negligence penalty under subsection 127.46(9).
+
+203 Date (yyyy/mm/dd)  Signature of authorized signing officer                                                        204 Telephone number
+
+Part 3 - Labour requirements addition to tax
+
+If you previously elected to meet the labour requirements in respect of a clean hydrogen ITC claim, did you meet the prevailing
+
+wage requirements under subsection 127.46(3) and the apprenticeship requirements under subsection 127.46(5) (including
+
+deemed reasonable efforts under subsection 127.46(16)) in respect of that clean hydrogen ITC claim? If yes, the rest                                                  Yes  No
+of this part does not apply to you. If no, fill out the rest of this part to calculate your labour requirements addition to tax. . . . . . . . . 300
+
+Wage requirements (subsection 127.46(6))
+Number of covered workers paid below the prevailing wage requirements. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 305
+Total number of days that covered workers were paid below the prevailing wage requirements 9 . . . . . . . . . . . . . . . . . . . . . . . . . . 310
+Wage requirements addition to tax (line 310 multiplied by $20 10) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 315
+
+Apprenticeship requirements (subsection 127.46(7))
+
+For each designated work site where Red Seal workers were engaged in the preparation or installation of eligible clean hydrogen property for which you
+claimed the regular tax credit rate and determined that less than 10% (or the maximum percentage of apprentices to journeypersons 11) of the total hours
+worked in such activities were worked by apprentices registered in a Red Seal trade, perform the following calculation:
+
+Total hours of labour required to be performed by apprentices registered in a Red Seal trade . . . . . . . . . . . . . . . . . . . . . . . . . . . . 320
+
+Total hours of labour performed by apprentices registered in a Red Seal trade plus any other hours for which you met the
+apprenticeship requirements in paragraph 127.46(5)(a) or (b) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 325
+
+Apprenticeship requirements addition to tax (line 320 minus line 325, multiplied by $50 10) . . . . . . . . . . . . . . . . . . . . . . . . . . 330
+
+Labour requirements addition to tax allocated from partnerships (amount from box 295 of each T5013 slip or from each letter) . . . 335
+Labour requirements addition to tax (total of lines 315, 330, and 335) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 340
+Enter the amount from line 340 on line 580 of the T2 return.
+
+9 For each covered worker at each designated work site, calculate the number of days they were paid below the prevailing wage requirements. Add these
+  amounts together and enter the result on line 310.
+
+10 For any part of a tax year after December 31, 2023, adjust this amount for inflation using the consumer price index and prorate it accordingly (see
+   subsection 127.46(8)). For more information, go to canada.ca/clean-economy-credits-employer-compliance.
+
+11 The maximum percentage of apprentices to journeypersons is based on the applicable law or collective agreement (see paragraph 127.46(5)(b)).
+
+T2 SCH 74 E (26)                                                                                                                                                           Page 3 of 6
+                                                                                                                                                                                            Clear Data
+                                                                                                                                                                        Protected B when completed
+
+Part 4 - Annual information reporting
+
+· For each tax year that begins or ends during the compliance period in respect of the qualified clean hydrogen project, fill out the table below in respect
+
+  of the operations of the project (see subsection 127.48(15)).
+
+· If more than one person is required to file this information in respect of the same qualified clean hydrogen project, the information filed by one person
+
+  with full and accurate disclosure is deemed to have been filed by each person (see subsection 127.48(16.1)).
+
+Operating year           Start of          Number of days        End of
+                     operating year        project was not  operating year
+                     (yyyy/mm/dd)                           (yyyy/mm/dd)
+                                               operating
+
+                     400                       401                    402
+
+  First
+Second
+
+ Third
+Fourth
+  Fifth
+
+If your compliance period has started, when did you submit your last annual carbon intensity compliance report (see
+subsections 127.48(16) and (16.1))?. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 403
+
+                                                                                                                                                                        Year Month Day
+
+    Part 5 - Recapture of clean hydrogen ITC
+
+A recapture of the clean hydrogen ITC occurs when all of the following conditions are met:
+
+- the eligible clean hydrogen property became available for use in the current tax year or in any of the preceding 20 calendar years
+- you became entitled to this ITC for the capital cost of the eligible clean hydrogen property or a portion of it
+- in the current tax year, the property was converted to a non-hydrogen or ammonia use, exported from Canada, or disposed of without having been
+
+    previously exported or converted to a non-hydrogen or ammonia use
+
+    5A                         5B                        5C                            5D                     5E                                                                      5F
+CCA class                                      Province or territory
+                  Eligible clean hydrogen                                  Available-for-use date  Clean hydrogen ITC                                                   Recovery tax previously
+ number            property asset code                   610                    (yyyy/mm/dd)               amount                                                               paid under
+                     (see descriptions
+   600                   on page 6)                                                                                                                                      subsection 127.48(18)
+
+                              605                                           612                    615                                                                       620
+
+         5G                       5H                      5I                         5J                         5K
+   Proceeds of       Identification of amount       Capital cost           Column 5E minus
+disposition or fair                                                                                 Clean hydrogen ITC
+  market value             in column 5G                 630                     column 5F                 recaptured
+  of property 12
+                                 627                                                635            (column 5J multiplied
+        625                                                                                             by the result of
+                                                                                                          column 5G
+                                                                                                        divided by 5I)
+
+                                                                                                               640
+
+                                                                            Total of column 5K                                                                            B
+
+Clean hydrogen ITC recapture allocated from partnerships (amount from box 297 of each T5013 slip or from each letter) . . . . . . . 645
+Clean hydrogen ITC recapture (amount B plus line 645). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 650
+Enter the amount from line 650 on Schedule 31, Investment Tax Credit - Corporations.
+
+12 If the property is disposed of to a person or partnership who deals at arm's length with the corporation, enter the proceeds of disposition. In any other
+   case, enter the fair market value. The amount in this column cannot be greater than the amount in column 5I.
+
+T2 SCH 74 E (26)                                                                                                                                                                  Page 4 of 6
+                                                                                                                 Clear Data
+                                                                                             Protected B when completed
+
+    Part 6 - Clean hydrogen ITC recovery tax
+
+· You may have to pay a recovery tax if any of the following conditions are met:
+  - at the end of the compliance period of the qualified clean hydrogen project, the average actual carbon intensity of the hydrogen produced is higher than
+
+       the most recent expected carbon intensity that was used to determine the clean hydrogen ITC amount for the project (see subsection 127.48(18))
+
+  - you are required to file, and you have filed, a revised clean hydrogen project plan with NRCan and are subject to recovery tax from the application of
+
+       paragraph 127.48(8)(b) or (c)
+
+  - you are required to file a revised clean hydrogen project plan with NRCan and failed to do so within 180 days (however, once the revised project plan is
+
+       filed the rules in this scenario cease and are deemed to have never applied; see paragraph 127.48(8)(d))
+
+· The recovery tax does not apply if the difference between the average actual carbon intensity and the expected carbon intensity of the project is 0.5 or less
+
+  (see subsection 127.48(20)).
+
+Expected carbon intensity as documented in the most recent clean hydrogen project plan . . . . . . . . . . . . . . . . . . . . . . . . . . . 700                                              Year Month Day
+Compliance period ended (subsection 127.48(18))
+Date compliance period ended . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 705            Yes  No
+
+Average actual carbon intensity (see subsection 127.48(1)) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 710
+Revised clean hydrogen project plan (subsection 127.48(8))
+Did you file a revised clean hydrogen project plan as required? . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 715
+Deemed average actual carbon intensity 13 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 720
+
+     6A                     6B                  6C               6D                6E                6F                                                                                                   6G
+CCA class                            Province or territory  Capital cost                         Specified
+                     Eligible clean                                            Specified       percentage                                                                                           Recovery tax
+ number           hydrogen property            735               740         percentage         that would                                                                                    (column 6D multiplied
+                                                                          used to calculate  have applied 14
+    725               asset code                                              previously                                                                                                           by the result of
+                  (see descriptions                                         deducted ITC            750                                                                                          column 6E minus
+
+                       on page 6)                                                 745                                                                                                                column 6F)
+
+                           730                                                                                                                                                                            755
+
+                                                                                             Total of column 6G                                                                                                      C
+
+Clean hydrogen ITC recovery tax allocated from partnerships (amount from box 296 of each T5013 slip
+or from each letter) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 760
+Clean hydrogen ITC recovery tax (amount C plus line 760) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 765
+Enter the amount from line 765 on Schedule 31, Investment Tax Credit - Corporations.
+
+13 If you responded yes on line 715 and paragraph 127.48(8)(b) applies, the deemed average actual carbon intensity is equal to the expected carbon
+   intensity set out in the revised plan.
+   If you responded yes on line 715 and paragraph 127.48(8)(c) applies, enter 4.6.
+   If you responded no on line 715 and paragraph 127.48(8)(d) applies, enter 4.6.
+
+14 Enter the specified percentage that would have applied to the capital cost of the property according to the average actual carbon intensity on line 710,
+   or, if the compliance period has not started, enter the specified percentage according to the deemed average actual carbon intensity on line 720.
+
+T2 SCH 74 E (26)                                                                                                                                                                                   Page 5 of 6
+                                                                                                                                     Clear Data
+                                                                                                                 Protected B when completed
+
+Part 7 - Amounts allocated from partnerships
+
+Fill out the table below for the amounts allocated from partnerships on lines 190, 335, 645, and 760.
+
+           7A                   7B                 7C                     7D                                       7E                    7F
+Partnership's name
+                          Partnership   Clean hydrogen ITC    Labour requirements                       Clean hydrogen ITC    Clean hydrogen ITC
+                       account number       allocated from   addition to tax allocated                  recapture allocated  recovery tax allocated
+                                              partnership
+                                                                 from partnership                         from partnership      from partnership
+                                       (amount from box 294   (amount from box 295                     (amount from box 297  (amount from box 296
+                                             of T5013 slip
+                                            or from letter)         of T5013 slip                            of T5013 slip         of T5013 slip
+                                                                   or from letter)                          or from letter)       or from letter)
+
+                  800  805                    810                 815                                       820                        825
+
+                            Total 850                        855                                       860                   865
+
+Eligible clean hydrogen property asset code descriptions
+
+01 Electrolyser used ASA to produce hydrogen through electrolysis of water
+02 Other equipment used ASA or solely to produce hydrogen through electrolysis of water (excluding otherwise listed equipment)
+03 Reformer used ASA to produce hydrogen from eligible hydrocarbons with carbon capture, utilization, and storage (CCUS)
+04 Other equipment used ASA or solely to produce hydrogen from eligible hydrocarbons with CCUS (excluding otherwise listed equipment)
+05 Purification, compression, and on-site storage equipment used ASA to produce hydrogen
+06 Clean ammonia equipment
+07 Dual-use electricity and heat equipment
+08 Dual-use hydrogen and ammonia equipment
+09 Project support equipment
+
+T2 SCH 74 E (26)                                                                                                                            Page 6 of 6
+

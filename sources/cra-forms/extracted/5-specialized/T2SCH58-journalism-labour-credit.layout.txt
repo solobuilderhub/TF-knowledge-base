@@ -1,0 +1,154 @@
+Corporation's name  Canadian Journalism Labour Tax Credit                                                                                                                       Clear Data
+                              (2023 and later tax years)                                                                                                                         Schedule 58
+                                                                                                                                                                                       Code 2301
+                                                                             Business number                                                                                     Protected B
+
+                                                                                                                                                                                when completed
+
+                                                                                                                                                                           Tax year-end
+                                                                                                                                                                       Year Month Day
+
+· Use this schedule to claim the Canadian journalism labour tax credit under section 125.6 of the Income Tax Act, if you are a corporation and either of the
+
+  following applies:
+
+  - you are a qualifying journalism organization that has incurred qualifying labour expenditures in respect of an eligible newsroom employee during the
+
+      tax year (complete parts 1 to 3)
+
+  - you are a member of a partnership and are entitled to a portion of the Canadian journalism labour tax credit from the partnership (complete line 130)
+
+· Unless otherwise stated, all legislative references are to the federal Income Tax Act.
+
+· You must determine if you are a qualifying journalism organization (QJO). You are a QJO if you are a qualified Canadian journalism organization (QCJO)
+
+  that meets both of the following conditions:
+
+  - you do not hold a licence, as defined in subsection 2(1) of the Broadcasting Act
+  - if you are a corporation having share capital, you meet the conditions in subparagraph (e)(iii) of the definition of Canadian newspaper in subsection 19(5)
+
+· Qualified Canadian journalism organization (QCJO) is defined in subsection 248(1).
+
+· Eligible newsroom employee, in respect of a QJO in a tax year, means an individual who meets all of the following conditions:
+  - is employed by the organization in the tax year
+  - works, on average, a minimum of 26 hours per week throughout the portion of the tax year in which the individual is employed by the organization
+  - at any time in the tax year, has been, or is reasonably expected to be, employed by the organization for a minimum period of 40 consecutive weeks that
+
+      includes that time
+
+  - spends at least 75% of their time engaged in the production of original written news content, including researching, collecting information, verifying facts,
+
+      photographing, writing, editing, designing and otherwise preparing content
+
+  - meets any prescribed conditions
+
+· Qualifying labour expenditure is the amount of salary or wages payable by an organization to an eligible newsroom employee in respect of the portion of
+
+  the tax year throughout which the organization is a QJO, less the amount of any assistance received, receivable, or reasonably expected to be received in
+  respect of the salary or wages payable to that employee for that portion of the tax year. However, the amount of assistance does not include any assistance
+  that was repaid before the end of the year under a legal obligation. The maximum annual eligible expenditure per eligible newsroom employee increased from
+  $55,000 to $85,000 as of January 1, 2023 and is prorated for the number of days in the tax year the organization was a QJO. Transitional rules apply that
+  prorate these amounts if the tax year began before 2023 and ended after 2022.
+
+· To claim the Canadian journalism labour tax credit, file a completed copy of this schedule with your T2, Corporation Income Tax Return.
+
+· For more information, see Line 798 - Canadian journalism labour tax credit in Guide T4012, T2 Corporation - Income Tax Guide, or refer to the Guidance on
+
+  the income tax measures to support journalism at canada.ca/qualifiedjournalismcriteria.
+
+      Part 1 - Eligibility
+
+Did you, at any time in the tax year, meet the conditions in the definition of a QJO as described above? . . . . . . . . 070 Yes                                       No
+
+If you answered no, you are not eligible for the Canadian journalism labour tax credit for the tax year.
+If you answered yes, indicate the period in the tax year throughout which you were a QJO.
+
+                                       Year Month Day                  Year Month Day
+                    050 From                           060 To
+
+    Part 2 - Identification of the qualified Canadian journalism organization
+
+QCJO designation number . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 095 Q
+
+T2 SCH 58 E (24)    (Ce formulaire est disponible en français.)                                           Page 1 of 3
+Part 3 - Canadian journalism labour tax credit                                                                                                                                             Clear Data
+                                                                                                                                                                        Protected B when completed
+
+· Fill out this part for the period indicated in Part 1.
+· For amounts A and B, enter a decimal number less than or equal to 1 with a maximum of two decimal places to express fractions.
+· If your tax year started after 2022, enter "0" at amount A and in columns 5, 6, and 7 of the table.
+
+Number of days in the tax year that are before 2023 during which the organization was a QJO
+
+                                                                                                =                                  A
+
+     Number of days in the tax year during which the organization was a QJO
+
+Number of days in the tax year that are after 2022 during which the organization was a QJO
+
+                                                                                                =                                  B
+
+Number of days in the tax year during which the organization was a QJO
+
+             1             2               3                 4               5               6                  7                     8             9                   10                                                                                        11
+
+   Name of eligible    Social    Salary or wages       Amount of    Low threshold                 $55,000        Low threshold       Net salary or        $85,000       Qualifying labour                                                                    Column 7
+newsroom employee    insurance       payable 1        assistance     net salary or          multiplied by the   qualifying labour   wages payable   multiplied by the   expenditure (the                                                                   multiplied by
+                     number of                        received or   wages payable           number of days in   expenditure (the   (column 3 minus  number of days in                                                                                      0.25 plus the
+                                                      receivable 2                           the tax year that                                       the tax year that       lesser of
+                       eligible                                        (column 3             are before 2023         lesser of         column 4)                           column 8 or                                                                        result of
+                     newsroom                                            minus               during which the      column 5 or       multiplied by    are after 2022        column 9)                                                                        column 10
+                     employee                                                               organization was       column 6) 4                       during which the                                                                                      multiplied by
+                                                                       column 4)                                                        amount B    organization was             122
+                                                                    multiplied by            a QJO divided               120                         a QJO divided                                                                                              0.35 5
+                                                                                                  by 365 3
+                                                                       amount A                                                                           by 365 3                                                                                                125
+
+100                  105         110                  115
+
+If you need more space, attach additional schedules.                                                                                                                        Total                                                                                         C
+
+Canadian journalism labour tax credit allocated from partnerships 6 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 130
+
+                                                                                                                                                    Subtotal (amount C plus line 130)                                                                                     D
+
+Amount received from the Aid to Publishers component of the Canada Periodical Fund in the year . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 135
+Canadian journalism labour tax credit (amount D minus line 135, if negative, enter "0") . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . E
+
+                                                                                                                                                                                                                        Enter amount E on line 798 of the T2 return.
+
+T2 SCH 58 E (24)                                                                                                                                                                                                                                           Page 2 of 3
+                                                                                                                                                                                                 Clear Data
+
+                                                                                                                                                          Protected B when completed
+
+1 Enter only salary or wages payable by you to an eligible newsroom employee in respect of the portion of the tax year throughout which you are a QJO.
+
+2 Include all amounts of assistance you received, were entitled to receive or can reasonably be expected to receive, in respect of the salary or wages of the
+  eligible newsroom employee included in column 3. Do not include amounts that were repaid before the end of the tax year under a legal obligation.
+
+  Such assistance includes amounts received from a provincial or territorial government but does not include an amount received from the Aid to Publishers
+  component of the Canada Periodical Fund in the year or the Canadian journalism labour tax credit under subsection 125.6(2). If an amount of assistance is
+  partly for the salary or wages paid or payable to an eligible newsroom employee and partly, for example, for general operations, technology upgrades, or
+  other projects or purposes, only the part of the assistance that is specifically in respect of the salary or wages of the eligible newsroom employee, for the
+  portion of the tax year throughout which the organization is a QJO, must be included in column 4.
+
+3 The number of days in the tax year throughout which the organization is a QJO shall not exceed 365 (see Part 1).
+
+4 Low threshold qualifying labour expenditure is defined in subsection 125.6(1) and is only relevant if the tax year began before 2023 and ended after 2022. It
+  refers to the eligible expenditures that are prorated and allocated to the 2022 portion of the tax year and thus subject to a limit of $55,000 (prorated for the
+  number of days in the tax year that are before 2023 during which the organization was a QJO) and a tax credit rate of 25%.
+
+5 A tax credit rate of 25% applies to the qualifying labour expenditure in respect of each eligible newsroom employee of a QJO. The rate increased to 35% for
+  the period from January 1, 2023 to December 31, 2026. After that period, the rate will return to 25%. Transitional rules apply to prorate these changes where
+  the tax year does not follow a calendar year.
+
+6 If the corporation is a member, other than a specified member, as defined in subsection 248(1), of a partnership that is a QJO, the Canadian journalism
+  labour tax credit is allocated to the corporation based on its relative specified proportion, as defined in subsection 248(1), for the relevant fiscal period of the
+  partnership.
+
+  Enter the total of the corporation's share of the Canadian journalism labour tax credit from all the partnerships of which it is a member, in the tax year in which
+  the partnership's fiscal period ends.
+
+T2 SCH 58 E (24)  Page 3 of 3
+

@@ -1,0 +1,49 @@
+line	caption
+101	Reserves, except to the extent that they were deducted in computing income under Part I for the year
+102	Long-term debt
+103	Capital stock (for a corporation incorporated without share capital, its members' contributions)
+104	Retained earnings
+105	Contributed surplus
+106	Any other surpluses
+121	Deferred tax debit balance
+122	Any deficit deducted in computing its shareholders' equity (including, for this purpose, the amount of any provision for redeeming preferred shares)
+190	Capital for the year (amount 1A minus amount 1B) (if negative, enter "0")
+151	Long-term debt
+153	Retained earnings
+154	Accumulated other comprehensive income (AOCI)
+155	Policyholders' liabilities
+156	Contributed surplus
+157	Any other surpluses
+165	Any deficit deducted in computing its shareholders' equity (including, for this purpose, the amount of any provision for redeeming preferred shares)
+171	Capital for the year (amount 1C minus line 165) (if negative, enter "0")
+201	10% of the bank's risk-weighted on-balance sheet assets and off-balance sheet exposures according to Office of the Superintendent of Financial Institutions (OSFI) risk-weighting guidelines, computed as if those guidelines applied
+202	All amounts that are not for a loss-protection facility respecting asset securitization and that the bank would deduct from its capital under OSFI risk-based capital adequacy guidelines if it was listed in Schedule II to the Bank Act
+290	Capital for the year (line 201 plus line 202)
+301	ii) an amount on which it was required to pay, or would but for subsection 219(5.2) have been required to pay, tax under subsection 219(5.1) for the year because of the transfer of an insurance business to which subsection 138(11.5) or (11.92) has applied; and
+302	b) The attributed surplus for the year
+303	Any other surpluses relating to insurance businesses carried on in Canada
+304	Long-term debt that may reasonably be regarded as relating to insurance businesses carried on in Canada
+306	Capital for the year (total of amount 1D, line 303, and line 304)
+401	Any share of the capital stock of the related financial institutions
+404	Any long-term debt of the related financial institutions
+411	The amount of any surplus of the related financial institutions contributed by the corporation and not reflected in the carrying value of shares and long-term debts above
+490	Total investments in related financial institutions (amount 2A plus line 411)
+501	Taxable capital for the year (amount 3A minus amount 3B) (if negative, enter "0")
+551	Total of amounts described in clause 190.11(b)(i)(B) (total of column 5 from Table 1)
+555	Total of amounts described in clause 190.11(b)(i)(C) (total of column 6 from Table 1)
+552	Canadian reserve liabilities at year-end
+553	Total reserve liabilities at year-end
+554	Total of amounts described in clause 190.11(b)(i)(E) (total of column 7 from Table 1)
+591	Amount 4C × line 552 =
+655	Total assets at the
+791	To be completed by a life insurance corporation that was a non-resident of Canada throughout the year Taxable capital employed in Canada (line 501 from Part 3)
+805	Capital deduction claimed by this institution (see note 4)
+825	Line 815 × 0.0125 =
+831	Gross Part VI tax (line 825 or amount 5B, whichever applies)
+840	Current-year Part I tax credit (amount from line 700 of the T2 return) (see note 5)
+845	Part VI.2 tax credit from the current year (amount from line 725 of the T2 return) (see note 6)
+883	Part I tax credit applied from:
+884	previous years (cannot be more than amount 6D from Part 6)
+888	Part VI.2 tax credit from the current year (amount from line 725 of the T2 return)
+890	Net Part VI tax payable (amount 7A minus amount 7B) (if negative, enter "0")
+870	Current-year unused Part I tax credit (amount 8A minus amount 8B) (if negative, enter "0")

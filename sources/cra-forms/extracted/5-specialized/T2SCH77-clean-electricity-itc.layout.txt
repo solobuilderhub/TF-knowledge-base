@@ -1,0 +1,325 @@
+                    Clean Electricity Investment Tax Credit                                                                                                                     Clear Data
+                             (2024 and later tax years)
+                                                                                                                                                                                  Schedule 77
+                                                                                           Business number                                                                             Code 2401
+
+                                                                                                                                                                                   Protected B
+                                                                                                                                                                                when completed
+
+Corporation's name                                                                                                                                                    Tax year-end
+
+                                                                                                                                                                      Year      Month Day
+
+· Use this schedule to calculate your clean electricity investment tax credit (ITC) if you are a qualifying corporation or a qualifying corporation that is a member of
+
+  a partnership that acquired clean electricity property after April 15, 2024, and before January 1, 2035, that became available for use during that period.
+
+· Any property that is part of a project on which construction started before March 28, 2023, is not eligible for the clean electricity ITC. In certain cases,
+
+  the Canada Revenue Agency (CRA) may determine that a phase of a project is a separate project (see subsection 127.491(34)).
+
+· File a separate schedule for each qualified natural gas energy system that is assigned a system code by Natural Resources Canada (NRCan).
+
+· The clean electricity ITC is a specified percentage of the capital cost of the corporation's clean electricity property based on when it was acquired and became
+
+  available for use:
+
+  - 15% after April 15, 2024, and before 2035
+  - Nil after 2034
+
+· You cannot claim the clean electricity ITC for an amount for which a clean electricity ITC was previously deducted by any person, or for which any other
+
+  clean economy tax credit (as defined in subsection 127.47(1)) is deducted by any person. You cannot claim the clean electricity ITC for eligible property
+  if a carbon capture, utilization, and storage (CCUS) ITC or clean hydrogen ITC is claimed for that same property. You may claim the clean electricity ITC
+  and the ITCs in section 127 (for example, the Atlantic ITC) for the same eligible property.
+
+· You cannot claim the clean electricity ITC for any amount related to a specified natural gas energy system if a CCUS ITC is deducted by any person
+
+  in respect of any property that is part of the system.
+
+· You may claim the clean electricity ITC only if you substantially comply with the requirements of any environmental laws, by-laws, and regulations
+
+  applicable to the otherwise eligible property (see subsection 127.491(32)).
+
+· If you do not elect to meet the labour requirements in Part 2, you can only claim the clean electricity ITC at the reduced tax credit rate, which equals the
+
+  regular tax credit rate (specified percentage) minus 10 percentage points.
+
+· The terms actual emission intensity, average actual emission intensity, clean electricity property, compliance period, emission intensity,
+
+  government assistance, ineligible use, non-government assistance, nuclear energy property, operating year, qualified interprovincial
+  transmission equipment, qualified natural gas energy equipment, qualified natural gas energy system, qualifying corporation,
+  qualifying entity, refurbishment, specified natural gas energy system, specified percentage, start-up date, and system plan are defined
+  in subsection 127.491(1). The terms concentrated solar energy equipment and waste biomass electricity generation equipment are defined
+  in subsection 127.45(1).
+
+· The terms apprenticeship requirements, covered worker, designated work site, installation taxation year, prevailing wage requirements,
+
+  Red Seal trade, Red Seal worker, reduced tax credit rate, and regular tax credit rate are defined in subsection 127.46(1).
+
+· Unless otherwise stated, all legislative references are to the Income Tax Act.
+
+· If you have received a technical opinion from NRCan on any of the property for which you are claiming this ITC, you may attach a copy of it to this schedule.
+
+· File this schedule with your corporation income tax return (T2 return) on or before the later of December 31, 2026, and one year after your filing due date
+
+  for the tax year in which the property became available for use. In the case of a recapture of the ITC, you must file this schedule no later than
+  your filing due date for the tax year in which the recapture occurs (see part 5).
+
+· For more information, go to canada.ca/clean-economy-credits.
+
+· If you need more space, attach additional sheets.
+
+If you are a tax exempt corporation, did you file Form T2018, Agreement for tax exempt corporations claiming                                                    Yes         No
+the clean electricity investment tax credit? . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 095
+
+Fill out this portion for qualified natural gas energy equipment:  Start-up date 098
+NRCan system code 097
+
+Did you receive a system evaluation from NRCan? . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 099             Year  Month Day
+                                                                                                                                                                Yes     No
+
+T2 SCH 77 E         (Ce formulaire est disponible en français.)                                               Page 1 of 5
+                                                                                                                                                                              Clear Data
+                                                                                                                                                          Protected B when completed
+
+Part 1 - Clean electricity ITC calculation
+
+         1A                                                        1B                                                    1C                                      1D
+                                            Clean electricity property description 1                                                                   Province or territory
+   Capital cost                                                                                            Clean electricity property
+allowance (CCA)                                                   105                                               asset code                                   110
+
+  class number                                                                                           (see descriptions on page 5)
+
+        100                                                                                                              106
+
+            1E                1F            1G               1H            1I                    1J           1K                            1L                         1M
+                                      Capital cost 3  Adjustments 4  Assistance         Amount eligible   Specified                Clean electricity
+Available-for-use date  Designated                                                                       percentage                                             Electing under
+     (yyyy/mm/dd)       work sites 2                                   repaid 5               for ITC                                 ITC amount       subsection 127.46(2) to meet
+                                                                                      (column 1G minus        145            (column 1J multiplied by   labour requirements for the
+             115        122           125             130                135
+                                                                                           1H plus 1I)                                column 1K)           designated work sites?
+                                                                                                                                                               Yes (Y) or no (N)
+                                                                                                140                                        150
+                                                                                                                                                                       155
+
+                                                                                                         Total of column 1L                            A
+
+Clean electricity ITC allocated from partnerships (amount from box 298 of each T5013 slip or from each letter) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 160
+Clean electricity ITC (amount A plus line 160) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 165
+Enter the amount from line 165 on line 185 of Schedule 31, Investment Tax Credit - Corporations.
+
+1 If the property is a refurbishment, note this in the description.
+
+2 Assign a number to each designated work site and keep a record in case the CRA asks to see it later. If there is more than one designated work site associated with the property and you elect to meet the
+  labour requirements, you must meet them at each of your designated work sites to claim at the regular tax credit rate.
+
+3 Exclude any part of the capital cost of the clean electricity property that is unpaid on the 180th day after the end of the tax year in which the property became available for use. Include this unpaid amount
+  in the capital cost of a separate clean electricity property that is deemed to be acquired at the time the amount is paid (see subsection 127.491(14)).
+
+4 Include government and non-government assistance that you received, that you are entitled to receive, or that you can reasonably expect to receive in respect of the property (see subsection 127.491(9)).
+
+5 Include government and non-government assistance that you repaid (or that you have not received and can no longer reasonably expect to receive) that was applied to reduce the capital cost of a property for
+  a previous tax year. Add this amount to the cost of a separate clean electricity property that is deemed to be acquired in the year (see subsection 127.491(11)).
+
+T2 SCH 77 E                                                                                                                                                                                                                                                 Page 2 of 5
+                                                                                                                                                        Clear Data
+                                                                                                                                    Protected B when completed
+
+    Part 2 - Attestation and election to meet labour requirements
+
+By responding yes in column 1M in Part 1, the corporation elects, under subsection 127.46(2), to meet the prevailing wage requirements under
+subsection 127.46(3) and the apprenticeship requirements under subsection 127.46(5) for each installation taxation year in respect of the clean electricity ITC
+claimed. There is no means under the Income Tax Act by which the corporation can revoke this election.
+
+I,                     201 First name                                                                                    ,
+    200 Last name                                               202 Position, office, or title
+
+am an authorized signing officer of the corporation. I attest that I have sufficient information and knowledge that, in each installation taxation year in respect of
+the clean electricity ITC, the corporation has met the prevailing wage requirements in subparagraph 127.46(3)(b)(i) for its own employees who are covered
+workers, if any, at the designated work sites, has taken reasonable steps to meet those requirements for any other covered worker employed by another
+person or partnership at the designated work sites, and has met the apprenticeship requirements in paragraph 127.46(5)(a) or (b) in respect of Red Seal
+workers at the designated work sites. I understand that the corporation is expected to maintain documentation to support this attestation and any
+failure to provide it to the CRA upon request may result in application of the gross negligence penalty under subsection 127.46(9).
+
+203 Date (yyyy/mm/dd)  Signature of authorized signing officer  204 Telephone number
+
+Part 3 - Labour requirements addition to tax
+
+If you previously elected to meet the labour requirements in respect of a clean electricity ITC claim, did you meet the prevailing
+
+wage requirements under subsection 127.46(3) and the apprenticeship requirements under subsection 127.46(5) (including
+
+deemed reasonable efforts under subsection 127.46(16)) in respect of that clean electricity ITC claim? If yes, the rest of this                                       Yes  No
+part does not apply to you. If no, fill out the rest of this part to calculate your labour requirements addition to tax. . . . . . . . . . . . . . 300
+
+Wage requirements (subsection 127.46(6))
+Number of covered workers paid below the prevailing wage requirements. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 305
+Total number of days that covered workers were paid below the prevailing wage requirements 6 . . . . . . . . . . . . . . . . . . . . . . . . . . 310
+Wage requirements addition to tax (line 310 multiplied by $20 7) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 315
+
+Apprenticeship requirements (subsection 127.46(7))
+
+For each designated work site where Red Seal workers were engaged in the preparation or installation of clean electricity property for which you claimed the
+regular tax credit rate and determined that less than 10% (or the maximum percentage of apprentices to journeypersons 8) of the total hours worked in such
+activities were worked by apprentices registered in a Red Seal trade, perform the following calculation:
+
+Total hours of labour required to be performed by apprentices registered in a Red Seal trade . . . . . . . . . . . . . . . . . . . . . . . . . . . . 320
+
+Total hours of labour performed by apprentices registered in a Red Seal trade plus any other hours for which you met the
+apprenticeship requirements in paragraph 127.46(5)(a) or (b) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 325
+
+Apprenticeship requirements addition to tax (line 320 minus line 325, multiplied by $50 7) . . . . . . . . . . . . . . . . . . . . . . . . . . . 330
+
+Labour requirements addition to tax allocated from partnerships (amount from box 299 of each T5013 slip or from each letter) . . . 335
+Labour requirements addition to tax (total of lines 315, 330, and 335) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 340
+Enter the amount from line 340 on line 580 of the T2 return.
+
+6 For each covered worker at each designated work site, calculate the number of days they were paid below the prevailing wage requirements. Add these
+  amounts together and enter the result on line 310.
+
+7 For any part of a tax year after December 31, 2023, adjust this amount for inflation using the consumer price index and prorate it accordingly (see
+  subsection 127.46(8)). For more information, go to canada.ca/clean-economy-credits-employer-compliance.
+
+8 The maximum percentage of apprentices to journeypersons is based on the applicable law or collective agreement (see paragraph 127.46(5)(b)).
+
+T2 SCH 77 E                                                                                                                                                                Page 3 of 5
+                                                                                                                                                                                                  Clear Data
+                                                                                                                                                                              Protected B when completed
+
+    Part 4 - Information reporting
+
+For a qualified natural gas energy system, fill out the table below in respect of the operations of the system during its compliance period.
+
+Operating year        Start of operating year       Number of days             End of
+                            (yyyy/mm/dd)            system was not        operating year
+       First                                                               (yyyy/mm/dd)
+    Second           400                                operating
+                     415                                            410
+      Third          430                       405                  425
+     Fourth          445                       420                  440
+       Fifth         460                       435                  455
+                                               450                  470
+                                               465
+
+If your compliance period has started, when did you submit your last annual emission intensity compliance report
+(see subsection 127.491(19))? . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 490
+
+                                                                                                                                                                              Year Month Day
+
+Part 5 - Recapture of clean electricity ITC
+
+· A recapture of the clean electricity ITC occurs when all of the following conditions are met:
+  - the clean electricity property became available for use in the current tax year or in any of the preceding 10 calendar years (or in any of the preceding
+
+       20 calendar years for qualified natural gas energy equipment)
+
+  - you became entitled to this ITC for the capital cost of the clean electricity property or a portion of it
+  - in the current tax year, the property (or another property that incorporates the property) was converted to an ineligible use, exported from Canada, or
+
+       disposed of without having been previously exported or converted to an ineligible use
+
+· A recapture of the clean electricity ITC may not apply to you, if you disposed of a clean electricity property to a related qualifying entity
+
+  (see subsections 127.491(22) and (24)).
+
+    5A                       5B                          5C                       5D                   5E                                                                                   5F
+                                               Province or territory
+CCA class      Clean electricity property                             Available-for-use date   Clean electricity                                                                    Recovery tax
+ number                 asset code                                         (yyyy/mm/dd)          ITC amount                                                                    previously paid under
+                                                                                                                                                                              subsection 127.491(18)
+             (see descriptions on page 5)
+
+500                  505                       510                                        512  515                                                                            520
+
+         5G                       5H                 5I                    5J                           5K
+   Proceeds of       Identification of amount  Capital cost           Column 5E
+disposition or fair                                                                          Clean electricity ITC
+  market value             in column 5G             530                  minus                     recaptured
+   of property 9                                                      column 5F
+                                  527                                                     (column 5J multiplied by
+        525                                                               535              the result of column 5G
+
+                                                                                                 divided by 5I)
+
+                                                                                                       540
+
+                                                                      Total of column 5K                                                                                   B
+
+Clean electricity ITC recapture allocated from partnerships (amount from box 301 of each T5013 slip or from each letter) . . . . . . 545
+Clean electricity ITC recapture (amount B plus line 545) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 550
+Enter the amount from line 550 on Schedule 31, Investment Tax Credit - Corporations.
+
+9 If the property is disposed of to a person who deals at arm's length with the corporation, enter the proceeds of disposition. In any other case, enter the
+  fair market value. The amount in this column cannot be greater than the amount in column 5I.
+
+T2 SCH 77 E                                                                                                                                                                        Page 4 of 5
+                                                                                                                                                Clear Data
+                                                                                                                            Protected B when completed
+
+    Part 6 - Clean electricity ITC recovery tax
+
+At the end of the compliance period for a qualified natural gas energy system, you have to pay a recovery tax if the average actual emission intensity
+of the system is higher than 68.5 tonnes of carbon dioxide per gigawatt hour of electricity produced (see subsection 127.491(18)).
+
+Expected emission intensity as documented in the most recent qualified natural gas energy system plan . . . . . . . . . . . . . . . . 600
+Date compliance period ended . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 605
+
+                                                                                                                                                                                      Year Month Day
+
+Average actual emission intensity (see subsection 127.491(1)) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 610
+
+    6A                    6B                           6C                             6D                     6E
+CCA class       Province or territory       Clean electricity ITC
+                                             amount previously             Clean electricity ITC       Recovery tax
+ number                   635                                               recapture amount            (column 6C
+                                                   received               previously paid under
+   625                                                                   subsection 127.491(17)            minus
+                                                      640                                               column 6D)
+                                                                                     645
+                                                                                                             655
+
+                                                                         Total of column 6E                              C
+
+Clean electricity ITC recovery tax allocated from partnerships (amount from box 300 of each T5013 slip or from each letter) 660
+Clean electricity ITC recovery tax (amount C plus line 660) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 665
+Enter the amount from line 665 on Schedule 31, Investment Tax Credit - Corporations.
+
+Part 7 - Amounts allocated from partnerships
+
+Fill out the table below for the amounts allocated from partnerships on lines 160, 335, 545, and 660.
+
+           7A                          7B                           7C        7D                                     7E                                                                           7F
+
+Partnership's name     Partnership           Clean electricity ITC        Labour requirements           Clean electricity ITC                                                          Clean electricity ITC
+                    account number               allocated from          addition to tax allocated      recapture allocated                                                           recovery tax allocated
+                                                   partnership
+                                                                             from partnership             from partnership                                                               from partnership
+                                            (amount from box 298          (amount from box 299         (amount from box 301                                                           (amount from box 300
+                                                  of T5013 slip
+                                                 or from letter)                of T5013 slip                of T5013 slip                                                                  of T5013 slip
+                                                                               or from letter)              or from letter)                                                                or from letter)
+
+           700                         705                          710       715                           720                                                                            725
+
+                                            Total 750                    755                           760                                                                            765
+
+  Clean electricity property asset code descriptions                                                                                                                                            Page 5 of 5
+
+  01 Fixed location wind energy conversion system
+  03 Fixed location photovoltaic equipment
+  04 Fixed location water-current, tidal, or wave energy equipment
+  05 Geothermal energy equipment
+  09 Fixed location electrical energy storage property
+  10 Pumped hydroelectric energy storage installation
+  13 Concentrated solar energy equipment
+  16 Nuclear energy property
+  17 Waste biomass electricity generation equipment
+  19 Qualified natural gas energy equipment
+  20 Qualified interprovincial transmission equipment
+  21 Hydroelectric installation
+
+T2 SCH 77 E
+

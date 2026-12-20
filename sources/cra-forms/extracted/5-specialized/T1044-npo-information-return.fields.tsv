@@ -1,0 +1,67 @@
+page	part	field	line	kind	digits	speak
+1	P1_sf/P1_FrmToDts	FromDate		text		Fiscal period. From date. Year 4 digits. Month 2 digits. Day 2 digits.
+1	P1_sf/P1_FrmToDts	ToDate		text		Fiscal period. To date. Year 4 digits. Month 2 digits. Day 2 digits.
+1	P1_sf	P1_BN		text		Business number, if any. 9 digits, 2 letters, and 4 digits.
+1	P1_sf	P1_Nm_Org		text		Part 1. Name of organization.
+1	P1_sf	P1_Trst_Nmbr_inpt		numeric	8	Trust number, T3, if any. 8 digits.
+1	P1_sf	P1_Adrss		text		Part 1. Mailing address.
+1	P1_sf/Y_N_brdr/P1_Fnl_rtrn_qst_bttn	Option1		check		Is this the final return to be filed by this organization? Yes. Attach an explanation.
+1	P1_sf/Y_N_brdr/P1_Fnl_rtrn_qst_bttn	Option2		check		Is this the final return to be filed by this organization? No.
+1	P1_sf	P1_Cty		text		Part 1. City.
+1	P1_sf	P1_Prv_DrpDwn		choice		Part 1. Select your province from the drop down menu. If it's not listed please type it in manually.
+1	P1_sf	P1_pstl_cd		text		Part 1. Postal code, 6 characters.
+1	P1_sf	P1_type_DrpDwn		choice		Part 1. Select your type of organization from the drop down menu. See guide T4117.
+1	P1_sf	P1_NmTtl		text		Part 1. Name and title of person to contact.
+1	P1_sf	P1_PhnNmbr		text		Part 1. Telephone number, 10 digits.
+1	P2	P2_Ln100_inpt	100	numeric		Line 100. Membership dues, fees, and assessments.
+1	P2	P2_Ln101_inpt	101	numeric		Line 101. Federal, provincial, and municipal grants and payments.
+1	P2	P2_Ln102_inpt	102	numeric		Line 102. Interest, taxable dividends, rentals, and royalties.
+1	P2	P2_Ln103_inpt	103	numeric		Line 103. Proceeds of disposition of capital property.
+1	P2	P2_Ln104_inpt	104	numeric		Line 104. Gross sales and revenues from organizational activities.
+1	P2	P2_Ln105_inpt	105	numeric		Line 105. Gifts.
+1	P2	P2_Ln106_inpt1		text		Other receipts. Specify.
+1	P2	P2_Ln106_inpt2	106	numeric		Line 106. Other receipts.
+1	P2/P2_Ln107_grp1	P2_Ln107_inpt1	107	numeric		Line 107. Total receipts. Add lines 100 to 106. Instance 1.
+1	P2/P2_Ln107_grp2	P2_Ln107_inpt2	107	numeric		Line 107. Instance 2.
+1	P3	P3_Ln_inpt		text		Method used to record assets.
+1	P3	P3_Ln108_inpt	108	numeric		Line 108. Cash and short-term investments.
+1	P3	P3_Ln109_inpt	109	numeric		Line 109. Amounts receivable from members.
+1	P3	P3_Ln110_inpt	110	numeric		Line 110. Amounts receivable from all others not included on line 109.
+1	P3	P3_Ln111_inpt	111	numeric		Line 111. Prepaid expenses.
+1	P3	P3_Ln112_inpt	112	numeric		Line 112. Inventory.
+1	P3	P3_Ln113_inpt	113	numeric		Line 113. Long-term investments.
+1	P3	P3_Ln114_inpt	114	numeric		Line 114. Fixed assets.
+1	P3	P3_Ln115_inpt1		text		Other assets. Specify.
+1	P3	P3_Ln115_inpt2	115	numeric		Line 115. Other assets.
+1	P3/P3_Ln116_inpt1_grp	P3_Ln116_inpt1	116	numeric		Line 116. Total assets. Add lines 108 to 115. Instance 1.
+1	P3/P3_Ln116_inpt2_grp	P3_Ln116_inpt2	116	numeric		Line 116. Instance 2.
+1	P3	P3_Ln117_inpt	117	numeric		Line 117. Amounts owing to members.
+1	P3	P3_Ln118_inpt1		text		Amounts owing to all others. Specify.
+1	P3	P3_Ln118_inpt2	118	numeric		Line 118. Amounts owing to all others.
+1	P3/P3_Ln119_grp1	P3_Ln119_inpt1	119	numeric		Line 119. Total liabilities. Add lines 117 and 118. Instance 1.
+1	P3/P3_Ln119_grp2	P3_Ln119_inpt2	119	numeric		Line 119. Instance 2.
+1	pg_nmbr	CurrentPage		numeric		
+1	pg_nmbr	PageCount		numeric		
+2	P4	P4_Ln120_inpt	120	numeric		Line 120. Total remuneration and benefits paid to all employees and officers.
+2	P4	P4_Ln121_inpt	121	numeric		Line 121. Total remuneration and benefits paid to employees and officers who are members.
+2	P4	P4_Ln122_inpt1		text		Other payments to members. Specify.
+2	P4	P4_Ln122_inpt2	122	numeric		Line 122. Other payments to members.
+2	P4	P4_Ln1_inpt		numeric	12	Number of members in the organization.
+2	P4	P4_Ln2_inpt		numeric	12	Number of members who received remuneration or other amounts.
+2	P5_sf	P5_inpt1		text		Briefly describe the activities of the organization. If this is the organization's first year filing this return, attach a copy of the organization's Mission Statement.
+2	P5_sf/P5_RdiBttnGrp	Option1		check		Are any of the organization's activities carried on outside of Canada? Yes. Indicate where.
+2	P5_sf/P5_RdiBttnGrp	Option2		check		Are any of the organization's activities carried on outside of Canada? No.
+2	P5_sf	P5_grp2_inpt		text		If any of the organization's activities are carried on outside of Canada, indicate where.
+2	P6_sf	P6_Ln1_inpt		text		Part 6. Name of person to contact.
+2	P6_sf	P6_Ln2_inpt		text		Part 6. Mailing address.
+2	P6_sf	P6_LnGrp_Ln3_inpt1		text		Part 6. City.
+2	P6_sf	P6_Prov_DropDown		choice		Part 6. Select your province from the drop down menu. If it's not listed please type it in manually.
+2	P6_sf	P6_LnGrp_Ln3_inpt2		text		Part 6. Postal code, 6 characters.
+2	P6_sf	P6_Frm_LnGrp_Ln3_inpt3		text		Part 6. Telephone number, 10 digits.
+2	P7_sf	P7_LnGrp1_Ln1_inpt		text		Name of authorized officer.
+2	P7_sf	P7_LnGrp1_Ln2_inpt		text		Position.
+2	P7_sf	P7_LnGrp2_Ln_inpt		text		Certification date. Year, 4 digits. Month, 2 digits. Day, 2 digits.
+2	P7_sf/P7_Ln_sf	P7_Frm_Ln_grp_cb		check		Language of correspondence. Indicate the language of your choice. English.
+2	P7_sf/P7_Ln_sf	P7_Frm_Ln_grp_cb		check		Langue de correspondance. Indiquer la langue de votre choix. Français.
+2	PageNumbers	CurrentPage		numeric		
+2	PageNumbers	PageCount		numeric		

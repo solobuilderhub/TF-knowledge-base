@@ -1,0 +1,22 @@
+page	part	field	line	kind	digits	speak
+1	Ident_bar_sf	Corp_name		text		Name of corporation
+1	Ident_bar_sf	BN		text		Business number. 9 digits, 2 letters, and 4 digits.
+1	Ident_bar_sf/Tax_y_e	Tax_year_end		text		Tax year end. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Part1_header_sf	P1_Amnt_A_inpt		numeric	12	Amount A. Unused Part 1 tax credit at the end of the previous tax year.
+1	Part1_header_sf	P1_Ln115_inpt	115	numeric	12	Line 115. Unused Part 1 tax credit expired after seven tax years
+1	Part1_header_sf	P1_Ln120_inpt	120	numeric	12	Line 120. Unused Part 1 tax credit at the beginning of the tax year. Amount A minus line 115.
+1	Part1_header_sf	P1_Ln220_inpt	220	numeric	12	Line 220. Unused Part 1 tax credit transferred on an amalgamation or the windup of a subsidiary.
+1	Part1_header_sf	P1_Amount_B_inpt		numeric	12	Amount B. Subtotal. Line 120 plus line 220.
+1	Part1_header_sf	P1_Ln420_inpt	420	numeric	12	Line 420. Amount of unused Part 1 tax credit carried forward from previous years and applied to reduce Part VI tax payable in the current year. Amount from line 884 of Schedule 38.
+1	Part1_header_sf	P1_Amount_C_inpt		numeric	12	Amount C. Unused Part 1 tax credit balance. Amount B minus line 420.
+1	Part1_header_sf	P1_Ln600_inpt	600	numeric	12	Line 600. Current-year unused Part 1 tax credit. Amount from line 870 of Schedule 38.
+1	Part1_header_sf	P1_Amnt_D_inpt		numeric	12	Amount D. Subtotal. Amount C plus line 600.
+1	Part1_header_sf	P1_Amount_E_inpt		numeric	12	Amount E. Unused Part 1 tax credit carried back to previous tax years. Complete Part 2 below.
+1	Part1_header_sf	P1_Ln820_inpt	820	numeric	12	Line 820. Closing balance of unused Part 1 tax credit. Amount D minus amount E.
+1	Part2_Hdr_sf/P2_Ln901_Date_inpt	DateYYYYMMDD_Comb	901	text		Line 901. First previous tax year. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Part2_Hdr_sf	P2_Ln901_inpt	901	numeric	12	Line 901. Credit to be applied. First previous tax year.
+1	Part2_Hdr_sf/P2_Ln902_Date_inpt	DateYYYYMMDD_Comb	902	text		Line 902. Second previous tax year. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Part2_Hdr_sf	P2_Ln902_inpt	902	numeric	12	Line 902. Credit to be applied. Second previous tax year
+1	Part2_Hdr_sf/P2_Ln903_Date_inpt	DateYYYYMMDD_Comb	903	text		Line 903. Third previous tax year. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Part2_Hdr_sf	P2_Ln903_inpt	903	numeric	12	Line 903. Credit to be applied. Third previous tax year.
+1	Part2_Hdr_sf	P2_Amnt_F_inpt		numeric	12	Amount F. Total. Enter this amount at line E in Part 1 above.

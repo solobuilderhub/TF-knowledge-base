@@ -1,0 +1,39 @@
+page	part	field	line	kind	digits	speak
+1	Information_Date_Subform/Line10_Subform/DateYYYYMMDD_Comb_BordersAll	DateYYYYMMDD_Comb	010	text		Line 010. Date filed. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Information_Date_Subform/Line20_Subform/RadioButtonGroup	Option1	020	check		Line 020. Is this an amended agreement? Yes.
+1	Information_Date_Subform/Line20_Subform/RadioButtonGroup	Option2	020	check		Line 020. Is this an amended agreement? No.
+1	Information_Date_Subform/Line30_Subform/DateYYYY_Comb_BordersAll	DateYYYY_Comb	030	text	4	Line 030. Enter the calendar year to which the agreement applies. Year 4 digits.
+1	Table_subform/Table/Row1	Cell1		text		
+1	Table_subform/Table/Row1	Cell2		text		
+1	Table_subform/Table/Row1	Cell3		numeric	12	
+1	Table_subform/Table/Row2	Cell1		text		
+1	Table_subform/Table/Row2	Cell2		text		
+1	Table_subform/Table/Row2	Cell3		numeric	12	
+1	Table_subform/Table/Row3	Cell1		text		
+1	Table_subform/Table/Row3	Cell2		text		
+1	Table_subform/Table/Row3	Cell3		numeric	12	
+1	Table_subform/Table/Row4	Cell1		text		
+1	Table_subform/Table/Row4	Cell2		text		
+1	Table_subform/Table/Row4	Cell3		numeric	12	
+1	Table_subform/Table/Row5	Cell1		text		
+1	Table_subform/Table/Row5	Cell2		text		
+1	Table_subform/Table/Row5	Cell3		numeric	12	
+1	Table_subform/Table/Row6	Cell1		text		
+1	Table_subform/Table/Row6	Cell2		text		
+1	Table_subform/Table/Row6	Cell3		numeric	12	
+1	Table_subform/Table/Row7	Cell1		text		
+1	Table_subform/Table/Row7	Cell2		text		
+1	Table_subform/Table/Row7	Cell3		numeric	12	
+1	Table_subform/Table/Row8	Cell1		text		
+1	Table_subform/Table/Row8	Cell2		text		
+1	Table_subform/Table/Row8	Cell3		numeric	12	
+1	Table_subform/Table/Row9	Cell1		text		
+1	Table_subform/Table/Row9	Cell2		text		
+1	Table_subform/Table/Row9	Cell3		numeric	12	
+1	Table_subform/Table/Row10	Cell1		text		
+1	Table_subform/Table/Row10	Cell2		text		
+1	Table_subform/Table/Row10	Cell3		numeric	12	
+1	Table_subform/Table/Row11	Cell1		text		
+1	Table_subform/Table/Row11	Cell2		text		
+1	Table_subform/Table/Row11	Cell3		numeric	12	
+1	TotalCDSubform	Total	460	numeric	10	Line 460. Total capital deduction, not to exceed 1 billion dollars.

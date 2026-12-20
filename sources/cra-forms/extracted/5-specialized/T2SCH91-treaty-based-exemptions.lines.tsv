@@ -1,0 +1,23 @@
+line	caption
+105	Taxpayer identification number in country of residence
+110	Tax year-end in country of residence (yyyy/mm/dd)
+111	The province or territory where revenue was earned in Canada (Tick one box only. If more than one applies, tick MJ.):
+112	Type of business activity carried on in Canada: 02 Sports/recreation 03 Construction
+115	sale of goods
+116	services provided in Canada
+117	financing activities
+118	other
+125	Total Canadian revenues (Add lines 115, 116, 117 and 118)
+135	Did you rent, lease, or own any physical facilities Note in Canada during the tax year?
+146	Article and paragraph of the tax treaty under which an exemption is claimed
+160	Canadian resident employees
+165	non-resident employees
+170	Employee employment period in Canada
+175	Number of calendar days, or part days, during the tax year, that any non-resident employee was physically present in Canada to provide services to, or for, the corporation
+180	Completed Canadian resident subcontractors
+185	non-resident subcontractors
+190	(yyyy/mm/dd) Subcontractor employment period in Canada
+192	Number of calendar days, or part days, during the tax year, that any Yes No non-resident subcontractor was physically present in Canada to provide services to, or for, the corporation
+195	Has the corporation applied for a waiver of the withholding requirement under Regulation 105?
+196	If yes, did the Canada Revenue Agency waive or reduce the withholding requirement?
+211	Article and paragraph of the tax treaty under which an exemption is claimed

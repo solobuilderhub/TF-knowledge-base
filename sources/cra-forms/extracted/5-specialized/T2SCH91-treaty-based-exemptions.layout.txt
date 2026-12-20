@@ -1,0 +1,121 @@
+                                                                                                                                                                                              Clear Data
+
+                    Information Concerning Claims for Treaty-Based Exemptions                                                                                                                  Schedule 91
+                                             (2008 and later tax years)                                                                                                                              Code 0804
+
+                                                                                                                                                                                                Protected B
+                                                                                                                                                                                              when completed
+
+Corporation's name                                   Business number                                                                                                               Tax year-end
+
+                                                                                                                                                                                   Year       Month Day
+
+· If you are a non-resident corporation that carried on a treaty-protected business in Canada or disposed of a taxable Canadian property (TCP) that was a
+
+  treaty-protected property (TPP) any time in the year (or a previous year, if a liability for Part I tax would result in the current year, but for the provisions of a
+  tax treaty), complete and file this schedule with your T2 Corporation Income Tax Return. If you need more space, attach additional schedules.
+
+· All legislative references are to the federal Income Tax Act and Income Tax Regulations.
+
+· The terms taxable Canadian property, treaty-protected property, business, and treaty-protected business are defined in subsection 248(1) of the Act.
+
+  The extended meaning of carrying on business is defined in section 253 of the Act.
+
+  Taxpayer identification number in country of residence . . . . . . . . . . . . . . . . . . . . . . . . . . 105
+  Tax year-end in country of residence (yyyy/mm/dd) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 110
+
+                                                                     (Report all amounts in Canadian funds.)
+
+Part 1 - Carrying on treaty-protected business in Canada
+
+111 The province or territory where revenue was earned in Canada (Tick one box only. If more than one applies, tick MJ.):
+
+AB Alberta                                           BC British Columbia                                           MB Manitoba
+NB New Brunswick                                     NL Newfoundland and Labrador                                  NT Northwest Territories
+NS Nova Scotia                                       NU Nunavut                                                    ON Ontario
+PE Prince Edward Island                              QC Quebec                                                     SK Saskatchewan
+YT Yukon                                             MJ Multiple jurisdiction
+
+112 Type of business activity carried on in Canada:  02 Sports/recreation                                          03 Construction
+                                                     05 Transportation                                             06 Communications
+              01 Entertainment                       08 Architectural/engineering/scientific/technical             09 Education
+              04 Petroleum and gas                   11 Other, please specify: 113
+              07 Business professional
+              10 Health
+
+Canadian revenues derived by:
+
+sale of goods . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 115
+services provided in Canada . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 116
+financing activities . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 117
+other . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 118
+
+Total Canadian revenues (Add lines 115, 116, 117 and 118) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 125
+
+Did you rent, lease, or own any physical facilities Note in Canada during the tax year? . . . . . . . . . . . . . . . . . . . . . . . . 135 Yes                                               No
+
+Article and paragraph of the tax treaty under which an exemption is claimed . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 146
+
+Main corporate customers to whom goods were sold or services were provided in Canada (including non-residents) during the tax year (attach copies
+of all T4A-NR slips.):
+
+                               Corporation's name                                  Contract/project started                                                                        Contract/project completed
+                                                                                          (yyyy/mm/dd)                                                                                      (yyyy/mm/dd)
+
+                               155                                                                            158                                                                        159
+
+Note: Indicate the nature and address of any owned, leased, or rented physical facilities located in Canada that are used by the non-resident corporation in
+       carrying on its business activities in Canada. Examples of such facilities include an administrative or sales office, a warehouse, or a mine.
+
+T2 SCH 91 E (21)                                     (Ce formulaire est disponible en français.)                   Page 1 of 2
+Part 1 - Carrying on treaty-protected business in Canada (continued)                                                                                                                     Clear Data
+                                                                                                                                                                    Protected B when completed
+Services provided in Canada by employees during the tax year:
+                                                                                                                                                                           Amount paid
+Salary, wages, and remuneration paid to:
+                                                                                                                                                                            Completed
+                                                                                                      Number of employees                                                 (yyyy/mm/dd)
+
+Canadian resident employees . . . . . . . . . . . . . . . . . . . . . . . . . . . . 160                                    161
+
+non-resident employees . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 165                               166
+
+                                                                                                          Started
+                                                                                                      (yyyy/mm/dd)
+
+Employee employment period in Canada . . . . . . . . . . . . . . . . . . . . . . 170                                       171
+
+Number of calendar days, or part days, during the tax year, that any
+non-resident employee was physically present in Canada to provide
+services to, or for, the corporation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 175
+
+Services provided in Canada by subcontractors during the tax year:                                    Number of subcontractors                                           Amount paid
+     Fees, charges, reimbursements of expenses, or other payments made to:                                                                        181
+                                                                                                                                                                          Completed
+         Canadian resident subcontractors . . . . . . . . . . . . . . . . . . . . . . . . . 180                                                   186                    (yyyy/mm/dd)
+         non-resident subcontractors . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 185               Started
+                                                                                                               (yyyy/mm/dd)
+     Subcontractor employment period in Canada . . . . . . . . . . . . . . . . . . . 190
+                                                                                                                                                  191
+
+     Number of calendar days, or part days, during the tax year, that any                                                                                           Yes  No
+     non-resident subcontractor was physically present in Canada to
+     provide services to, or for, the corporation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 192   Yes  No
+
+Has the corporation applied for a waiver of the withholding requirement under Regulation 105? . . . . . . . . . . . . . . . . 195
+     If yes, did the Canada Revenue Agency waive or reduce the withholding requirement? . . . . . . . . . . . . . . . . . . . 196
+
+Part 2 - Disposing of TCP (other than real or immovable property) that was TPP
+
+Description of TCP disposed of                                                                        Proceeds             Cost or adjusted                              Income, gain,
+                                                                                                                               cost base                                     or loss
+201                                                                                                   202
+                                                                                                                                   203                                         204
+
+Article and paragraph of the tax treaty under which an exemption is claimed . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 211
+Attach Form T2064, Certificate - Proposed Disposition of Property by a Non-resident of Canada, or Form T2068, Certificate - The Disposition of
+Property by a Non-Resident of Canada. See section 116 and Information Circular IC72-17, Procedures concerning the disposition of taxable Canadian
+property by non-residents of Canada - Section 116.
+
+                                                                                                                                                                                                                                 Page 2 of 2
+

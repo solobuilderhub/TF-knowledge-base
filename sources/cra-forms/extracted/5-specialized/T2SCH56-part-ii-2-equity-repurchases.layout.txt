@@ -1,0 +1,77 @@
+Corporation's name                            Part II.2 Tax on Repurchases of Equity                                                                                                      Clear Data
+                                                       (2024 and later tax years)                                                                                                           Schedule 56
+                                                                                                                                                                                                  Code 2402
+                                                                                                                     Business number                                                         Protected B
+
+                                                                                                                                                                                           when completed
+
+                                                                                                                                                                                      Tax year-end
+                                                                                                                                                                                   Year Month Day
+
+· Use this schedule to calculate Part II.2 tax on repurchases of equity if you are a corporation resident in Canada (other than a mutual fund corporation) that
+
+  redeemed, acquired, or cancelled its own equity listed on a designated stock exchange in the tax year.
+
+· The Part II.2 tax on repurchases of equity applies to transactions that occur after December 31, 2023.
+· The terms equity, qualifying issuance, reorganization transaction, specified affiliate, and substantive debt are defined in subsection 183.3(1).
+· All legislative references are to the Income Tax Act.
+· File a completed copy of this schedule with your T2 Corporation Income Tax Return.
+
+     Calculation of Part II.2 tax on repurchases of equity
+
+ Total fair market value (FMV) of your equity (other than substantive debt) that you redeemed, acquired, or cancelled in the tax
+ year (see Note 1) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 200
+
+Fill out amounts A and B if:
+
+- you redeemed, acquired, or cancelled your own equity (other than substantive debt) as described in paragraph (a) or (b) of the definition of
+
+     reorganization transaction, and
+
+- the equity holder received any consideration that is not equity consideration described in that paragraph
+
+Otherwise, enter "0" at line 205.
+
+Total FMV of your equity (other than substantive debt) redeemed, acquired, or cancelled in a                                                    A
+
+reorganization transaction (see Note 2) in the tax year . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Total FMV of any equity consideration received by the equity holder for the equity that was                                                     B
+
+redeemed, acquired, or cancelled in a reorganization transaction in the tax year (see Note 3) . . . . . .
+
+                    Subtotal (amount A minus amount B)(if negative, enter "0")                                                                   205
+
+                                                                                                                                                Subtotal (line 200 plus line 205)               C
+
+Total FMV of your equity (other than substantive debt) issued in a qualifying issuance in the tax year                                          D
+
+Total FMV of your equity (other than substantive debt) disposed of in the tax year by a                                                         E
+
+specified affiliate (see Note 4) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+                                              Subtotal (amount D plus amount E)                                                                  210
+
+                                              Subtotal (amount C minus line 210)(if negative, enter "0")                                                                                        F
+
+Part II.2 tax on repurchases of equity (amount F multiplied by 2%)(see Note 5) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                    G
+
+Enter amount G on line 705 of the T2 return.
+
+Note 1: Do not include equity that was redeemed, acquired, or cancelled in a reorganization transaction, or acquired from a specified affiliate if that
+          equity was previously deemed by subsection 183.3(5) to have been acquired by the corporation and was previously included on line 200.
+
+Note 2: A reorganization transaction that is described in paragraph (a) or (b) of the definition of reorganization transaction in subsection 183.3(1).
+
+Note 3: Only include the FMV of any equity consideration that is described in paragraph (a) or (b) of the definition of reorganization transaction in
+          subsection 183.3(1) and received in a reorganization transaction that is described in that same paragraph.
+
+Note 4: Applies only to equity (other than substantive debt) of the corporation that is disposed of in the tax year by a specified affiliate of the
+          corporation (other than to the corporation or another specified affiliate of the corporation), if that equity was previously deemed by
+          subsection 183.3(5) to have been acquired by the corporation and was previously included on line 200.
+
+Note 5: If amount C is less than $1 million (prorated based on the number of days in the tax year if less than 365 days), no Part II.2 tax is payable.
+          In this case, enter "0" at amount G.
+
+T2 SCH 56 E (26)                              (Ce formulaire est disponible en français.)                                                       Page 1 of 1
+

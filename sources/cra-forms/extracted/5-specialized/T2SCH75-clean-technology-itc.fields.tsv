@@ -1,0 +1,171 @@
+page	part	field	line	kind	digits	speak
+1	Ident	Corp_name		text		Corporation's name.
+1	Ident	BN		text		Business number. 9 digits, 2 letters, and 4 digits.
+1	Ident/Tax_y-e	DateYYYYMMDD_Comb		text		Tax year end. Year 4 digits. Month 2 digits. Day 2 digits.
+1	PageNumbers	CurrentPage		numeric		
+1	PageNumbers	PageCount		numeric		
+2	P1_content/P1_table/Row1	Cell1	100	choice		Line 100. Column 1A. Capital cost allowance (CCA) class number. Select your option from the drop down menu. Row 1.
+2	P1_content/P1_table/Row1	Cell2	105	text		Line 105. Column 1B. Clean technology property description. Row 1.
+2	P1_content/P1_table/Row1	Cell3	106	choice		Line 106. Column 1C. Clean technology property asset code. Select your option from the drop down menu. Row 1.
+2	P1_content/P1_table/Row1	Cell4	110	choice		Line 110. Column 1D. Province or territory. Select your option from the drop down menu. Row 1.
+2	P1_content/P1_table/Row1	Cell5	115	text		Line 115. Column 1E. Available for use date. Year 4 digits. Month 2 digits. Day 2 digits. Row 1.
+2	P1_content/P1_table/Row1	Cell6	122	text		Line 122. Column 1F. Designated work sites. Row 1.
+2	P1_content/P1_table/Row1	Cell7	125	numeric	12	Line 125. Column 1G. Capital cost. Row 1.
+2	P1_content/P1_table/Row1	Cell8	130	numeric	12	Line 130. Column 1H. Adjustments. Row 1.
+2	P1_content/P1_table/Row1	Cell9	135	numeric	12	Line 135. Column 1I. Assistance repaid. Row 1.
+2	P1_content/P1_table/Row1	Cell10	140	numeric	12	Line 140. Column 1J. Amount eligible for ITC. Column 1G minus 1H plus 1I. Row 1.
+2	P1_content/P1_table/Row1	Cell11	145	choice		Line 145. Column 1K. Specified percentage. Select your option from the drop down menu. Row 1.
+2	P1_content/P1_table/Row1	Cell12	150	numeric	12	Line 150. Column 1L. Clean technology ITC amount. Column 1J multiplied by column 1K. Row 1.
+2	P1_content/P1_table/Row1	Cell13	155	choice		Line 155. Column 1M. Electing under subsection 127.46(2) to meet the labour requirements for the designated work sites? Yes (Y) or no (N). Select your option from the drop down menu. Row 1.
+2	P1_content/P1_table/Row2	Cell1	100	choice		Line 100. Column 1A. CCA class number. Select your option from the drop down menu. Row 2.
+2	P1_content/P1_table/Row2	Cell2	105	text		Line 105. Column 1B. Clean technology property description. Row 2.
+2	P1_content/P1_table/Row2	Cell3	106	choice		Line 106. Column 1C. Clean technology property asset code. Select your option from the drop down menu. Row 2.
+2	P1_content/P1_table/Row2	Cell4	110	choice		Line 110. Column 1D. Province or territory. Select your option from the drop down menu. Row 2.
+2	P1_content/P1_table/Row2	Cell5	115	text		Line 115. Column 1E. Available for use date. Year 4 digits. Month 2 digits. Day 2 digits. Row 2.
+2	P1_content/P1_table/Row2	Cell6	122	text		Line 122. Column 1F. Designated work sites. Row 2.
+2	P1_content/P1_table/Row2	Cell7	125	numeric	12	Line 125. Column 1G. Capital cost. Row 2.
+2	P1_content/P1_table/Row2	Cell8	130	numeric	12	Line 130. Column 1H. Adjustments. Row 2.
+2	P1_content/P1_table/Row2	Cell9	135	numeric	12	Line 135. Column 1I. Assistance repaid. Row 2.
+2	P1_content/P1_table/Row2	Cell10	140	numeric	12	Line 140. Column 1J. Amount eligible for ITC. Column 1G minus 1H plus 1I. Row 2.
+2	P1_content/P1_table/Row2	Cell11	145	choice		Line 145. Column 1K. Specified percentage. Select your option from the drop down menu. Row 2.
+2	P1_content/P1_table/Row2	Cell12	150	numeric	12	Line 150. Column 1L. Clean technology ITC amount. Column 1J multiplied by column 1K. Row 2.
+2	P1_content/P1_table/Row2	Cell13	155	choice		Line 155. Column 1M. Electing under subsection 127.46(2) to meet the labour requirements for the designated work sites? Yes (Y) or no (N). Select your option from the drop down menu. Row 2.
+2	P1_content/P1_table/Row3	Cell1	100	choice		Line 100. Column 1A. CCA class number. Select your option from the drop down menu. Row 3.
+2	P1_content/P1_table/Row3	Cell2	105	text		Line 105. Column 1B. Clean technology property description. Row 3.
+2	P1_content/P1_table/Row3	Cell3	106	choice		Line 106. Column 1C. Clean technology property asset code. Select your option from the drop down menu. Row 3.
+2	P1_content/P1_table/Row3	Cell4	110	choice		Line 110. Column 1D. Province or territory. Select your option from the drop down menu. Row 3.
+2	P1_content/P1_table/Row3	Cell5	115	text		Line 115. Column 1E. Available for use date. Year 4 digits. Month 2 digits. Day 2 digits. Row 3.
+2	P1_content/P1_table/Row3	Cell6	122	text		Line 122. Column 1F. Designated work sites. Row 3.
+2	P1_content/P1_table/Row3	Cell7	125	numeric	12	Line 125. Column 1G. Capital cost. Row 3.
+2	P1_content/P1_table/Row3	Cell8	130	numeric	12	Line 130. Column 1H. Adjustments. Row 3.
+2	P1_content/P1_table/Row3	Cell9	135	numeric	12	Line 135. Column 1I. Assistance repaid. Row 3.
+2	P1_content/P1_table/Row3	Cell10	140	numeric	12	Line 140. Column 1J. Amount eligible for ITC. Column 1G minus 1H plus 1I. Row 3.
+2	P1_content/P1_table/Row3	Cell11	145	choice		Line 145. Column 1K. Specified percentage. Select your option from the drop down menu. Row 3.
+2	P1_content/P1_table/Row3	Cell12	150	numeric	12	Line 150. Column 1L. Clean technology ITC amount. Column 1J multiplied by column 1K. Row 3.
+2	P1_content/P1_table/Row3	Cell13	155	choice		Line 155. Column 1M. Electing under subsection 127.46(2) to meet the labour requirements for the designated work sites? Yes (Y) or no (N). Select your option from the drop down menu. Row 3.
+2	P1_content/P1_table/Row4	Cell1	100	choice		Line 100. Column 1A. CCA class number. Select your option from the drop down menu. Row 4.
+2	P1_content/P1_table/Row4	Cell2	105	text		Line 105. Column 1B. Clean technology property description. Row 4.
+2	P1_content/P1_table/Row4	Cell3	106	choice		Line 106. Column 1C. Clean technology property asset code. Select your option from the drop down menu. Row 4.
+2	P1_content/P1_table/Row4	Cell4	110	choice		Line 110. Column 1D. Province or territory. Select your option from the drop down menu. Row 4.
+2	P1_content/P1_table/Row4	Cell5	115	text		Line 115. Column 1E. Available for use date. Year 4 digits. Month 2 digits. Day 2 digits. Row 4.
+2	P1_content/P1_table/Row4	Cell6	122	text		Line 122. Column 1F. Designated work sites. Row 4.
+2	P1_content/P1_table/Row4	Cell7	125	numeric	12	Line 125. Column 1G. Capital cost. Row 4.
+2	P1_content/P1_table/Row4	Cell8	130	numeric	12	Line 130. Column 1H. Adjustments. Row 4.
+2	P1_content/P1_table/Row4	Cell9	135	numeric	12	Line 135. Column 1I. Assistance repaid. Row 4.
+2	P1_content/P1_table/Row4	Cell10	140	numeric	12	Line 140. Column 1J. Amount eligible for ITC. Column 1G minus 1H plus 1I. Row 4.
+2	P1_content/P1_table/Row4	Cell11	145	choice		Line 145. Column 1K. Specified percentage. Select your option from the drop down menu. Row 4.
+2	P1_content/P1_table/Row4	Cell12	150	numeric	12	Line 150. Column 1L. Clean technology ITC amount. Column 1J multiplied by column 1K. Row 4.
+2	P1_content/P1_table/Row4	Cell13	155	choice		Line 155. Column 1M. Electing under subsection 127.46(2) to meet the labour requirements for the designated work sites? Yes (Y) or no (N). Select your option from the drop down menu. Row 4.
+2	P1_content/P1_table/Row5	Cell1	100	choice		Line 100. Column 1A. CCA class number. Select your option from the drop down menu. Row 5.
+2	P1_content/P1_table/Row5	Cell2	105	text		Line 105. Column 1B. Clean technology property description. Row 5.
+2	P1_content/P1_table/Row5	Cell3	106	choice		Line 106. Column 1C. Clean technology property asset code. Select your option from the drop down menu. Row 5.
+2	P1_content/P1_table/Row5	Cell4	110	choice		Line 110. Column 1D. Province or territory. Select your option from the drop down menu. Row 5.
+2	P1_content/P1_table/Row5	Cell5	115	text		Line 115. Column 1E. Available for use date. Year 4 digits. Month 2 digits. Day 2 digits. Row 5.
+2	P1_content/P1_table/Row5	Cell6	122	text		Line 122. Column 1F. Designated work sites. Row 5.
+2	P1_content/P1_table/Row5	Cell7	125	numeric	12	Line 125. Column 1G. Capital cost. Row 5.
+2	P1_content/P1_table/Row5	Cell8	130	numeric	12	Line 130. Column 1H. Adjustments. Row 5.
+2	P1_content/P1_table/Row5	Cell9	135	numeric	12	Line 135. Column 1I. Assistance repaid. Row 5.
+2	P1_content/P1_table/Row5	Cell10	140	numeric	12	Line 140. Column 1J. Amount eligible for ITC. Column 1G minus 1H plus 1I. Row 5.
+2	P1_content/P1_table/Row5	Cell11	145	choice		Line 145. Column 1K. Specified percentage. Select your option from the drop down menu. Row 5.
+2	P1_content/P1_table/Row5	Cell12	150	numeric	12	Line 150. Column 1L. Clean technology ITC amount. Column 1J multiplied by column 1K. Row 5.
+2	P1_content/P1_table/Row5	Cell13	155	choice		Line 155. Column 1M. Electing under subsection 127.46(2) to meet the labour requirements for the designated work sites? Yes (Y) or no (N). Select your option from the drop down menu. Row 5.
+2	P1_content/Amount_A	Input_A		numeric	12	Amount A. Total of column 1L.
+2	P1_content/Line_160	Input_160	160	numeric	12	Line 160. Clean technology ITC allocated from partnerships. Amount from box 265 of each T5013 slip or from each letter.
+2	P1_content/Line_165	Input_165	165	numeric	12	Line 165. Clean technology ITC. Amount A plus line 160. Enter the amount from line 165 on line 155 of Schedule 31, Investment Tax Credit – Corporations.
+2	PageNumbers	CurrentPage		numeric		
+2	PageNumbers	PageCount		numeric		
+3	P2_content/P2_table/Row1	Cell1	200	choice		Line 200. Column 2A. CCA class number. Select your option from the drop down menu. Row 1.
+3	P2_content/P2_table/Row1	Cell2	206	choice		Line 206. Column 2B. Clean technology property asset code. Select your option from the drop down menu. Row 1.
+3	P2_content/P2_table/Row1	Cell3	210	choice		Line 210. Column 2C. Province or territory. Select your option from the drop down menu. Row 1.
+3	P2_content/P2_table/Row1	Cell4	212	text		Line 212. Column 2D. Available for use date. Year 4 digits. Month 2 digits. Day 2 digits. Row 1.
+3	P2_content/P2_table/Row1	Cell5	215	numeric	12	Line 215. Column 2E. Clean technology ITC amount. Row 1.
+3	P2_content/P2_table/Row1	Cell6	220	numeric	12	Line 220. Column 2F. Proceeds of disposition or fair market value of property. Row 1.
+3	P2_content/P2_table/Row1	Cell7	225	numeric	12	Line 225. Column 2G. Capital cost. Row 1.
+3	P2_content/P2_table/Row1	Cell8	230	numeric	12	Line 230. Column 2H. Column 2E multiplied by the result of column 2F divided by 2G. Row 1.
+3	P2_content/P2_table/Row1	Cell9	235	numeric	12	Line 235. Column 2I. Clean technology ITC recaptured. Amount from column 2E or 2H, whichever is less. Row 1.
+3	P2_content/P2_table/Row2	Cell1	200	choice		Line 200. Column 2A. CCA class number. Select your option from the drop down menu. Row 2.
+3	P2_content/P2_table/Row2	Cell2	206	choice		Line 206. Column 2B. Clean technology property asset code. Select your option from the drop down menu. Row 2.
+3	P2_content/P2_table/Row2	Cell3	210	choice		Line 210. Column 2C. Province or territory. Select your option from the drop down menu. Row 2.
+3	P2_content/P2_table/Row2	Cell4	212	text		Line 212. Column 2D. Available for use date. Year 4 digits. Month 2 digits. Day 2 digits. Row 2.
+3	P2_content/P2_table/Row2	Cell5	215	numeric	12	Line 215. Column 2E. Clean technology ITC amount. Row 2.
+3	P2_content/P2_table/Row2	Cell6	220	numeric	12	Line 220. Column 2F. Proceeds of disposition or fair market value of property. Row 2.
+3	P2_content/P2_table/Row2	Cell7	225	numeric	12	Line 225. Column 2G. Capital cost. Row 2.
+3	P2_content/P2_table/Row2	Cell8	230	numeric	12	Line 230. Column 2H. Column 2E multiplied by the result of column 2F divided by 2G. Row 2.
+3	P2_content/P2_table/Row2	Cell9	235	numeric	12	Line 235. Column 2I. Clean technology ITC recaptured. Amount from column 2E or 2H, whichever is less. Row 2.
+3	P2_content/P2_table/Row3	Cell1	200	choice		Line 200. Column 2A. CCA class number. Select your option from the drop down menu. Row 3.
+3	P2_content/P2_table/Row3	Cell2	206	choice		Line 206. Column 2B. Clean technology property asset code. Select your option from the drop down menu. Row 3.
+3	P2_content/P2_table/Row3	Cell3	210	choice		Line 210. Column 2C. Province or territory. Select your option from the drop down menu. Row 3.
+3	P2_content/P2_table/Row3	Cell4	212	text		Line 212. Column 2D. Available for use date. Year 4 digits. Month 2 digits. Day 2 digits. Row 3.
+3	P2_content/P2_table/Row3	Cell5	215	numeric	12	Line 215. Column 2E. Clean technology ITC amount. Row 3.
+3	P2_content/P2_table/Row3	Cell6	220	numeric	12	Line 220. Column 2F. Proceeds of disposition or fair market value of property. Row 3.
+3	P2_content/P2_table/Row3	Cell7	225	numeric	12	Line 225. Column 2G. Capital cost. Row 3.
+3	P2_content/P2_table/Row3	Cell8	230	numeric	12	Line 230. Column 2H. Column 2E multiplied by the result of column 2F divided by 2G. Row 3.
+3	P2_content/P2_table/Row3	Cell9	235	numeric	12	Line 235. Column 2I. Clean technology ITC recaptured. Amount from column 2E or 2H, whichever is less. Row 3.
+3	P2_content/P2_table/Row4	Cell1	200	choice		Line 200. Column 2A. CCA class number. Select your option from the drop down menu. Row 4.
+3	P2_content/P2_table/Row4	Cell2	206	choice		Line 206. Column 2B. Clean technology property asset code. Select your option from the drop down menu. Row 4.
+3	P2_content/P2_table/Row4	Cell3	210	choice		Line 210. Column 2C. Province or territory. Select your option from the drop down menu. Row 4.
+3	P2_content/P2_table/Row4	Cell4	212	text		Line 212. Column 2D. Available for use date. Year 4 digits. Month 2 digits. Day 2 digits. Row 4.
+3	P2_content/P2_table/Row4	Cell5	215	numeric	12	Line 215. Column 2E. Clean technology ITC amount. Row 4.
+3	P2_content/P2_table/Row4	Cell6	220	numeric	12	Line 220. Column 2F. Proceeds of disposition or fair market value of property. Row 4.
+3	P2_content/P2_table/Row4	Cell7	225	numeric	12	Line 225. Column 2G. Capital cost. Row 4.
+3	P2_content/P2_table/Row4	Cell8	230	numeric	12	Line 230. Column 2H. Column 2E multiplied by the result of column 2F divided by 2G. Row 4.
+3	P2_content/P2_table/Row4	Cell9	235	numeric	12	Line 235. Column 2I. Clean technology ITC recaptured. Amount from column 2E or 2H, whichever is less. Row 4.
+3	P2_content/P2_table/Row5	Cell1	200	choice		Line 200. Column 2A. CCA class number. Select your option from the drop down menu. Row 5.
+3	P2_content/P2_table/Row5	Cell2	206	choice		Line 206. Column 2B. Clean technology property asset code. Select your option from the drop down menu. Row 5.
+3	P2_content/P2_table/Row5	Cell3	210	choice		Line 210. Column 2C. Province or territory. Select your option from the drop down menu. Row 5.
+3	P2_content/P2_table/Row5	Cell4	212	text		Line 212. Column 2D. Available for use date. Year 4 digits. Month 2 digits. Day 2 digits. Row 5.
+3	P2_content/P2_table/Row5	Cell5	215	numeric	12	Line 215. Column 2E. Clean technology ITC amount. Row 5.
+3	P2_content/P2_table/Row5	Cell6	220	numeric	12	Line 220. Column 2F. Proceeds of disposition or fair market value of property. Row 5.
+3	P2_content/P2_table/Row5	Cell7	225	numeric	12	Line 225. Column 2G. Capital cost. Row 5.
+3	P2_content/P2_table/Row5	Cell8	230	numeric	12	Line 230. Column 2H. Column 2E multiplied by the result of column 2F divided by 2G. Row 5.
+3	P2_content/P2_table/Row5	Cell9	235	numeric	12	Line 235. Column 2I. Clean technology ITC recaptured. Amount from column 2E or 2H, whichever is less. Row 5.
+3	P2_content/Amount_B	Input_B		numeric	12	Amount B. Total of column 2I.
+3	P2_content/Line_240	Input_240	240	numeric	12	Line 240. Clean technology ITC recapture allocated from partnerships. Amount from box 267 of each T5013 slip or from each letter.
+3	P2_content/Line_245	Input_245	245	numeric	12	Line 245. Clean technology ITC recapture. Amount B plus line 240. Enter the amount from line 245 on Schedule 31, Investment Tax Credit –Corporations.
+3	P3_content	Last_name	300	text		Line 300. Last name.
+3	P3_content	First_name	301	text		Line 301. First name.
+3	P3_content	Pos_office	302	text		Line 302. Position, office, or title.
+3	P3_content	Date	303	text		Line 303. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+3	P3_content	Telephone	304	text		Line 304. Telephone number. 10 digits.
+3	PageNumbers	CurrentPage		numeric		
+3	PageNumbers	PageCount		numeric		
+4	P4_content/Line_400/Input_400	Yes	400	check		Line 400. If you elected to meet the labour requirements, did you meet the prevailing wage requirements under subsection 127.46(3) and the apprenticeship requirements under subsection 127.46(5), including deemed reasonable efforts under subsection 127.46(16)? If yes, the rest of this part does not apply to you. Yes.
+4	P4_content/Line_400/Input_400	No	400	check		Line 400. If you elected to meet the labour requirements, did you meet the prevailing wage requirements under subsection 127.46(3) and the apprenticeship requirements under subsection 127.46(5), including deemed reasonable efforts under subsection 127.46(16)? If no, fill out the rest of this part to calculate your labour requirements addition to tax. No.
+4	P4_content/Line_405	Input_405	405	numeric	12	Line 405. Number of covered workers paid below the prevailing wage requirements.
+4	P4_content/Line_410	Input_410	410	numeric	12	Line 410. Total number of days that covered workers were paid below the prevailing wage requirements.
+4	P4_content/Line_412	Input_412	412	numeric	12	Line 412. Wage requirements addition to tax. Line 410 multiplied by $20.
+4	P4_content/Line_415	Input_415	415	numeric	12	Line 415. Total hours of labour required to be performed by apprentices registered in a Red Seal trade.
+4	P4_content/Line_420	Input_420	420	numeric	12	Line 420. Total hours of labour performed by apprentices registered in a Red Seal trade plus any other hours for which you met the apprenticeship requirements in paragraph 127.46(5)(a) or (b).
+4	P4_content/Line_422	Input_422	422	numeric	12	Line 422. Apprenticeship requirements addition to tax. Line 415 minus line 420, multiplied by $50.
+4	P4_content/Line_425	Input_425	425	numeric	12	Line 425. Labour requirements addition to tax allocated from partnerships. Amount from box 266 of each T5013 slip or from each letter.
+4	P4_content/Line_430	Input_430	430	numeric	12	Line 430. Labour requirements addition to tax. Total of lines 412, 422, and 425. Enter the amount from line 430 on line 580 of the T2 return.
+4	P5_content/P5_table/Row1	Cell1	500	text		Line 500. Column 5A. Partnership's name. Row 1.
+4	P5_content/P5_table/Row1	Cell2	505	text		Line 505. Column 5B. Partnership account number. Row 1.
+4	P5_content/P5_table/Row1	Cell3	510	numeric	12	Line 510. Column 5C. Clean technology ITC allocated from partnership. Amount from box 265 of T5013 slip or from letter. Row 1.
+4	P5_content/P5_table/Row1	Cell4	515	numeric	12	Line 515. Column 5D. Clean technology ITC recapture allocated from partnership. Amount from box 267 of T5013 slip or from letter. Row 1.
+4	P5_content/P5_table/Row1	Cell5	520	numeric	12	Line 520. Column 5E. Labour requirements addition to tax allocated from partnership. Amount from box 266 of T5013 slip or from letter. Row 1.
+4	P5_content/P5_table/Row2	Cell1	500	text		Line 500. Column 5A. Partnership's name. Row 2.
+4	P5_content/P5_table/Row2	Cell2	505	text		Line 505. Column 5B. Partnership account number. Row 2.
+4	P5_content/P5_table/Row2	Cell3	510	numeric	12	Line 510. Column 5C. Clean technology ITC allocated from partnership. Amount from box 265 of T5013 slip or from letter. Row 2.
+4	P5_content/P5_table/Row2	Cell4	515	numeric	12	Line 515. Column 5D. Clean technology ITC recapture allocated from partnership. Amount from box 267 of T5013 slip or from letter. Row 2.
+4	P5_content/P5_table/Row2	Cell5	520	numeric	12	Line 520. Column 5E. Labour requirements addition to tax allocated from partnership. Amount from box 266 of T5013 slip or from letter. Row 2.
+4	P5_content/P5_table/Row3	Cell1	500	text		Line 500. Column 5A. Partnership's name. Row 3.
+4	P5_content/P5_table/Row3	Cell2	505	text		Line 505. Column 5B. Partnership account number. Row 3.
+4	P5_content/P5_table/Row3	Cell3	510	numeric	12	Line 510. Column 5C. Clean technology ITC allocated from partnership. Amount from box 265 of T5013 slip or from letter. Row 3.
+4	P5_content/P5_table/Row3	Cell4	515	numeric	12	Line 515. Column 5D. Clean technology ITC recapture allocated from partnership. Amount from box 267 of T5013 slip or from letter. Row 3.
+4	P5_content/P5_table/Row3	Cell5	520	numeric	12	Line 520. Column 5E. Labour requirements addition to tax allocated from partnership. Amount from box 266 of T5013 slip or from letter. Row 3.
+4	P5_content/P5_table/Row4	Cell1	500	text		Line 500. Column 5A. Partnership's name. Row 4.
+4	P5_content/P5_table/Row4	Cell2	505	text		Line 505. Column 5B. Partnership account number. Row 4.
+4	P5_content/P5_table/Row4	Cell3	510	numeric	12	Line 510. Column 5C. Clean technology ITC allocated from partnership. Amount from box 265 of T5013 slip or from letter. Row 4.
+4	P5_content/P5_table/Row4	Cell4	515	numeric	12	Line 515. Column 5D. Clean technology ITC recapture allocated from partnership. Amount from box 267 of T5013 slip or from letter. Row 4.
+4	P5_content/P5_table/Row4	Cell5	520	numeric	12	Line 520. Column 5E. Labour requirements addition to tax allocated from partnership. Amount from box 266 of T5013 slip or from letter. Row 4.
+4	P5_content/P5_table/Row5	Cell1	500	text		Line 500. Column 5A. Partnership's name. Row 5.
+4	P5_content/P5_table/Row5	Cell2	505	text		Line 505. Column 5B. Partnership account number. Row 5.
+4	P5_content/P5_table/Row5	Cell3	510	numeric	12	Line 510. Column 5C. Clean technology ITC allocated from partnership. Amount from box 265 of T5013 slip or from letter. Row 5.
+4	P5_content/P5_table/Row5	Cell4	515	numeric	12	Line 515. Column 5D. Clean technology ITC recapture allocated from partnership. Amount from box 267 of T5013 slip or from letter. Row 5.
+4	P5_content/P5_table/Row5	Cell5	520	numeric	12	Line 520. Column 5E. Labour requirements addition to tax allocated from partnership. Amount from box 266 of T5013 slip or from letter. Row 5.
+4	P5_content/P5_total	Input_550	550	numeric	12	Line 550. Total of column 5C.
+4	P5_content/P5_total	Input_555	555	numeric	12	Line 555. Total of column 5D.
+4	P5_content/P5_total	Input_560	560	numeric	12	Line 560. Total of column 5E.
+4	PageNumbers	CurrentPage		numeric		
+4	PageNumbers	PageCount		numeric		

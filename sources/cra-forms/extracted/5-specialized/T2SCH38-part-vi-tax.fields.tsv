@@ -1,0 +1,249 @@
+page	part	field	line	kind	digits	speak
+1	Info_sf	Info_Nm_Inpt		text		Corporation's name.
+1	Info_sf	Info_Bn_Inpt		text		Business number. 9 digits, 2 letters, and 4 digits.
+1	Info_sf/Info_TaxYear	DateYYYYMMDD_Comb		text		Tax year-end. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Part1_1_Sub/Part1_Ln101_Sub	Part1_Ln102_Inpt	101	numeric	12	Line 101. Reserves, except to the extent that they were deducted in computing income under Part I for the year.
+1	Part1_1_Sub/Part1_Ln102_Sub	Part1_Line102_Inpt	102	numeric	12	Line 102. Long-term debt.
+1	Part1_1_Sub/Part1_Ln103_Sub	Part1_1_Line103_Box	103	numeric	12	Line 103. Capital stock, for a corporation incorporated without share capital, its members' contributions.
+1	Part1_1_Sub/Part1_Ln104_Sub	Part1_1_Line104_Box	104	numeric	12	Line 104. Retained earnings.
+1	Part1_1_Sub/Part1_Ln105_Sub	Part1_1_Line105_Box	105	numeric	12	Line 105. Contributed surplus.
+1	Part1_1_Sub/Part1_Ln106_Sub	Part1_1_Line106_Box	106	numeric	12	Line 106. Any other surpluses.
+1	Part1_1_Sub/Part1_Amount1A_Sub	Part1_1_LineA_Box1		numeric	12	Amount 1A. Subtotal. Total of lines 101 to 106. Instance 1.
+1	Part1_1_Sub/Part1_Amount1A_Sub	Part1_1_LineA_Box2		numeric	12	Amount 1A. Instance 2.
+1	Part1_1_Sub/Part1_Ln121_Sub	Part1_1_Line121_Box	121	numeric	12	Line 121. Deferred tax debit balance.
+1	Part1_1_Sub/Part1_Ln122_Sub	Part1_1_Line122_Box	122	numeric	12	Line 122. Any deficit deducted in computing its shareholders' equity, including, for this purpose, the amount of any provision for redeeming preferred shares.
+1	Part1_1_Sub/Part1_Amount1B_Sub	Part1_1_LineB_Box1		numeric	12	Amount 1B. Deductions. Line 121 plus line 122. Instance 1.
+1	Part1_1_Sub/Part1_Amount1B_Sub	Part1_1_LineB_Box		numeric	12	Amount 1B. Instance 2.
+1	Part1_1_Sub/Part1_Line190_Sub	Note1_txt	190	numeric	12	Line 190. Capital for the year. Amount 1A minus amount 1B. If negative, enter 0.
+1	PageNumbers	CurrentPage		numeric		
+1	PageNumbers	PageCount		numeric		
+2	Part1_1_Sub/Part1_Ln151_Sub	Part1_Ln152_Inpt	151	numeric	12	Line 151. Long-term debt.
+2	Part1_1_Sub/Part1_Ln152_Sub	Part1_Ln152_Inpt	152	numeric	12	Line 152. Capital stock, for a corporation incorporated without share capital, its members' contributions.
+2	Part1_1_Sub/Part1_Ln153_Sub	Part1_Ln153_Inpt	153	numeric	12	Line 153. Retained earnings.
+2	Part1_1_Sub/Part1_Ln154_Sub	Part1_1_Line104_Box	154	numeric	12	Line 154. Accumulated other comprehensive income, (AOCI).
+2	Part1_1_Sub/Part1_Ln155_Sub	Part1_1_Line105_Box	155	numeric	12	Line 155. Policyholders' liabilities.
+2	Part1_1_Sub/Part1_Ln156_Sub	Part1_1_Line106_Box	156	numeric	12	Line 156. Contributed surplus
+2	Part1_1_Sub/Part1_Ln157_Sub	Part1_1_Line106_Box	157	numeric	12	Line 157. Any other surpluses.
+2	Part1_1_Sub/Part1_Ln158_Sub	Part1_1_Line106_Box	158	numeric	12	Line 158. 90% of net contractual service margin (CSM) for groups of insurance contracts, other than in respect of segregated fund policies. See note 1.
+2	Part1_1_Sub/Part1_Amount1C_Sub	Part1_1_LineA_Box1		numeric	12	Amount 1C. Subtotal. Total of lines 151 to 158. Instance 1.
+2	Part1_1_Sub/Part1_Amount1C_Sub	Part1_1_LineA_Box2		numeric	12	Amount 1C. Instance 2.
+2	Part1_1_Sub/Part1_Ln165_Sub	Part1_Ln165_Inpt	165	numeric	12	Line 165. Any deficit deducted in computing its shareholders' equity. Including, for this purpose, the amount of any provision for redeeming preferred shares.
+2	Part1_1_Sub/Part1_Ln171_Sub	P1_Line171_Inpt	171	numeric	12	Line 171. Capital for the year. Amount 1C minus line 165. If negative, enter 0.
+2	Part1_1_Sub2/Part1_1_Line201__Sub	Part1_1_Line201_Box	201	numeric	12	Line 201. 10% of the bank's risk-weighted on-balance sheet assets and off-balance sheet exposures according to Office of the Superintendent of Financial Institutions (OSFI) risk-weighting guidelines, computed as if those guidelines applied.
+2	Part1_1_Sub2/Part1_1_Line202_Sub	Part1_1_Line202_Box	202	numeric	12	Line 202. All amounts that are not for a loss-protection facility respecting asset securitization and that the bank would deduct from its capital under Office of the Superintendent of Financial Institutions risk-based capital adequacy guidelines if it was listed in Schedule 2 to the Bank Act.
+2	Part1_1_Sub2/Part1_1_Line290_Sub	Part1_1_Line290_Box	290	numeric	12	Line 290. Capital for the year. Line 201 plus line 202.
+2	PageNumbers	CurrentPage		numeric		
+2	PageNumbers	PageCount		numeric		
+3	Part1_2_Sub/Part1_2_List/Part1_2_ListItem1/Part1_2_SubList/Part1_2_SubListItem2	Part1_2_Line301_Box	301	numeric	12	Line 301. a) The amount, if any, by which its surplus funds derived from operations, as defined in subsection 138(12) as of the end of the tax year, computed as if no tax were payable under Part I.3 or Part VI for the year, exceed the total of all amounts, each of which is: i) an amount on which it was required to pay, or would but for subsection 219(5.2) have been required to pay, tax under Part XIV for a previous tax year, except the part, if any, of the amount on which tax was payable, or would have been payable, because of subparagraph 219(4)(a)(i.1); and ii) an amount on which it was required to pay, or would but for subsection 219(5.2) have been required to pay, tax under subsection 219(5.1) for the year because of the transfer of an insurance business to which subsection 138(11.5) or (11.92) has applied; and.
+3	Part1_2_Sub/Part1_2_List/Part1_2_ListItem2	Amnt1C_Inpt	302	numeric	12	Line 302. b) The attributed surplus for the year.
+3	Part1_2_Sub/Amnt1C_sf	Part1_2_Line302_Box		numeric	12	Amount 1D. Line 301 or line 302, whichever is greater. Instance 1.
+3	Part1_2_Sub/Amnt1C_sf	P2_Amnt2A_Inpt2		numeric	12	Amount 1D. Instance 2.
+3	Part1_2_Sub/Part1_2_Line303_Sub	Part1_2_Line303_Box	303	numeric	12	Line 303. Any other surpluses relating to insurance businesses carried on in Canada.
+3	Part1_2_Sub/Part1_2_Line304_Sub	Part1_2_Line304_Box	304	numeric	12	Line 304. Long-term debt that may reasonably be regarded as relating to insurance businesses carried on in Canada.
+3	Part1_2_Sub/Part1_2_Line306_Sub	Part1_2_Line306_Box	306	numeric	12	Line 306. Capital for the year. Total of amount 1D, line 303, and line 304.
+3	Part2_Sub/Part2_Line401_Sub	Part2_Line401_Box	401	numeric	12	Line 401. Carrying value at the end of the year of any share of the capital stock of the related financial institutions.
+3	Part2_Sub/Part2_Line404_Sub	Part2_Line404_Box	404	numeric	12	Line 404. Carrying value at the end of the year of any long-term debt of the related financial institutions.
+3	Part2_Sub/P2_Amnt2A_sf	P2_Amnt2A_Inpt1		numeric	12	Amount 2A. Subtotal. Line 401 plus line 404. Instance 1.
+3	Part2_Sub/P2_Amnt2A_sf	P2_Amnt2A_Inpt2		numeric	12	Amount 2A. Instance 2.
+3	Part2_Sub/Part2_Line411_Sub	Part2_Line411_Box	411	numeric	12	Line 411. The amount of any surplus of the related financial institutions contributed by the corporation and not reflected in the carrying value of shares and long-term debts on lines 401 and 404.
+3	Part2_Line490_Sub	Part2_Line490_Box	490	numeric	12	Line 490. Total investments in related financial institutions. Amount 2A plus line 411.
+3	Part3_Sub/P3_Amnt3A_sf	P3_Amnt3A_Inpt		numeric	12	Amount 3A. Capital for the year. Line 190, 171, 290 or 306 from Part 1, whichever applies.
+3	Part3_Sub/P3_Amnt3B_sf	P3_Amnt3B_Inpt		numeric	12	Amount 3B. Total investments in related financial institutions. Line 490 from Part 2.
+3	Part3_Sub/Part3_Line501_Sub	Part3_Line501_Box	501	numeric	12	Line 501. Taxable capital for the year. Amount 3A minus amount 3B. If negative, enter 0.
+3	PageNumbers	CurrentPage		numeric		
+3	PageNumbers	PageCount		numeric		
+4	Part4_1_Sub/P4_Amnt4A_sf	P4_Amnt4A_Inpt		numeric	12	Amount 4A. Taxable capital for the year. Line 501 from Part 3.
+4	Part4_1_Sub/Part4_1_Line551_Sub	Part4_1_Line551_Box	551	numeric	12	Line 551. Total of amounts described in clause 190.11(b)(i)(B). Total of column 5 from Table 1.
+4	Part4_1_Sub/P4_Amnt4B_sf	P4_Amnt4B_Inpt		numeric	12	Amount 4B. Subtotal. Amount 4A plus line 551.
+4	Part4_1_Sub/Part4_1_Line555_Sub	Part4_1_Line555_Box	555	numeric	12	Line 555. Total of amounts described in clause 190.11(b)(i)(C). Total of column 6 on from Table 1.
+4	Part4_1_Sub/P4_Amnt4C_sf	P4_Amnt4C_Inpt1		numeric	12	Amount 4C. Total. Amount 4B minus line 555. Instance 1.
+4	Part4_1_Sub/P4_Amnt4C_sf	P4_Amnt4C_Inpt2		numeric	12	Amount 4C. Instance 2.
+4	Part4_1_Sub/Part4_1_Line552_Sub	Part4_1_Line552_Box	552	numeric	12	Line 552. Canadian reserve liabilities at year-end.
+4	Part4_1_Sub/Part4_1_Line553_Sub	Part4_1_Line553_Box	553	numeric	12	Line 553. Total reserve liabilities at year-end.
+4	Part4_1_Sub/Part4_1_Line554_Sub	Part4_1_Line554_Box	554	numeric	12	Line 554. Total of amounts described in clause 190.11(b)(i)(E). Total of column 7 from Table 1.
+4	Part4_1_Sub/P4_Ln591_sf	Part4_1_Line591_Box	591	numeric	12	Line 591. Taxable capital employed in Canada. Amount 4C multiplied by the result of line 552 divided by line 553 plus line 554.
+4	Part4_2_Sub	Part4_2_Capital_Box		numeric	12	Taxable capital for the year. Line 501 from Part 3.
+4	Part4_2_Sub	Part4_2_Line650_Box	650	numeric	12	Line 650. Canadian assets at the end of the year.
+4	Part4_2_Sub	Part4_2_Line655_Box	655	numeric	12	Line 655. Total assets at the end of the year.
+4	Part4_2_Sub	Part4_2_Line691_Box	691	numeric	12	Line 691. Taxable capital employed in Canada. Line 501 multiplied by the result of line 650 divided by line 655.
+4	Part4_3_Sub/P4_Ln791_sf	Part4_3_Line791_Box	791	numeric	12	Line 791. Taxable capital employed in Canada. Line 501 from Part 3.
+4	Part5_Sub/Part5_Capital_Sub	P5_Amnt5A_Inpt		numeric	12	Amount 5A. Taxable capital employed in Canada. Line 591, 691, or 791, whichever applies.
+4	Part5_Sub/Part5_Line805_Sub	P5_Ln805_Inpt	805	numeric	12	Line 805. Capital deduction claimed by this institution. See note 4.
+4	Part5_Sub/Part5_Line815_Sub	Part5_Line815_Inpt	815	numeric	12	Line 815. Excess amount. Amount 5A minus line 805. If negative, enter 0. Instance 1.
+4	Part5_Sub/Part5_Line825_Sub	Part5_Line825_Amnt815_Box	815	numeric	12	Line 815. Instance 2.
+4	Part5_Sub/Part5_Line825_Sub	Part5_Line825_0_0125		numeric		
+4	Part5_Sub/Part5_Line825_Sub	Part5_Line825_Box	825	numeric	12	Line 825. Line 815 multiplied by 0.0125. Instance 1.
+4	Part5_Sub/Part5_Line5B_Sub	Part5_LineQ_AmntP_Box	825	numeric	12	Line 825. Instance 2.
+4	Part5_Sub/Part5_Line5B_Sub	Part5_LineQ_NumDays_Box		numeric	3	Number of days in the tax year.
+4	Part5_Sub/Part5_Line5B_Sub	Part5_LineQ_365Days		numeric	3	
+4	Part5_Sub/Part5_Line5B_Sub	Part5_LineQ_Box		numeric	12	Amount 5B. Line 825 multiplied by number of days in the tax year divided by 365.
+4	Part5_Sub/Part5_Line831_Sub	Part5_Line831_Box	831	numeric	12	Line 831. Gross Part VI tax. Line 825 or amount 5B, whichever applies.
+4	PageNumbers	CurrentPage		numeric		
+4	PageNumbers	PageCount		numeric		
+5	Part6_Sub/P6_Amnt6A_sf	P6_Amnt6A_Inpt		numeric	12	Amount 6A. Gross Part VI tax. Line 831 from Part 5.
+5	Part6_Sub/Part6_Line840_Sub	Part6_Line840_Box	840	numeric	12	Line 840. Current-year Part I tax credit. Amount from line 700 of the T2 return. See note 5.
+5	Part6_Sub/Part6_Line845_Sub	Part6_Ln845_Inpt	845	numeric	12	Line 845. Part VI.2 tax credit from the current year. Amount from line 725 of the T2 return. See note 6.
+5	Part6_Sub/P6_Amnt6B_sf	P6_Amnt6B_Inpt		numeric	12	Amount 6B. Excess Part VI tax. Amount 6A minus lines 840 and 845. If negative, enter 0.
+5	Part6_Sub/P6_Amnt6C_sf	P6_Amnt6C_Inpt		numeric	12	Amount 6C. Balance of unused Part I tax credit carried forward from previous years. Amount B from Schedule 42.
+5	Part6_Sub/P6_Amnt6D_sf	P6_Amnt6D_Inpt		numeric	12	Amount 6D. Unused Part I tax credit that can be applied this year. Amount 6B or 6C, whichever is less.
+5	Part7_Sub/P7_Amnt7A_sf	P7_Amnt7A_Inpt		numeric	12	Amount 7A. Gross Part VI tax. Line 831 from Part 5.
+5	Part7_Sub/Part7_Line883_Sub	Part7_Line883_Box	883	numeric	12	Line 883. Part I tax credit applied from the current year. Line 831 or line 840, whichever is less.
+5	Part7_Sub/Part7_Line884_Sub	Part7_Line884_Box	884	numeric	12	Line 884. Part I tax credit applied from previous years. Cannot be more than amount 6D from Part 6.
+5	Part7_Sub/Part7_Line888_Sub	Part7_Line888_Inpt	888	numeric	12	Line 888. Part VI.2 tax credit from the current year. Amount from line 725 of the T2 return.
+5	Part7_Sub/Part7_Amnt7B_sf	Part7_Amnt7B_Inpt1		numeric	12	Amount 7B. Subtotal, total of lines 883 to 888. Instance 1.
+5	Part7_Sub/Part7_Amnt7B_sf	Part7_Amnt7B_Inpt2		numeric	12	Amount 7B. Instance 2.
+5	Part7_Sub/Part7_Line890_Sub	Part7_Line890_Box	890	numeric	12	Line 890. Net Part VI tax payable. Amount 7A minus amount 7B, if negative, enter 0. Enter this amount on line 720 of the T2 return.
+5	Part8_Sub/Part8_TaxPayable_Sub	Part8_TaxPayable_Box		numeric	12	Amount 8A. Part 1 tax payable, amount from line 700 of the T2 return.
+5	Part8_Sub/Part8_GrossTax__Sub	Part8_GrossTax_Box		numeric	12	Amount 8B. Gross Part VI tax, line 831 from Part 5.
+5	Part8_Sub/Part8_Line870_Sub	Part8_Line870_Box	870	numeric	12	Line 870. Current-year unused Part I tax credit, amount 8A minus amount 8B. If negative, enter 0. Enter this amount on line 600 on Schedule 42.
+5	PageNumbers	CurrentPage		numeric		
+5	PageNumbers	PageCount		numeric		
+6	Page5_Table1/Row1	Cell1		text		Column 1. Name of foreign insurance subsidiary. Row 1.
+6	Page5_Table1/Row1	Cell2		numeric	12	Column 2. Capital of foreign insurance subsidiary per variable A of Regulation 8605(1). From column 10 in Table 2. Row 1.
+6	Page5_Table1/Row1	Cell3		numeric	12	Column 3. Capital stock and long-term debt invested in the subsidiary per variable H of Regulation 8605(1). See note 8. Capital stock. Row 1.
+6	Page5_Table1/Row1	Cell4		numeric	12	Column 3. Capital stock and long-term debt invested in the subsidiary per variable H of Regulation 8605(1). See note 8. Long-term debt. Row 1.
+6	Page5_Table1/Row1	Cell5		numeric	12	Column 4. Any additional surplus contributed into the subsidiary per variable I of Regulation 8605(1). Row 1.
+6	Page5_Table1/Row1	Cell6		numeric	12	Column 5. Amounts to be included in clause 190.11(b)(i)(B). Column 2 minus the sum of column 3 plus column 4. See note 9. Row 1.
+6	Page5_Table1/Row1	Cell7		numeric	12	Column 6. Amounts to be included in clause 190.11(b)(i)(C). Columns 3 plus column 4 minus column 2. See note 9. Row 1.
+6	Page5_Table1/Row1	Cell8		numeric	12	Column 7. Reserve liabilities of the subsidiary per Regulation 8605(3) to be included in clause 190.11(b)(i)(E). Row 1.
+6	Page5_Table1/Row2	Cell1		text		Column 1. Name of foreign insurance subsidiary. Row 2.
+6	Page5_Table1/Row2	Cell2		numeric	12	Column 2. Capital of foreign insurance subsidiary per variable A of Regulation 8605(1). From column 10 in Table 2. Row 2.
+6	Page5_Table1/Row2	Cell3		numeric	12	Column 3. Capital stock and long-term debt invested in the subsidiary per variable H Regulation 8605(1). See note 8. Capital stock. Row 2.
+6	Page5_Table1/Row2	Cell4		numeric	12	Column 3. Capital stock and long-term debt invested in the subsidiary per variable H of Regulation 8605(1). See note 8. Long-term debt. Row 2.
+6	Page5_Table1/Row2	Cell5		numeric	12	Column 4. Any additional surplus contributed into the subsidiary per variable I of Regulation 8605(1). Row 2.
+6	Page5_Table1/Row2	Cell6		numeric	12	Column 5. Amounts to be included in clause 190.11(b)(i)(B). Column 2 minus the sum of column 3 plus column 4. See note 9. Row 2.
+6	Page5_Table1/Row2	Cell7		numeric	12	Column 6. Amounts to be included in clause 190.11(b)(i)(C). Columns 3 plus column 4 minus column 2. See note 9. Row 2.
+6	Page5_Table1/Row2	Cell8		numeric	12	Column 7. Reserve liabilities of the subsidiary per Regulation 8605(3) to be included in clause 190.11(b)(i)(E). Row 2.
+6	Page5_Table1/Row3	Cell1		text		Column 1. Name of foreign insurance subsidiary. Row 3.
+6	Page5_Table1/Row3	Cell2		numeric	12	Column 2. Capital of foreign insurance subsidiary per variable A of Regulation 8605(1). From column 10 in Table 2. Row 3.
+6	Page5_Table1/Row3	Cell3		numeric	12	Column 3. Capital stock and long-term debt invested in the subsidiary per variable H of Regulation 8605(1). See note 8. Capital stock. Row 3.
+6	Page5_Table1/Row3	Cell4		numeric	12	Column 3. Capital stock and long-term debt invested in the subsidiary per variable H of Regulation 8605(1). See note 8. Long-term debt. Row 3.
+6	Page5_Table1/Row3	Cell5		numeric	12	Column 4. Any additional surplus contributed into the subsidiary per variable I of Regulation 8605(1). Row 3.
+6	Page5_Table1/Row3	Cell6		numeric	12	Column 5. Amounts to be included in clause 190.11(b)(i)(B). Column 2 minus the sum of column 3 plus column 4. See note 9. Row 3.
+6	Page5_Table1/Row3	Cell7		numeric	12	Column 6. Amounts to be included in clause 190.11(b)(i)(C). Columns 3 plus column 4 minus column 2. See note 9. Row 3.
+6	Page5_Table1/Row3	Cell8		numeric	12	Column 7. Reserve liabilities of the subsidiary per Regulation 8605(3) to be included in clause 190.11(b)(i)(E). Row 3.
+6	Page5_Table1/Row4	Cell1		text		Column 1. Name of foreign insurance subsidiary. Row 4.
+6	Page5_Table1/Row4	Cell2		numeric	12	Column 2. Capital of foreign insurance subsidiary per variable A of Regulation 8605(1). From column 10 in Table 2. Row 4.
+6	Page5_Table1/Row4	Cell3		numeric	12	Column 3. Capital stock and long-term debt invested in the subsidiary per variable H of Regulation 8605(1). See note 8. Capital stock. Row 4.
+6	Page5_Table1/Row4	Cell4		numeric	12	Column 3. Capital stock and long-term debt invested in the subsidiary per variable H of Regulation 8605(1). See note 8. Long-term debt. Row 4.
+6	Page5_Table1/Row4	Cell5		numeric	12	Column 4. Any additional surplus contributed into the subsidiary per variable I of Regulation 8605(1). Row 4.
+6	Page5_Table1/Row4	Cell6		numeric	12	Column 5. Amounts to be included in clause 190.11(b)(i)(B). Column 2 minus the sum of column 3 plus column 4. See note 9. Row 4.
+6	Page5_Table1/Row4	Cell7		numeric	12	Column 6. Amounts to be included in clause 190.11(b)(i)(C). Columns 3 plus column 4 minus column 2. See note 9. Row 4.
+6	Page5_Table1/Row4	Cell8		numeric	12	Column 7. Reserve liabilities of the subsidiary per Regulation 8605(3) to be included in clause 190.11(b)(i)(E). Row 4.
+6	Page5_Table1/Row5	Cell1		text		Column 1. Name of foreign insurance subsidiary. Row 5.
+6	Page5_Table1/Row5	Cell2		numeric	12	Column 2. Capital of foreign insurance subsidiary per variable A of Regulation 8605(1). From column 10 in Table 2. Row 5.
+6	Page5_Table1/Row5	Cell3		numeric	12	Column 3. Capital stock and long-term debt invested in the subsidiary per variable H of Regulation 8605(1). See note 8. Capital stock. Row 5.
+6	Page5_Table1/Row5	Cell4		numeric	12	Column 3. Capital stock and long-term debt invested in the subsidiary per variable H of Regulation 8605(1). See note 8. Long-term debt. Row 5.
+6	Page5_Table1/Row5	Cell5		numeric	12	Column 4. Any additional surplus contributed into the subsidiary per variable I of Regulation 8605(1). Row 5.
+6	Page5_Table1/Row5	Cell6		numeric	12	Column 5. Amounts to be included in clause 190.11(b)(i)(B). Column 2 minus the sum of column 3 plus column 4. See note 9. Row 5.
+6	Page5_Table1/Row5	Cell7		numeric	12	Column 6. Amounts to be included in clause 190.11(b)(i)(C). Columns 3 plus column 4 minus column 2. See note 9. Row 5.
+6	Page5_Table1/Row5	Cell8		numeric	12	Column 7. Reserve liabilities of the subsidiary per Regulation 8605(3) to be included in clause 190.11(b)(i)(E). Row 5.
+6	Page5_Table1/Row6	Cell1		text		Column 1. Name of foreign insurance subsidiary. Row 6.
+6	Page5_Table1/Row6	Cell2		numeric	12	Column 2. Capital of foreign insurance subsidiary per variable A of Regulation 8605(1). From column 10 in Table 2. Row 6.
+6	Page5_Table1/Row6	Cell3		numeric	12	Column 3. Capital stock and long-term debt invested in the subsidiary per variable H of Regulation 8605(1). See note 8. Capital stock. Row 6.
+6	Page5_Table1/Row6	Cell4		numeric	12	Column 3. Capital stock and long-term debt invested in the subsidiary per variable H of Regulation 8605(1). See note 8. Long-term debt. Row 6.
+6	Page5_Table1/Row6	Cell5		numeric	12	Column 4. Any additional surplus contributed into the subsidiary per variable I of Regulation 8605(1). Row 6.
+6	Page5_Table1/Row6	Cell6		numeric	12	Column 5. Amounts to be included in clause 190.11(b)(i)(B). Column 2 minus the sum of column 3 plus column 4. See note 9. Row 6.
+6	Page5_Table1/Row6	Cell7		numeric	12	Column 6. Amounts to be included in clause 190.11(b)(i)(C). Columns 3 plus column 4 minus column 2. See note 9. Row 6.
+6	Page5_Table1/Row6	Cell8		numeric	12	Column 7. Reserve liabilities of the subsidiary per Regulation 8605(3) to be included in clause 190.11(b)(i)(E). Row 6.
+6	Page5_Table1/Row7	Cell1		text		Column 1. Name of foreign insurance subsidiary. Row 7.
+6	Page5_Table1/Row7	Cell2		numeric	12	Column 2. Capital of foreign insurance subsidiary per variable A of Regulation 8605(1). From column 10 in Table 2. Row 7.
+6	Page5_Table1/Row7	Cell3		numeric	12	Column 3. Capital stock and long-term debt invested in the subsidiary per variable H of Regulation 8605(1). See note 8. Capital stock. Row 7.
+6	Page5_Table1/Row7	Cell4		numeric	12	Column 3. Capital stock and long-term debt invested in the subsidiary per variable H of Regulation 8605(1). See note 8. Long-term debt. Row 7.
+6	Page5_Table1/Row7	Cell5		numeric	12	Column 4. Any additional surplus contributed into the subsidiary per variable I of Regulation 8605(1). Row 7.
+6	Page5_Table1/Row7	Cell6		numeric	12	Column 5. Amounts to be included in clause 190.11(b)(i)(B). Column 2 minus the sum of column 3 plus column 4. See note 9. Row 7.
+6	Page5_Table1/Row7	Cell7		numeric	12	Column 6. Amounts to be included in clause 190.11(b)(i)(C). Columns 3 plus column 4 minus column 2. See note 9. Row 7.
+6	Page5_Table1/Row7	Cell8		numeric	12	Column 7. Reserve liabilities of the subsidiary per Regulation 8605(3) to be included in clause 190.11(b)(i)(E). Row 7.
+6	Page5_Table1/Row8	Cell1		text		Column 1. Name of foreign insurance subsidiary. Row 8.
+6	Page5_Table1/Row8	Cell2		numeric	12	Column 2. Capital of foreign insurance subsidiary per variable A of Regulation 8605(1). From column 10 in Table 2. Row 8.
+6	Page5_Table1/Row8	Cell3		numeric	12	Column 3. Capital stock and long-term debt invested in the subsidiary per variable H of Regulation 8605(1). See note 8. Capital stock. Row 8.
+6	Page5_Table1/Row8	Cell4		numeric	12	Column 3. Capital stock and long-term debt invested in the subsidiary per variable H of Regulation 8605(1). See note 8. Long-term debt. Row 8.
+6	Page5_Table1/Row8	Cell5		numeric	12	Column 4. Any additional surplus contributed into the subsidiary per variable I of Regulation 8605(1). Row 8.
+6	Page5_Table1/Row8	Cell6		numeric	12	Column 5. Amounts to be included in clause 190.11(b)(i)(B). Column 2 minus the sum of column 3 plus column 4. See note 9. Row 8.
+6	Page5_Table1/Row8	Cell7		numeric	12	Column 6. Amounts to be included in clause 190.11(b)(i)(C). Columns 3 plus column 4 minus column 2. See note 9. Row 8.
+6	Page5_Table1/Row8	Cell8		numeric	12	Column 7. Reserve liabilities of the subsidiary per Regulation 8605(3) to be included in clause 190.11(b)(i)(E). Row 8.
+6	Page5_Table1_Totals_Sub	Page5_LineAA_Box		numeric	12	Total of column 5. Amounts to be included in clause 190.11(b)(i)(B) Columns 2 minus 3 plus 4, see note 9. Enter on page 4.
+6	Page5_Table1_Totals_Sub	Page5_LineBB_Box		numeric	12	Total of column 6. Amounts to be included in clause 190.11(b)(i)(C)Columns 3 plus 4 minus 2, see note 9. Enter on page 4.
+6	Page5_Table1_Totals_Sub	Page5_LineCC_Box		numeric	12	Total of column 7. Reserve liabilities of the subsidiary per Regulation 8605(3) to be included in clause 190.11(b)(i)(E), see note 10. Enter on page 4.
+6	Page5_Table2/Row1	Cell1		text		Column 1. Name of foreign insurance subsidiary. Row 1.
+6	Page5_Table2/Row1	Cell2		numeric	12	Column 2. Long term debt. Row 1.
+6	Page5_Table2/Row1	Cell3		numeric	12	Column 3. Capital stock or members' contributions. Row 1.
+6	Page5_Table2/Row1	Cell4		numeric	12	Column 4. Retained earnings. Row 1.
+6	Page5_Table2/Row1	Cell5		numeric	12	Column 5. 90% of net contractual service margin. See note 12. Row 1.
+6	Page5_Table2/Row1	Cell6		numeric	12	Column 6. Policyholders' Liabilities. Row 1.
+6	Page5_Table2/Row1	Cell7		numeric	12	Column 7. AOCI, contributed surplus and any other surplus. Row 1.
+6	Page5_Table2/Row1	Cell8		numeric	12	Column 8. Subtotal. Column 2 plus columns 3, 4, 5, 6, 7. Row 1.
+6	Page5_Table2/Row1	Cell9		numeric	12	Column 9. Deficit deducted in computing shareholder's equity. Row 1.
+6	Page5_Table2/Row1	Cell10		numeric	12	Column 10. Capital. Column 8 minus column 9. Enter in column 2 in table 1. Row 1.
+6	Page5_Table2/Row2	Cell1		text		Column 1. Name of foreign insurance subsidiary. Row 2.
+6	Page5_Table2/Row2	Cell2		numeric	12	Column 2. Long term debt. Row 2.
+6	Page5_Table2/Row2	Cell3		numeric	12	Column 3. Capital stock or members' contributions. Row 2.
+6	Page5_Table2/Row2	Cell4		numeric	12	Column 4. Retained earnings. Row 2.
+6	Page5_Table2/Row2	Cell5		numeric	12	Column 5. 90% of net contractual service margin. See note 12. Row 2.
+6	Page5_Table2/Row2	Cell6		numeric	12	Column 6. Policyholders' Liabilities. Row 2.
+6	Page5_Table2/Row2	Cell7		numeric	12	Column 7. AOCI, contributed surplus and any other surplus. Row 2.
+6	Page5_Table2/Row2	Cell8		numeric	12	Column 8. Subtotal. Column 2 plus columns 3, 4, 5, 6, 7. Row 2.
+6	Page5_Table2/Row2	Cell9		numeric	12	Column 9. Deficit deducted in computing shareholder's equity. Row 2.
+6	Page5_Table2/Row2	Cell10		numeric	12	Column 10. Capital. Column 8 minus column 9. Enter in column 2 in table 1. Row 2.
+6	Page5_Table2/Row3	Cell1		text		Column 1. Name of foreign insurance subsidiary. Row 3.
+6	Page5_Table2/Row3	Cell2		numeric	12	Column 2. Long term debt. Row 3.
+6	Page5_Table2/Row3	Cell3		numeric	12	Column 3. Capital stock or members' contributions. Row 3.
+6	Page5_Table2/Row3	Cell4		numeric	12	Column 4. Retained earnings. Row 3.
+6	Page5_Table2/Row3	Cell5		numeric	12	Column 5. 90% of net contractual service margin. See note 12. Row 3.
+6	Page5_Table2/Row3	Cell6		numeric	12	Column 6. Policyholders' Liabilities. Row 3.
+6	Page5_Table2/Row3	Cell7		numeric	12	Column 7. AOCI, contributed surplus and any other surplus. Row 3.
+6	Page5_Table2/Row3	Cell8		numeric	12	Column 8. Subtotal. Column 2 plus columns 3, 4, 5, 6, 7. Row 3.
+6	Page5_Table2/Row3	Cell9		numeric	12	Column 9. Deficit deducted in computing shareholder's equity. Row 3.
+6	Page5_Table2/Row3	Cell10		numeric	12	Column 10. Capital. Column 8 minus column 9. Enter in column 2 in table 1. Row 3.
+6	Page5_Table2/Row4	Cell1		text		Column 1. Name of foreign insurance subsidiary. Row 4.
+6	Page5_Table2/Row4	Cell2		numeric	12	Column 2. Long term debt. Row 4.
+6	Page5_Table2/Row4	Cell3		numeric	12	Column 3. Capital stock or members' contributions. Row 4.
+6	Page5_Table2/Row4	Cell4		numeric	12	Column 4. Retained earnings. Row 4.
+6	Page5_Table2/Row4	Cell5		numeric	12	Column 5. 90% of net contractual service margin. See note 12. Row 4.
+6	Page5_Table2/Row4	Cell6		numeric	12	Column 6. Policyholders' Liabilities. Row 4.
+6	Page5_Table2/Row4	Cell7		numeric	12	Column 7. AOCI, contributed surplus and any other surplus. Row 4.
+6	Page5_Table2/Row4	Cell8		numeric	12	Column 8. Subtotal. Column 2 plus columns 3, 4, 5, 6, 7. Row 4.
+6	Page5_Table2/Row4	Cell9		numeric	12	Column 9. Deficit deducted in computing shareholder's equity. Row 4.
+6	Page5_Table2/Row4	Cell10		numeric	12	Column 10. Capital. Column 8 minus column 9. Enter in column 2 in table 1. Row 4.
+6	Page5_Table2/Row5	Cell1		text		Column 1. Name of foreign insurance subsidiary. Row 5.
+6	Page5_Table2/Row5	Cell2		numeric	12	Column 2. Long term debt. Row 5.
+6	Page5_Table2/Row5	Cell3		numeric	12	Column 3. Capital stock or members' contributions. Row 5.
+6	Page5_Table2/Row5	Cell4		numeric	12	Column 4. Retained earnings. Row 5.
+6	Page5_Table2/Row5	Cell5		numeric	12	Column 5. 90% of net contractual service margin. See note 12. Row 5.
+6	Page5_Table2/Row5	Cell6		numeric	12	Column 6. Policyholders' Liabilities. Row 5.
+6	Page5_Table2/Row5	Cell7		numeric	12	Column 7. AOCI, contributed surplus and any other surplus. Row 5.
+6	Page5_Table2/Row5	Cell8		numeric	12	Column 8. Subtotal. Column 2 plus columns 3, 4, 5, 6, 7. Row 5.
+6	Page5_Table2/Row5	Cell9		numeric	12	Column 9. Deficit deducted in computing shareholder's equity. Row 5.
+6	Page5_Table2/Row5	Cell10		numeric	12	Column 10. Capital. Column 8 minus column 9. Enter in column 2 in table 1. Row 5.
+6	Page5_Table2/Row6	Cell1		text		Column 1. Name of foreign insurance subsidiary. Row 6.
+6	Page5_Table2/Row6	Cell2		numeric	12	Column 2. Long term debt. Row 6.
+6	Page5_Table2/Row6	Cell3		numeric	12	Column 3. Capital stock or members' contributions. Row 6.
+6	Page5_Table2/Row6	Cell4		numeric	12	Column 4. Retained earnings. Row 6.
+6	Page5_Table2/Row6	Cell5		numeric	12	Column 5. 90% of net contractual service margin. See note 12. Row 6.
+6	Page5_Table2/Row6	Cell6		numeric	12	Column 6. Policyholders' Liabilities. Row 6.
+6	Page5_Table2/Row6	Cell7		numeric	12	Column 7. AOCI, contributed surplus and any other surplus. Row 6.
+6	Page5_Table2/Row6	Cell8		numeric	12	Column 8. Subtotal. Column 2 plus columns 3, 4, 5, 6, 7. Row 6.
+6	Page5_Table2/Row6	Cell9		numeric	12	Column 9. Deficit deducted in computing shareholder's equity. Row 6.
+6	Page5_Table2/Row6	Cell10		numeric	12	Column 10. Capital. Column 8 minus column 9. Enter in column 2 in table 1. Row 6.
+6	Page5_Table2/Row7	Cell1		text		Column 1. Name of foreign insurance subsidiary. Row 7.
+6	Page5_Table2/Row7	Cell2		numeric	12	Column 2. Long term debt. Row 7.
+6	Page5_Table2/Row7	Cell3		numeric	12	Column 3. Capital stock or members' contributions. Row 7.
+6	Page5_Table2/Row7	Cell4		numeric	12	Column 4. Retained earnings. Row 7.
+6	Page5_Table2/Row7	Cell5		numeric	12	Column 5. 90% of net contractual service margin. See note 12. Row 7.
+6	Page5_Table2/Row7	Cell6		numeric	12	Column 6. Policyholders' Liabilities. Row 7.
+6	Page5_Table2/Row7	Cell7		numeric	12	Column 7. AOCI, contributed surplus and any other surplus. Row 7.
+6	Page5_Table2/Row7	Cell8		numeric	12	Column 8. Subtotal. Column 2 plus columns 3, 4, 5, 6, 7. Row 7.
+6	Page5_Table2/Row7	Cell9		numeric	12	Column 9. Deficit deducted in computing shareholder's equity. Row 7.
+6	Page5_Table2/Row7	Cell10		numeric	12	Column 10. Capital. Column 8 minus column 9. Enter in column 2 in table 1. Row 7.
+6	Page5_Table2/Row8	Cell1		text		Column 1. Name of foreign insurance subsidiary. Row 8.
+6	Page5_Table2/Row8	Cell2		numeric	12	Column 2. Long term debt. Row 8.
+6	Page5_Table2/Row8	Cell3		numeric	12	Column 3. Capital stock or members' contributions. Row 8.
+6	Page5_Table2/Row8	Cell4		numeric	12	Column 4. Retained earnings. Row 8.
+6	Page5_Table2/Row8	Cell5		numeric	12	Column 5. 90% of net contractual service margin. See note 12. Row 8.
+6	Page5_Table2/Row8	Cell6		numeric	12	Column 6. Policyholders' Liabilities. Row 8.
+6	Page5_Table2/Row8	Cell7		numeric	12	Column 7. AOCI, contributed surplus and any other surplus. Row 8.
+6	Page5_Table2/Row8	Cell8		numeric	12	Column 8. Subtotal. Column 2 plus columns 3, 4, 5, 6, 7. Row 8.
+6	Page5_Table2/Row8	Cell9		numeric	12	Column 9. Deficit deducted in computing shareholder's equity. Row 8.
+6	Page5_Table2/Row8	Cell10		numeric	12	Column 10. Capital. Column 8 minus column 9. Enter in column 2 in table 1. Row 8.
+6	PageNumbers	CurrentPage		numeric		
+6	PageNumbers	PageCount		numeric		

@@ -1,0 +1,55 @@
+page	part	field	line	kind	digits	speak
+1		Name_Of_Corporation		text		Corporation's name.
+1		BusinessNumber_Contiguous_EN		text		Business number. 9 digits, 2 letters, and 4 digits.
+1	Tax_Year_End_Date	Tax_Year_End_Date_Field		text		Tax Year End. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Prt1_SF/Contact_Info_sf/Line_151_sf	Name_Of_Person_to_Contact	151	text		Line 151. Name of person to contact for more information.
+1	Prt1_SF/Contact_Info_sf/Part1_Section_153	PhoneNumber_Underlined	153	text		Line 153. Telephone number including area code. 10 digits.
+1	Prt2_SF/Identifying_sf/Line_301_sf	Title_of_Production	301	text		Line 301. Title of production.
+1	Prt2_SF/Identifying_sf/Line_302_sf/Date_Principal_Photography_Began	Year_Month_Day	302	text		Line 302. Date principal photography began. Year 4 digits, Month 2 digits, Day 2 digits.
+1	Prt2_SF/Identifying_sf/Line_303_sf/CAVCO_Ref_Nbr_Comb6_group	CAVCO_Ref_Nbr_PCH	303	text		Line 303. Canadian Audio-Visual Certification Office reference number. PCH.
+1	Prt2_SF/Identifying_sf/Line_304_sf/CAVCO_Cert_Nbr_Comb6_group	CAVCO_Cert_Nbr_1	304	text		Line 304. Part 1 of Canadian Audio-Visual Certification Office certificate number.
+1	Prt2_SF/Identifying_sf/Line_304_sf/CAVCO_Cert_NBR_Comb3_proup	CAVCO_Cert_Nbr_2	304	text		Line 304. Part 2 of Canadian Audio-Visual Certification Office certificate number.
+1	Prt2_SF/Prt2_Yes_No_sf/Line311_Yes_No_sf/RadioButton311	Yes	311	check		Line 311. Is the production a Canadian co-production involving only qualified corporations? Yes.
+1	Prt2_SF/Prt2_Yes_No_sf/Line311_Yes_No_sf/RadioButton311	No	311	check		Line 311. Is the production a Canadian co-production involving only qualified corporations? No.
+1	Prt2_SF/Prt2_Yes_No_sf/Line312_Yes_No_sf/RadioButton312	Yes	312	check		Line 312. Is the production a treaty co-production? Yes.
+1	Prt2_SF/Prt2_Yes_No_sf/Line312_Yes_No_sf/RadioButton312	No	312	check		Line 312. Is the production a treaty co-production? No.
+1	Prt2_SF/Prt2_Yes_No_sf/Line313_Yes_No_sf/RadioButton313	Yes	313	check		Line 313. Is the production co-owned by a prescribed person? Yes.
+1	Prt2_SF/Prt2_Yes_No_sf/Line313_Yes_No_sf/RadioButton313	No	313	check		Line 313. Is the production co-owned by a prescribed person? No.
+1	Prt3_SF/Prt3_Yes_No_sf/Line330_Yes_No_sf/RadioButton330	Yes	330	check		Line 330. Were the activities of the corporation primarily the carrying on of a Canadian film or video production business through a permanent establishment in Canada? Yes.
+1	Prt3_SF/Prt3_Yes_No_sf/Line330_Yes_No_sf/RadioButton330	No	330	check		Line 330. Were the activities of the corporation primarily the carrying on of a Canadian film or video production business through a permanent establishment in Canada? No.
+1	Prt3_SF/Prt3_Yes_No_sf/Line335_Yes_No_sf/RadioButton335	Yes	335	check		Line 335. Was all or part of the corporation's taxable income exempt from Part I tax at any time in the tax year? Yes.
+1	Prt3_SF/Prt3_Yes_No_sf/Line335_Yes_No_sf/RadioButton335	No	335	check		Line 335. Was all or part of the corporation's taxable income exempt from Part I tax at any time in the tax year? No.
+1	Prt3_SF/Prt3_Yes_No_sf/RadioButton340	Yes	340	check		Line 340. Was the corporation at any time in the tax year controlled directly or indirectly in any way by one or more persons, all or part of whose taxable income was exempt from Part I tax? Yes.
+1	Prt3_SF/Prt3_Yes_No_sf/RadioButton340	No	340	check		Line 340. Was the corporation at any time in the tax year controlled directly or indirectly in any way by one or more persons, all or part of whose taxable income was exempt from Part I tax? No.
+1	Prt3_SF/Prt3_Yes_No_sf/Line345_Yes_No_sf/RadioButton345	Yes	345	check		Line 345. Was the corporation at any time in the tax year a prescribed labour-sponsored venture capital corporation? Yes.
+1	Prt3_SF/Prt3_Yes_No_sf/Line345_Yes_No_sf/RadioButton345	No	345	check		Line 345. Was the corporation at any time in the tax year a prescribed labour-sponsored venture capital corporation? No.
+1	Prt3_SF/Prt3_Yes_No_sf/Line350_Yes_No_sf/RadioButton350	Yes	350	check		Line 350. Is the production, or an interest in a person or partnership that directly or indirectly has an interest in the production, a tax shelter investment for purposes of section 143.2? Yes.
+1	Prt3_SF/Prt3_Yes_No_sf/Line350_Yes_No_sf/RadioButton350	No	350	check		Line 350. Is the production, or an interest in a person or partnership that directly or indirectly has an interest in the production, a tax shelter investment for purposes of section 143.2? No.
+2	Prt4_SF/Prod_Comm_time_sf/Line651_DateYYYYMMDD	DateYYYYMMDD_Comb	651	text		Line 651. The date principal photography began. Year 4 digits, Month 2 digits, Day 2 digits.
+2	Prt4_SF/Prod_Comm_time_sf/Line652DateYYYYMMDD	DateYYYYMMDD_Comb	652	text		Line 652. The date the first script labour expenses were incurred. Year 4 digits, Month 2 digits, Day 2 digits.
+2	Prt4_SF/Prod_Comm_time_sf/Line653_DateYYYYMMDD	DateYYYYMMDD_Comb	653	text		Line 653. The date the production rights were acquired. Year 4 digits, Month 2 digits, Day 2 digits.
+2	Prt4_SF/Prod_Comm_time_sf/Line654_DateYYYYMMDD	DateYYYYMMDD_Comb	654	text		Line 654. Two years before the date principal photography began. Year 4 digits, Month 2 digits, Day 2 digits.
+2	Prt5_SF/Cum_Prod_Cost_sf	Line421_AmtField	421	numeric	12	Line 421. Cumulative production cost as at the end of the tax year.
+2	Prt5_SF/Cum_Prod_Cost_sf	Line423_AmtField	423	numeric	12	Line 423. Total government and non-government assistance that the corporation has not repaid.
+2	Prt5_SF/Cum_Prod_Cost_sf	Amount_A		numeric	12	Amount A. Subtotal. Line 421 minus line 423. Instance 1.
+2	Prt5_SF/Cum_Prod_Cost_sf	Amount_A_Inst2		numeric	12	Amount A. Instance 2.
+2	Prt5_SF/Cum_Prod_Cost_sf	Amount_B		numeric	12	Amount B. Amount A multiplied by 60%.
+2	Prt5_SF/Cum_Prod_Cost_sf	Line427_AmtField	427	numeric	12	Line 427. Qualified labour expenditures for all previous tax years.
+2	Prt5_SF/Cum_Prod_Cost_sf	Line430_AmtField	430	numeric	12	Line 430. Production cost limit. Amount B minus line 427.
+2	Prt6_SF/Lab_Exp_sf	Line_601_AmountField	601	numeric	12	Line 601. Salary or wages paid that are directly attributable to the production.
+2	Prt6_SF/Lab_Exp_sf	Line_603_AmountField	603	numeric	12	Line 603. Remuneration directly attributable to the production and paid to individuals.
+2	Prt6_SF/Lab_Exp_sf	Line_605_AmountField	605	numeric	12	Line 605. Remuneration directly attributable to the production and paid to other taxable Canadian corporations.
+2	Prt6_SF/Lab_Exp_sf	Line_606_AmountField	606	numeric	12	Line 606. Remuneration directly attributable to the production and paid to taxable Canadian corporations, solely owned by an individual.
+2	Prt6_SF/Lab_Exp_sf	Line_607_AmountField	607	numeric	12	Line 607. Remuneration directly attributable to the production and paid to partnerships carrying on business in Canada, for their members or employees.
+2	Prt6_SF/Lab_Exp_sf	Line_609_AmountField	609	numeric	12	Line 609. Labour expenditure transferred under a reimbursement agreement by the corporation, a wholly owned subsidiary, to the parent corporation that is a taxable Canadian corporation.
+2	Prt6_SF/Lab_Exp_sf	Amount_C_Inst1		numeric	12	Amount C. Labour expenditure incurred in the tax year. Total of lines 601 to 609. Instance 1.
+2	Prt6_SF/Lab_Exp_sf	Amount_C_Inst2		numeric	12	Amount C. Instance 2.
+2	Prt6_SF/_611_D_sf	Line611_AmtField	611	numeric	12	Line 611. Labour expenditures for all previous tax years.
+2	Prt6_SF/_611_D_sf	Amount_D		numeric	12	Amount D. Total labour expenditures. Amount C plus line 611.
+2	Prt6_SF/Prt6_Deduct_sf	Line_613_AmountField	613	numeric	12	Line 613. Qualified labour expenditures for all previous tax years.
+2	Prt6_SF/Prt6_Deduct_sf	Line615_AmtField	615	numeric	12	Line 615. Labour expenditure transferred under a reimbursement agreement by the parent corporation, that is a taxable Canadian corporation, to the corporation, a wholly owned subsidiary.
+2	Prt6_SF/Prt6_Deduct_sf	Amount_E_Inst1		numeric	12	Amount E. Subtotal. Line 613 plus line 615. Instance 1.
+2	Prt6_SF/Prt6_Deduct_sf	Amount_E_Inst2		numeric	12	Amount E. Instance 2.
+2	Prt6_SF/_618_F_sf	Line618_AmtField	618	numeric	12	Line 618. Labour expenditure for the tax year. Amount D minus amount E.
+2	Prt6_SF/_618_F_sf	Montant_F		numeric	12	Amount F. Qualified labour expenditure. the lesser of line 430 and line 618.
+2	Part7_SF/Line_620_sf	Line620_AmtField	620	numeric	12	Line 620. Canadian film or video production tax credit. Amount F multiplied by 25%.

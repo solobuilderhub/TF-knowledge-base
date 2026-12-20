@@ -1,0 +1,23 @@
+line	caption
+101	RCGTOH at the end of the previous year
+120	Taxed capital gains for the year
+144	RCGTOH amount transferred on amalgamation Note 1 (for mutual fund and investment corporations)
+151	Federal capital gains refund for the previous year
+160	RCGTOH at the end of the year (before capital gains refund for the year) (amount 1E minus line 151)
+162	All issued shares
+164	All debts or other obligations owing
+166	Total of cost amounts of all properties
+168	Money on hand
+169	Amount paid in the year to redeem shares
+171	Fair market value of shares exchanged where subsection 131(4.1) applies and is not already included in line 169
+190	Federal capital gains refund for the year - the lesser of line 160 (in Part 1) or amount 3B
+192	ORCGTOH at the end of the previous year
+194	ORCGTOH amount transferred on amalgamation Note 7 (total of transfer from each predecessor corporation that was either a mutual fund corporation or an investment corporation)
+196	Ontario capital gains refund for the previous tax year
+198	ORCGTOH at the end of the year (before Ontario capital gains refund for the year) (amount 5G minus line 196)
+300	MRCGTOH at the end of the previous year
+310	Manitoba capital gains refund for the previous tax year
+320	MRCGTOH at the end of the year (before Manitoba capital gains refund for the year) (amount 9G minus line 310)
+260	Ontario capital gains refund for the year (amount 6E in Part 6)
+262	Manitoba capital gains refund for the year (amount 10E in Part 10)
+290	Total provincial or territorial capital gains refund for the year (add amounts on lines 210, 260, and 262)

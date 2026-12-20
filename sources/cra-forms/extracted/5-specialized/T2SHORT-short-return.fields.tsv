@@ -1,0 +1,150 @@
+page	part	field	line	kind	digits	speak
+2	Ident_bar	Corp_name		text		Corporation's name.
+2	Ident_bar	BN		text		Business number. 9 digits, 2 letters, and 4 digits.
+2	Ident_bar/Tax_y-e	DateYYYYMMDD_Comb		text		Tax year-end. Year 4 digits. Month 2 digits. Day 2 digits.
+2	Additions_deductions/Amount_A	Input_A		numeric	12	Amount A. Net income or loss after taxes and extraordinary items from line 9999 of Schedule 125.
+2	Additions_deductions/Additions/Line_101	Input_101	101	numeric	12	Line 101. Provision for income taxes. Current.
+2	Additions_deductions/Additions/Line_102	Input_102	102	numeric	12	Line 102. Provision for income taxes. Deferred.
+2	Additions_deductions/Additions/Line_104	Input_104	104	numeric	12	Line 104. Amortization of tangible assets.
+2	Additions_deductions/Additions/Line_106	Input_106	106	numeric	12	Line 106. Amortization of intangible assets.
+2	Additions_deductions/Additions/Line_107	Input_107	107	numeric	12	Line 107. Recapture of capital cost allowance from Schedule 8.
+2	Additions_deductions/Additions/Line_111	Input_111	111	numeric	12	Line 111. Loss on disposal of assets.
+2	Additions_deductions/Additions/Line_112	Input_112	112	numeric	12	Line 112. Charitable donations and gifts from Schedule 2.
+2	Additions_deductions/Additions/Line_113	Input_113	113	numeric	12	Line 113. Taxable capital gains from Schedule 6.
+2	Additions_deductions/Additions/Line_117	Input_117	117	numeric	12	Line 117. Depreciation in inventory. End of year.
+2	Additions_deductions/Additions/Line_121	Input_121	121	numeric	12	Line 121. Non-deductible meals and entertainment expenses.
+2	Additions_deductions/Additions/Line_125	Input_125	125	numeric	12	Line 125. Other reserves on lines 270 and 275 from Schedule 13.
+2	Additions_deductions/Additions/Line_129	Input_129	129	numeric	12	Line 129. Income or loss for tax purposes. Partnerships.
+2	Additions_deductions/Additions/Line_132	Input_132	132	numeric	12	Line 132. Income or loss for tax purposes. Joint ventures.
+2	Additions_deductions/Table1/Row1	Cell1	605	text		Line 605. Other additions. Description. Row 1.
+2	Additions_deductions/Table1/Row1	Cell2	295	numeric	12	Line 295. Other additions. Amount. Row 1.
+2	Additions_deductions/Table1/Row2	Cell1	605	text		Line 605. Other additions. Description. Row 2.
+2	Additions_deductions/Table1/Row2	Cell2	295	numeric	12	Line 295. Other additions. Amount. Row 2.
+2	Additions_deductions/Table1/Row3	Cell1	605	text		Line 605. Other additions. Description. Row 3.
+2	Additions_deductions/Table1/Row3	Cell2	295	numeric	12	Line 295. Other additions. Amount. Row 3.
+2	Additions_deductions/Table1/Row4	Cell1	605	text		Line 605. Other additions. Description. Row 4.
+2	Additions_deductions/Table1/Row4	Cell2	295	numeric	12	Line 295. Other additions. Amount. Row 4.
+2	Additions_deductions/Line_296	Input1_296	296	numeric	12	Line 296. Total of column 2. Instance 1.
+2	Additions_deductions/Line_296	Input2_296	296	numeric	12	Line 296. Instance 2.
+2	Additions_deductions/Line_500	Input1_500	500	numeric	12	Line 500. Total of lines 101 to 132 and line 296. Instance 1.
+2	Additions_deductions/Line_500	Input2_500	500	numeric	12	Line 500. Instance 2.
+2	Additions_deductions/Amount_B	Input_B		numeric	12	Amount B. Subtotal. Amount A plus line 500.
+2	Additions_deductions/Deductions/Line_304	Input_304	304	numeric	12	Line 304. Bad debt.
+2	Additions_deductions/Deductions/Line_306	Input_306	306	numeric	12	Line 306. Equity in income from subsidiaries or affiliates.
+2	Additions_deductions/Deductions/Line_348	Input_348	348	numeric	12	Line 348. Book income of joint venture.
+2	Additions_deductions/Deductions/Line_349	Input_349	349	numeric	12	Line 349. Book income of partnership.
+2	Additions_deductions/Deductions/Line_401	Input_401	401	numeric	12	Line 401. Gain on disposal of assets per financial statements.
+2	Additions_deductions/Deductions/Line_403	Input_403	403	numeric	12	Line 403. Capital cost allowance from Schedule 8.
+2	Additions_deductions/Deductions/Line_404	Input_404	404	numeric	12	Line 404. Terminal loss from Schedule 8.
+2	Additions_deductions/Deductions/Line_406	Input_406	406	numeric	12	Line 406. Allowable business investment loss from Schedule 6.
+2	Additions_deductions/Deductions/Line_408	Input_408	408	numeric	12	Line 408. Holdbacks.
+2	Additions_deductions/Deductions/Line_413	Input_413	413	numeric	12	Line 413. Other reserves on line 280 from Schedule 13.
+2	Additions_deductions/Deductions/Line_417	Input_417	417	numeric	12	Line 417. Contributions to deferred income plans from Schedule 15.
+2	Additions_deductions/Deductions/Line_418	Input_418	418	numeric	12	Line 418. Incorporation expenses under paragraph 20(1)(b).
+2	Additions_deductions/Table2/Row1	Cell1	705	text		Line 705. Other deductions. Description. Row 1.
+2	Additions_deductions/Table2/Row1	Cell2	395	numeric	12	Line 395. Other deductions. Amount. Row 1.
+2	Additions_deductions/Table2/Row2	Cell1	705	text		Line 705. Other deductions. Description. Row 2.
+2	Additions_deductions/Table2/Row2	Cell2	395	numeric	12	Line 395. Other deductions. Amount. Row 2.
+2	Additions_deductions/Table2/Row3	Cell1	705	text		Line 705. Other deductions. Description. Row 3.
+2	Additions_deductions/Table2/Row3	Cell2	395	numeric	12	Line 395. Other deductions. Amount. Row 3.
+2	Additions_deductions/Table2/Row4	Cell1	705	text		Line 705. Other deductions. Description. Row 4.
+2	Additions_deductions/Table2/Row4	Cell2	395	numeric	12	Line 395. Other deductions. Amount. Row 4.
+2	Additions_deductions/line_396	Input1_396	396	numeric	12	Line 396. Total of column 2. Instance 1.
+2	Additions_deductions/line_396	Input2_396	396	numeric	12	Line 396. Instance 2.
+2	Additions_deductions/Line_510	Input1_510	510	numeric	12	Line 510. Total of lines 304 to 418 and line 396. Instance 1.
+2	Additions_deductions/Line_510	Input2_510	510	numeric	12	Line 510. Instance 2.
+2	Additions_deductions/Amount_C	Input_C		numeric	12	Amount C. Net income or loss for income tax purposes. Amount B minus line 510. Enter amount C on line 300 on page 1 of the T2 Short Return. If the amount on line C is a positive amount, and the corporation is not exempt from tax under section 149, file a regular T2 Corporation Income Tax Return.
+3	Identification_section/BN/Input_001	BusinessNumber_RT1	001	text		Line 001. First 9 digits of the business number.
+3	Identification_section/BN/Input_001	BusinessNumber_RT		text		
+3	Identification_section/BN/Input_001	BusinessNumber_RT2	001	text		Line 001. Last 4 digits of the business number.
+3	Identification_section/Corp_name	Input_002	002	text		Line 002. Corporation's name.
+3	Head_office/Line_010/RadioButtonGroup010	Option1	010	check		Line 010. Address of head office. Has this address changed since the last time we were notified? Yes. Complete lines 011 to 018.
+3	Head_office/Line_010/RadioButtonGroup010	Option2	010	check		Line 010. Address of head office. Has this address changed since the last time we were notified? No.
+3	Head_office/Line_011	Input_011	011	text		Line 011. Address of head office.
+3	Head_office/Line_012	Input_012	012	text		Line 012. Address of head office.
+3	Head_office/Line_015	Input_015	015	text		Line 015. City.
+3	Head_office/Line_016	Input_016	016	choice		Line 016. Select your province, territory, or state from the drop down menu. If it's not listed please type it in manually.
+3	Head_office/Line_017	Input_017	017	text		Line 017. Country other than Canada.
+3	Head_office/Line_018	Input_018	018	text		Line 018. Postal code, 6 characters or ZIP code, 5 digits.
+3	Mailing_address/Line_020/RadioButtonGroup020	Option1	020	check		Line 020. Mailing address, if different from head office address. Has this address changed since the last time we were notified? Yes. Complete lines 021 to 028.
+3	Mailing_address/Line_020/RadioButtonGroup020	Option2	020	check		Line 020. Mailing address, if different from head office address. Has this address changed since the last time we were notified? No.
+3	Mailing_address/Line_021	Input_021	021	text		Line 021. Mailing address if different from head office address. Care of.
+3	Mailing_address/Line_022	Input_022	022	text		Line 022. Mailing address. If different from head office address.
+3	Mailing_address/Line_023	Input_023	023	text		Line 023. Mailing address. If different from head office address.
+3	Mailing_address/Line_025	Input_025	025	text		Line 025. City.
+3	Mailing_address/Line_026	Input_026	026	choice		Line 026. Select your province, territory, or state from the drop down menu. If it's not listed please type it in manually.
+3	Mailing_address/Line_027	Input_027	027	text		Line 027. Country other than Canada.
+3	Mailing_address/Line_028	Input_028	028	text		Line 028. Postal code, 6 characters or ZIP code, 5 digits.
+3	Location_books/Line_030/RadioButtonGroup030	Option1	030	check		Line 030. Location of books and records, if different from head office address. Has the location of books and records changed since the last time we were notified? Yes. Complete lines 031 to 038.
+3	Location_books/Line_030/RadioButtonGroup030	Option2	030	check		Line 030. Location of books and records, if different from head office address. Has the location of books and records changed since the last time we were notified? No.
+3	Location_books/Line_031	Input_031	031	text		Line 031. Location of books and records, if different from head office address.
+3	Location_books/Line_032	Input_032	032	text		Line 032. Location of books and records, if different from head office address.
+3	Location_books/Line_035	Input_035	035	text		Line 035. City.
+3	Location_books/Line_036	Input_036	036	choice		Line 036. Select your province, territory, or state from the drop down menu. If it's not listed please type it in manually.
+3	Location_books/Line_037	Input_037	037	text		Line 037. Country other than Canada.
+3	Location_books/Line_038	Input_038	038	text		Line 038. Postal code, 6 characters or ZIP code, 5 digits.
+3	Line_040/RadioButtonGroup_040	Option1	040	check		Line 040. Type of corporation at the end of the tax year. Tick one. Type 1. Canadian-controlled private corporation.
+3	Line_040/RadioButtonGroup_040	Option2	040	check		Line 040. Type of corporation at the end of the tax year. Type 2. Other private corporation.
+3	Line_040/RadioButtonGroup_040	Option3	040	check		Line 040. Type of corporation at the end of the tax year. Type 3. Public corporation.
+3	Line_040/RadioButtonGroup_040	Option4	040	check		Line 040. Type of corporation at the end of the tax year. Type 4. Corporation controlled by a public corporation.
+3	Line_040/RadioButtonGroup_040	Option5	040	check		Line 040. Type of corporation at the end of the tax year. Type 5. Other corporation. Specify.
+3	Line_040	Input_040	040	text		Line 040. Type of corporation at the end of the tax year. Type 5. Other corporation. Specify the type of corporation.
+3	Line_085/RadioButtonGroup_085	Option1	085	check		Line 085. If the corporation is exempt from tax under section 149, tick one of the following boxes. 1. Exempt from tax under paragraph 149(1)(e) or 149(1)(l).
+3	Line_085/RadioButtonGroup_085	Option2	085	check		Line 085. If the corporation is exempt from tax under section 149, tick one of the following boxes. 2. Exempt from tax under paragraph 149(1)(j).
+3	Line_085/RadioButtonGroup_085	Option3	085	check		Line 085. If the corporation is exempt from tax under section 149, tick one of the following boxes. 4. Exempt from tax under other paragraphs of section 149.
+3	Lines_060_061	Input_060	060	text		Line 060. To which tax year does this return apply? Tax year start. Year 4 digits. Month 2 digits. Day 2 digits.
+3	Lines_060_061	Input_061	061	text		Line 061. To which tax year does this return apply? Tax year-end. Year 4 digits. Month 2 digits. Day 2 digits.
+3	Line_063/RadioButtonGroup063	Option1	063	check		Line 063. Has there been an acquisition of control resulting in the application of subsection 249(4) since the tax year start on line 060? Yes.
+3	Line_063/RadioButtonGroup063	Option2	063	check		Line 063. Has there been an acquisition of control resulting in the application of subsection 249(4) since the tax year start on line 060? No.
+3	Line_065	Input_065	065	text		Line 065. If yes, provide the date control was acquired. Year 4 digits. Month 2 digits. Day 2 digits.
+3	Line_066/RadioButtonGroup066	Option1	066	check		Line 066. Is the date on line 061 a deemed tax year-end according to subsection 249(3.1)? Yes.
+3	Line_066/RadioButtonGroup066	Option2	066	check		Line 066. Is the date on line 061 a deemed tax year-end according to subsection 249(3.1)? No.
+3	Line_067/RadioButtonGroup067	Option1	067	check		Line 067. Is the corporation a professional corporation that is a member of a partnership? Yes.
+3	Line_067/RadioButtonGroup067	Option2	067	check		Line 067. Is the corporation a professional corporation that is a member of a partnership? No.
+3	Lines_070_071/Line_070/RadioButtonGroup070	Option1	070	check		Line 070. Is this the first year of filing after incorporation? Yes. Complete lines 030 to 038 and attach Schedule 24.
+3	Lines_070_071/Line_070/RadioButtonGroup070	Option2	070	check		Line 070. Is this the first year of filing after incorporation? No.
+3	Lines_070_071/Line_071/RadioButtonGroup071	Option1	071	check		Line 071. Is this the first year of filing after amalgamation? Yes. Complete lines 030 to 038 and attach Schedule 24.
+3	Lines_070_071/Line_071/RadioButtonGroup071	Option2	071	check		Line 071. Is this the first year of filing after amalgamation? No.
+3	Line_072/RadioButtonGroup072	Option1	072	check		Line 072. Has there been a wind-up of a subsidiary under section 88 during the current tax year? Yes. Complete and attach Schedule 24.
+3	Line_072/RadioButtonGroup072	Option2	072	check		Line 072. Has there been a wind-up of a subsidiary under section 88 during the current tax year? No.
+3	Line_076/RadioButtonGroup076	Option1	076	check		Line 076. Is this the final tax year before amalgamation? Yes.
+3	Line_076/RadioButtonGroup076	Option2	076	check		Line 076. Is this the final tax year before amalgamation? No.
+3	Line_078/RadioButtonGroup078	Option1	078	check		Line 078. Is this the final return up to dissolution? Yes.
+3	Line_078/RadioButtonGroup078	Option2	078	check		Line 078. Is this the final return up to dissolution? No.
+3	Line_300	Input_300	300	numeric	12	Line 300. Net income or loss for income tax purposes from Schedule 1, financial statements, or General Index of Financial Information.
+3	Line_750	Input_750	750	text		Line 750. Provincial or territorial jurisdiction.
+3	Lines_840_894/Line_840	Input_840	840	numeric	12	Line 840. Tax instalments paid.
+3	Lines_840_894/Line_894	Input_894	894	numeric	1	Line 894. If there are excess payments in this year's instalment account, indicate the refund code.
+4	Attachments_section/Line_201	CheckBox_201	201	check		Line 201. Is the net income or loss shown on the financial statements different from the net income or loss for income tax purposes? Yes. Attach Schedule 1.
+4	Attachments_section/Line_204	CheckBox_204	204	check		Line 204. Is the corporation claiming any type of loss? Yes. Attach Schedule 4.
+4	Attachments_section/Line_206	CheckBox_206	206	check		Line 206. Has the corporation realized any capital gains or incurred any capital losses during the tax year? Yes. Attach Schedule 6.
+4	Attachments_section/Line_208	CheckBox_208	208	check		Line 208. Does the corporation have any property that is eligible for capital cost allowance? Yes. Attach Schedule 8.
+4	Attachments_section/Line_150	CheckBox_150	150	check		Line 150. Is the corporation related to any other corporations? Yes. Attach Schedule 9.
+4	Attachments_section/Line_162	CheckBox_162	162	check		Line 162. Has the corporation had any transactions, including section 85 transfers, with its shareholders, officers, or employees, other than transactions in the ordinary course of business? Exclude non-arm's length transactions with non-residents. Yes. Attach Schedule 11.
+4	Attachments_section/Line_213	CheckBox_213	213	check		Line 213. Is the corporation claiming deductible reserves? Yes. Attach Schedule 13.
+4	Attachments_section/Line_164	CheckBox_164	164	check		Line 164. Has the corporation paid any royalties, management fees, or other similar payments to residents of Canada? Yes. Attach Schedule 14.
+4	Attachments_section/Line_165	CheckBox_165	165	check		Line 165. Is the corporation claiming a deduction for payments to a type of employee benefit plan? Yes. Attach Schedule 15.
+4	Attachments_section/Line_160	CheckBox_160	160	check		Line 160. Is the corporation an associated Canadian-controlled private corporation? Yes. Attach Schedule 23.
+4	Attachments_section/Line_173	CheckBox_173	173	check		Line 173. For private corporations. Does the corporation have any shareholders who own 10% or more of the corporation's common and/or preferred shares? Yes. Attach Schedule 50.
+4	Additional_info_section/Line_280/RadioButtonGroup280	Option1	280	check		Line 280. Is the corporation inactive? Yes.
+4	Additional_info_section/Line_280/RadioButtonGroup280	Option2	280	check		Line 280. Is the corporation inactive? No.
+4	Additional_info_section/Lines_284_285	Input_284	284	text		Line 284. Specify the principal product mined, manufactured, sold, constructed, or service provided. First in importance.
+4	Additional_info_section/Lines_284_285	Input_285	285	numeric		Line 285. Enter the approximate percentage of the total revenue that the product or service on line 284 represents.
+4	Additional_info_section/Lines_286_287	Input_286	286	text		Line 286. Specify the principal product mined, manufactured, sold, constructed, or service provided. Second in importance.
+4	Additional_info_section/Lines_286_287	Input_287	287	numeric		Line 287. Enter the approximate percentage of the total revenue that the product or service on line 286 represents.
+4	Additional_info_section/Lines_288_289	Input_288	288	text		Line 288. Specify the principal product mined, manufactured, sold, constructed, or service provided. Third in importance.
+4	Additional_info_section/Lines_288_289	Input_289	289	numeric		Line 289. Enter the approximate percentage of the total revenue that the product or service on line 288 represents.
+4	Additional_info_section/Line_295/RadioButtonGroup295	Option1	295	check		Line 295. If the corporation's major business activity is construction, did you have any subcontractors during the tax year? Yes.
+4	Additional_info_section/Line_295/RadioButtonGroup295	Option2	295	check		Line 295. If the corporation's major business activity is construction, did you have any subcontractors during the tax year? No.
+4	Additional_info_section/Line_920	Input_920	920	text		Line 920. If this return was prepared by a tax preparer for a fee, provide their EFILE number.
+4	Certification_section/Lines_950_951_954	Input_950	950	text		Line 950. Authorized signing officer. Last name.
+4	Certification_section/Lines_950_951_954	Input_951	951	text		Line 951. Authorized signing officer. First name.
+4	Certification_section/Lines_950_951_954	Input_954	954	text		Line 954. Authorized signing officer. Position, office, or rank.
+4	Certification_section/Lines_955_956	Input_955	955	text		Line 955. Authorized signing officer signature date. Year 4 digits. Month 2 digits. Day 2 digits.
+4	Certification_section/Lines_955_956	Signature		text		
+4	Certification_section/Lines_955_956	Input_956	956	text		Line 956. Telephone number of the authorized signing officer. 10 digits.
+4	Certification_section/Line_957/RadioButtonGroup957	Option1	957	check		Line 957. Is the contact person the same as the authorized signing officer? Yes.
+4	Certification_section/Line_957/RadioButtonGroup957	Option2	957	check		Line 957. Is the contact person the same as the authorized signing officer? No. Complete the information below.
+4	Certification_section/Lines_958_959	Input_958	958	text		Line 958. Name of other authorized person.
+4	Certification_section/Lines_958_959	Input_959	959	text		Line 959. Telephone number of other authorized person. 10 digits.
+4	Language_section/Line_990	Input_990	990	numeric	1	Line 990. Indicate your language of correspondence by entering 1 for English or 2 for French.

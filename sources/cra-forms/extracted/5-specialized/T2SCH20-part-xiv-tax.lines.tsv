@@ -1,0 +1,46 @@
+line	caption
+099	Excluded gains per subsection 219(1.1)
+101	Taxable dividends deducted under section 112 and paragraph 115(1)(e)
+103	Taxable capital gains from a disposition of a taxable Canadian property other than excluded gains deducted at line 099
+106	Subtotal (line 104 plus line 105)
+109	Fair market value of the qualified property
+110	Proceeds of disposition of the property
+112	Allowance for investments in property in Canada claimed in the previous tax year
+113	Base amount with additions (add lines 100, 101, 107, 108, 111, and 112)
+114	Federal tax payable under Parts I and VI (total of lines 700 and 720 of the T2 return)
+115	Provincial and territorial income tax payable before refundable tax credits
+116	Amount B × Line 100 =
+117	Non-deductible interest and penalties on federal, provincial, or territorial income tax payable
+118	Allowance for investments in property in Canada claimed for the year (line 223 or line 665)
+120	Fair market value of the qualified property
+121	Increase in paid-up capital for the shares of the purchaser
+122	Fair market value of the consideration that is not a share
+124	Deductions from the base amount (add lines 116, 117, 118, and 123)
+500	Exemption of accumulated earnings claimed, based on a tax treaty with certain foreign countries (cannot exceed line 510)
+126	Part XIV tax payable (amount F multiplied by amount G)
+510	Schedule 20 - Part XIV Additional Tax on Non-Resident Corporations)(cannot exceed $500,000)
+520	Closing balance for the exemption of accumulated earnings (line 510 minus amount H)
+200	Cost amount at the end of the year of land owned in Canada (other than excluded land) for gaining or producing income from a business carried on in Canada
+201	Cost amount immediately after the end of the year of depreciable property owned in Canada for gaining or producing income from a business carried on in Canada
+203	For a corporation other than a principal-business corporation: Canadian exploration and development expenses not deducted in computing income for the year or for a previous year, plus the cumulative Canadian exploration expense at the end of the year, minus any deduction claimed for the year under subsection 66.1(3)
+204	Cumulative Canadian development expense at the end of the year, minus any deduction claimed for the year under subsection 66.2(2)
+205	Cumulative Canadian oil and gas property expense at the end of the year, minus any deduction claimed for the year under subsection 66.4(2)
+206	Cost amount at the end of the year of each debt receivable as a result of the disposition of property described at lines 200 and 201
+207	Cost amount at the end of the year of each property (other than a Canadian resource property) described in the inventory for a business carried on in Canada
+208	Cost amount at the end of the year of each debt receivable (other than a debt referred to at line 206 or a bad debt) for which an amount has been included in income for the year or for a previous year from a business carried on in Canada, or for a loan made by the corporation where any part of its business carried on in Canada was the lending of money
+210	Cash balance at the end of the year, plus cost amount at the end of the year, of each bond, debenture, bill, note, mortgage, or similar obligation that was issued by an arm's length person resident in Canada and that matures within one year of acquisition
+211	in the year, divided by the number of months in that year, multiplied by 4/3
+212	Allowable liquid assets (line 210 or line 211, whichever is less)
+213	Subtotal (add lines 200, 201, 203, 204, 205, 206, 207, 208, and 212)
+215	Reserves for capital gains deducted in the year for a debt referred to at line 206
+216	Amount owing as a result of an acquisition of property described at lines 200, 201, and 207, an expense made as described at lines 203, 204, and 205, or any other expense made that was deducted in computing income for the year or for a previous year, from a business carried on in Canada
+217	Proportion of the amount owing on account of an interest-bearing obligation, equal to the interest paid or payable on the obligation that is deductible, or would otherwise be deductible, in computing income for the year from a business carried on in Canada, divided by the total interest paid or payable on the obligation for the year
+218	capital gains that exceed allowable capital losses from the disposition of taxable Canadian property not used or held in the course of carrying on a business in Canada; and the tax on taxable capital gains that exceed allowable capital losses from the disposition of taxable Canadian property
+219	tax on taxable capital gains that exceed allowable capital losses from the disposition of taxable Canadian property not used or held in the course of carrying on a business in Canada; and the tax on taxable capital gains that exceed allowable capital losses from the disposition of taxable Canadian property
+221	Subtotal (add lines 214, 215, 216, 217, 218, and 219)
+222	Qualified investments in property in Canada (line 213 minus line 221)
+223	Allowance for investments in property in Canada claimed for the year
+650	Average (amount L divided by the number of calculation periods in column A)
+655	Total of amounts determined under Regulation 808(8)(b), except if the amount is a liability of the bank that
+660	Qualified authorized foreign bank investments in property in Canada (line 650 minus line 655)
+665	Allowance of an authorized foreign bank for investments in property in Canada claimed for the year

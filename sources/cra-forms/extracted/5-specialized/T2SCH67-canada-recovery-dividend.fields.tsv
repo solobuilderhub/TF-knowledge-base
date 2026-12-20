@@ -1,0 +1,61 @@
+page	part	field	line	kind	digits	speak
+1	Business_Info	Corp_Nm		text		Corporation's name.
+1	Business_Info	BN		text		Business number. 9 digits, 2 letters, and 4 digits.
+1	Business_Info/DateYYYYMMDD_Comb_BordersAll	DateYYYYMMDD_Comb		text		Tax year-end. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Part1_content_sf/Ln050_sf/Ln050_rdo	Option1	050	check		Line 050. Were you related to another bank or life insurer group member at the end of a 2021 tax year? Yes.
+1	Part1_content_sf/Ln050_sf/Ln050_rdo	Option2	050	check		Line 050. Were you related to another bank or life insurer group member at the end of a 2021 tax year? No.
+1	Part1_content_sf/P1_Table/P1_Table_row1	cell1		text		
+1	Part1_content_sf/P1_Table/P1_Table_row1	cell2		text		
+1	Part1_content_sf/P1_Table/P1_Table_row1	cell3		numeric		
+1	Part1_content_sf/P1_Table/P1_Table_row2	cell1		text		
+1	Part1_content_sf/P1_Table/P1_Table_row2	cell2		text		
+1	Part1_content_sf/P1_Table/P1_Table_row2	cell3		numeric		
+1	Part1_content_sf/P1_Table/P1_Table_row3	cell1		text		
+1	Part1_content_sf/P1_Table/P1_Table_row3	cell2		text		
+1	Part1_content_sf/P1_Table/P1_Table_row3	cell3		numeric		
+1	Part1_content_sf/P1_Table/P1_Table_row4	cell1		text		
+1	Part1_content_sf/P1_Table/P1_Table_row4	cell2		text		
+1	Part1_content_sf/P1_Table/P1_Table_row4	cell3		numeric		
+1	Part1_content_sf/P1_Table/P1_Table_row5	cell1		text		
+1	Part1_content_sf/P1_Table/P1_Table_row5	cell2		text		
+1	Part1_content_sf/P1_Table/P1_Table_row5	cell3		numeric		
+1	Part1_content_sf/P1_Table/P1_Table_row6	cell1		text		
+1	Part1_content_sf/P1_Table/P1_Table_row6	cell2		text		
+1	Part1_content_sf/P1_Table/P1_Table_row6	cell3		numeric		
+1	Part1_content_sf/P1_Table/P1_Table_row7	cell1		text		
+1	Part1_content_sf/P1_Table/P1_Table_row7	cell2		text		
+1	Part1_content_sf/P1_Table/P1_Table_row7	cell3		numeric		
+1	Part1_content_sf/P1_Table/P1_Table_row8	cell1		text		
+1	Part1_content_sf/P1_Table/P1_Table_row8	cell2		text		
+1	Part1_content_sf/P1_Table/P1_Table_row8	cell3		numeric		
+1	Part1_content_sf/P1_Table/P1_Table_row9	cell1		text		
+1	Part1_content_sf/P1_Table/P1_Table_row9	cell2		text		
+1	Part1_content_sf/P1_Table/P1_Table_row9	cell3		numeric		
+1	Part1_content_sf/P1_Table/P1_Table_row10	cell1		text		
+1	Part1_content_sf/P1_Table/P1_Table_row10	cell2		text		
+1	Part1_content_sf/P1_Table/P1_Table_row10	cell3		numeric		
+1	Part1_content_sf/P1_ttl_sf	P1_Total_inpt		numeric		Total of Column 3. Total income deduction allocated to members of the related group. Cannot be more than 1 billion.
+1	Part1_content_sf/Ln120_sf	P1_Ln120_inpt	120	numeric	13	Line 120. Income deduction of the corporation.
+1	PageNumbers	CurrentPage		numeric		
+1	PageNumbers	PageCount		numeric		
+2	Part2_content_sf/Line200_sf	Input_200	200	numeric	13	Line 200. Taxable income for the 2020 tax year.
+2	Part2_content_sf/Line_210_sf	Input_210	210	numeric	13	Line 210. Taxable income for the 2021 tax year.
+2	Part2_content_sf/AmountA_sf	Input1_A		numeric	13	Amount A. Subtotal. Add lines 200 and 210. Instance 1.
+2	Part2_content_sf/AmountA_sf	Input2_A		numeric	13	Amount A. Instance 2.
+2	Part2_content_sf/AmountB_sf	Input1_B		numeric	13	Amount A. Instance 3.
+2	Part2_content_sf/AmountB_sf	Input3_B		numeric	13	Amount B. Amount A multiplied by 50%. Instance 1.
+2	Part2_content_sf/Line220_sf	Input_220	220	numeric	13	Line 220. Income deduction. Instance 1.
+2	Part2_content_sf/AmountC_sf	Input1_C		numeric	13	Amount B. Instance 2.
+2	Part2_content_sf/AmountC_sf	Input2_C	220	numeric	13	Line 220. Instance 2.
+2	Part2_content_sf/AmountC_sf	Input3_C		numeric	13	Amount C. Amount B minus line 220. Instance 1.
+2	Part2_content_sf/Line230_sf	Input1_230		numeric	13	Amount C. Instance 2.
+2	Part2_content_sf/Line230_sf	Input_230	230	numeric	13	Line 230. Amount C multiplied by 15%. Instance 1.
+2	Part3_content_sf/AmountD_sf	Input1_D	230	numeric	13	Line 230. Instance 2.
+2	Part3_content_sf/AmountD_sf	Input3_D		numeric	13	Amount D. Line 230 multiplied by one fifth.
+2	Part3_content_sf/Line300_sf	Input_300	300	numeric	13	Line 300. Tax payable for the 2022 tax year. Amount D.
+2	Part3_content_sf/Line310_sf	Input_310	310	numeric	13	Line 310. Tax payable for the first subsequent tax year. Amount D.
+2	Part3_content_sf/Line320_sf	Input_320	320	numeric	13	Line 320. Tax payable for the second subsequent tax year. Amount D.
+2	Part3_content_sf/Line330_sf	Input_330	330	numeric	13	Line 330. Tax payable for the third subsequent tax year. Amount D.
+2	Part3_content_sf/Line340_sf	Input_340	340	numeric	13	Line 340. Tax payable for the fourth subsequent tax year. Amount D.
+2	PageNumbers	CurrentPage		numeric		
+2	PageNumbers	PageCount		numeric		

@@ -1,0 +1,121 @@
+page	part	field	line	kind	digits	speak
+1	Info_sf	Corp_Nm		text		Corporation's name
+1	Info_sf	Info_inpt-Number		text		Business number. 9 numbers, 2 letters, and 4 numbers.
+1	Info_sf/Info_grp	Info_grp_inpt-FYED		text		Tax year-end. Year 4 digits. Month 2 digits. Day 2 digits.
+1	P1_sf/P2_Frm_table1/P2_Frm_table_row1	Cell1	100	choice		Line 100. Column 1A. Capital cost allowance (CCA) class number. Row 1.
+1	P1_sf/P2_Frm_table1/P2_Frm_table_row1	Cell2	105	text		Line 105. Column 1B. CTM property description. Row 1.
+1	P1_sf/P2_Frm_table1/P2_Frm_table_row1	Cell3	106	choice		Line 106. Column 1C. CTM use asset code. Row 1.
+1	P1_sf/P2_Frm_table1/P2_Frm_table_row1	Prov_DropDown	108	choice		Line 108. Column 1D. Select your province or territory from the drop down menu. If it's not listed please type it in manually. Row 1.
+1	P1_sf/P2_Frm_table1/P2_Frm_table_row1/row1/DateYYYYMMDD_Comb_BordersAll	DateYYYYMMDD_Comb	110	text		Line 110. Column 1E. Available-for-use date. Date. Year 4 digits. Month 2 digits. Day 2 digits. Row 1.
+1	P1_sf/P2_Frm_table1/P2_Frm_table_row2	Cell1	100	choice		Line 100. Column 1A. Capital cost allowance (CCA) class number. Row 2.
+1	P1_sf/P2_Frm_table1/P2_Frm_table_row2	Cell2	105	text		Line 105. Column 1B. CTM property description. Row 2.
+1	P1_sf/P2_Frm_table1/P2_Frm_table_row2	Cell3	106	choice		Line 106. Column 1C. CTM use asset code. Row 2.
+1	P1_sf/P2_Frm_table1/P2_Frm_table_row2	Prov_DropDown	108	choice		Line 108. Column 1D. Select your province or territory from the drop down menu. If it's not listed please type it in manually. Row 2.
+1	P1_sf/P2_Frm_table1/P2_Frm_table_row2/row2/DateYYYYMMDD_Comb_BordersAll	DateYYYYMMDD_Comb	110	text		Line 110. Column 1E. Available-for-use date. Date. Year 4 digits. Month 2 digits. Day 2 digits. Row 2.
+1	P1_sf/P2_Frm_table1/P2_Frm_table_row3	Cell1	100	choice		Line 100. Column 1A. Capital cost allowance (CCA) class number. Row 3.
+1	P1_sf/P2_Frm_table1/P2_Frm_table_row3	Cell2	105	text		Line 105. Column 1B. CTM property description. Row 3.
+1	P1_sf/P2_Frm_table1/P2_Frm_table_row3	Cell3	106	choice		Line 106. Column 1C. CTM use asset code. Row 3.
+1	P1_sf/P2_Frm_table1/P2_Frm_table_row3	Prov_DropDown	108	choice		Line 108. Column 1D. Select your province or territory from the drop down menu. If it's not listed please type it in manually. Row 3.
+1	P1_sf/P2_Frm_table1/P2_Frm_table_row3/row3/DateYYYYMMDD_Comb_BordersAll	DateYYYYMMDD_Comb	110	text		Line 110. Column 1E. Available-for-use date. Date. Year 4 digits. Month 2 digits. Day 2 digits. Row 3.
+1	P1_sf/P2_Frm_table/P2_Frm_table_row1	cell1	115	numeric	12	Line 115. Column 1F. Capital cost. Row 1.
+1	P1_sf/P2_Frm_table/P2_Frm_table_row1	cell2	120	numeric	12	Line 120. Column 1G. Adjustments. Row 1.
+1	P1_sf/P2_Frm_table/P2_Frm_table_row1	cell3	125	numeric	12	Line 125. Column 1H. Assistance repaid. Row 1.
+1	P1_sf/P2_Frm_table/P2_Frm_table_row1	cell4	130	numeric	12	Line 130. Column 1I. Amount eligible for ITC. Column 1F minus column 1G plus column 1H. Row 1.
+1	P1_sf/P2_Frm_table/P2_Frm_table_row1	P3_Total_inpt	135	numeric		Line 135. Column 1J. Specified percentage. Row 1.
+1	P1_sf/P2_Frm_table/P2_Frm_table_row1	cell5	145	numeric	12	Line 145. Column 1K. CTM ITC amount. Column 1I multiplied by column 1J. Row 1.
+1	P1_sf/P2_Frm_table/P2_Frm_table_row2	cell1	115	numeric	12	Line 115. Column 1F. Capital cost. Row 2.
+1	P1_sf/P2_Frm_table/P2_Frm_table_row2	cell2	120	numeric	12	Line 120. Column 1G. Adjustments. Row 2.
+1	P1_sf/P2_Frm_table/P2_Frm_table_row2	cell3	125	numeric	12	Line 125. Column 1H. Assistance repaid. Row 2.
+1	P1_sf/P2_Frm_table/P2_Frm_table_row2	cell4	130	numeric	12	Line 130. Column 1I. Amount eligible for ITC. Column 1F minus column 1G plus column 1H. Row 2.
+1	P1_sf/P2_Frm_table/P2_Frm_table_row2	P3_Total_inpt	135	numeric		Line 135. Column 1J. Specified percentage. Row 2.
+1	P1_sf/P2_Frm_table/P2_Frm_table_row2	cell5	145	numeric	12	Line 145. Column 1K. CTM ITC amount. Column 1I multiplied by column 1J. Row 2.
+1	P1_sf/P2_Frm_table/P2_Frm_table_row3	cell1	115	numeric	12	Line 115. Column 1F. Capital cost. Row 3.
+1	P1_sf/P2_Frm_table/P2_Frm_table_row3	cell2	120	numeric	12	Line 120. Column 1G. Adjustments. Row 3.
+1	P1_sf/P2_Frm_table/P2_Frm_table_row3	cell3	125	numeric	12	Line 125. Column 1H. Assistance repaid. Row 3.
+1	P1_sf/P2_Frm_table/P2_Frm_table_row3	cell4	130	numeric	12	Line 130. Column 1I. Amount eligible for ITC. Column 1F minus column 1G plus column 1H. Row 3.
+1	P1_sf/P2_Frm_table/P2_Frm_table_row3	P3_Total_inpt	135	numeric		Line 135. Column 1J. Specified percentage. Row 3.
+1	P1_sf/P2_Frm_table/P2_Frm_table_row3	cell5	145	numeric	12	Line 145. Column 1K. CTM ITC amount. Column 1I multiplied by column 1J. Row 3.
+1	P1_sf	cell2		numeric	12	Amount A. Total of column 1K.
+1	P1_sf	P1_Ln150_inpt	150	numeric	12	Line 150. CTM ITC allocated from partnerships. Amount from box 292 of each T5013 slip or from each letter.
+1	P1_sf	P1_Amt155_inpt	155	numeric	12	Line 155. CTM ITC. Amount A plus line 150. Enter the amount from line 155 on line 170 of Schedule 31, Investment Tax Credit – Corporations.
+1	PageNumbers	CurrentPage		numeric		
+1	PageNumbers	PageCount		numeric		
+2	P2_sf/P2_Frm_table1/P2_Frm_table_row1	Cell1	200	choice		Line 200. Column 2A.CCA class number. Row 1.
+2	P2_sf/P2_Frm_table1/P2_Frm_table_row1	Cell2	205	text		Line 205. Column 2B. CTM property description. Row 1.
+2	P2_sf/P2_Frm_table1/P2_Frm_table_row1	Cell3	206	choice		Line 206. Column 2C. CTM use asset code. Row 1.
+2	P2_sf/P2_Frm_table1/P2_Frm_table_row1	Prov_DropDown	208	choice		Line 208. Column 2D. Select your province or territory from the drop down menu. If it's not listed please type it in manually. Row 1.
+2	P2_sf/P2_Frm_table1/P2_Frm_table_row1/row1/DateYYYYMMDD_Comb_BordersAll	DateYYYYMMDD_Comb	210	text		Line 210. Column 2E. Available-for-use date. Date. Year 4 digits. Month 2 digits. Day 2 digits. Row 1.
+2	P2_sf/P2_Frm_table1/P2_Frm_table_row2	Cell1	200	choice		Line 200. Column 2A. CCA class number. Row 2.
+2	P2_sf/P2_Frm_table1/P2_Frm_table_row2	Cell2	205	text		Line 205. Column 2B. CTM property description. Row 2.
+2	P2_sf/P2_Frm_table1/P2_Frm_table_row2	Cell3	206	choice		Line 206. Column 2C. CTM use asset code. Row 2.
+2	P2_sf/P2_Frm_table1/P2_Frm_table_row2	Prov_DropDown	208	choice		Line 208. Column 2D. Select your province or territory from the drop down menu. If it's not listed please type it in manually. Row 2.
+2	P2_sf/P2_Frm_table1/P2_Frm_table_row2/row2/DateYYYYMMDD_Comb_BordersAll	DateYYYYMMDD_Comb	210	text		Line 210. Column 2E. Available-for-use date. Date. Year 4 digits. Month 2 digits. Day 2 digits. Row 2.
+2	P2_sf/P2_Frm_table1/P2_Frm_table_row3	Cell1	200	choice		Line 200. Column 2A. CCA class number. Row 3.
+2	P2_sf/P2_Frm_table1/P2_Frm_table_row3	Cell2	205	text		Line 205. Column 2B. CTM property description. Row 3.
+2	P2_sf/P2_Frm_table1/P2_Frm_table_row3	Cell3	206	choice		Line 206. Column 2C. CTM use asset code. Row 3.
+2	P2_sf/P2_Frm_table1/P2_Frm_table_row3	Prov_DropDown	208	choice		Line 208. Column 2D. Select your province or territory from the drop down menu. If it's not listed please type it in manually. Row 3.
+2	P2_sf/P2_Frm_table1/P2_Frm_table_row3/row3/DateYYYYMMDD_Comb_BordersAll	DateYYYYMMDD_Comb	210	text		Line 210. Column 2E. Available-for-use date. Date. Year 4 digits. Month 2 digits. Day 2 digits. Row 3.
+2	P2_sf/P2_Frm_table1/P2_Frm_table_row3	Cell1	200	choice		Line 200. Column 2A. CCA class number. Row 4.
+2	P2_sf/P2_Frm_table1/P2_Frm_table_row3	Cell2	205	text		Line 205. Column 2B. CTM property description. Row 4.
+2	P2_sf/P2_Frm_table1/P2_Frm_table_row3	Cell3	206	choice		Line 206. Column 2C. CTM use asset code. Row 4.
+2	P2_sf/P2_Frm_table1/P2_Frm_table_row3	Prov_DropDown	208	choice		Line 208. Column 2D. Select your province or territory from the drop down menu. If it's not listed please type it in manually. Row 4.
+2	P2_sf/P2_Frm_table1/P2_Frm_table_row3/row3/DateYYYYMMDD_Comb_BordersAll	DateYYYYMMDD_Comb	210	text		Line 210. Column 2E. Available-for-use date. Date. Year 4 digits. Month 2 digits. Day 2 digits. Row 4.
+2	P2_sf/P2_Frm_table1/P2_Frm_table_row3	Cell1	200	choice		Line 200. Column 2A. CCA class number. Row 5.
+2	P2_sf/P2_Frm_table1/P2_Frm_table_row3	Cell2	205	text		Line 205. Column 2B. CTM property description. Row 5.
+2	P2_sf/P2_Frm_table1/P2_Frm_table_row3	Cell3	206	choice		Line 206. Column 2C. CTM use asset code. Row 5.
+2	P2_sf/P2_Frm_table1/P2_Frm_table_row3	Prov_DropDown	208	choice		Line 208. Column 2D. Select your province or territory from the drop down menu. If it's not listed please type it in manually. Row 5.
+2	P2_sf/P2_Frm_table1/P2_Frm_table_row3/row3/DateYYYYMMDD_Comb_BordersAll	DateYYYYMMDD_Comb	210	text		Line 210. Column 2E. Available-for-use date. Date. Year 4 digits. Month 2 digits. Day 2 digits. Row 5.
+2	P2_sf/P2_Frm_table2/P2_Frm_table_row1	cell1	215	numeric	12	Line 215. Column 2F. CTM ITC amount in respect of the particular property. Row 1.
+2	P2_sf/P2_Frm_table2/P2_Frm_table_row1	cell2	220	numeric	12	Line 220. Column 2G. Proceeds of disposition or fair market value of property. Row 1.
+2	P2_sf/P2_Frm_table2/P2_Frm_table_row1	cell3	225	numeric	12	Line 225. Column 2H. Capital cost of the property on which the CTM ITC was deducted. Row 1.
+2	P2_sf/P2_Frm_table2/P2_Frm_table_row1	cell4	230	numeric	12	Line 230. Column 2I. Column 2F multiplied by the result of column 2G divided by column 2H. Row 1.
+2	P2_sf/P2_Frm_table2/P2_Frm_table_row1	cell5	235	numeric	12	Line 235. Column 2J. CTM ITC recaptured. Amount from column 2F or 2I, whichever is less. Row 1.
+2	P2_sf/P2_Frm_table2/P2_Frm_table_row2	cell1	215	numeric	12	Line 215. Column 2F. CTM ITC amount in respect of the particular property. Row 2.
+2	P2_sf/P2_Frm_table2/P2_Frm_table_row2	cell2	220	numeric	12	Line 220. Column 2G. Proceeds of disposition or fair market value of property. Row 2.
+2	P2_sf/P2_Frm_table2/P2_Frm_table_row2	cell3	225	numeric	12	Line 225. Column 2H. Capital cost of the property on which the CTM ITC was deducted. Row 2.
+2	P2_sf/P2_Frm_table2/P2_Frm_table_row2	cell4	230	numeric	12	Line 230. Column 2I. Column 2F multiplied by the result of column 2G divided by column 2H. Row 2.
+2	P2_sf/P2_Frm_table2/P2_Frm_table_row2	cell5	235	numeric	12	Line 235. Column 2J. CTM ITC recaptured. Amount from column 2F or 2I, whichever is less. Row 2.
+2	P2_sf/P2_Frm_table2/P2_Frm_table_row3	cell1	215	numeric	12	Line 215. Column 2F. CTM ITC amount in respect of the particular property. Row 3.
+2	P2_sf/P2_Frm_table2/P2_Frm_table_row3	cell2	220	numeric	12	Line 220. Column 2G. Proceeds of disposition or fair market value of property. Row 3.
+2	P2_sf/P2_Frm_table2/P2_Frm_table_row3	cell3	225	numeric	12	Line 225. Column 2H. Capital cost of the property on which the CTM ITC was deducted. Row 3.
+2	P2_sf/P2_Frm_table2/P2_Frm_table_row3	cell4	230	numeric	12	Line 230. Column 2I. Column 2F multiplied by the result of column 2G divided by column 2H. Row 3.
+2	P2_sf/P2_Frm_table2/P2_Frm_table_row3	cell5	235	numeric	12	Line 235. Column 2J. CTM ITC recaptured. Amount from column 2F or 2I, whichever is less. Row 3.
+2	P2_sf/P2_Frm_table2/P2_Frm_table_row4	cell1	215	numeric	12	Line 215. Column 2F. CTM ITC amount in respect of the particular property. Row 4.
+2	P2_sf/P2_Frm_table2/P2_Frm_table_row4	cell2	220	numeric	12	Line 220. Column 2G. Proceeds of disposition or fair market value of property. Row 4.
+2	P2_sf/P2_Frm_table2/P2_Frm_table_row4	cell3	225	numeric	12	Line 225. Column 2H. Capital cost of the property on which the CTM ITC was deducted. Row 4.
+2	P2_sf/P2_Frm_table2/P2_Frm_table_row4	cell4	230	numeric	12	Line 230. Column 2I. Column 2F multiplied by the result of column 2G divided by column 2H. Row 4.
+2	P2_sf/P2_Frm_table2/P2_Frm_table_row4	cell5	235	numeric	12	Line 235. Column 2J. CTM ITC recaptured. Amount from column 2F or 2I, whichever is less. Row 4.
+2	P2_sf/P2_Frm_table2/P2_Frm_table_row5	cell1	215	numeric	12	Line 215. Column 2F. CTM ITC amount in respect of the particular property. Row 5.
+2	P2_sf/P2_Frm_table2/P2_Frm_table_row5	cell2	220	numeric	12	Line 220. Column 2G. Proceeds of disposition or fair market value of property. Row 5.
+2	P2_sf/P2_Frm_table2/P2_Frm_table_row5	cell3	225	numeric	12	Line 225. Column 2H. Capital cost of the property on which the CTM ITC was deducted. Row 5.
+2	P2_sf/P2_Frm_table2/P2_Frm_table_row5	cell4	230	numeric	12	Line 230. Column 2I. Column 2F multiplied by the result of column 2G divided by column 2H. Row 5.
+2	P2_sf/P2_Frm_table2/P2_Frm_table_row5	cell5	235	numeric	12	Line 235. Column 2J. CTM ITC recaptured. Amount from column 2F or 2I, whichever is less. Row 5.
+2	P2_sf	cell2		numeric	12	Amount B. Total of column 2J.
+2	P2_sf	P3_Amt240_inpt	240	numeric	12	Line 240. CTM ITC recapture allocated from partnerships. Amount from box 293 of each T5013 slip or from each letter.
+2	P2_sf	P3_Amt245_inpt	245	numeric	12	Line 245. CTM ITC recapture. Amount B plus line 240. Enter the amount from line 245 on Schedule 31, Investment Tax Credit – Corporations.
+2	PageNumbers	CurrentPage		numeric		
+2	PageNumbers	PageCount		numeric		
+3	P3_sf/P3_table/Row1	Cell1	300	text		Line 300. Column 3A. Partnership's name. Row 1.
+3	P3_sf/P3_table/Row1	Cell2	305	text		Line 305. Column 3B. Partnership account number. Row 1.
+3	P3_sf/P3_table/Row1	Cell3	310	numeric	12	Line 310. Column 3C. CTM ITC allocated from partnership. Amount from box 292 of T5013 slip or from letter. Row 1.
+3	P3_sf/P3_table/Row1	Cell4	315	numeric	12	Line 315. Column 3D. CTM ITC recapture allocated from partnership. Amount from box 293 of T5013 slip or from letter. Row 1.
+3	P3_sf/P3_table/Row2	Cell1	300	text		Line 300. Column 3A. Partnership's name. Row 2.
+3	P3_sf/P3_table/Row2	Cell2	305	text		Line 305. Column 3B. Partnership account number. Row 2.
+3	P3_sf/P3_table/Row2	Cell3	310	numeric	12	Line 310. Column 3C. CTM ITC allocated from partnership. Amount from box 292 of T5013 slip or from letter. Row 2.
+3	P3_sf/P3_table/Row2	Cell4	315	numeric	12	Line 315. Column 3D. CTM ITC recapture allocated from partnership. Amount from box 293 of T5013 slip or from letter. Row 2.
+3	P3_sf/P3_table/Row3	Cell1	300	text		Line 300. Column 3A. Partnership's name. Row 3.
+3	P3_sf/P3_table/Row3	Cell2	305	text		Line 305. Column 3B. Partnership account number. Row 3.
+3	P3_sf/P3_table/Row3	Cell3	310	numeric	12	Line 310. Column 3C. CTM ITC allocated from partnership. Amount from box 292 of T5013 slip or from letter. Row 3.
+3	P3_sf/P3_table/Row3	Cell4	315	numeric	12	Line 315. Column 3D. CTM ITC recapture allocated from partnership. Amount from box 293 of T5013 slip or from letter. Row 3.
+3	P3_sf/P3_table/Row4	Cell1	300	text		Line 300. Column 3A. Partnership's name. Row 4.
+3	P3_sf/P3_table/Row4	Cell2	305	text		Line 305. Column 3B. Partnership account number. Row 4.
+3	P3_sf/P3_table/Row4	Cell3	310	numeric	12	Line 310. Column 3C. CTM ITC allocated from partnership. Amount from box 292 of T5013 slip or from letter. Row 4.
+3	P3_sf/P3_table/Row4	Cell4	315	numeric	12	Line 315. Column 3D. CTM ITC recapture allocated from partnership. Amount from box 293 of T5013 slip or from letter. Row 4.
+3	P3_sf/P3_table/Row5	Cell1	300	text		Line 300. Column 3A. Partnership's name. Row 5.
+3	P3_sf/P3_table/Row5	Cell2	305	text		Line 305. Column 3B. Partnership account number. Row 5.
+3	P3_sf/P3_table/Row5	Cell3	310	numeric	12	Line 310. Column 3C. CTM ITC allocated from partnership. Amount from box 292 of T5013 slip or from letter. Row 5.
+3	P3_sf/P3_table/Row5	Cell4	315	numeric	12	Line 315. Column 3D. CTM ITC recapture allocated from partnership. Amount from box 293 of T5013 slip or from letter. Row 5.
+3	P3_sf	Box350_inpt	350	numeric	12	Line 350. Total of column 3C.
+3	P3_sf	Box355_inpt	355	numeric	12	Line 355. Total of column 3D.
+3	PageNumbers	CurrentPage		numeric		
+3	PageNumbers	PageCount		numeric		

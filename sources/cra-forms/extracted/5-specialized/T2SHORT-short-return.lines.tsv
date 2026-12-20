@@ -1,0 +1,70 @@
+line	caption
+101	Provision for income taxes - current
+102	Provision for income taxes - deferred
+104	Amortization of tangible assets
+106	Amortization of intangible assets
+107	Recapture of capital cost allowance from Schedule 8
+111	Loss on disposal of assets
+112	Charitable donations and gifts from Schedule 2
+113	Taxable capital gains from Schedule 6
+117	Depreciation in inventory - end of year
+121	Non-deductible meals and entertainment expenses
+125	Other reserves on lines 270 and 275 from Schedule 13
+129	Income or loss for tax purposes - partnerships
+132	Income or loss for tax purposes - joint ventures
+296	Total of column 2
+500	Total of lines 101 to 132 and line 296
+304	Bad debt
+306	Equity in income from subsidiaries or affiliates
+348	Book income of joint venture
+349	Book income of partnership
+401	Gain on disposal of assets per financial statements
+403	Capital cost allowance from Schedule 8
+404	Terminal loss from Schedule 8
+406	Allowable business investment loss from Schedule 6
+408	Holdbacks
+413	Other reserves on line 280 from Schedule 13
+417	Contributions to deferred income plans from Schedule 15
+418	Incorporation expenses under paragraph 20(1)(b)
+396	Total of column 2
+510	Total of lines 304 to 418 and line 396
+010	Tax year start Has this address changed since the Tax year-end Year Month Day last time we were notified?
+011	Province, territory, or state Has there been an acquisition of control Yes No
+063	resulting in the application of City Postal or ZIP code 015 018 subsection 249(4) since the tax year start on line 060?
+017	If yes, provide the date control was Year Month Day
+065	Country (other than Canada) 017 If yes, provide the date control was Year Month Day acquired
+066	Mailing address (if different from head office address) Is the date on line 061 a deemed Has this address changed since the last tax year-end according to subsection 249(3.1)?
+020	time we were notified?
+021	c/o Is the corporation a professional
+067	corporation that is a member of a partnership?
+023	Province, territory, or state Is this the first year of filing after:
+070	Incorporation?
+025	Postal or ZIP code
+071	025 Postal or ZIP code Country (other than Canada) 028 Amalgamation?
+027	If yes, complete lines 030 to 038 and attach Schedule 24.
+072	Has the location of books and records under section 88 during the current tax No changed since the last time we were year?
+030	notified?
+031	Is this the final tax year before
+076	032 amalgamation?
+078	035 036 Is this the final return up to Country (other than Canada) Postal or ZIP code dissolution?
+040	Type of corporation at the end of the tax year (tick one) purposes from Schedule 1, financial
+300	040 Type of corporation at the end of the tax year (tick one) purposes from Schedule 1, financial statements, or GIFI
+750	2 Other private corporation Provincial/territorial 3 Public corporation jurisdiction
+840	5 Other corporation (specify) Tax instalments paid
+085	If the corporation is exempt from tax under section 149, tick one of If there are excess payments in this year's
+894	the following boxes: instalment account, indicate the refund code
+201	Is the net income/loss shown on the financial statements different from the net income/loss for income tax purposes?
+204	Is the corporation claiming any type of loss?
+206	Has the corporation realized any capital gains or incurred any capital losses during the tax year?
+208	Does the corporation have any property that is eligible for capital cost allowance?
+150	Is the corporation related to any other corporations?
+162	transactions in the ordinary course of business? Exclude non-arm's length transactions with non-residents
+213	Is the corporation claiming deductible reserves?
+164	Has the corporation paid any royalties, management fees, or other similar payments to residents of Canada?
+165	Is the corporation claiming a deduction for payments to a type of employee benefit plan?
+160	Is the corporation an associated CCPC?
+173	preferred shares?
+280	Is the corporation inactive?
+295	If the corporation's major business activity is construction, did you have any subcontractors during the tax year?
+920	If this return was prepared by a tax preparer for a fee, provide their EFILE number
+957	Is the contact person the same as the authorized signing officer? If no, complete the information below

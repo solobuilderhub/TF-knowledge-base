@@ -1,0 +1,28 @@
+line	caption
+102	Are you required to file a climate risk disclosure (CRD) report?
+103	What is the date of the latest CRD report that has been produced and disclosed?
+110	Yes (Y) or no (N) 120 122
+160	Yes (Y) or no (N)
+170	of the previous year) 6
+175	Cumulative CCUS development tax credit for previous year (line 170 of the previous year)
+180	CCUS development tax credit for the current year (line 170 minus line 175) 7
+185	CCUS refurbishment tax credit (total of column 1M for expenditures incurred on or after the first day of commercial operations)
+190	CCUS ITC allocated from partnerships (amount from box 245 of each T5013 slip or from each letter)
+200	Last name 210 Position, office, or title
+215	Date (yyyy/mm/dd) Signature of authorized signing officer 220 Telephone number
+300	subsection 127.46(16))? If yes, the rest of this part does not apply to you. If no, fill out the rest of this part Yes No to calculate your labour requirements addition to tax
+305	Wage requirements (subsection 127.46(6)) Number of covered workers paid below the prevailing wage requirements
+310	Total number of days that covered workers were paid below the prevailing wage requirements 8
+312	Wage requirements addition to tax (line 310 multiplied by $20 9)
+315	Total hours of labour required to be performed by apprentices registered in a Red Seal trade
+320	apprenticeship requirements in paragraph 127.46(5)(a) or (b)
+322	Apprenticeship requirements addition to tax (line 315 minus line 320, multiplied by $50 9)
+330	Labour requirements addition to tax (total of lines 312, 322, and 325)
+400	Recovery of development tax credit (amount B minus amount C) (if negative, enter "0")
+405	Development credits recovery amount (amount D minus amount E minus amount F) (if negative, enter "0")
+410	Refurbishment credits recovery amount (amount G minus amount H minus amount I) (if negative, enter "0")
+455	Development property disposition (applicable amount from column 4H)
+460	Refurbishment property disposition (applicable amount from column 4H)
+465	Part XII.7 tax allocated from partnerships (amount from box 269 of each T5013 slip or from each letter)
+500	from partnership addition to tax allocated from partnership
+555	Total 550

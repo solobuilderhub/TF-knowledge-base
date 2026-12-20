@@ -1,0 +1,198 @@
+page	part	field	line	kind	digits	speak
+1	Amend_question/RadioButtonGroup	Yes		check		Is this an amended return? Yes.
+1	Amend_question/RadioButtonGroup	No		check		Is this an amended return? No.
+1	Part1_content	Corp_name		text		Corporation's name.
+1	Part1_content/BN	BusinessNumber_RT1		text		First 9 digits of the business number.
+1	Part1_content/BN	BusinessNumber_RT		text		
+1	Part1_content/BN	BusinessNumber_RT2		text		Last 4 digits of the business number.
+1	Part1_content/TY_start_end	FromDate		text		Tax year of the corporation. Start. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Part1_content/TY_start_end	ToDate		text		Tax year of the corporation. End. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Part1_content	Addr_number		text		Part 1. Address. Number.
+1	Part1_content	Addr_street		text		Part 1. Address. Street.
+1	Part1_content	Addr_city		text		Part 1. Address. City.
+1	Part1_content	Addr_prov		text		Part 1. Address. Province, territory, or state.
+1	Part1_content	Addr_postzip		text		Part 1. Address. Postal code, 6 characters or ZIP code, 5 digits.
+1	Part1_content	Addr_country		choice		Part 1. Address. Choose your country code from the drop-down menu.
+1	Part1_content	Addr_telephone		text	15	Part 1. Telephone number. 10 digits for a North American telephone number or up to 15 digits for an international number.
+1	Part2_content/RadioButtonGroup	Option1		check		The corporation's reportable uncertain tax treatments (RUTTs), are reflected in the audited financial statements prepared in accordance with the International Financial Reporting Standards (IFRS) or other country-specific generally accepted accounting principles (GAAP) relevant to domestic public companies of the reporting corporation. Go to Part 3.
+1	Part2_content/RadioButtonGroup	Option2		check		The corporation's RUTTs are reflected in the audited financial statements prepared in accordance with the IFRS or other country-specific GAAP relevant to domestic public companies of the consolidated group of which the corporation is a member. Fill out the rest of this part.
+1	Part2_content	Entity_name		text		Name of entity with relevant financial statements.
+1	Part2_content	TaxIdentNo		text		Tax identification number.
+1	Part2_content/TY_start_end	FromDate		text		Period covered by the relevant financial statements. Start. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Part2_content/TY_start_end	ToDate		text		Period covered by the relevant financial statements. End. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Part2_content/Entity_type/RadioButtonGroup	Option1		check		Type of entity. Corporation.
+1	Part2_content/Entity_type/RadioButtonGroup	Option2		check		Partnership.
+1	Part2_content/Entity_type/RadioButtonGroup	Option3		check		Trust.
+1	Part2_content/Residency/RadioButtonGroup	Option1		check		Residency. Canadian resident.
+1	Part2_content/Residency/RadioButtonGroup	Option2		check		Residency. Non-resident.
+1	Part2_content/Part2_address	Addr_number		text		Part 2. Address. Number.
+1	Part2_content/Part2_address	Addr_street		text		Part 2. Address. Street.
+1	Part2_content/Part2_address	Addr_city		text		Part 2. Address. City.
+1	Part2_content/Part2_address	Addr_prov		text		Part 2. Address. Province, territory, or state.
+1	Part2_content/Part2_address	Addr_postzip		text		Part 2. Address. Postal code, 6 characters or ZIP code, 5 digits.
+1	Part2_content/Part2_address	Addr_country		choice		Part 2. Address. Choose your country code from the drop-down menu.
+1	Part2_content/Part2_address	Addr_telephone		text	15	Part 2. Telephone number. 10 digits for a North American telephone number or up to 15 digits for an international number.
+1	PageNumbers	CurrentPage		numeric		
+1	PageNumbers	PageCount		numeric		
+2	Part3_content/Part3_table/Row1	Cell1		text		
+2	Part3_content/Part3_table/Row1	Cell2		text		Tax year to which RUTT pertains. Year 4 digits. Month 2 digits. Day 2 digits. Row 1.
+2	Part3_content/Part3_table/Row1	Cell3		text		Applicable legislation. The Act, Reg, ITAR, Treaty, other. Row 1.
+2	Part3_content/Part3_table/Row1	Cell4		text		Applicable legislative reference. Section, paragraph, article number. Row 1.
+2	Part3_content/Part3_table/Row1	Cell5		numeric	12	RUTT amount in Canadian dollars. Row 1.
+2	Part3_content/Part3_table/Row1	Cell6		text		Temporary (T) or non-temporary (NT)? Row 1.
+2	Part3_content/Part3_table/Row1	Cell7		text		Involved tax attributes? Yes (Y) or no (N). Row 1.
+2	Part3_content/Part3_table/Row1	Cell8		text		Involves property valuation? Yes (Y) or no (N). Row 1.
+2	Part3_content/Part3_table/Row1	Cell9		text		Classification. International (I) or domestic (D). Row 1.
+2	Part3_content/Part3_table/Row2	Cell1		text		
+2	Part3_content/Part3_table/Row2	Cell2		text		Tax year to which RUTT pertains. Year 4 digits. Month 2 digits. Day 2 digits. Row 2.
+2	Part3_content/Part3_table/Row2	Cell3		text		Applicable legislation. The Act, Reg, ITAR, Treaty, other. Row 2.
+2	Part3_content/Part3_table/Row2	Cell4		text		Applicable legislative reference. Section, paragraph, article number. Row 2.
+2	Part3_content/Part3_table/Row2	Cell5		numeric	12	RUTT amount in Canadian dollars. Row 2.
+2	Part3_content/Part3_table/Row2	Cell6		text		Temporary (T) or non-temporary (NT)? Row 2.
+2	Part3_content/Part3_table/Row2	Cell7		text		Involved tax attributes? Yes (Y) or no (N). Row 2.
+2	Part3_content/Part3_table/Row2	Cell8		text		Involves property valuation? Yes (Y) or no (N). Row 2.
+2	Part3_content/Part3_table/Row2	Cell9		text		Classification. International (I) or domestic (D). Row 2.
+2	Part3_content/Part3_table/Row3	Cell1		text		
+2	Part3_content/Part3_table/Row3	Cell2		text		Tax year to which RUTT pertains. Year 4 digits. Month 2 digits. Day 2 digits. Row 3.
+2	Part3_content/Part3_table/Row3	Cell3		text		Applicable legislation. The Act, Reg, ITAR, Treaty, other. Row 3.
+2	Part3_content/Part3_table/Row3	Cell4		text		Applicable legislative reference. Section, paragraph, article number. Row 3.
+2	Part3_content/Part3_table/Row3	Cell5		numeric	12	RUTT amount in Canadian dollars. Row 3.
+2	Part3_content/Part3_table/Row3	Cell6		text		Temporary (T) or non-temporary (NT)? Row 3.
+2	Part3_content/Part3_table/Row3	Cell7		text		Involved tax attributes? Yes (Y) or no (N). Row 3.
+2	Part3_content/Part3_table/Row3	Cell8		text		Involves property valuation? Yes (Y) or no (N). Row 3.
+2	Part3_content/Part3_table/Row3	Cell9		text		Classification. International (I) or domestic (D). Row 3.
+2	Part3_content/Part3_table/Row4	Cell1		text		
+2	Part3_content/Part3_table/Row4	Cell2		text		Tax year to which RUTT pertains. Year 4 digits. Month 2 digits. Day 2 digits. Row 4.
+2	Part3_content/Part3_table/Row4	Cell3		text		Applicable legislation. The Act, Reg, ITAR, Treaty, other. Row 4.
+2	Part3_content/Part3_table/Row4	Cell4		text		Applicable legislative reference. Section, paragraph, article number. Row 4.
+2	Part3_content/Part3_table/Row4	Cell5		numeric	12	RUTT amount in Canadian dollars. Row 4.
+2	Part3_content/Part3_table/Row4	Cell6		text		Temporary (T) or non-temporary (NT)? Row 4.
+2	Part3_content/Part3_table/Row4	Cell7		text		Involved tax attributes? Yes (Y) or no (N). Row 4.
+2	Part3_content/Part3_table/Row4	Cell8		text		Involves property valuation? Yes (Y) or no (N). Row 4.
+2	Part3_content/Part3_table/Row4	Cell9		text		Classification. International (I) or domestic (D). Row 4.
+2	Part3_content/Part3_table/Row5	Cell1		text		
+2	Part3_content/Part3_table/Row5	Cell2		text		Tax year to which RUTT pertains. Year 4 digits. Month 2 digits. Day 2 digits. Row 5.
+2	Part3_content/Part3_table/Row5	Cell3		text		Applicable legislation. The Act, Reg, ITAR, Treaty, other. Row 5.
+2	Part3_content/Part3_table/Row5	Cell4		text		Applicable legislative reference. Section, paragraph, article number. Row 5.
+2	Part3_content/Part3_table/Row5	Cell5		numeric	12	RUTT amount in Canadian dollars. Row 5.
+2	Part3_content/Part3_table/Row5	Cell6		text		Temporary (T) or non-temporary (NT)? Row 5.
+2	Part3_content/Part3_table/Row5	Cell7		text		Involved tax attributes? Yes (Y) or no (N). Row 5.
+2	Part3_content/Part3_table/Row5	Cell8		text		Involves property valuation? Yes (Y) or no (N). Row 5.
+2	Part3_content/Part3_table/Row5	Cell9		text		Classification. International (I) or domestic (D). Row 5.
+2	Part3_content/Part3_table/Row6	Cell1		text		
+2	Part3_content/Part3_table/Row6	Cell2		text		Tax year to which RUTT pertains. Year 4 digits. Month 2 digits. Day 2 digits. Row 6.
+2	Part3_content/Part3_table/Row6	Cell3		text		Applicable legislation. The Act, Reg, ITAR, Treaty, other. Row 6.
+2	Part3_content/Part3_table/Row6	Cell4		text		Applicable legislative reference. Section, paragraph, article number. Row 6.
+2	Part3_content/Part3_table/Row6	Cell5		numeric	12	RUTT amount in Canadian dollars. Row 6.
+2	Part3_content/Part3_table/Row6	Cell6		text		Temporary (T) or non-temporary (NT)? Row 6.
+2	Part3_content/Part3_table/Row6	Cell7		text		Involved tax attributes? Yes (Y) or no (N). Row 6.
+2	Part3_content/Part3_table/Row6	Cell8		text		Involves property valuation? Yes (Y) or no (N). Row 6.
+2	Part3_content/Part3_table/Row6	Cell9		text		Classification. International (I) or domestic (D). Row 6.
+2	Part3_content/Part3_table/Row7	Cell1		text		
+2	Part3_content/Part3_table/Row7	Cell2		text		Tax year to which RUTT pertains. Year 4 digits. Month 2 digits. Day 2 digits. Row 7.
+2	Part3_content/Part3_table/Row7	Cell3		text		Applicable legislation. The Act, Reg, ITAR, Treaty, other. Row 7.
+2	Part3_content/Part3_table/Row7	Cell4		text		Applicable legislative reference. Section, paragraph, article number. Row 7.
+2	Part3_content/Part3_table/Row7	Cell5		numeric	12	RUTT amount in Canadian dollars. Row 7.
+2	Part3_content/Part3_table/Row7	Cell6		text		Temporary (T) or non-temporary (NT)? Row 7.
+2	Part3_content/Part3_table/Row7	Cell7		text		Involved tax attributes? Yes (Y) or no (N). Row 7.
+2	Part3_content/Part3_table/Row7	Cell8		text		Involves property valuation? Yes (Y) or no (N). Row 7.
+2	Part3_content/Part3_table/Row7	Cell9		text		Classification. International (I) or domestic (D). Row 7.
+2	Part3_content/Part3_table/Row8	Cell1		text		
+2	Part3_content/Part3_table/Row8	Cell2		text		Tax year to which RUTT pertains. Year 4 digits. Month 2 digits. Day 2 digits. Row 8.
+2	Part3_content/Part3_table/Row8	Cell3		text		Applicable legislation. The Act, Reg, ITAR, Treaty, other. Row 8.
+2	Part3_content/Part3_table/Row8	Cell4		text		Applicable legislative reference. Section, paragraph, article number. Row 8.
+2	Part3_content/Part3_table/Row8	Cell5		numeric	12	RUTT amount in Canadian dollars. Row 8.
+2	Part3_content/Part3_table/Row8	Cell6		text		Temporary (T) or non-temporary (NT)? Row 8.
+2	Part3_content/Part3_table/Row8	Cell7		text		Involved tax attributes? Yes (Y) or no (N). Row 8.
+2	Part3_content/Part3_table/Row8	Cell8		text		Involves property valuation? Yes (Y) or no (N). Row 8.
+2	Part3_content/Part3_table/Row8	Cell9		text		Classification. International (I) or domestic (D). Row 8.
+2	Part3_content/Part3_table/Row9	Cell1		text		
+2	Part3_content/Part3_table/Row9	Cell2		text		Tax year to which RUTT pertains. Year 4 digits. Month 2 digits. Day 2 digits. Row 9.
+2	Part3_content/Part3_table/Row9	Cell3		text		Applicable legislation. The Act, Reg, ITAR, Treaty, other. Row 9.
+2	Part3_content/Part3_table/Row9	Cell4		text		Applicable legislative reference. Section, paragraph, article number. Row 9.
+2	Part3_content/Part3_table/Row9	Cell5		numeric	12	RUTT amount in Canadian dollars. Row 9.
+2	Part3_content/Part3_table/Row9	Cell6		text		Temporary (T) or non-temporary (NT)? Row 9.
+2	Part3_content/Part3_table/Row9	Cell7		text		Involved tax attributes? Yes (Y) or no (N). Row 9.
+2	Part3_content/Part3_table/Row9	Cell8		text		Involves property valuation? Yes (Y) or no (N). Row 9.
+2	Part3_content/Part3_table/Row9	Cell9		text		Classification. International (I) or domestic (D). Row 9.
+2	Part3_content/Part3_table/Row10	Cell1		text		
+2	Part3_content/Part3_table/Row10	Cell2		text		Tax year to which RUTT pertains. Year 4 digits. Month 2 digits. Day 2 digits. Row 10.
+2	Part3_content/Part3_table/Row10	Cell3		text		Applicable legislation. The Act, Reg, ITAR, Treaty, other. Row 10.
+2	Part3_content/Part3_table/Row10	Cell4		text		Applicable legislative reference. Section, paragraph, article number. Row 10.
+2	Part3_content/Part3_table/Row10	Cell5		numeric	12	RUTT amount in Canadian dollars. Row 10.
+2	Part3_content/Part3_table/Row10	Cell6		text		Temporary (T) or non-temporary (NT)? Row 10.
+2	Part3_content/Part3_table/Row10	Cell7		text		Involved tax attributes? Yes (Y) or no (N). Row 10.
+2	Part3_content/Part3_table/Row10	Cell8		text		Involves property valuation? Yes (Y) or no (N). Row 10.
+2	Part3_content/Part3_table/Row10	Cell9		text		Classification. International (I) or domestic (D). Row 10.
+2	Part3_content/Part3_table_contd/Row1	Cell1		text		
+2	Part3_content/Part3_table_contd/Row1	Cell2		text		Description of the relevant facts. Row 1.
+2	Part3_content/Part3_table_contd/Row1	Cell3		text		Tax treatment taken. Row 1.
+2	Part3_content/Part3_table_contd/Row1	Cell4		text		CRA official filings? Yes (Y) or no (N). Row 1.
+2	Part3_content/Part3_table_contd/Row1	Cell5		text		RC312 filed? Yes (Y) or no (N). Row 1.
+2	Part3_content/Part3_table_contd/Row2	Cell1		text		
+2	Part3_content/Part3_table_contd/Row2	Cell2		text		Description of the relevant facts. Row 2.
+2	Part3_content/Part3_table_contd/Row2	Cell3		text		Tax treatment taken. Row 2.
+2	Part3_content/Part3_table_contd/Row2	Cell4		text		CRA official filings? Yes (Y) or no (N). Row 2.
+2	Part3_content/Part3_table_contd/Row2	Cell5		text		RC312 filed? Yes (Y) or no (N). Row 2.
+2	Part3_content/Part3_table_contd/Row3	Cell1		text		
+2	Part3_content/Part3_table_contd/Row3	Cell2		text		Description of the relevant facts. Row 3.
+2	Part3_content/Part3_table_contd/Row3	Cell3		text		Tax treatment taken. Row 3.
+2	Part3_content/Part3_table_contd/Row3	Cell4		text		CRA official filings? Yes (Y) or no (N). Row 3.
+2	Part3_content/Part3_table_contd/Row3	Cell5		text		RC312 filed? Yes (Y) or no (N). Row 3.
+2	Part3_content/Part3_table_contd/Row4	Cell1		text		
+2	Part3_content/Part3_table_contd/Row4	Cell2		text		Description of the relevant facts. Row 4.
+2	Part3_content/Part3_table_contd/Row4	Cell3		text		Tax treatment taken. Row 4.
+2	Part3_content/Part3_table_contd/Row4	Cell4		text		CRA official filings? Yes (Y) or no (N). Row 4.
+2	Part3_content/Part3_table_contd/Row4	Cell5		text		RC312 filed? Yes (Y) or no (N). Row 4.
+2	Part3_content/Part3_table_contd/Row5	Cell1		text		
+2	Part3_content/Part3_table_contd/Row5	Cell2		text		Description of the relevant facts. Row 5.
+2	Part3_content/Part3_table_contd/Row5	Cell3		text		Tax treatment taken. Row 5.
+2	Part3_content/Part3_table_contd/Row5	Cell4		text		CRA official filings? Yes (Y) or no (N). Row 5.
+2	Part3_content/Part3_table_contd/Row5	Cell5		text		RC312 filed? Yes (Y) or no (N). Row 5.
+2	Part3_content/Part3_table_contd/Row6	Cell1		text		
+2	Part3_content/Part3_table_contd/Row6	Cell2		text		Description of the relevant facts. Row 6.
+2	Part3_content/Part3_table_contd/Row6	Cell3		text		Tax treatment taken. Row 6.
+2	Part3_content/Part3_table_contd/Row6	Cell4		text		CRA official filings? Yes (Y) or no (N). Row 6.
+2	Part3_content/Part3_table_contd/Row6	Cell5		text		RC312 filed? Yes (Y) or no (N). Row 6.
+2	Part3_content/Part3_table_contd/Row7	Cell1		text		
+2	Part3_content/Part3_table_contd/Row7	Cell2		text		Description of the relevant facts. Row 7.
+2	Part3_content/Part3_table_contd/Row7	Cell3		text		Tax treatment taken. Row 7.
+2	Part3_content/Part3_table_contd/Row7	Cell4		text		CRA official filings? Yes (Y) or no (N). Row 7.
+2	Part3_content/Part3_table_contd/Row7	Cell5		text		RC312 filed? Yes (Y) or no (N). Row 7.
+2	Part3_content/Part3_table_contd/Row8	Cell1		text		
+2	Part3_content/Part3_table_contd/Row8	Cell2		text		Description of the relevant facts. Row 8.
+2	Part3_content/Part3_table_contd/Row8	Cell3		text		Tax treatment taken. Row 8.
+2	Part3_content/Part3_table_contd/Row8	Cell4		text		CRA official filings? Yes (Y) or no (N). Row 8.
+2	Part3_content/Part3_table_contd/Row8	Cell5		text		RC312 filed? Yes (Y) or no (N). Row 8.
+2	Part3_content/Part3_table_contd/Row9	Cell1		text		
+2	Part3_content/Part3_table_contd/Row9	Cell2		text		Description of the relevant facts. Row 9.
+2	Part3_content/Part3_table_contd/Row9	Cell3		text		Tax treatment taken. Row 9.
+2	Part3_content/Part3_table_contd/Row9	Cell4		text		CRA official filings? Yes (Y) or no (N). Row 9.
+2	Part3_content/Part3_table_contd/Row9	Cell5		text		RC312 filed? Yes (Y) or no (N). Row 9.
+2	Part3_content/Part3_table_contd/Row10	Cell1		text		
+2	Part3_content/Part3_table_contd/Row10	Cell2		text		Description of the relevant facts. Row 10.
+2	Part3_content/Part3_table_contd/Row10	Cell3		text		Tax treatment taken. Row 10.
+2	Part3_content/Part3_table_contd/Row10	Cell4		text		CRA official filings? Yes (Y) or no (N). Row 10.
+2	Part3_content/Part3_table_contd/Row10	Cell5		text		RC312 filed? Yes (Y) or no (N). Row 10.
+2	Part3_content	Total_input		numeric	3	Total number of RUTTs being reported.
+2	PageNumbers	CurrentPage		numeric		
+2	PageNumbers	PageCount		numeric		
+3	Part4_content/Amount_A	Input1_A		numeric	2	Number of weeks up to a maximum of 50 weeks.
+3	Part4_content/Amount_A	Input_A		numeric	12	Amount A. Number of weeks multiplied by $2,000.
+3	Part4_content/Amount_B	Input_B		numeric	12	Amount B. Total number of RUTTs being reported.
+3	Part4_content/LFP	Input_LFP		numeric	12	Late-filing penalty. Amount A multiplied by amount B.
+3	Part4_content/Pmt	Input_pmt		numeric	12	Payment enclosed.
+3	Part5_content	First_name		text		First name.
+3	Part5_content	Last_name		text		Last name.
+3	Part5_content	Telephone		text	15	Part 5. Telephone number. 10 digits for a North American telephone number or up to 15 digits for an international number.
+3	Part5_content	Cert_name		text		First and last name.
+3	Part5_content/Cert_date	DateYYYYMMDD_Comb		text		Date. Year 4 digits. Month 2 digits. Day 2 digits.
+3	Part5_content	Pos_office		text		Position, title, or officer's rank.
+3	PageNumbers	CurrentPage		numeric		
+3	PageNumbers	PageCount		numeric		
+4	PageNumbers	CurrentPage		numeric		
+4	PageNumbers	PageCount		numeric		
+5	PageNumbers	CurrentPage		numeric		
+5	PageNumbers	PageCount		numeric		
+6	PageNumbers	CurrentPage		numeric		
+6	PageNumbers	PageCount		numeric		

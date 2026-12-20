@@ -1,0 +1,286 @@
+page	part	field	line	kind	digits	speak
+1	Ident	Corp_Name		text		Corporation's name.
+1	Ident	Business_Number		text		Business number. 9 digits, 2 letters, and 4 digits.
+1	Ident/TaxYearEnd	Info_grp_Field		text		Tax year-end. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Line_099	Input_099	099	numeric	10	Line 099. Natural Resources Canada (NRCan) project code.
+1	Line_100	Input_100	100	choice		Line 100. Eligible pathway. Select your option from the drop down menu.
+1	Line_101/Input_101	DateYYYYMMDD_Comb	101	text		Line 101. First day that hydrogen was produced. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Line_102/Input_102	Yes	102	check		Line 102. Did you submit final detailed engineering designs of the clean hydrogen project to NRCan? Yes.
+1	Line_102/Input_102	No	102	check		Line 102. Did you submit final detailed engineering designs of the clean hydrogen project to NRCan? No.
+1	Line_103/Input_103	Yes	103	check		Line 103. Are you making a first election to delay the first day of the compliance period by one year? Yes.
+1	Line_103/Input_103	No	103	check		Line 103. Are you making a first election to delay the first day of the compliance period by one year? No.
+1	Line_104/Input_104	Yes	104	check		Line 104. Are you making a second election to delay the first day of the compliance period by one more year? Yes.
+1	Line_104/Input_104	No	104	check		Line 104. Are you making a second election to delay the first day of the compliance period by one more year? No.
+1	Line_105/Input_105	DateYYYYMMDD_Comb	105	text		Line 105. First day of the compliance period. Year 4 digits. Month 2 digits. Day 2 digits.
+1	PageNumbers	CurrentPage		numeric		
+1	PageNumbers	PageCount		numeric		
+2	P1_content/P1_table/Row1	Cell1	106	text		Line 106. Column 1A. Capital cost allowance (CCA) class number. Row 1.
+2	P1_content/P1_table/Row1	Cell2	108	text		Line 108. Column 1B. Eligible clean hydrogen property description. Row 1.
+2	P1_content/P1_table/Row1	Cell3	110	choice		Line 110. Column 1C. Eligible clean hydrogen property asset code. See descriptions on page 6. Select your option from the drop down menu. Row 1.
+2	P1_content/P1_table/Row1	Cell4	115	choice		Line 115. Column 1D. Province or territory. Select your option from the drop down menu. Row 1.
+2	P1_content/P1_table/Row1	Cell5	120	text		Line 120. Column 1E. Available for use date. Year 4 digits. Month 2 digits. Day 2 digits. Row 1.
+2	P1_content/P1_table/Row1	Cell6	125	text		Line 125. Column 1F. Designated work sites. Row 1.
+2	P1_content/P1_table/Row1	Cell7	130	numeric	12	Line 130. Column 1G. Capital cost. Row 1.
+2	P1_content/P1_table/Row1	Cell8	135	numeric	12	Line 135. Column 1H. Adjustments. Row 1.
+2	P1_content/P1_table/Row1	Cell9	140	numeric	12	Line 140. Column 1I. Assistance repaid. Row 1.
+2	P1_content/P1_table/Row1	Cell10	145	numeric	12	Line 145. Column 1J. Amount eligible for ITC. Column 1G minus 1H plus 1I. Row 1.
+2	P1_content/P1_table/Row1	Cell11	150	numeric		Line 150. Column 1K. Percentage of property used for qualified clean hydrogen project. Row 1.
+2	P1_content/P1_table/Row1	Cell12	155	numeric	12	Line 155. Column 1L. Clean hydrogen portion. Column 1J multiplied by column 1K. Row 1.
+2	P1_content/P1_table/Row1	Cell13	160	numeric		Line 160. Column 1M. Percentage of property used for clean hydrogen production. Row 1.
+2	P1_content/P1_table/Row1	Cell14	165	numeric		Line 165. Column 1N. Percentage of property used for clean ammonia production. Row 1.
+2	P1_content/P1_table/Row1	Cell15	170	numeric		Line 170. Column 1O. Specified percentage for clean hydrogen. Row 1.
+2	P1_content/P1_table/Row1	Cell16	175	numeric		Line 175. Column 1P. Specified percentage for clean ammonia. Row 1.
+2	P1_content/P1_table/Row1	Cell17	180	numeric	12	Line 180. Column 1Q. Clean hydrogen ITC amount. Column 1L multiplied by 1M multiplied by 1O plus column 1L multiplied by 1N multiplied by 1P. Row 1.
+2	P1_content/P1_table/Row1	Cell18	185	choice		Line 185. Column 1R. Electing under subsection 127.46(2) to meet the labour requirements for the designated work sites? Yes (Y) or no (N). Select your option from the drop down menu. Row 1.
+2	P1_content/P1_table/Row2	Cell1	106	text		Line 106. Column 1A. CCA class number. Row 2.
+2	P1_content/P1_table/Row2	Cell2	108	text		Line 108. Column 1B. Eligible clean hydrogen property description. Row 2.
+2	P1_content/P1_table/Row2	Cell3	110	choice		Line 110. Column 1C. Eligible clean hydrogen property asset code. See descriptions on page 6. Select your option from the drop down menu. Row 2.
+2	P1_content/P1_table/Row2	Cell4	115	choice		Line 115. Column 1D. Province or territory. Select your option from the drop down menu. Row 2.
+2	P1_content/P1_table/Row2	Cell5	120	text		Line 120. Column 1E. Available for use date. Year 4 digits. Month 2 digits. Day 2 digits. Row 2.
+2	P1_content/P1_table/Row2	Cell6	125	text		Line 125. Column 1F. Designated work sites. Row 2.
+2	P1_content/P1_table/Row2	Cell7	130	numeric	12	Line 130. Column 1G. Capital cost. Row 2.
+2	P1_content/P1_table/Row2	Cell8	135	numeric	12	Line 135. Column 1H. Adjustments. Row 2.
+2	P1_content/P1_table/Row2	Cell9	140	numeric	12	Line 140. Column 1I. Assistance repaid. Row 2.
+2	P1_content/P1_table/Row2	Cell10	145	numeric	12	Line 145. Column 1J. Amount eligible for ITC. Column 1G minus 1H plus 1I. Row 2.
+2	P1_content/P1_table/Row2	Cell11	150	numeric		Line 150. Column 1K. Percentage of property used for qualified clean hydrogen project. Row 2.
+2	P1_content/P1_table/Row2	Cell12	155	numeric	12	Line 155. Column 1L. Clean hydrogen portion. Column 1J multiplied by column 1K. Row 2.
+2	P1_content/P1_table/Row2	Cell13	160	numeric		Line 160. Column 1M. Percentage of property used for clean hydrogen production. Row 2.
+2	P1_content/P1_table/Row2	Cell14	165	numeric		Line 165. Column 1N. Percentage of property used for clean ammonia production. Row 2.
+2	P1_content/P1_table/Row2	Cell15	170	numeric		Line 170. Column 1O. Specified percentage for clean hydrogen. Row 2.
+2	P1_content/P1_table/Row2	Cell16	175	numeric		Line 175. Column 1P. Specified percentage for clean ammonia. Row 2.
+2	P1_content/P1_table/Row2	Cell17	180	numeric	12	Line 180. Column 1Q. Clean hydrogen ITC amount. Column 1L multiplied by 1M multiplied by 1O plus column 1L multiplied by 1N multiplied by 1P. Row 2.
+2	P1_content/P1_table/Row2	Cell18	185	choice		Line 185. Column 1R. Electing under subsection 127.46(2) to meet the labour requirements for the designated work sites? Y or N. Select your option from the drop down menu. Row 2.
+2	P1_content/P1_table/Row3	Cell1	106	text		Line 106. Column 1A. CCA class number. Row 3.
+2	P1_content/P1_table/Row3	Cell2	108	text		Line 108. Column 1B. Eligible clean hydrogen property description. Row 3.
+2	P1_content/P1_table/Row3	Cell3	110	choice		Line 110. Column 1C. Eligible clean hydrogen property asset code. See descriptions on page 6. Select your option from the drop down menu. Row 3.
+2	P1_content/P1_table/Row3	Cell4	115	choice		Line 115. Column 1D. Province or territory. Select your option from the drop down menu. Row 3.
+2	P1_content/P1_table/Row3	Cell5	120	text		Line 120. Column 1E. Available for use date. Year 4 digits. Month 2 digits. Day 2 digits. Row 3.
+2	P1_content/P1_table/Row3	Cell6	125	text		Line 125. Column 1F. Designated work sites. Row 3.
+2	P1_content/P1_table/Row3	Cell7	130	numeric	12	Line 130. Column 1G. Capital cost. Row 3.
+2	P1_content/P1_table/Row3	Cell8	135	numeric	12	Line 135. Column 1H. Adjustments. Row 3.
+2	P1_content/P1_table/Row3	Cell9	140	numeric	12	Line 140. Column 1I. Assistance repaid. Row 3.
+2	P1_content/P1_table/Row3	Cell10	145	numeric	12	Line 145. Column 1J. Amount eligible for ITC. Column 1G minus 1H plus 1I. Row 3.
+2	P1_content/P1_table/Row3	Cell11	150	numeric		Line 150. Column 1K. Percentage of property used for qualified clean hydrogen project. Row 3.
+2	P1_content/P1_table/Row3	Cell12	155	numeric	12	Line 155. Column 1L. Clean hydrogen portion. Column 1J multiplied by column 1K. Row 3.
+2	P1_content/P1_table/Row3	Cell13	160	numeric		Line 160. Column 1M. Percentage of property used for clean hydrogen production. Row 3.
+2	P1_content/P1_table/Row3	Cell14	165	numeric		Line 165. Column 1N. Percentage of property used for clean ammonia production. Row 3.
+2	P1_content/P1_table/Row3	Cell15	170	numeric		Line 170. Column 1O. Specified percentage for clean hydrogen. Row 3.
+2	P1_content/P1_table/Row3	Cell16	175	numeric		Line 175. Column 1P. Specified percentage for clean ammonia. Row 3.
+2	P1_content/P1_table/Row3	Cell17	180	numeric	12	Line 180. Column 1Q. Clean hydrogen ITC amount. Column 1L multiplied by 1M multiplied by 1O plus column 1L multiplied by 1N multiplied by 1P. Row 3.
+2	P1_content/P1_table/Row3	Cell18	185	choice		Line 185. Column 1R. Electing under subsection 127.46(2) to meet the labour requirements for the designated work sites? Y or N. Select your option from the drop down menu. Row 3.
+2	P1_content/P1_table/Row4	Cell1	106	text		Line 106. Column 1A. CCA class number. Row 4.
+2	P1_content/P1_table/Row4	Cell2	108	text		Line 108. Column 1B. Eligible clean hydrogen property description. Row 4.
+2	P1_content/P1_table/Row4	Cell3	110	choice		Line 110. Column 1C. Eligible clean hydrogen property asset code. See descriptions on page 6. Select your option from the drop down menu. Row 4.
+2	P1_content/P1_table/Row4	Cell4	115	choice		Line 115. Column 1D. Province or territory. Select your option from the drop down menu. Row 4.
+2	P1_content/P1_table/Row4	Cell5	120	text		Line 120. Column 1E. Available for use date. Year 4 digits. Month 2 digits. Day 2 digits. Row 4.
+2	P1_content/P1_table/Row4	Cell6	125	text		Line 125. Column 1F. Designated work sites. Row 4.
+2	P1_content/P1_table/Row4	Cell7	130	numeric	12	Line 130. Column 1G. Capital cost. Row 4.
+2	P1_content/P1_table/Row4	Cell8	135	numeric	12	Line 135. Column 1H. Adjustments. Row 4.
+2	P1_content/P1_table/Row4	Cell9	140	numeric	12	Line 140. Column 1I. Assistance repaid. Row 4.
+2	P1_content/P1_table/Row4	Cell10	145	numeric	12	Line 145. Column 1J. Amount eligible for ITC. Column 1G minus 1H plus 1I. Row 4.
+2	P1_content/P1_table/Row4	Cell11	150	numeric		Line 150. Column 1K. Percentage of property used for qualified clean hydrogen project. Row 4.
+2	P1_content/P1_table/Row4	Cell12	155	numeric	12	Line 155. Column 1L. Clean hydrogen portion. Column 1J multiplied by column 1K. Row 4.
+2	P1_content/P1_table/Row4	Cell13	160	numeric		Line 160. Column 1M. Percentage of property used for clean hydrogen production. Row 4.
+2	P1_content/P1_table/Row4	Cell14	165	numeric		Line 165. Column 1N. Percentage of property used for clean ammonia production. Row 4.
+2	P1_content/P1_table/Row4	Cell15	170	numeric		Line 170. Column 1O. Specified percentage for clean hydrogen. Row 4.
+2	P1_content/P1_table/Row4	Cell16	175	numeric		Line 175. Column 1P. Specified percentage for clean ammonia. Row 4.
+2	P1_content/P1_table/Row4	Cell17	180	numeric	12	Line 180. Column 1Q. Clean hydrogen ITC amount. Column 1L multiplied by 1M multiplied by 1O plus column 1L multiplied by 1N multiplied by 1P. Row 4.
+2	P1_content/P1_table/Row4	Cell18	185	choice		Line 185. Column 1R. Electing under subsection 127.46(2) to meet the labour requirements for the designated work sites? Y or N. Select your option from the drop down menu. Row 4.
+2	P1_content/P1_table/Row5	Cell1	106	text		Line 106. Column 1A. CCA class number. Row 5.
+2	P1_content/P1_table/Row5	Cell2	108	text		Line 108. Column 1B. Eligible clean hydrogen property description. Row 5.
+2	P1_content/P1_table/Row5	Cell3	110	choice		Line 110. Column 1C. Eligible clean hydrogen property asset code. See descriptions on page 6. Select your option from the drop down menu. Row 5.
+2	P1_content/P1_table/Row5	Cell4	115	choice		Line 115. Column 1D. Province or territory. Select your option from the drop down menu. Row 5.
+2	P1_content/P1_table/Row5	Cell5	120	text		Line 120. Column 1E. Available for use date. Year 4 digits. Month 2 digits. Day 2 digits. Row 5.
+2	P1_content/P1_table/Row5	Cell6	125	text		Line 125. Column 1F. Designated work sites. Row 5.
+2	P1_content/P1_table/Row5	Cell7	130	numeric	12	Line 130. Column 1G. Capital cost. Row 5.
+2	P1_content/P1_table/Row5	Cell8	135	numeric	12	Line 135. Column 1H. Adjustments. Row 5.
+2	P1_content/P1_table/Row5	Cell9	140	numeric	12	Line 140. Column 1I. Assistance repaid. Row 5.
+2	P1_content/P1_table/Row5	Cell10	145	numeric	12	Line 145. Column 1J. Amount eligible for ITC. Column 1G minus 1H plus 1I. Row 5.
+2	P1_content/P1_table/Row5	Cell11	150	numeric		Line 150. Column 1K. Percentage of property used for qualified clean hydrogen project. Row 5.
+2	P1_content/P1_table/Row5	Cell12	155	numeric	12	Line 155. Column 1L. Clean hydrogen portion. Column 1J multiplied by column 1K. Row 5.
+2	P1_content/P1_table/Row5	Cell13	160	numeric		Line 160. Column 1M. Percentage of property used for clean hydrogen production. Row 5.
+2	P1_content/P1_table/Row5	Cell14	165	numeric		Line 165. Column 1N. Percentage of property used for clean ammonia production. Row 5.
+2	P1_content/P1_table/Row5	Cell15	170	numeric		Line 170. Column 1O. Specified percentage for clean hydrogen. Row 5.
+2	P1_content/P1_table/Row5	Cell16	175	numeric		Line 175. Column 1P. Specified percentage for clean ammonia. Row 5.
+2	P1_content/P1_table/Row5	Cell17	180	numeric	12	Line 180. Column 1Q. Clean hydrogen ITC amount. Column 1L multiplied by 1M multiplied by 1O plus column 1L multiplied by 1N multiplied by 1P. Row 5.
+2	P1_content/P1_table/Row5	Cell18	185	choice		Line 185. Column 1R. Electing under subsection 127.46(2) to meet the labour requirements for the designated work sites? Y or N. Select your option from the drop down menu. Row 5.
+2	P1_content/Amount_A	Input_A		numeric	12	Amount A. Total of column 1Q.
+2	P1_content/Line_190	Input_190	190	numeric	12	Line 190. Clean hydrogen ITC allocated from partnerships. Amount from box 294 of each T5013 slip or from each letter.
+2	P1_content/Line_195	Input_195	195	numeric	12	Line 195. Clean hydrogen ITC. Amount A plus line 190. Enter the amount from line 195 on line 140 of Schedule 31, Investment Tax Credit – Corporations.
+2	PageNumbers	CurrentPage		numeric		
+2	PageNumbers	PageCount		numeric		
+3	P2_content	Input_200	200	text		Line 200. Last name.
+3	P2_content	Input_201	201	text		Line 201. First name.
+3	P2_content	Input_202	202	text		Line 202. Position, office, or title.
+3	P2_content	Input_203	203	text		Line 203. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+3	P2_content	Input_204	204	text		Line 204. Telephone number. 10 digits.
+3	P3_content/Line_300/Input_300	Yes	300	check		Line 300. If you previously elected to meet the labour requirements in respect of a clean hydrogen ITC claim, did you meet the prevailing wage requirements under subsection 127.46(3) and the apprenticeship requirements under subsection 127.46(5), including deemed reasonable efforts under subsection 127.46(16), in respect of that clean hydrogen ITC claim? If yes, the rest of this part does not apply to you. Yes.
+3	P3_content/Line_300/Input_300	No	300	check		Line 300. If you previously elected to meet the labour requirements in respect of a clean hydrogen ITC claim, did you meet the prevailing wage requirements under subsection 127.46(3) and the apprenticeship requirements under subsection 127.46(5), including deemed reasonable efforts under subsection 127.46(16), in respect of that clean hydrogen ITC claim? If no, fill out the rest of this part to calculate your labour requirements addition to tax. No.
+3	P3_content/Line_305	Input_305	305	numeric	12	Line 305. Number of covered workers paid below the prevailing wage requirements.
+3	P3_content/Line_310	Input_310	310	numeric	12	Line 310. Total number of days that covered workers were paid below the prevailing wage requirements.
+3	P3_content/Line_315	Input_315	315	numeric	12	Line 315. Wage requirements addition to tax. Line 310 multiplied by $20.
+3	P3_content/Line_320	Input_320	320	numeric	12	Line 320. Total hours of labour required to be performed by apprentices registered in a Red Seal trade.
+3	P3_content/Line_325	Input_325	325	numeric	12	Line 325. Total hours of labour performed by apprentices registered in a Red Seal trade plus any other hours for which you met the apprenticeship requirements in paragraph 127.46(5)(a) or (b).
+3	P3_content/Line_330	Input_330	330	numeric	12	Line 330. Apprenticeship requirements addition to tax. Line 320 minus line 325, multiplied by $50.
+3	P3_content/Line_335	Input_335	335	numeric	12	Line 335. Labour requirements addition to tax allocated from partnerships. Amount from box 295 of each T5013 slip or from each letter.
+3	P3_content/Line_340	Input_340	340	numeric	12	Line 340. Labour requirements addition to tax. Total of lines 315, 330, and 335. Enter the amount from line 340 on line 580 of the T2 return.
+3	PageNumbers	CurrentPage		numeric		
+3	PageNumbers	PageCount		numeric		
+4	P4_content/P4_table/Row1	Cell2	400	text		Line 400. First operating year. Start of operating year. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+4	P4_content/P4_table/Row1	Cell3	401	numeric	3	Line 401. First operating year. Number of days project was not operating.
+4	P4_content/P4_table/Row1	Cell4	402	text		Line 402. First operating year. End of operating year. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+4	P4_content/P4_table/Row2	Cell2	400	text		Line 400. Second operating year. Start of operating year. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+4	P4_content/P4_table/Row2	Cell3	401	numeric	3	Line 401. Second operating year. Number of days project was not operating.
+4	P4_content/P4_table/Row2	Cell4	402	text		Line 402. Second operating year. End of operating year. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+4	P4_content/P4_table/Row3	Cell2	400	text		Line 400. Third operating year. Start of operating year. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+4	P4_content/P4_table/Row3	Cell3	401	numeric	3	Line 401. Third operating year. Number of days project was not operating.
+4	P4_content/P4_table/Row3	Cell4	402	text		Line 402. Third operating year. End of operating year. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+4	P4_content/P4_table/Row4	Cell2	400	text		Line 400. Fourth operating year. Start of operating year. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+4	P4_content/P4_table/Row4	Cell3	401	numeric	3	Line 401. Fourth operating year. Number of days project was not operating.
+4	P4_content/P4_table/Row4	Cell4	402	text		Line 402. Fourth operating year. End of operating year. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+4	P4_content/P4_table/Row5	Cell2	400	text		Line 400. Fifth operating year. Start of operating year. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+4	P4_content/P4_table/Row5	Cell3	401	numeric	3	Line 401. Fifth operating year. Number of days project was not operating.
+4	P4_content/P4_table/Row5	Cell4	402	text		Line 402. Fifth operating year. End of operating year. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+4	P4_content/Line_403/Input_403	DateYYYYMMDD_Comb	403	text		Line 403. If your compliance period has started, when did you submit your last annual carbon intensity compliance report? See subsections 127.48(16) and (16.1). Date. Year 4 digits. Month 2 digits. Day 2 digits.
+4	P6_content/P6_table/Row1	Cell1	600	text		Line 600. Column 5A. CCA class number. Row 1.
+4	P6_content/P6_table/Row1	Cell2	605	choice		Line 605. Column 5B. Eligible clean hydrogen property asset code. See descriptions on page 6. Select your option from the drop down menu. Row 1.
+4	P6_content/P6_table/Row1	Cell3	610	choice		Line 610. Column 5C. Province or territory. Select your option from the drop down menu. Row 1.
+4	P6_content/P6_table/Row1	Cell4	612	text		Line 612. Column 5D. Available for use date. Year 4 digits. Month 2 digits. Day 2 digits. Row 1.
+4	P6_content/P6_table/Row1	Cell5	615	numeric	12	Line 615. Column 5E. Clean hydrogen ITC amount. Row 1.
+4	P6_content/P6_table/Row1	Cell6	620	numeric	12	Line 620. Column 5F. Recovery tax previously paid under subsection 127.48(18). Row 1.
+4	P6_content/P6_table/Row1	Cell7	625	numeric	12	Line 625. Column 5G. Proceeds of disposition or fair market value of property. Row 1.
+4	P6_content/P6_table/Row1	Cell8	627	choice		Line 627. Column 5H. Identification of amount in column 5G. Select your option from the drop down menu. Row 1.
+4	P6_content/P6_table/Row1	Cell9	630	numeric	12	Line 630. Column 5I. Capital cost. Row 1.
+4	P6_content/P6_table/Row1	Cell10	635	numeric	12	Line 635. Column 5J. Column 5E minus column 5F. Row 1.
+4	P6_content/P6_table/Row1	Cell11	640	numeric	12	Line 640. Column 5K. Clean hydrogen ITC recaptured. Column 5J multiplied by the result of column 5G divided by 5I. Row 1.
+4	P6_content/P6_table/Row2	Cell1	600	text		Line 600. Column 5A. CCA class number. Row 2.
+4	P6_content/P6_table/Row2	Cell2	605	choice		Line 605. Column 5B. Eligible clean hydrogen property asset code. See descriptions on page 6. Select your option from the drop down menu. Row 2.
+4	P6_content/P6_table/Row2	Cell3	610	choice		Line 610. Column 5C. Province or territory. Select your option from the drop down menu. Row 2.
+4	P6_content/P6_table/Row2	Cell4	612	text		Line 612. Column 5D. Available for use date. Year 4 digits. Month 2 digits. Day 2 digits. Row 2.
+4	P6_content/P6_table/Row2	Cell5	615	numeric	12	Line 615. Column 5E. Clean hydrogen ITC amount. Row 2.
+4	P6_content/P6_table/Row2	Cell6	620	numeric	12	Line 620. Column 5F. Recovery tax previously paid under subsection 127.48(18). Row 2.
+4	P6_content/P6_table/Row2	Cell7	625	numeric	12	Line 625. Column 5G. Proceeds of disposition or fair market value of property. Row 2.
+4	P6_content/P6_table/Row2	Cell8	627	choice		Line 627. Column 5H. Identification of amount in column 5G. Select your option from the drop down menu. Row 2.
+4	P6_content/P6_table/Row2	Cell9	630	numeric	12	Line 630. Column 5I. Capital cost. Row 2.
+4	P6_content/P6_table/Row2	Cell10	635	numeric	12	Line 635. Column 5J. Column 5E minus column 5F. Row 2.
+4	P6_content/P6_table/Row2	Cell11	640	numeric	12	Line 640. Column 5K. Clean hydrogen ITC recaptured. Column 5J multiplied by the result of column 5G divided by 5I. Row 2.
+4	P6_content/P6_table/Row3	Cell1	600	text		Line 600. Column 5A. CCA class number. Row 3.
+4	P6_content/P6_table/Row3	Cell2	605	choice		Line 605. Column 5B. Eligible clean hydrogen property asset code. See descriptions on page 6. Select your option from the drop down menu. Row 3.
+4	P6_content/P6_table/Row3	Cell3	610	choice		Line 610. Column 5C. Province or territory. Select your option from the drop down menu. Row 3.
+4	P6_content/P6_table/Row3	Cell4	612	text		Line 612. Column 5D. Available for use date. Year 4 digits. Month 2 digits. Day 2 digits. Row 3.
+4	P6_content/P6_table/Row3	Cell5	615	numeric	12	Line 615. Column 5E. Clean hydrogen ITC amount. Row 3.
+4	P6_content/P6_table/Row3	Cell6	620	numeric	12	Line 620. Column 5F. Recovery tax previously paid under subsection 127.48(18). Row 3.
+4	P6_content/P6_table/Row3	Cell7	625	numeric	12	Line 625. Column 5G. Proceeds of disposition or fair market value of property. Row 3.
+4	P6_content/P6_table/Row3	Cell8	627	choice		Line 627. Column 5H. Identification of amount in column 5G. Select your option from the drop down menu. Row 3.
+4	P6_content/P6_table/Row3	Cell9	630	numeric	12	Line 630. Column 5I. Capital cost. Row 3.
+4	P6_content/P6_table/Row3	Cell10	635	numeric	12	Line 635. Column 5J. Column 5E minus column 5F. Row 3.
+4	P6_content/P6_table/Row3	Cell11	640	numeric	12	Line 640. Column 5K. Clean hydrogen ITC recaptured. Column 5J multiplied by the result of column 5G divided by 5I. Row 3.
+4	P6_content/P6_table/Row4	Cell1	600	text		Line 600. Column 5A. CCA class number. Row 4.
+4	P6_content/P6_table/Row4	Cell2	605	choice		Line 605. Column 5B. Eligible clean hydrogen property asset code. See descriptions on page 6. Select your option from the drop down menu. Row 4.
+4	P6_content/P6_table/Row4	Cell3	610	choice		Line 610. Column 5C. Province or territory. Select your option from the drop down menu. Row 4.
+4	P6_content/P6_table/Row4	Cell4	612	text		Line 612. Column 5D. Available for use date. Year 4 digits. Month 2 digits. Day 2 digits. Row 4.
+4	P6_content/P6_table/Row4	Cell5	615	numeric	12	Line 615. Column 5E. Clean hydrogen ITC amount. Row 4.
+4	P6_content/P6_table/Row4	Cell6	620	numeric	12	Line 620. Column 5F. Recovery tax previously paid under subsection 127.48(18). Row 4.
+4	P6_content/P6_table/Row4	Cell7	625	numeric	12	Line 625. Column 5G. Proceeds of disposition or fair market value of property. Row 4.
+4	P6_content/P6_table/Row4	Cell8	627	choice		Line 627. Column 5H. Identification of amount in column 5G. Select your option from the drop down menu. Row 4.
+4	P6_content/P6_table/Row4	Cell9	630	numeric	12	Line 630. Column 5I. Capital cost. Row 4.
+4	P6_content/P6_table/Row4	Cell10	635	numeric	12	Line 635. Column 5J. Column 5E minus column 5F. Row 4.
+4	P6_content/P6_table/Row4	Cell11	640	numeric	12	Line 640. Column 5K. Clean hydrogen ITC recaptured. Column 5J multiplied by the result of column 5G divided by 5I. Row 4.
+4	P6_content/P6_table/Row5	Cell1	600	text		Line 600. Column 5A. CCA class number. Row 5.
+4	P6_content/P6_table/Row5	Cell2	605	choice		Line 605. Column 5B. Eligible clean hydrogen property asset code. See descriptions on page 6. Select your option from the drop down menu. Row 5.
+4	P6_content/P6_table/Row5	Cell3	610	choice		Line 610. Column 5C. Province or territory. Select your option from the drop down menu. Row 5.
+4	P6_content/P6_table/Row5	Cell4	612	text		Line 612. Column 5D. Available for use date. Year 4 digits. Month 2 digits. Day 2 digits. Row 5.
+4	P6_content/P6_table/Row5	Cell5	615	numeric	12	Line 615. Column 5E. Clean hydrogen ITC amount. Row 5.
+4	P6_content/P6_table/Row5	Cell6	620	numeric	12	Line 620. Column 5F. Recovery tax previously paid under subsection 127.48(18). Row 5.
+4	P6_content/P6_table/Row5	Cell7	625	numeric	12	Line 625. Column 5G. Proceeds of disposition or fair market value of property. Row 5.
+4	P6_content/P6_table/Row5	Cell8	627	choice		Line 627. Column 5H. Identification of amount in column 5G. Select your option from the drop down menu. Row 5.
+4	P6_content/P6_table/Row5	Cell9	630	numeric	12	Line 630. Column 5I. Capital cost. Row 5.
+4	P6_content/P6_table/Row5	Cell10	635	numeric	12	Line 635. Column 5J. Column 5E minus column 5F. Row 5.
+4	P6_content/P6_table/Row5	Cell11	640	numeric	12	Line 640. Column 5K. Clean hydrogen ITC recaptured. Column 5J multiplied by the result of column 5G divided by 5I. Row 5.
+4	P6_content/Amount_B	Input_B		numeric	12	Amount B. Total of column 5K.
+4	P6_content/Line_645	Input_645	645	numeric	12	Line 645. Clean hydrogen ITC recapture allocated from partnerships. Amount from box 297 of each T5013 slip or from each letter.
+4	P6_content/Line_650	Input_650	650	numeric	12	Line 650. Clean hydrogen ITC recapture. Amount B plus line 645. Enter the amount from line 650 on Schedule 31, Investment Tax Credit – Corporations.
+4	PageNumbers	CurrentPage		numeric		
+4	PageNumbers	PageCount		numeric		
+5	P6_content/Line_700	Input_700	700	numeric		Line 700. Expected carbon intensity as documented in the most recent clean hydrogen project plan.
+5	P6_content/Line_705/Input_705	DateYYYYMMDD_Comb	705	text		Line 705. Date compliance period ended. Year 4 digits. Month 2 digits. Day 2 digits.
+5	P6_content/Line_710	Input_710	710	numeric		Line 710. Average actual carbon intensity. See subsection 127.48(1).
+5	P6_content/Line_715/Input_715	Yes	715	check		Line 715. Did you file a revised clean hydrogen project plan as required? Yes.
+5	P6_content/Line_715/Input_715	No	715	check		Line 715. Did you file a revised clean hydrogen project plan as required? No.
+5	P6_content/Line_720	Input_720	720	numeric		Line 720. Deemed average actual carbon intensity.
+5	P6_content/P7_table/Row1	Cell1	725	text		Line 725. Column 6A. CCA class number. Row 1.
+5	P6_content/P7_table/Row1	Cell2	730	choice		Line 730. Column 6B. Eligible clean hydrogen property asset code. See descriptions on page 6. Select your option from the drop down menu. Row 1.
+5	P6_content/P7_table/Row1	Cell3	735	choice		Line 735. Column 6C. Province or territory. Select your option from the drop down menu. Row 1.
+5	P6_content/P7_table/Row1	Cell4	740	numeric	12	Line 740. Column 6D. Capital cost. Row 1.
+5	P6_content/P7_table/Row1	Cell5	745	numeric		Line 745. Column 6E. Specified percentage used to calculate previously deducted ITC. Row 1.
+5	P6_content/P7_table/Row1	Cell6	750	numeric		Line 750. Column 6F. Specified percentage that would have applied. Row 1.
+5	P6_content/P7_table/Row1	Cell7	755	numeric	12	Line 755. Column 6G. Recovery tax. Column 6D multiplied by the result of column 6E minus 6F. Row 1.
+5	P6_content/P7_table/Row2	Cell1	725	text		Line 725. Column 6A. CCA class number. Row 2.
+5	P6_content/P7_table/Row2	Cell2	730	choice		Line 730. Column 6B. Eligible clean hydrogen property asset code. See descriptions on page 6. Select your option from the drop down menu. Row 2.
+5	P6_content/P7_table/Row2	Cell3	735	choice		Line 735. Column 6C. Province or territory. Select your option from the drop down menu. Row 2.
+5	P6_content/P7_table/Row2	Cell4	740	numeric	12	Line 740. Column 6D. Capital cost. Row 2.
+5	P6_content/P7_table/Row2	Cell5	745	numeric		Line 745. Column 6E. Specified percentage used to calculate previously deducted ITC. Row 2.
+5	P6_content/P7_table/Row2	Cell6	750	numeric		Line 750. Column 6F. Specified percentage that would have applied. Row 2.
+5	P6_content/P7_table/Row2	Cell7	755	numeric	12	Line 755. Column 6G. Recovery tax. Column 6D multiplied by the result of column 6E minus 6F. Row 2.
+5	P6_content/P7_table/Row3	Cell1	725	text		Line 725. Column 6A. CCA class number. Row 3.
+5	P6_content/P7_table/Row3	Cell2	730	choice		Line 730. Column 6B. Eligible clean hydrogen property asset code. See descriptions on page 6. Select your option from the drop down menu. Row 3.
+5	P6_content/P7_table/Row3	Cell3	735	choice		Line 735. Column 6C. Province or territory. Select your option from the drop down menu. Row 3.
+5	P6_content/P7_table/Row3	Cell4	740	numeric	12	Line 740. Column 6D. Capital cost. Row 3.
+5	P6_content/P7_table/Row3	Cell5	745	numeric		Line 745. Column 6E. Specified percentage used to calculate previously deducted ITC. Row 3.
+5	P6_content/P7_table/Row3	Cell6	750	numeric		Line 750. Column 6F. Specified percentage that would have applied. Row 3.
+5	P6_content/P7_table/Row3	Cell7	755	numeric	12	Line 755. Column 6G. Recovery tax. Column 6D multiplied by the result of column 6E minus 6F. Row 3.
+5	P6_content/P7_table/Row4	Cell1	725	text		Line 725. Column 6A. CCA class number. Row 4.
+5	P6_content/P7_table/Row4	Cell2	730	choice		Line 730. Column 6B. Eligible clean hydrogen property asset code. See descriptions on page 6. Select your option from the drop down menu. Row 4.
+5	P6_content/P7_table/Row4	Cell3	735	choice		Line 735. Column 6C. Province or territory. Select your option from the drop down menu. Row 4.
+5	P6_content/P7_table/Row4	Cell4	740	numeric	12	Line 740. Column 6D. Capital cost. Row 4.
+5	P6_content/P7_table/Row4	Cell5	745	numeric		Line 745. Column 6E. Specified percentage used to calculate previously deducted ITC. Row 4.
+5	P6_content/P7_table/Row4	Cell6	750	numeric		Line 750. Column 6F. Specified percentage that would have applied. Row 4.
+5	P6_content/P7_table/Row4	Cell7	755	numeric	12	Line 755. Column 6G. Recovery tax. Column 6D multiplied by the result of column 6E minus 6F. Row 4.
+5	P6_content/P7_table/Row5	Cell1	725	text		Line 725. Column 6A. CCA class number. Row 5.
+5	P6_content/P7_table/Row5	Cell2	730	choice		Line 730. Column 6B. Eligible clean hydrogen property asset code. See descriptions on page 6. Select your option from the drop down menu. Row 5.
+5	P6_content/P7_table/Row5	Cell3	735	choice		Line 735. Column 6C. Province or territory. Select your option from the drop down menu. Row 5.
+5	P6_content/P7_table/Row5	Cell4	740	numeric	12	Line 740. Column 6D. Capital cost. Row 5.
+5	P6_content/P7_table/Row5	Cell5	745	numeric		Line 745. Column 6E. Specified percentage used to calculate previously deducted ITC. Row 5.
+5	P6_content/P7_table/Row5	Cell6	750	numeric		Line 750. Column 6F. Specified percentage that would have applied. Row 5.
+5	P6_content/P7_table/Row5	Cell7	755	numeric	12	Line 755. Column 6G. Recovery tax. Column 6D multiplied by the result of column 6E minus 6F. Row 5.
+5	P6_content/Amount_C	Input_C		numeric	12	Amount C. Total of column 6G.
+5	P6_content/Line_760	Input_760	760	numeric	12	Line 760. Clean hydrogen ITC recovery tax allocated from partnerships. Amount from box 296 of each T5013 slip or from each letter.
+5	P6_content/Line_765	Input_765	765	numeric	12	Line 765. Clean hydrogen ITC recovery tax. Amount C plus line 760. Enter the amount from line 765 on Schedule 31, Investment Tax Credit – Corporations.
+5	PageNumbers	CurrentPage		numeric		
+5	PageNumbers	PageCount		numeric		
+6	P7_content/P7_table/Row1	Cell1	800	text		Line 800. Column 7A. Partnership's name. Row 1.
+6	P7_content/P7_table/Row1	Cell2	805	text		Line 805. Column 7B. Partnership account number. Row 1.
+6	P7_content/P7_table/Row1	Cell3	810	numeric	12	Line 810. Column 7C. Clean hydrogen ITC allocated from partnership. Amount from box 294 of T5013 slip or from letter. Row 1.
+6	P7_content/P7_table/Row1	Cell4	815	numeric	12	Line 815. Column 7D. Labour requirements addition to tax allocated from partnership. Amount from box 295 of T5013 slip or from letter. Row 1.
+6	P7_content/P7_table/Row1	Cell5	820	numeric	12	Line 820. Column 7E. Clean hydrogen ITC recapture allocated from partnership. Amount from box 297 of T5013 slip or from letter. Row 1.
+6	P7_content/P7_table/Row1	Cell6	825	numeric	12	Line 825. Column 7F. Clean hydrogen ITC recovery tax allocated from partnership. Amount from box 296 of T5013 slip or from letter. Row 1.
+6	P7_content/P7_table/Row2	Cell1	800	text		Line 800. Column 7A. Partnership's name. Row 2.
+6	P7_content/P7_table/Row2	Cell2	805	text		Line 805. Column 7B. Partnership account number. Row 2.
+6	P7_content/P7_table/Row2	Cell3	810	numeric	12	Line 810. Column 7C. Clean hydrogen ITC allocated from partnership. Amount from box 294 of T5013 slip or from letter. Row 2.
+6	P7_content/P7_table/Row2	Cell4	815	numeric	12	Line 815. Column 7D. Labour requirements addition to tax allocated from partnership. Amount from box 295 of T5013 slip or from letter. Row 2.
+6	P7_content/P7_table/Row2	Cell5	820	numeric	12	Line 820. Column 7E. Clean hydrogen ITC recapture allocated from partnership. Amount from box 297 of T5013 slip or from letter. Row 2.
+6	P7_content/P7_table/Row2	Cell6	825	numeric	12	Line 825. Column 7F. Clean hydrogen ITC recovery tax allocated from partnership. Amount from box 296 of T5013 slip or from letter. Row 2.
+6	P7_content/P7_table/Row3	Cell1	800	text		Line 800. Column 7A. Partnership's name. Row 3.
+6	P7_content/P7_table/Row3	Cell2	805	text		Line 805. Column 7B. Partnership account number. Row 3.
+6	P7_content/P7_table/Row3	Cell3	810	numeric	12	Line 810. Column 7C. Clean hydrogen ITC allocated from partnership. Amount from box 294 of T5013 slip or from letter. Row 3.
+6	P7_content/P7_table/Row3	Cell4	815	numeric	12	Line 815. Column 7D. Labour requirements addition to tax allocated from partnership. Amount from box 295 of T5013 slip or from letter. Row 3.
+6	P7_content/P7_table/Row3	Cell5	820	numeric	12	Line 820. Column 7E. Clean hydrogen ITC recapture allocated from partnership. Amount from box 297 of T5013 slip or from letter. Row 3.
+6	P7_content/P7_table/Row3	Cell6	825	numeric	12	Line 825. Column 7F. Clean hydrogen ITC recovery tax allocated from partnership. Amount from box 296 of T5013 slip or from letter. Row 3.
+6	P7_content/P7_table/Row4	Cell1	800	text		Line 800. Column 7A. Partnership's name. Row 4.
+6	P7_content/P7_table/Row4	Cell2	805	text		Line 805. Column 7B. Partnership account number. Row 4.
+6	P7_content/P7_table/Row4	Cell3	810	numeric	12	Line 810. Column 7C. Clean hydrogen ITC allocated from partnership. Amount from box 294 of T5013 slip or from letter. Row 4.
+6	P7_content/P7_table/Row4	Cell4	815	numeric	12	Line 815. Column 7D. Labour requirements addition to tax allocated from partnership. Amount from box 295 of T5013 slip or from letter. Row 4.
+6	P7_content/P7_table/Row4	Cell5	820	numeric	12	Line 820. Column 7E. Clean hydrogen ITC recapture allocated from partnership. Amount from box 297 of T5013 slip or from letter. Row 4.
+6	P7_content/P7_table/Row4	Cell6	825	numeric	12	Line 825. Column 7F. Clean hydrogen ITC recovery tax allocated from partnership. Amount from box 296 of T5013 slip or from letter. Row 4.
+6	P7_content/P7_table/Row5	Cell1	800	text		Line 800. Column 7A. Partnership's name. Row 5.
+6	P7_content/P7_table/Row5	Cell2	805	text		Line 805. Column 7B. Partnership account number. Row 5.
+6	P7_content/P7_table/Row5	Cell3	810	numeric	12	Line 810. Column 7C. Clean hydrogen ITC allocated from partnership. Amount from box 294 of T5013 slip or from letter. Row 5.
+6	P7_content/P7_table/Row5	Cell4	815	numeric	12	Line 815. Column 7D. Labour requirements addition to tax allocated from partnership. Amount from box 295 of T5013 slip or from letter. Row 5.
+6	P7_content/P7_table/Row5	Cell5	820	numeric	12	Line 820. Column 7E. Clean hydrogen ITC recapture allocated from partnership. Amount from box 297 of T5013 slip or from letter. Row 5.
+6	P7_content/P7_table/Row5	Cell6	825	numeric	12	Line 825. Column 7F. Clean hydrogen ITC recovery tax allocated from partnership. Amount from box 296 of T5013 slip or from letter. Row 5.
+6	P7_content/P7_total	Input_750	850	numeric	12	Line 850. Total of column 7C.
+6	P7_content/P7_total	Input_755	855	numeric	12	Line 855. Total of column 7D.
+6	P7_content/P7_total	Input_760	860	numeric	12	Line 860. Total of column 7E.
+6	P7_content/P7_total	Input_765	865	numeric	12	Line 865. Total of column 7F.
+6	PageNumbers	CurrentPage		numeric		
+6	PageNumbers	PageCount		numeric		

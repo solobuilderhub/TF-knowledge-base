@@ -1,0 +1,114 @@
+Corporation's name       Additional Tax on Banks and Life Insurers                                                                                                                               Clear Data
+                                     (2022 and later tax years)                                                                                                                                      Schedule 68
+                                                                                                                                                                                                        Code 2201
+                                                                                     Business number                                                                                                  Protected B
+
+                                                                                                                                                                                                 when completed
+
+                                                                                                                                                                                            Tax year-end
+                                                                                                                                                                                        Year Month Day
+
+· Use this schedule if you are a corporation that is a bank or life insurer group member at any time during the tax year and are liable to pay the additional tax
+
+  under section 123.6 of the Income Tax Act.
+
+· The additional tax on banks and life insurers applies to tax years that end after April 7, 2022. For tax years that include April 7, 2022, the additional tax is
+
+  prorated based on the number of days after April 7, 2022.
+
+· The additional tax is payable at a rate of 1.5% on the corporation's taxable income or taxable income earned in Canada if the corporation is non-resident for
+
+  the tax year in excess of a $100 million income deduction:
+
+  - If the corporation is not related to any other bank or life insurer group member at the end of the tax year, the corporation is entitled to the full income
+
+      deduction applied against its taxable income
+
+  - Alternatively, if the corporation is related to another bank or life insurer group member at the end of the tax year, the income deduction may be allocated
+
+      among the related group members for all tax years that end in the same calendar year by agreement in Part 1
+
+· A bank or life insurer group member is a bank, a life insurance corporation that carries on business in Canada, or any financial institution (as defined in
+
+  subsection 190(1)) that is related to a bank or life insurance corporation that carries on business in Canada.
+
+· Unless otherwise stated, all legislative references are to the federal Income Tax Act and Income Tax Regulations.
+· File this schedule with your T2 Corporation Income Tax Return.
+
+Part 1 - Income deduction for related bank or life insurer group members
+
+Was this corporation related to another bank or life insurer group member at the end of its tax year? . . . . . . . . . . 010 Yes                                                            No
+
+If you answered yes, complete Part 1. Otherwise, go to Part 2.
+
+                                                                                                                                                                                  Year     Month Day
+
+Date filed . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 025
+
+                                                                                                                                                                                  Year
+
+Enter the calendar year to which the agreement applies . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 050
+
+Is this an amended agreement? . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 075 Yes                          No
+
+· If you are a bank or life insurer group member that is a life insurance corporation that carries on business in Canada or a bank, complete the table by entering the
+
+  amount allocated to each member of the related group (including your corporation) under an agreement described in subsection 123.6(3) and enter the amount
+
+  allocated to your corporation on line 275. Report all amounts to be allocated to any related corporation that may have more than one tax year in the calendar year.
+
+· If you are a bank or life insurer group member other than a life insurance corporation that carries on business in Canada or a bank:
+
+- and you have been allocated an amount under an agreement described in subsection 123.6(3), enter only the amount allocated to your corporation on line 275
+
+- and you have not been allocated an amount under an agreement described in subsection 123.6(3), enter zero on line 275
+
+Agreement among related bank or life insurer group members to allocate the income deduction
+
+                    1                                                 2                                                                                                                 3
+
+Name of each corporation that is member of the related group               Business number                                                                                        Allocation of the income deduction
+                                                                (If the corporation is not registered,                                                                                                  $
+
+                                                                               enter "NR")
+
+                    100                                         110                                                                                                                     120
+
+             Total income deduction allocated to members of the related group (cannot be more than $100 million)                                                                                                      1A
+
+T2 SCH 68 E              (Ce formulaire est disponible en français.)                                              Page 1 of 2
+                                                                                                                Clear Data
+                                                                                            Protected B when completed
+
+Part 2 - Calculation of the Additional Tax on Banks and Life Insurers
+
+Taxable income (see note 1) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 250
+
+Income deduction (see note 2) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 275
+
+                                                                                            Subtotal (line 250 minus line 275)                                                             2A
+
+Additional Tax on Banks and Life Insurers
+
+                Number of days in the tax year
+
+Amount 2A    ×                             after April 7, 2022  × 1.5% = . . . . . . . . . . . . . . . . . . . . . . 300
+
+                Number of days in the tax year
+
+Enter the amount from line 300 on line 565 of the T2 return.
+
+Note 1: If you are a non-resident corporation, enter your taxable income earned in Canada.
+
+Note 2: Your income deduction limit is:
+
+         · If you are not related to another bank or life insurer group member at the end of the tax year, your income deduction is the least of:
+           - $100 million
+           - $100 million multiplied by the number of days in your tax year divided by 365, if your tax year is less than 51 weeks
+
+         · If you are related to another bank or life insurer group member at the end of the tax year, your income deduction is the amount allocated to your
+
+              corporation (portion of amount 1A from Part 1)
+
+T2 SCH 68 E                                                                                                                                                                                Page 2 of 2
+

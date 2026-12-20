@@ -1,0 +1,177 @@
+page	part	field	line	kind	digits	speak
+1	Ident	sc_rsn		text		Corporation's name
+1	Ident	BusinessNumber		text		Business number. 9 digits, 2 letters, and 4 digits.
+1	Ident	DateYYYYMMDD_Comb		text		Tax year end. Year 4 digits. Month 2 digits. Day 2 digits.
+1	subPart1/AmtA	AmountA		numeric	12	Amount A. Taxable income earned in Canada for the year. Line 360 or amount Z if applicable, of the T2 – Corporation Income Tax Return. Instance 1.
+1	subPart1/Ln099	Line99AmountB	099	numeric	12	Line 099. Excluded gains per subsection 219(1.1).
+1	subPart1/Ln100	Line100Amount	100	numeric	12	Line 100. Base amount. Amount A minus line 099. If negative, enter 0. Instance 1.
+1	subPart1/Ln100	Line100Amount2	100	numeric	12	Line 100. Instance 2.
+1	subPart1/Ln101	Line101Amount	101	numeric	12	Line 101. Taxable dividends deducted under section 112 and paragraph 115(1)(e).
+1	subPart1/Ln103	Line103Amount	103	numeric	12	Line 103. Taxable capital gains from a disposition of a taxable Canadian property other than excluded gains deducted at line 099.
+1	subPart1/Ln104	Line104Amount	104	numeric	12	Line 104. Allowable capital losses on disposition of taxable Canadian property.
+1	subPart1/Ln105	Line105Amount	105	numeric	12	Line 105. Net capital losses of other years that are deductible in the current year.
+1	subPart1/Ln106	Line106Amount	106	numeric	12	Line 106. Subtotal. Line 104 plus line 105. Instance 1.
+1	subPart1/Ln106	Line106Amount2	106	numeric	12	Line 106. Instance 2.
+1	subPart1/Ln107	Line107Amount	107	numeric	12	Line 107. Excess. Line 103 minus line 106. If negative, enter 0. Instance 1.
+1	subPart1/Ln107	Line107AmountG	107	numeric	12	Line 107. Instance 2.
+1	subPart1/Ln108	Line108AmountH	108	numeric	12	Line 108. Grant or credit received in the year as a reimbursement of royalty income related to crown resources that was not included in the base amount for a previous tax year that began before 1996.
+1	subPart1/Ln109	Line109Amount	109	numeric	12	Line 109. Fair market value of the qualified property.
+1	subPart1/Ln110	Line110Amount	110	numeric	12	Line 110. Proceeds of disposition of the property.
+1	subPart1/Ln111	Line111Amount	111	numeric	12	Line 111. Excess. Line 109 minus line 110. If negative, enter 0. Instance 1.
+1	subPart1/Ln111	Line111AmountI	111	numeric	12	Line 111. Instance 2.
+1	subPart1/Ln112	Line112AmountJ	112	numeric	12	Line 112. Allowance for investments in property in Canada claimed in the previous tax year.
+1	subPart1/Ln113	Line113Amount	113	numeric	12	Line 113. Base amount with additions. Add lines 100, 101, 107, 108, 111, and 112. Instance 1.
+2	subPart2/Ln114	Line114Amount	114	numeric	12	Line 114. Federal tax payable under Parts I and VI. Total of lines 700 and 720 of the T2 return.
+2	subPart2/Ln115	Line115Amount	115	numeric	12	Line 115. Provincial and territorial income tax payable before refundable tax credits. This amount should not include Ontario special additional tax on life insurance corporations or any provincial capital taxes.
+2	subPart2/AmtB	AmountB		numeric	12	Amount B. Total tax payable. Line 114 plus line 115. Instance 1.
+2	subPart2/Ln116	Line116AmountB		numeric	12	Amount B. Instance 2.
+2	subPart2/Ln116	BaseAmount1	100	numeric	12	Line 100. Instance 3.
+2	subPart2/Ln116	BaseAmount2		numeric	12	Amount A. Instance 2.
+2	subPart2/Ln116	Line116Amount	116	numeric	12	Line 116. Amount B multiplied by line 100 divided by amount A.
+2	subPart2/Ln117	Line117Amount	117	numeric	12	Line 117. Non-deductible interest and penalties on federal, provincial, or territorial income tax payable.
+2	subPart2/Ln118	Line118Amount	118	numeric	12	Line 118. Allowance for investments in property in Canada claimed for the year. Line 223 or line 665.
+2	subPart2/Ln120	Line120Amount	120	numeric	12	Line 120. Fair market value of the qualified property.
+2	subPart2/Ln121	Line121Amount	121	numeric	12	Line 121. Increase in paid-up capital for the shares of the purchaser.
+2	subPart2/Ln122	Line122Amount	122	numeric	12	Line 122. Fair market value of the consideration that is not a share.
+2	subPart2/AmtC	P2Subtotal_121Plus122Amount		numeric	12	Amount C. Subtotal. Line 121 plus line 122. Instance 1.
+2	subPart2/AmtC	AmountC		numeric	12	Amount C. Instance 2.
+2	subPart2/Ln123	Line123Amount	123	numeric	12	Line 123. Excess. Line 120 minus amount C. If negative, enter 0. Instance 1.
+2	subPart2/Ln123	Line123AmountQ	123	numeric	12	Line 123. Instance 2.
+2	subPart2/Ln124	Line124Amount	124	numeric	12	Line 124. Deductions from the base amount. Add lines 116, 117, 118, and 123.
+2	subPart3/AmtD	AmountD		numeric	12	Amount D. Base amount with additions. Line 113
+2	subPart3/AmtE	P3_AmountE		numeric	12	Amount E. Deductions from the base amount. Line 124.
+2	subPart3/Ln125	Line125Amount1	125	numeric	12	Line 125. Net base amount. Amount D minus amount E. If negative, enter 0. Instance 1.
+2	subPart3/Ln125	Line125Amount2	125	numeric	12	Line 125. Instance 2.
+2	subPart3/Ln500	Line500Amount	500	numeric	12	Line 500. Exemption of accumulated earnings claimed, based on a tax treaty with certain foreign countries. Cannot exceed line 510.
+2	subPart3/AmtF	LetterFAmount1		numeric	12	Amount F. Taxable base amount. Line 125 minus line 500. if negative, enter 0. Instance 1.
+2	subPart3/AmtF	LetterFAmount2		numeric	12	Amount F. Instance 2.
+2	subPart3/Ln126	Line126Amount	126	numeric	12	Line 126. Part XIV tax payable. Amount F multiplied by amount G. Enter on line 728 of the T2 return.
+2	subPart4/Ln510	P4_Line510Amount	510	numeric	12	Line 510. Unused exemption of accumulated earnings at the end of the previous tax year. Line 520 from the previous year's Schedule 20 – Part XIV Additional Tax on Non-Resident Corporations. Cannot exceed $500,000.
+2	subPart4/AmtH	P4_AmountH		numeric	12	Amount H. Exemption of accumulated earnings claimed, based on a tax treaty with certain foreign countries. Line 500.
+2	subPart4/Ln520	P4_Line520Amount	520	numeric	12	Line 520. Closing balance for the exemption of accumulated earnings. Line 510 minus amount H.
+3	subPart5/Ln200	P5_Line200Amount	200	numeric	12	Line 200. Cost amount at the end of the year of land owned in Canada, other than excluded land, for gaining or producing income from a business carried on in Canada.
+3	subPart5/Ln201	P5_Line201Amount	201	numeric	12	Line 201. Cost amount immediately after the end of the year of depreciable property owned in Canada for gaining or producing income from a business carried on in Canada.
+3	subPart5/Ln203	P5_Line203Amount	203	numeric	12	Line 203. For a corporation other than a principal-business corporation: Canadian exploration and development expenses not deducted in computing income for the year or for a previous year, plus the cumulative Canadian exploration expense at the end of the year, minus any deduction claimed for the year under subsection 66.1(3).
+3	subPart5/Ln204	P5_Line204Amount	204	numeric	12	Line 204. Cumulative Canadian development expense at the end of the year, minus any deduction claimed for the year under subsection 66.2(2).
+3	subPart5/Ln205	P5_Line205Amount	205	numeric	12	Line 205. Cumulative Canadian oil and gas property expense at the end of the year, minus any deduction claimed for the year under subsection 66.4(2).
+3	subPart5/Ln206	P5_Line206Amount	206	numeric	12	Line 206. Cost amount at the end of the year of each debt receivable as a result of the disposition of property described at lines 200 and 201.
+3	subPart5/Ln207	P5_Line207Amount	207	numeric	12	Line 207. Cost amount at the end of the year of each property, other than a Canadian resource property, described in the inventory for a business carried on in Canada.
+3	subPart5/Ln208	P5_Line208AmountI	208	numeric	12	Line 208. Cost amount at the end of the year of each debt receivable, other than a debt referred to at line 206 or a bad debt, for which an amount has been included in income for the year or for a previous year from a business carried on in Canada, or for a loan made by the corporation where any part of its business carried on in Canada was the lending of money.
+3	subPart5/Ln210	P5_Line210Amount	210	numeric	12	Line 210. Cash balance at the end of the year, plus cost amount at the end of the year, of each bond, debenture, bill, note, mortgage, or similar obligation that was issued by an arm's length person resident in Canada and that matures within one year of acquisition.
+3	subPart5/Ln211	P5_Line211Amount	211	numeric	12	Line 211. Total of the cost amount of the property described at line 210 at the end of each month in the year, divided by the number of months in that year, multiplied by four thirds.
+3	subPart5/Ln212	P5_Line212Amount	212	numeric	12	Line 212. Allowable liquid assets. Line 210 or line 211, whichever is less.
+3	subPart5/Ln213	P5_Line213Amount	213	numeric	12	Line 213. Subtotal. Add lines 200, 201, 203, 204, 205, 206, 207, 208, and 212.
+3	subPart5/Ln214	P5_Line214Amount	214	numeric	12	Line 214. Reserves for doubtful debts, certain guarantees, or unpaid amounts deducted in computing income for the year from a business carried on in Canada.
+3	subPart5/Ln215	P5_Line215Amount	215	numeric	12	Line 215. Reserves for capital gains deducted in the year for a debt referred to at line 206.
+3	subPart5/Ln216	P5_Line216Amount	216	numeric	12	Line 216. Amount owing as a result of an acquisition of property described at lines 200, 201, and 207, an expense made as described at lines 203, 204, and 205, or any other expense made that was deducted in computing income for the year or for a previous year, from a business carried on in Canada.
+3	subPart5/Ln217	P5_Line217Amount	217	numeric	12	Line 217. Proportion of the amount owing on account of an interest-bearing obligation, equal to the interest paid or payable on the obligation that is deductible, or would otherwise be deductible, in computing income for the year from a business carried on in Canada, divided by the total interest paid or payable on the obligation for the year.
+3	subPart5/Ln218	P5_Line218Amount	218	numeric	12	Line 218. Unpaid federal Part 1 tax, excluding the lesser of the two following amounts: the tax on taxable capital gains that exceed allowable capital losses from the disposition of taxable Canadian property not used or held in the course of carrying on a business in Canada; and the tax on taxable capital gains that exceed allowable capital losses from the disposition of taxable Canadian property.
+3	subPart5/Ln219	P5_Line219Amount	219	numeric	12	Line 219. Unpaid provincial or territorial income tax, excluding the lesser of the two following amounts: the tax on taxable capital gains that exceed allowable capital losses from the disposition of taxable Canadian property not used or held in the course of carrying on a business in Canada; and the tax on taxable capital gains that exceed allowable capital losses from the disposition of taxable Canadian property.
+3	subPart5/Ln221	P5_Line221Amount1	221	numeric	12	Line 221. Subtotal. Add lines 214, 215, 216, 217, 218, and 219. Instance 1.
+3	subPart5/Ln221	P5_Line221Amount2	221	numeric	12	Line 221. Instance 2.
+3	subPart5/Ln222	P5_Line222Amount	222	numeric	12	Line 222. Qualified investments in property in Canada. Line 213 minus line 221.
+3	subPart5/Ln223	P5_Line223Amount	223	numeric	12	Line 223. Allowance for investments in property in Canada claimed for the year. Claim the lesser of line 222 and the amount required to reduce the base amount to nil. Enter on line 118.
+4	subPart6/Table1/Row1	Cell1		text		
+4	subPart6/Table1/Row1	Cell2		numeric		
+4	subPart6/Table1/Row1	Cell3		numeric		
+4	subPart6/Table1/Row1	Cell4		numeric		
+4	subPart6/Table1/Row1	Cell5		numeric		
+4	subPart6/Table1/Row1	Cell6		numeric		
+4	subPart6/Table1/Row2	Cell1		text		
+4	subPart6/Table1/Row2	Cell2		numeric		
+4	subPart6/Table1/Row2	Cell3		numeric		
+4	subPart6/Table1/Row2	Cell4		numeric		
+4	subPart6/Table1/Row2	Cell5		numeric		
+4	subPart6/Table1/Row2	Cell6		numeric		
+4	subPart6/Table1/Row3	Cell1		text		
+4	subPart6/Table1/Row3	Cell2		numeric		
+4	subPart6/Table1/Row3	Cell3		numeric		
+4	subPart6/Table1/Row3	Cell4		numeric		
+4	subPart6/Table1/Row3	Cell5		numeric		
+4	subPart6/Table1/Row3	Cell6		numeric		
+4	subPart6/Table1/Row4	Cell1		text		
+4	subPart6/Table1/Row4	Cell2		numeric		
+4	subPart6/Table1/Row4	Cell3		numeric		
+4	subPart6/Table1/Row4	Cell4		numeric		
+4	subPart6/Table1/Row4	Cell5		numeric		
+4	subPart6/Table1/Row4	Cell6		numeric		
+4	subPart6/Table1/Row5	Cell1		text		
+4	subPart6/Table1/Row5	Cell2		numeric		
+4	subPart6/Table1/Row5	Cell3		numeric		
+4	subPart6/Table1/Row5	Cell4		numeric		
+4	subPart6/Table1/Row5	Cell5		numeric		
+4	subPart6/Table1/Row5	Cell6		numeric		
+4	subPart6/Table1/Row6	Cell1		text		
+4	subPart6/Table1/Row6	Cell2		numeric		
+4	subPart6/Table1/Row6	Cell3		numeric		
+4	subPart6/Table1/Row6	Cell4		numeric		
+4	subPart6/Table1/Row6	Cell5		numeric		
+4	subPart6/Table1/Row6	Cell6		numeric		
+4	subPart6/Table1/Row7	Cell1		text		
+4	subPart6/Table1/Row7	Cell2		numeric		
+4	subPart6/Table1/Row7	Cell3		numeric		
+4	subPart6/Table1/Row7	Cell4		numeric		
+4	subPart6/Table1/Row7	Cell5		numeric		
+4	subPart6/Table1/Row7	Cell6		numeric		
+4	subPart6/Table1/Row8	Cell1		text		
+4	subPart6/Table1/Row8	Cell2		numeric		
+4	subPart6/Table1/Row8	Cell3		numeric		
+4	subPart6/Table1/Row8	Cell4		numeric		
+4	subPart6/Table1/Row8	Cell5		numeric		
+4	subPart6/Table1/Row8	Cell6		numeric		
+4	subPart6/Table1/Row9	Cell1		text		
+4	subPart6/Table1/Row9	Cell2		numeric		
+4	subPart6/Table1/Row9	Cell3		numeric		
+4	subPart6/Table1/Row9	Cell4		numeric		
+4	subPart6/Table1/Row9	Cell5		numeric		
+4	subPart6/Table1/Row9	Cell6		numeric		
+4	subPart6/Table2/Row1	Cell1		numeric		
+4	subPart6/Table2/Row1	Cell2		numeric		
+4	subPart6/Table2/Row1	Cell3		numeric		
+4	subPart6/Table2/Row1	Cell4		numeric		
+4	subPart6/Table2/Row1	Cell5		numeric		
+4	subPart6/Table2/Row2	Cell1		numeric		
+4	subPart6/Table2/Row2	Cell2		numeric		
+4	subPart6/Table2/Row2	Cell3		numeric		
+4	subPart6/Table2/Row2	Cell4		numeric		
+4	subPart6/Table2/Row2	Cell5		numeric		
+4	subPart6/Table2/Row3	Cell1		numeric		
+4	subPart6/Table2/Row3	Cell2		numeric		
+4	subPart6/Table2/Row3	Cell3		numeric		
+4	subPart6/Table2/Row3	Cell4		numeric		
+4	subPart6/Table2/Row3	Cell5		numeric		
+4	subPart6/Table2/Row4	Cell1		numeric		
+4	subPart6/Table2/Row4	Cell2		numeric		
+4	subPart6/Table2/Row4	Cell3		numeric		
+4	subPart6/Table2/Row4	Cell4		numeric		
+4	subPart6/Table2/Row4	Cell5		numeric		
+4	subPart6/Table2/Row5	Cell1		numeric		
+4	subPart6/Table2/Row5	Cell2		numeric		
+4	subPart6/Table2/Row5	Cell3		numeric		
+4	subPart6/Table2/Row5	Cell4		numeric		
+4	subPart6/Table2/Row5	Cell5		numeric		
+4	subPart6/Table2/Row6	Cell1		numeric		
+4	subPart6/Table2/Row6	Cell2		numeric		
+4	subPart6/Table2/Row6	Cell3		numeric		
+4	subPart6/Table2/Row6	Cell4		numeric		
+4	subPart6/Table2/Row6	Cell5		numeric		
+4	subPart6/Table2/Row7	Cell1		numeric		
+4	subPart6/Table2/Row7	Cell2		numeric		
+4	subPart6/Table2/Row7	Cell3		numeric		
+4	subPart6/Table2/Row7	Cell4		numeric		
+4	subPart6/Table2/Row7	Cell5		numeric		
+4	subPart6/Table2/Row8	Cell1		numeric		
+4	subPart6/Table2/Row8	Cell2		numeric		
+4	subPart6/Table2/Row8	Cell3		numeric		
+4	subPart6/Table2/Row8	Cell4		numeric		
+4	subPart6/Table2/Row8	Cell5		numeric		
+4	subPart6/Table2/Row9	Cell1		numeric		
+4	subPart6/Table2/Row9	Cell2		numeric		
+4	subPart6/Table2/Row9	Cell3		numeric		
+4	subPart6/Table2/Row9	Cell4		numeric		
+4	subPart6/Table2/Row9	Cell5		numeric		
+4	subPart6/AmtL	AmtL_Amount		numeric	12	Amount L. Total. Total of column K.
+4	subPart6/Ln650	P6_Line650Amount	650	numeric	12	Line 650. Average. Amount L divided by the number of calculation periods in column A.
+4	subPart6/Ln655	P6_Line655Amount	655	numeric	12	Line 655. Total of amounts determined under Regulation 808(8)(b), except if the amount is a liability of the bank that has been included in column E for the bank’s last calculation period for the year.
+4	subPart6/Ln660	P6_Line660Amount	660	numeric	12	Line 660. Qualified authorized foreign bank investments in property in Canada. Line 650 minus line 655.
+4	subPart6/Ln665	P6_Line665Amount	665	numeric	12	Line 665. Allowance of an authorized foreign bank for investments in property in Canada claimed for the year. Claim the lesser of line 660 and the amount required to reduce the base amount to nil. Enter on line 118.

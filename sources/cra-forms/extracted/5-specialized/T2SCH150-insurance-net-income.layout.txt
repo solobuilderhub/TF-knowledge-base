@@ -1,0 +1,923 @@
+                                                                                                                                        Clear Data
+
+                                                                                                                                       Schedule 150
+                                                                                                                                           Code 2401
+
+                                                                                                                                            Protected B
+                                                                                                                                       when completed
+
+                     Net Income (loss) for Income Tax Purposes for Insurance Companies
+                                                    (2024 and later tax years)
+
+Corporation's name                                                          Business number                       Tax year-end
+                                                                                                              Year Month Day
+
+· Use this schedule to reconcile the net income or loss and extraordinary items from an insurance business carried on in Canada by non-resident insurers, all
+
+  resident insurance companies and fraternal benefit societies operating an insurance business in Canada.
+
+· This schedule constitutes prescribed information in prescribed form as required to be filed with the Minister as part of the return of income for the tax year as
+
+  set out in subsection 150(1) of the Income Tax Act.
+
+· As of 2023, net income or loss from Canadian operations is reported on page 70.022 of the Life Supervisory Quarterly return or page 92.22 of the P&C
+
+  Supervisory Quarterly return (find more information about this return at osfi-bsif.gc.ca). Fraternal benefit societies should only include net income or loss from
+  life insurance funds. Activity in fraternal and other funds should be omitted.
+
+· As of 2023, Insurance Contracts Liability roll forward from Canadian operations is reported on pages 70.012 and 70.014 of the Life Supervisory Quarterly
+
+  return or page 92.12 and 92.14 of the P&C Supervisory Quarterly return (find more information about this return at osfi-bsif.gc.ca).
+
+· As of 2023, Reinsurance Contracts Held Liability roll forward from Canadian operations is reported on pages 70.016 and 70.018 of the Life Supervisory
+
+  Quarterly return or page 92.16 and 92.18 of the P&C Supervisory Quarterly return (find more information about this return at osfi-bsif.gc.ca).
+
+· All insurance companies and fraternal benefit societies carrying on business in Canada need to complete Schedule 150.
+
+· All resident companies and fraternal benefit societies operating a life insurance business in Canada and a country other than Canada, and all non-resident
+
+  companies operating an insurance business in Canada need to complete Schedule 151, Investment Revenue From Designated Insurance Property for
+  Insurance Companies
+
+· All legislative references are to the Income Tax Act or where appropriate, the Income Tax Regulations.
+
+· File the following documents with your T2 Corporation Income Tax Return:
+
+  - a copy of this schedule
+  - a copy of T2 SCH 151
+
+    Part 1 - Reconciliation of regulatory statement of profit (loss)                                          Line Net income
+                with net income (loss) for income tax purposes                                                            (loss) from
+
+Net comprehensive income (loss) for the year, as reported to the relevant authority (line 275)                          carrying on an
+                                                                                                                    insurance business
+
+                                                                                                              101
+
+Net investment return as filed (line 390)                                                                     102
+
+Net investment return per tax (line 470)                                                                      103
+
+Change in policy reserves - accounting (line 530)                                                             104
+
+Change in policy reserves - tax (line 560)                                                                    105
+
+Transition year income inclusion/deduction (line 481 or line 482)                                             106
+
+Transition year income inclusion/deduction reversal (line 483 or line 484)                                    107
+
+                   Net income (loss) from carrying on insurance business before extraordinary items (sum of line 101 to line 107) 108
+
+Extraordinary items                                                                                           109
+
+Net income (loss) after extraordinary items (line 108 plus line 109) (enter this amount as amount A on schedule 1) 110
+
+T2 SCH 150 E (25)                                  (Ce formulaire est disponible en français.)  Page 1 of 13
+                                                                                                                                               Clear Data
+                                                                                                                            Protected B when completed
+
+Part 2 - Non-consolidated balance sheet
+
+                                                                                                                       1          2
+                                                                                                                     Total
+                                                                                    Line                                    Line  In Canada
+
+Assets
+
+Cash and cash equivalents                                                           111                                     181
+                                                                                                                            182
+Accrued investment income                                                           112                                     183
+                                                                                                                            184
+Current tax assets                                                                  113                                     185
+                                                                                                                            186
+Assets held for sale                                                                114                                     187
+                                                                                                                            188
+Asset for insurance acquisition cash flows                                          115                                     189
+                                                                                                                            190
+Investments                                                                         116                                     191
+                                                                                                                            192
+Equity accounted investees                                                          117                                     193
+                                                                                                                            194
+Financial instrument derivative assets                                              118                                     195
+                                                                                                                            196
+Insurance contract assets                                                           119                                     197
+                                                                                                                            199
+Reinsurance contract held assets                                                    120                                     200
+
+Investment properties                                                               121                                     201
+                                                                                                                            202
+Property and equipment                                                              122                                     203
+                                                                                                                            204
+Intangible assets                                                                   123                                     205
+
+Goodwill                                                                            124                                     207
+                                                                                                                            208
+Defined benefit pension plan                                                        125                                     209
+
+Segregated funds net assets                                                         126                                     211
+                                                                                                                            212
+Deferred tax assets                                                                 127                                     213
+                                                                                                                            215
+Other                                                                               129                                     216
+                                                                                                                            217
+             Total assets (sum of line 111 to line 129 in column 1) (sum of line 181 to line 199 in column 2) 130           218
+                                                                                                                            219
+Liabilities                                                                                                                 220
+                                                                                                                            221
+Provisions, accruals and other liabilities                                          131
+                                                                                                                            223
+Liabilities held for sale                                                           132                                     224
+
+Current tax liabilities                                                             133                                     226
+                                                                                                                            227
+Encumbrances on real estate and mortgage loans                                      134                                     228
+                                                                                                                            230
+Financial instrument derivative liabilities                                         135
+
+Insurance contract liabilities
+
+Insurance contract liabilities - excluding segregated funds net liabilities         137
+
+Insurance contract liabilities - segregated fund guarantees                         138
+
+Insurance contract liabilities - segregated funds net liabilities                   139
+
+Reinsurance contract held liabilities
+
+Reinsurance contract held liabilities - excluding segregated funds net liabilities  141
+
+Reinsurance contract held liabilities - segregated fund guarantees                  142
+
+Reinsurance contract held liabilities - segregated funds net liabilities            143
+
+Trust and banking deposits                                                          145
+
+Other                                                                               146
+
+Defined benefit pension plan                                                        147
+
+Employment benefits (not including amounts on line 147 and line 217)                148
+
+Subordinated debt                                                                   149
+
+Preferred shares - debt                                                             150
+
+Deferred tax liabilities                                                            151
+
+Investment contract liabilities
+
+Investment contract liabilities - excluding segregated funds net liabilities        153
+
+Investment contract liabilities - segregated funds net liabilities                  154
+
+Policyholders' liabilities
+
+Residual interest (non-stock)                                                       156
+
+Participating account                                                               157
+
+Non-participating account (non-stock)                                               158
+
+          Total liabilities (sum of line 131 to line 158 in column 1) (sum of line 201 to line 228 in column 2) 160
+
+T2 SCH 150 E (25)                                                                                                                 Page 2 of 13
+                                                                                                                                             Clear Data
+                                                                                                                        Protected B when completed
+
+Part 2 - Non-consolidated balance sheet (continued)
+
+                                                                                                                   1          2
+                                                                                                                 Total
+                                                                  Line                                                  Line  In Canada
+
+Equity
+
+Policyholders' equity
+
+Residual interest (non-stock)                                     161                                                   231
+                                                                                                                        232
+Participating account                                             162                                                   233
+                                                                                                                        234
+Participating account - accumulated OCI (loss)                    163                                                   235
+
+Non-participating account                                         164                                                   237
+                                                                                                                        238
+Non-participating account - accumulated OCI (loss)                165                                                   239
+                                                                                                                        240
+Shareholders' equity                                                                                                    241
+                                                                                                                        242
+Common shares                                                     167                                                   243
+
+Preferred shares                                                  168                                                   245
+                                                                                                                        246
+Contributed surplus                                               169                                                   247
+                                                                                                                        248
+Other                                                             170                                                   249
+
+Retained earnings                                                 171                                                   250
+
+Nuclear and other reserves                                        172
+
+Accumulated other comprehensive income (loss)                     173
+
+Head office account, reserves and AOCI
+
+Head office account (HOA)                                         175
+
+Reserves                                                          176
+
+Other                                                             177
+
+Accumulated other comprehensive income (loss) - foreign insurers  178
+
+Total equity and HOA (sum of line 161 to line 178 in column 1) (sum of line 231 to line 248 in column 2) 179
+
+Total liabilities, equity and HOA (line 160 plus line 179 in column 1) (line 230 plus line 249 in column 2) 180
+
+T2 SCH 150 E (25)                                                                                                             Page 3 of 13
+                                                                                                                                                                                           Clear Data
+                                                                                                                                                   Protected B when completed
+
+Part 3 - Comprehensive income (loss) and accumulated other comprehensive income (loss)
+
+                                                                          Line                                                        Total
+
+Comprehensive income (loss)
+
+Net income (loss) (line 325)                                              251
+
+Other comprehensive income (loss):
+
+Items that may be reclassified subsequently to net income:                244
+
+Fair value through other comprehensive income (FVOCI):                    245
+
+Change in unrealized (gains) losses:                                      246
+
+Loans                                                                     252
+
+Bonds and debentures                                                      253
+
+Reclassification of (gains) losses to net income                          254
+
+Derivatives designated as cash flow hedges
+
+Change in unrealized gains and losses                                     255
+
+Reclassification of (gains) losses to net income                          256
+
+Foreign currency translation
+
+Change in unrealized gains and losses                                     257
+
+Reclassification of (gains) losses to net income                          258
+
+Impact of hedging                                                         259
+
+Share of other comprehensive income (loss) of equity accounted investees  260
+
+Insurance finance income (expenses) from insurance contracts              261
+
+Insurance finance income (expenses) from reinsurance contract held        262
+
+Other                                                                     264
+
+Items that will not be reclassified subsequently to net income:
+
+Fair value through other comprehensive income (FVOCI):
+
+Change in unrealized gains and losses:
+
+Equities                                                                  265
+
+Revaluation surplus                                                       266
+
+Remeasurements of defined benefit pension plans                           267
+
+Other                                                                     268
+
+                                                          Total other comprehensive income (loss) (sum of line 252 to line 268) 270
+
+                                        Total comprehensive income (loss) (line 251 plus line 270) (enter amount on line 101) 275
+
+Accumulated other comprehensive income (loss)
+
+Accumulated gains (losses), net of tax, on:
+
+Items that may be reclassified subsequently to net income:
+
+Fair value through other comprehensive income (FVOCI)                     276
+
+Derivatives designated as cash flow hedges                                277
+
+Foreign currency translation (net of hedging activities)                  278
+
+Share of other comprehensive income (loss) of equity accounted investees  279
+
+Insurance finance income (expenses) from insurance contracts              280
+
+Insurance finance income (expenses) from reinsurance contract held        281
+
+Other                                                                     283
+
+Items that will not be reclassified subsequently to net income:
+
+Fair value through other comprehensive income (FVOCI)                     285
+
+Revaluation surplus                                                       286
+
+Remeasurements of defined benefit pension plans                           287
+
+Other                                                                     289
+
+                                                                          Balance at end of period (sum of line 276 to line 289) 290
+
+T2 SCH 150 E (25)                                                                                                                     Page 4 of 13
+                                                                                                        Clear Data
+                                                                                   Protected B when completed
+
+    Part 4 - Statement of Profit or Loss                                                                                                                 Line       In Canada
+
+Revenue from PAA contracts                                                                                                                                291
+Revenue from GMM contracts (excluding VFA contracts)                                                                                                      292
+Revenue from VFA contracts                                                                                                                                293
+                                                                             Total insurance revenue (sum of line 291 to line 293) 295
+Insurance service expenses                                                                                                                                296
+Net expenses from reinsurance contracts held                                                                                                              297
+                                                            Insurance service result (line 295 minus line 296 minus line 297) 300
+
+Interest revenue on financial assets not measured at FVTPL                         301
+
+Net investment income excluding segregated funds                                   302
+
+Net investment income - segregated funds                                           303
+
+Provision for credit losses                                                        304
+
+                                                                                   Investment return (sum of 301 to line 304) 305
+
+Net finance income (expenses) from insurance contracts excluding segregated funds  306
+
+Net finance income (expenses) from segregated funds                                307
+
+Net finance income (expenses) from reinsurance contracts held                      308
+
+Movement in investment contract liabilities                                        309
+
+                                                               Net investment result (sum of line 305 to line 309) 310
+
+Other                                                                                                                                                        311
+Share of net income (loss) of equity accounted investees                                                                                                     312
+General and operating expenses (line 480)                                                                                                                    313
+                                                            Other income and expenses (line 311 plus line 312 minus line 313) 315
+
+Current taxes                                                        Profit (loss) before taxes (line 300 plus line 310 plus line 315) 316
+Deferred taxes                                                                                                                                                 317
+                                                                                                                                                               318
+Discontinued operations
+                                                                   Profit (loss) after taxes (line 316 minus line 317 minus line 318) 319
+                                                                                                                                                               321
+
+                                             Net income (loss) for the year (line 319 plus line 321) (enter amount on line 251) 325
+
+T2 SCH 150 E (25)                                                                                                                                                   Page 5 of 13
+                                                                                                                          Clear Data
+                                                                                                     Protected B when completed
+
+    Part 5 - Net investment income and interest expense                                                            1                   2
+                                                                                                Line Net Income from Line    Income (loss) for
+Additions
+Bonds                                                                                                  Regulatory Statement    tax purposes
+Interest earned and accrued
+Fair value unrealized gains (losses)                                                            326  391
+Amounts to include (deduct) from specified debt obligations - subsection 142.3(1)
+Dispositions of specified debt obligations - subsection 142.4(4)                                327
+Dispositions of specified debt obligations - subsection 142.4(5)
+Realized gains (losses) from sales                                                                   392
+Mark-to-Market (MTM) properties: Profits (losses) from deemed dispositions of MTM properties
+- subsection 142.5(2)                                                                                393
+Mark-to-Market (MTM) properties: Profits (losses) from actual dispositions of MTM properties
+- subsection 142.5(1)                                                                           180  394
+Net taxable capital gains
+Other                                                                                           328
+
+Preferred and common shares                                                                          395
+Taxable dividends deductible - subsection 138(6)
+Taxable dividends deductible from foreign affiliates                                                 396
+Other
+Fair value unrealized gains (losses)                                                                 397
+Mark-to-Market (MTM) properties: profits (losses) from deemed dispositions of MTM properties -
+subsection 142.5(2)                                                                             330  398
+Mark-to-Market (MTM) properties: profits (losses) from actual dispositions of MTM properties -
+subsection 142.5(1)                                                                             331  401
+Realized gains (losses) from sales
+Net taxable capital gains                                                                       332  402
+Preferred and common shares: foreign accrual property income - section 91
+Other                                                                                           333  403
+
+Mortgage loans                                                                                  334
+Interest earned and accrued
+Fair value unrealized gains (losses)                                                                 404
+Income from specified debt obligations - subsection 142.3(1)
+Dispositions of specified debt obligations - subsection 142.4(4)                                     405
+Dispositions of specified debt obligations - subsection 142.4(5)
+Income gains and (losses) from sales                                                            335
+Net taxable capital gains
+Other                                                                                                406
+
+Real estate                                                                                          407
+Gross income from real estate (excluding imputed rent included on line 347)
+Imputed rent for company owned premises                                                         340  408
+Imputed interest benefit on real property - subsection 138(4.4)
+Income gains and (losses) from sales                                                            341  411
+Net taxable capital gains
+Other                                                                                           342
+
+                                                                                                     412
+
+                                                                                                     413
+
+                                                                                                     414
+
+                                                                                                343
+
+                                                                                                     415
+
+                                                                                                345  416
+
+                                                                                                346  420
+
+                                                                                                347
+
+                                                                                                     421
+
+                                                                                                348
+
+                                                                                                     423
+
+                                                                                                350  424
+
+T2 SCH 150 E (25)                                                                                                            Page 6 of 13
+                                                                                                                                          Clear Data
+                                                                                                                     Protected B when completed
+
+    Part 5 - Net investment income and interest expense (continued)                                                              1                   2
+                                                                                                              Line Net Income from Line    Income (loss) for
+Other investment income
+Interest received on policy loans - paragraph 138(4)(c)                                                              Regulatory Statement    tax purposes
+Interest on short-term deposits and certificates
+Interest on overdue premiums                                                                                  351    426
+Income from derivative activities
+Income from partnerships and trusts                                                                           352    427
+Income from joint ventures
+Resource property income                                                                                      353    428
+Interest on bank deposits
+Income earned on leased equipment                                                                             354    429
+Income earned on other assets
+Non-amortizable capital gains and (losses) from the sale of investments                                       355    430
+Income gains and (losses) from sales
+Net taxable capital gains                                                                                     356    431
+Income from non-investment property deemed to be designated by regulation 2401(6)
+Additional amount from minimum revenue requirement - paragraph 138(9)(b)                                      357    432
+Other
+                                                                                                              358    433
+
+                                                                                                              359    434
+
+                                                                                                              360    435
+
+                                                                                                              361
+
+                                                                                                              362
+
+                                                                                                                     437
+
+                                                                                                                     438
+
+                                                                                                                     439
+
+                                                                                                              364    440
+
+                   Total (sum of line 326 to line 364 in column 1) (sum of line 391 to line 440 in column 2) 365     445
+
+Deductions
+
+General investment expenses                                                                                   366    446
+
+Real estate expenses                                                                                          367    447
+
+Investment taxes including Part XII.3 tax deductible under paragraph 138(3)(c) (exclude amounts in 368 448
+general expenses)
+
+Interest on subordinated debt - subparagraphs 138(5)(b)(i) and (ii)                                           369    449
+
+Other interest expense - subparagraphs 138(5)(b)(i) and (ii)                                                  370    450
+
+Depreciation/CCA and terminal loss, net of recapture (exclude amounts in general expenses)                    371    451
+
+Resource property deductions                                                                                         452
+
+Other                                                                                                         374    454
+
+                   Subtotal (sum of line 366 to line 374 in column 1) (sum of line 446 to line 454 in column 2) 375  455
+
+Provisions for losses and writedowns
+
+Provision for credit losses - prior year                                                                      380
+
+Reserve for doubtful or impaired debts - prior year - paragraph 12(1)(d)                                             456
+
+Reserve for guarantees - prior year - paragraph 12(1)(d.1)                                                           457
+
+Bad debts recovered - paragraph 12(1)(i)                                                                             458
+
+Valuation of real estate inventory - increase - subsection 10(1)                                                     459
+
+                                                                     Subtotal (sum of line 456 to line 459)          460
+
+Provision for credit losses - current year                                                                    385
+
+Reserve for doubtful or impaired debts - current year - paragraph 20(1)(l)                                           461
+
+Reserve for guarantees - current year - paragraph 20(1)(l.1)                                                         462
+
+Bad debts - paragraph 20(1)(p)                                                                                       463
+
+Valuation of real estate inventory - decrease - subsection 10(1)                                                     464
+
+                                                                     Subtotal (sum of lines 461 to line 464)         465
+
+         Investment return (line 365 minus line 375 in column 1 plus line 380 minus line 385 in column 1) 390
+                                                                                                                             (see note 1)
+
+         Investment return (line 445 minus line 455 in column 2 plus line 460 minus line 465 in column 2) 470
+                                                                                                          (enter amount on line 103)
+
+Note 1: If amount on line 390 is positive, report this amount as a negative on line 102. If amount on line 390 is negative, report this amount as a positive
+           on line 102.
+
+T2 SCH 150 E (25)                                                                                                                          Page 7 of 13
+                                                                                                            Clear Data
+                                                                                       Protected B when completed
+
+Part 6 - Other Income and expenses
+
+                                                                                       Line                                    Total
+
+General and operating expenses
+
+Employee expenses                                                                      471
+
+Commissions                                                                            472
+
+Claims adjustment expenses                                                             473
+
+Depreciation and amortization (exclude amounts at line 371)                            474
+
+Audit, legal and other professional fees                                               475
+
+Other expenses                                                                         476
+
+Investment income tax (Part XII.3) (excluding amount included in investment expenses)  477
+
+Other miscellaneous taxes                                                              478
+
+Other                                                                                  479
+
+                            Total general and operating expenses (sum of line 471 to line 479) (enter amount on line 313) 480
+
+Part 7 - Transition
+
+                                                                                       Line Income (loss) for tax
+                                                                                                     purposes
+
+Reserve transition amount
+
+Transition year income inclusion - subsection 138(16) (see note 2)                     481
+
+Transition year income deduction - subsection 138(17) (see note 2)                     482
+
+Transition year income inclusion reversal - subsection 138(18) (see note 3)            483
+
+Transition year income deduction reversal - subsection 138(19) (see note 3)            484
+
+Note 2: An income inclusion per subsection 138(16) is to be entered as a positive amount on line 106. An income deduction per subsection 138(17) is to be
+           entered as a negative amount on line 106.
+
+Note 3: An income inclusion reversal per subsection 138(18) is to be entered as a negative amount on line 107. An income deduction reversal per
+           subsection 138(19) is to be entered as a positive amount on line 107.
+
+T2 SCH 150 E (25)                                                                                                              Page 8 of 13
+                                                                                                                                                                       Clear Data
+                                                                                                                                                  Protected B when completed
+
+Part 8 - Change in policy reserves                                                                                                                      1                          2
+                                                                                                                                                  Regulatory    Line Tax Reserves
+                                                                                                                                            Line  statement
+                                                                                                                                                                           Maximum tax
+                                                                                                                                                  Canadian             actuarial reserves
+                                                                                                                                                   liabilities
+
+Regulation 1400 - Non-life business
+
+A equals Liability for remaining coverage                                                                   501                                                 531
+                                                                                                                                                                532
+B equals Liability for incurred claims                                                                      502
+                                                                                                                                                                533
+C equals Liability for incurred claims not included in amount B                                             503                                                 534
+                                                                                                                                                                535
+C equals 95% of the liability for incurred claims not included in amount B                                                                                      536
+                                                                                                                                                                537
+D equals 90% of the CSM in respect of accident and sickness insurance, mortgage insurance, title insurance                                                      538
+                                                                                                                                                                539
+E equals Additional reserve in respect of a fidelity risk, a surety risk, a nuclear risk, or mortgage insurance 505                                             546
+
+F equals Guarantee fund in respect of mortgage insurance                                                    506                                                 540
+
+G equals Additional reserve in respect of earthquake risk                                                   507
+
+H equals Reinsurance contract held amount in respect of amounts A, B, C, D, E, G                            508
+
+I equals 90% of the CSM in respect of reinsurance contract held amount in respect of amount D
+
+J equals 5% of the reinsurance contract held amount included in H and in respect of incurred claims
+included in C
+
+Regulation 1400 (A plus B plus C minus D plus E plus F plus G minus H plus I minus J) 510
+
+Regulation 1404 - Life business
+
+A equals Liability for remaining coverage                                                                   511                                                 541
+
+B equals Liability for incurred claims                                                                      512                                                 542
+
+C equals 90% of the CSM in respect of amounts A and B                                                                                                           543
+
+D equals Reinsurance contract held amount in respect of amounts A and B                                     514                                                 544
+
+E equals 90% of the CSM in respect of reinsurance contract held amount in respect of amount C                                                                   545
+
+                                                     Regulation 1404 (A plus B minus C minus D plus E) 520                                                      550
+
+                                        Total Insurance Liability (Regulation 1400 plus Regulation 1404) 525                                                    555
+
+Current year's reserve deduction
+
+Subparagraph 138(3)(a)(i) deduction or paragraph 138(4)(b) income inclusion                                                                                     556
+
+Paragraph 20(7)(c) deduction or paragraph 12(1)(e.1) income inclusion                                                                                           557
+
+Total current year reserve deduction or income inclusion (line 556 plus line 557) (see note 4)                                                                  558
+
+Prior year's reserves deduction or income inclusion                                                         529                                                 559
+
+                   Increase (decrease) in reserves (line 525 minus line 529) (enter amount on line 104) 530
+
+Increase (decrease) in tax reserves (line 558 minus line 559) (enter amount on line 105) (see note 5)                                                           560
+
+Note 4: The current year deduction on line 558 cannot exceed the total reserve reported on line 555.
+
+Note 5: If amount on line 560 is positive, report this amount as a negative on line 105. If amount on line 560 is negative, report this amount as a positive on
+           line 105.
+
+T2 SCH 150 E (25)                                                                                                                                                    Page 9 of 13
+                                                                                                                                                                     Clear Data
+                                                                                                                                                Protected B when completed
+
+Part 9 - Insurance contracts held (non-PAA excluding segregated funds)                                     1                     2       3                      4
+                                                                                                                                                              Total
+                                                                                Line Expected present Line Risk adjustment Line Contractual Line
+
+                                                                                                           value of future               service margin
+
+                                                                                                           Cash flows                    (CSM)
+
+Beginning of period
+
+Opening balance insurance contract assets                                       561                                         581     601                  621         A
+
+Opening balance insurance contract liabilities                                  562                                         582     602                  622         B
+
+                                  Net opening insurance contract balances (C equals A plus B) 563                           583     603                  623         C
+
+Changes in the statement of profit or loss and OCI
+
+Current service provided in the period                                          564                                         584     604                  624         D
+Future service yet to be provided
+Past service provided in the prior periods                                      565                                         585     605                  625         E
+Net finance (income) expenses from insurance contracts held
+Effects of movements in exchange rates                                          566                                         586     606                  626         F
+
+                                                                                567                                         587     607                  627         G
+
+                                                                                568                                         588     608                  628         H
+
+Cash flows
+
+Premiums received for insurance contracts                                       571                                         591     611                  631                 I
+
+Claims, benefits and other expenses paid                                        572                                         592     612                  632         J
+
+Insurance acquisition cash flows                                                573                                         593     613                  633         K
+
+Other
+
+Other changes in the net carrying amount of the insurance contract liabilities  575                                         595     615                  635         L
+
+                                  Net ending insurance contract balances (M equals the sum of C to L) 577                   597     617                  637         M
+
+End of period
+
+Ending balance insurance contract held assets                                   578                                         598     618                  638         N
+
+Ending balance insurance contract held liabilities                              579                                         599     619                  639         O
+
+                                  Net ending insurance contract held balances (P equals N plus O) 580                       600     620                  640         P
+
+T2 SCH 150 E (25)                                                                                                                                             Page 10 of 13
+                                                                                                                                                                                                                  Clear Data
+                                                                                                                                                                                             Protected B when completed
+
+Part 10 - Reinsurance contracts held (non-PAA excluding segregated funds)                                                                                                       2                          3             4
+                                                                                                                                                                       Risk adjustment  Line Contractual service Line  Total
+                                                                                                                                                              1
+                                                                                                                                           Line Expected present Line                             margin (CSM)
+
+                                                                                                                                                 value of future cash
+                                                                                                                                                           flows
+
+Beginning of period
+
+Opening balance reinsurance contract held assets                           641                             661                                                                          681  701                                      A
+
+Opening balance reinsurance contract held liabilities                      642                             662                                                                          682  702                                      B
+
+                                   Net opening reinsurance contract held balances (C equals A plus B) 643  663                                                                          683  703                                      C
+
+Changes in the statement of profit or loss and OCI
+
+Current service provided in the period                                     644                             664                                                                          684  704                                      D
+
+Future service yet to be provided                                          645                             665                                                                          685  705                                      E
+
+Past service provided in the prior periods                                 646                             666                                                                          686  706                                      F
+
+Effect of changes in non-performance risk of reinsurers                    647                             667                                                                          687  707                                      G
+
+Net finance (income) expenses from reinsurance contracts held              648                             668                                                                          688  708                                      H
+
+Effects of movements in exchange rates                                     649                             669                                                                          689  709                                      I
+
+Cash flows
+
+Premiums paid                                                              651                             671                                                                          691  711                                      J
+
+Amounts received                                                           652                             672                                                                          692  712                                      K
+
+Reinsurance acquisition cash flows                                         653                             673                                                                          693  713                                      L
+
+Other
+
+Other changes in the net carrying amount of the reinsurance contract held  655                             675                                                                          695  715                                      M
+
+                     Net ending reinsurance contract held balances (N equals the sum of C to M) 657        677                                                                          697  717                                      N
+
+End of period
+
+Ending balance reinsurance contract held assets                            658                             678                                                                          698  718                                      O
+
+Ending balance reinsurance contract held liabilities                       659                             679                                                                          699  719                                      P
+
+                                   Net ending reinsurance contract held balances (Q equals O plus P) 660   680                                                                          700  720                                      Q
+
+T2 SCH 150 E (25)                                                                                                                                                                                                      Page 11 of 13
+                                                                                                                                                                      Clear Data
+                                                                                                                                                 Protected B when completed
+
+Part 11 - Liability roll forward (excluding segregated funds)
+
+                                                                    1                           2                                           3                           4
+                                                                                                                                                                      Total
+                                                         Liability for remaining coverage       Liabilities for       Liabilities for incurred claims under PAA
+
+                                                    Line Excluding loss Line Loss component Line incurred claims not Line Expected present Line Risk adjustment Line
+                                                                                                under PAA
+                                                         component                                                    value of future cash
+
+                                                                                                                      flows
+
+Beginning of period
+
+Opening balance insurance contract assets           741             761                    781                   801                        821                  841         A
+
+Opening balance insurance contract liabilities      742             762                    782                   802                        822                  842         B
+
+       Net opening insurance contract balances 743 763 783 803 823 843 C
+                                       (C equals A plus B)
+
+Changes in the statement of profit or loss and OCI
+
+Insurance revenue                                   744             764                    784                   804                        824                  844         D
+
+Insurance service expenses                          745             765                    785                   805                        825                  845         E
+
+Investment components                               746             766                    786                   806                        826                  846         F
+
+Net finance (income) expenses from insurance 747 767 787 807 827 847 G
+contracts
+
+Effect of movements in exchange rates               748             768                    788                   808                        828                  848         H
+
+Cash flows
+
+Premiums received for insurance contracts           751             771                    791                   811                        831                  851                 I
+
+Claims, benefits and other expenses paid            752             772                    792                   812                        832                  852         J
+
+Insurance acquisition cash flows                    753             773                    793                   813                        833                  853         K
+
+Other
+
+Other changes in the net carrying amount of the 755 775 795 815 835 855 L
+insurance contract
+
+       Net ending insurance contract balances 757 777 797 817 837 857 M
+                          (M equals the sum of C to L)
+
+End of period
+
+Ending balance insurance contract assets            758             778                    798                   818                        838                  858         N
+
+Ending balance insurance contract liabilities       759             779                    799                   819                        839                  859         O
+
+       Net ending insurance contract balances 760 780 800 820 840 860 P
+                                     (P equals N plus O)
+
+T2 SCH 150 E (25)                                                                                                                                                     Page 12 of 13
+                                                                                                                                                                                          Clear Data
+                                                                                                                                                                     Protected B when completed
+
+Part 12 - Reinsurance contracts held amount (excluding segregated funds)
+
+                                                                                1                    2                                               3                      4
+                                                             Assets for remaining coverage                                                                                Total
+                                                                                                     Assets for incurred       Assets for incurred claims under PAA
+
+                                                      Line Excluding loss- Line  Loss-recovery  Line claims not under Line Expected present Line Risk adjustment Line
+                                                                    recovery       component         PAA
+                                                                                                                               value of future cash
+                                                                  component
+                                                                                                                               flows
+
+Beginning of period
+
+Opening balance reinsurance contract held assets      871    891                                911                       931                        951             971         A
+
+Opening balance reinsurance contract held liabilities 872    892                                912                       932                        952             972         B
+
+Net opening reinsurance contract held balances 873 893 913 933 953 973 C
+                                          (C equals A plus B)
+
+Changes in the statement of profit or loss and OCI
+
+Allocation of reinsurance premiums paid               874    894                                914                       934                        954             974         D
+
+Amounts recoverable from reinsurers                   875    895                                915                       935                        955             975         E
+
+Investment components                                 876    896                                916                       936                        956             976         F
+
+Effect of changes in non-performance risk of reinsurers 877  897                                917                       937                        957             977         G
+
+Net finance (income) expenses from reinsurance 878 898 918 938 958 978 H
+contracts held
+
+Effect of movements in exchange rates                 879    899                                919                       939                        959             979                 I
+
+Cash flows
+
+Premiums paid                                         881    901                                921                       941                        961             981         J
+
+Amounts received                                      882    902                                922                       942                        962             982         K
+
+Reinsurance acquisition cash flows                    883    903                                923                       943                        963             983         L
+
+Other
+
+Other changes in the net carrying amount of the 885 905 925 945 965 985 M
+reinsurance contract held
+
+Net ending reinsurance contract held balances 887 907 927 947 967 987 N
+                            (N equals the sum of C to M)
+
+End of period
+
+Ending balance reinsurance contract held assets       888    908                                928                       948                        968             988         O
+
+Ending balance reinsurance contract held liabilities  889    909                                929                       949                        969             989         P
+
+Net ending reinsurance contract held balances 890 910 930 950 970 990 Q
+                                        (Q equals O plus P)
+
+T2 SCH 150 E (25)                                                                                                                                                         Page 13 of 13
+

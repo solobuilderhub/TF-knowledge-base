@@ -1,0 +1,7 @@
+line	caption
+115	Unused Part I tax credit expired after seven tax years
+120	Unused Part I tax credit at the beginning of the tax year (amount A minus line 115)
+220	Unused Part I tax credit transferred on an amalgamation or the windup of a subsidiary
+420	Amount of unused Part I tax credit carried forward from previous years and applied to reduce Part VI tax payable in the current year (amount from line 884 of Schedule 38)
+600	Current-year unused Part I tax credit (amount from line 870 of Schedule 38)
+820	Closing balance of unused Part I tax credit (amount D minus amount E)

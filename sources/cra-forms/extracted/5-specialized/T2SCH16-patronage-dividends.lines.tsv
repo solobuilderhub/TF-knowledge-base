@@ -1,0 +1,20 @@
+line	caption
+150	Were any of the above patronage dividends paid by an agricultural cooperative corporation in the form of tax deferred cooperative shares?
+109	Total patronage dividends paid to all customers (total of amounts 1A and 1B)
+110	with member customers
+111	with non-member customers
+112	Net income before patronage dividend deduction
+200	Were the patronage dividends calculated at the same rate to all customers (members and non-members), except to allow for different types, classes, grades or qualities of products, or services?
+209	Patronage dividends paid in the form of tax deferred cooperative shares
+113	Patronage dividend deduction for current-year payments
+114	Balance of undeducted amounts carried forward from a previous year
+130	Undeducted amounts transferred on amalgamation or wind-up of a subsidiary
+115	Portion of amount carried forward that is deductible in the current year (amount 3F or amount 3I, whichever is less)
+116	Patronage dividend deduction (line 113 plus line 115)
+117	Balance of patronage dividends available for carryforward (amount 4C plus amount 4F)
+118	Active business income (ABI) before patronage dividend deduction
+119	Total patronage dividends (paid to all customers) attributable to the ABI
+121	Patronage dividend deduction for current-year payments (line 119 or amount 5C, whichever is less)
+122	Portion of amount carried forward that relates to the active business carried on in Canada
+123	Amount carried forward that is deductible in the current year (amount 5F or line 122, whichever is less)
+124	Income from active business carried on in Canada (line 118 minus amount 5H)

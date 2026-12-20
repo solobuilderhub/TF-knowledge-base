@@ -1,0 +1,214 @@
+page	part	field	line	kind	digits	speak
+1	Ident	Corp_name		text		Corporation's name.
+1	Ident	BN		text		Business number. 9 digits, 2 letters, and 4 digits.
+1	Ident/Tax_y-e	DateYYYYMMDD_Comb		text		Tax year end. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Line_100	Input_100	100	numeric	10	Line 100. Natural Resources Canada (NRCan) project code.
+1	Line_101/Input_101	DateYYYYMMDD_Comb	101	text		Line 101. First day of commercial operations. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Line_102/Input_102	Oui	102	check		Line 102. Are you required to file a climate risk disclosure (CRD) report? Yes.
+1	Line_102/Input_102	Non	102	check		Line 102. Are you required to file a climate risk disclosure (CRD) report? No.
+1	Line_103/Input_103	DateYYYYMMDD_Comb	103	text		Line 103. What is the date of the latest CRD report that has been produced and disclosed? Year 4 digits. Month 2 digits. Day 2 digits.
+1	PageNumbers	CurrentPage		numeric		
+1	PageNumbers	PageCount		numeric		
+2	P1_content/P1_table/Row1	Cell1	105	choice		Line 105. Column 1A. Capital cost allowance (CCA) class number. Select your option from the drop down menu. Row 1.
+2	P1_content/P1_table/Row1	Cell2	110	choice		Line 110. Column 1B. Description of qualified carbon capture, utilization, and storage (CCUS) expenditure. Select your option from the drop down menu. Row 1.
+2	P1_content/P1_table/Row1	Cell3	115	choice		Line 115. Column 1C. Dual-use equipment. Yes (Y) or no (N). Select your option from the drop down menu. Row 1.
+2	P1_content/P1_table/Row1	Cell4	120	choice		Line 120. Column 1D. Province or territory. Select your option from the drop down menu. Row 1.
+2	P1_content/P1_table/Row1	Cell5	122	text		Line 122. Column 1E. Designated work sites. Row 1.
+2	P1_content/P1_table/Row1	Cell6	125	numeric	12	Line 125. Column 1F. Current year CCUS expenditure. Row 1.
+2	P1_content/P1_table/Row1	Cell7	130	numeric	12	Line 130. Column 1G. Adjustments. Row 1.
+2	P1_content/P1_table/Row1	Cell8	135	numeric	12	Line 135. Column 1H. Assistance repaid. Row 1.
+2	P1_content/P1_table/Row1	Cell9	140	numeric	12	Line 140. Column 1I. Eligible CCUS expenditure. Column 1F minus 1G plus 1H. Row 1.
+2	P1_content/P1_table/Row1	Cell10	145	numeric		Line 145. Column 1J. Qualified expenditure formula. Row 1.
+2	P1_content/P1_table/Row1	Cell11	150	numeric	12	Line 150. Column 1K. Qualified CCUS expenditure. Column 1I multiplied by column 1J. Row 1.
+2	P1_content/P1_table/Row1	Cell12	155	numeric		Line 155. Column 1L. Specified percentage. Row 1.
+2	P1_content/P1_table/Row1	Cell13	160	numeric	12	Line 160. Column 1M. CCUS investment tax credit (ITC) for current year. Column 1K multiplied by column 1L. Row 1.
+2	P1_content/P1_table/Row1	Cell14	165	choice		Line 165. Column 1N. Electing under subsection 127.46(2) to meet labour requirements for the designated work sites? Yes (Y) or no (N). Select your option from the drop down menu. Row 1.
+2	P1_content/P1_table/Row2	Cell1	105	choice		Line 105. Column 1A. CCA class number. Select your option from the drop down menu. Row 2.
+2	P1_content/P1_table/Row2	Cell2	110	choice		Line 110. Column 1B. Description of qualified CCUS expenditure. Select your option from the drop down menu. Row 2.
+2	P1_content/P1_table/Row2	Cell3	115	choice		Line 115. Column 1C. Dual-use equipment. Y or N. Select your option from the drop down menu. Row 2.
+2	P1_content/P1_table/Row2	Cell4	120	choice		Line 120. Column 1D. Province or territory. Select your option from the drop down menu. Row 2.
+2	P1_content/P1_table/Row2	Cell5	122	text		Line 122. Column 1E. Designated work sites. Row 2.
+2	P1_content/P1_table/Row2	Cell6	125	numeric	12	Line 125. Column 1F. Current year CCUS expenditure. Row 2.
+2	P1_content/P1_table/Row2	Cell7	130	numeric	12	Line 130. Column 1G. Adjustments. Row 2.
+2	P1_content/P1_table/Row2	Cell8	135	numeric	12	Line 135. Column 1H. Assistance repaid. Row 2.
+2	P1_content/P1_table/Row2	Cell9	140	numeric	12	Line 140. Column 1I. Eligible CCUS expenditure. Column 1F minus 1G plus 1H. Row 2.
+2	P1_content/P1_table/Row2	Cell10	145	numeric		Line 145. Column 1J. Qualified expenditure formula. Row 2.
+2	P1_content/P1_table/Row2	Cell11	150	numeric	12	Line 150. Column 1K. Qualified CCUS expenditure. Column 1I multiplied by column 1J. Row 2.
+2	P1_content/P1_table/Row2	Cell12	155	numeric		Line 155. Column 1L. Specified percentage. Row 2.
+2	P1_content/P1_table/Row2	Cell13	160	numeric	12	Line 160. Column 1M. CCUS ITC for current year. Column 1K multiplied by column 1L. Row 2.
+2	P1_content/P1_table/Row2	Cell14	165	choice		Line 165. Column 1N. Electing under subsection 127.46(2) to meet labour requirements for the designated work sites? Y or N. Select your option from the drop down menu. Row 2.
+2	P1_content/P1_table/Row3	Cell1	105	choice		Line 105. Column 1A. CCA class number. Select your option from the drop down menu. Row 3.
+2	P1_content/P1_table/Row3	Cell2	110	choice		Line 110. Column 1B. Description of qualified CCUS expenditure. Select your option from the drop down menu. Row 3.
+2	P1_content/P1_table/Row3	Cell3	115	choice		Line 115. Column 1C. Dual-use equipment. Y or N. Select your option from the drop down menu. Row 3.
+2	P1_content/P1_table/Row3	Cell4	120	choice		Line 120. Column 1D. Province or territory. Select your option from the drop down menu. Row 3.
+2	P1_content/P1_table/Row3	Cell5	122	text		Line 122. Column 1E. Designated work sites. Row 3.
+2	P1_content/P1_table/Row3	Cell6	125	numeric	12	Line 125. Column 1F. Current year CCUS expenditure. Row 3.
+2	P1_content/P1_table/Row3	Cell7	130	numeric	12	Line 130. Column 1G. Adjustments. Row 3.
+2	P1_content/P1_table/Row3	Cell8	135	numeric	12	Line 135. Column 1H. Assistance repaid. Row 3.
+2	P1_content/P1_table/Row3	Cell9	140	numeric	12	Line 140. Column 1I. Eligible CCUS expenditure. Column 1F minus 1G plus 1H. Row 3.
+2	P1_content/P1_table/Row3	Cell10	145	numeric		Line 145. Column 1J. Qualified expenditure formula. Row 3.
+2	P1_content/P1_table/Row3	Cell11	150	numeric	12	Line 150. Column 1K. Qualified CCUS expenditure. Column 1I multiplied by column 1J. Row 3.
+2	P1_content/P1_table/Row3	Cell12	155	numeric		Line 155. Column 1L. Specified percentage. Row 3.
+2	P1_content/P1_table/Row3	Cell13	160	numeric	12	Line 160. Column 1M. CCUS ITC for current year. Column 1K multiplied by column 1L. Row 3.
+2	P1_content/P1_table/Row3	Cell14	165	choice		Line 165. Column 1N. Electing under subsection 127.46(2) to meet labour requirements for the designated work sites? Y or N. Select your option from the drop down menu. Row 3.
+2	P1_content/P1_table/Row4	Cell1	105	choice		Line 105. Column 1A. CCA class number. Select your option from the drop down menu. Row 4.
+2	P1_content/P1_table/Row4	Cell2	110	choice		Line 110. Column 1B. Description of qualified CCUS expenditure. Select your option from the drop down menu. Row 4.
+2	P1_content/P1_table/Row4	Cell3	115	choice		Line 115. Column 1C. Dual-use equipment. Y or N. Select your option from the drop down menu. Row 4.
+2	P1_content/P1_table/Row4	Cell4	120	choice		Line 120. Column 1D. Province or territory. Select your option from the drop down menu. Row 4.
+2	P1_content/P1_table/Row4	Cell5	122	text		Line 122. Column 1E. Designated work sites. Row 4.
+2	P1_content/P1_table/Row4	Cell6	125	numeric	12	Line 125. Column 1F. Current year CCUS expenditure. Row 4.
+2	P1_content/P1_table/Row4	Cell7	130	numeric	12	Line 130. Column 1G. Adjustments. Row 4.
+2	P1_content/P1_table/Row4	Cell8	135	numeric	12	Line 135. Column 1H. Assistance repaid. Row 4.
+2	P1_content/P1_table/Row4	Cell9	140	numeric	12	Line 140. Column 1I. Eligible CCUS expenditure. Column 1F minus 1G plus 1H. Row 4.
+2	P1_content/P1_table/Row4	Cell10	145	numeric		Line 145. Column 1J. Qualified expenditure formula. Row 4.
+2	P1_content/P1_table/Row4	Cell11	150	numeric	12	Line 150. Column 1K. Qualified CCUS expenditure. Column 1I multiplied by column 1J. Row 4.
+2	P1_content/P1_table/Row4	Cell12	155	numeric		Line 155. Column 1L. Specified percentage. Row 4.
+2	P1_content/P1_table/Row4	Cell13	160	numeric	12	Line 160. Column 1M. CCUS ITC for current year. Column 1K multiplied by column 1L. Row 4.
+2	P1_content/P1_table/Row4	Cell14	165	choice		Line 165. Column 1N. Electing under subsection 127.46(2) to meet labour requirements for the designated work sites? Y or N. Select your option from the drop down menu. Row 4.
+2	P1_content/P1_table/Row5	Cell1	105	choice		Line 105. Column 1A. CCA class number. Select your option from the drop down menu. Row 5.
+2	P1_content/P1_table/Row5	Cell2	110	choice		Line 110. Column 1B. Description of qualified CCUS expenditure. Select your option from the drop down menu. Row 5.
+2	P1_content/P1_table/Row5	Cell3	115	choice		Line 115. Column 1C. Dual-use equipment. Y or N. Select your option from the drop down menu. Row 5.
+2	P1_content/P1_table/Row5	Cell4	120	choice		Line 120. Column 1D. Province or territory. Select your option from the drop down menu. Row 5.
+2	P1_content/P1_table/Row5	Cell5	122	text		Line 122. Column 1E. Designated work sites. Row 5.
+2	P1_content/P1_table/Row5	Cell6	125	numeric	12	Line 125. Column 1F. Current year CCUS expenditure. Row 5.
+2	P1_content/P1_table/Row5	Cell7	130	numeric	12	Line 130. Column 1G. Adjustments. Row 5.
+2	P1_content/P1_table/Row5	Cell8	135	numeric	12	Line 135. Column 1H. Assistance repaid. Row 5.
+2	P1_content/P1_table/Row5	Cell9	140	numeric	12	Line 140. Column 1I. Eligible CCUS expenditure. Column 1F minus 1G plus 1H. Row 5.
+2	P1_content/P1_table/Row5	Cell10	145	numeric		Line 145. Column 1J. Qualified expenditure formula. Row 5.
+2	P1_content/P1_table/Row5	Cell11	150	numeric	12	Line 150. Column 1K. Qualified CCUS expenditure. Column 1I multiplied by column 1J. Row 5.
+2	P1_content/P1_table/Row5	Cell12	155	numeric		Line 155. Column 1L. Specified percentage. Row 5.
+2	P1_content/P1_table/Row5	Cell13	160	numeric	12	Line 160. Column 1M. CCUS ITC for current year. Column 1K multiplied by column 1L. Row 5.
+2	P1_content/P1_table/Row5	Cell14	165	choice		Line 165. Column 1N. Electing under subsection 127.46(2) to meet labour requirements for the designated work sites? Y or N. Select your option from the drop down menu. Row 5.
+2	P1_content/Line_170	Input_170	170	numeric	12	Line 170. Cumulative CCUS development tax credit for current year. Total of column 1M for expenditures incurred before the first day of commercial operations plus line 170 of the previous year.
+2	P1_content/Line_175	Input_175	175	numeric	12	Line 175. Cumulative CCUS development tax credit for previous year. Line 170 of the previous year.
+2	P1_content/Line_180	Input_180	180	numeric	12	Line 180. CCUS development tax credit for the current year. Line 170 minus line 175.
+2	P1_content/Line_185	Input_185	185	numeric	12	Line 185. CCUS refurbishment tax credit. Total of column 1M for expenditures incurred on or after the first day of commercial operations.
+2	P1_content/Line_190	Input_190	190	numeric	12	Line 190. CCUS ITC allocated from partnerships. Amount from box 245 of each T5013 slip or from each letter.
+2	P1_content/Amount_A	Input_A		numeric	12	Amount A. CCUS ITC. Total of lines 180, 185, and 190. Enter amount A on line 200 of Schedule 31, Investment Tax Credit – Corporations.
+2	PageNumbers	CurrentPage		numeric		
+2	PageNumbers	PageCount		numeric		
+3	P2_content	Input_200	200	text		Line 200. Last name.
+3	P2_content	Input_205	205	text		Line 205. First name.
+3	P2_content	Input_210	210	text		Line 210. Position, office, or title.
+3	P2_content	Input_215	215	text		Line 215. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+3	P2_content	Input_220	220	text		Line 220. Telephone number. 10 digits.
+3	P3_content/Line_300/Input_300	Yes	300	check		Line 300. If you elected to meet the labour requirements, did you meet the prevailing wage requirements under subsection 127.46(3) and the apprenticeship requirements under subsection 127.46(5), including deemed reasonable efforts under subsection 127.46(16)? If yes, the rest of this part does not apply to you. Yes.
+3	P3_content/Line_300/Input_300	No	300	check		Line 300. If you elected to meet the labour requirements, did you meet the prevailing wage requirements under subsection 127.46(3) and the apprenticeship requirements under subsection 127.46(5), including deemed reasonable efforts under subsection 127.46(16)? If no, fill out the rest of this part to calculate your labour requirements addition to tax. No.
+3	P3_content/Line_305	Input_305	305	numeric	12	Line 305. Number of covered workers paid below the prevailing wage requirements.
+3	P3_content/Line_310	Input_310	310	numeric	12	Line 310. Total number of days that covered workers were paid below the prevailing wage requirements.
+3	P3_content/Line_312	Input_312	312	numeric	12	Line 312. Wage requirements addition to tax. Line 310 multiplied by $20.
+3	P3_content/Line_315	Input_315	315	numeric	12	Line 315. Total hours of labour required to be performed by apprentices registered in a Red Seal trade.
+3	P3_content/Line_320	Input_320	320	numeric	12	Line 320. Total hours of labour performed by apprentices registered in a Red Seal trade plus any other hours for which you met the apprenticeship requirements in paragraph 127.46(5)(a) or (b).
+3	P3_content/Line_322	Input_322	322	numeric	12	Line 322. Apprenticeship requirements addition to tax. Line 315 minus line 320, multiplied by $50.
+3	P3_content/Line_325	Input_325	325	numeric	12	Line 325. Labour requirements addition to tax allocated from partnerships. Amount from box 246 of each T5013 slip or from each letter.
+3	P3_content/Line_330	Input_330	330	numeric	12	Line 330. Labour requirements addition to tax. Total of lines 312, 322, and 325. Enter the amount from line 330 on line 580 of the T2 return.
+3	PageNumbers	CurrentPage		numeric		
+3	PageNumbers	PageCount		numeric		
+4	P4_content/P4_instr_list/List_item5	Input_001	001	choice		Line 001. Project period. 1 – 4. Select your option from the drop down menu.
+4	P4_content/P4_instr_list/List_item5/P4_table1/Row1	Cell2	002	numeric		Line 002. Projected eligible use percentage. First calendar year.
+4	P4_content/P4_instr_list/List_item5/P4_table1/Row1	Cell3	003	numeric		Line 003. Actual eligible use percentage. First calendar year.
+4	P4_content/P4_instr_list/List_item5/P4_table1/Row1	Cell4	004	numeric	15	Line 004. Quantity of captured carbon in tonnes for storage or use in eligible use. First calendar year.
+4	P4_content/P4_instr_list/List_item5/P4_table1/Row1	Cell5	005	numeric	15	Line 005. Total quantity of captured carbon in tonnes for storage or use in both eligible use and ineligible use. First calendar year.
+4	P4_content/P4_instr_list/List_item5/P4_table1/Row2	Cell2	002	numeric		Line 002. Projected eligible use percentage. Second calendar year.
+4	P4_content/P4_instr_list/List_item5/P4_table1/Row2	Cell3	003	numeric		Line 003. Actual eligible use percentage. Second calendar year.
+4	P4_content/P4_instr_list/List_item5/P4_table1/Row2	Cell4	004	numeric	15	Line 004. Quantity of captured carbon in tonnes for storage or use in eligible use. Second calendar year.
+4	P4_content/P4_instr_list/List_item5/P4_table1/Row2	Cell5	005	numeric	15	Line 005. Total quantity of captured carbon in tonnes for storage or use in both eligible use and ineligible use. Second calendar year.
+4	P4_content/P4_instr_list/List_item5/P4_table1/Row3	Cell2	002	numeric		Line 002. Projected eligible use percentage. Third calendar year.
+4	P4_content/P4_instr_list/List_item5/P4_table1/Row3	Cell3	003	numeric		Line 003. Actual eligible use percentage. Third calendar year.
+4	P4_content/P4_instr_list/List_item5/P4_table1/Row3	Cell4	004	numeric	15	Line 004. Quantity of captured carbon in tonnes for storage or use in eligible use. Third calendar year.
+4	P4_content/P4_instr_list/List_item5/P4_table1/Row3	Cell5	005	numeric	15	Line 005. Total quantity of captured carbon in tonnes for storage or use in both eligible use and ineligible use. Third calendar year.
+4	P4_content/P4_instr_list/List_item5/P4_table1/Row4	Cell2	002	numeric		Line 002. Projected eligible use percentage. Fourth calendar year.
+4	P4_content/P4_instr_list/List_item5/P4_table1/Row4	Cell3	003	numeric		Line 003. Actual eligible use percentage. Fourth calendar year.
+4	P4_content/P4_instr_list/List_item5/P4_table1/Row4	Cell4	004	numeric	15	Line 004. Quantity of captured carbon in tonnes for storage or use in eligible use. Fourth calendar year.
+4	P4_content/P4_instr_list/List_item5/P4_table1/Row4	Cell5	005	numeric	15	Line 005. Total quantity of captured carbon in tonnes for storage or use in both eligible use and ineligible use. Fourth calendar year.
+4	P4_content/P4_instr_list/List_item5/P4_table1/Row5	Cell2	002	numeric		Line 002. Projected eligible use percentage. Fifth calendar year.
+4	P4_content/P4_instr_list/List_item5/P4_table1/Row5	Cell3	003	numeric		Line 003. Actual eligible use percentage. Fifth calendar year.
+4	P4_content/P4_instr_list/List_item5/P4_table1/Row5	Cell4	004	numeric	15	Line 004. Quantity of captured carbon in tonnes for storage or use in eligible use. Fifth calendar year.
+4	P4_content/P4_instr_list/List_item5/P4_table1/Row5	Cell5	005	numeric	15	Line 005. Total quantity of captured carbon in tonnes for storage or use in both eligible use and ineligible use. Fifth calendar year.
+4	P4_content/Amount_B	Input_B		numeric	12	Amount B. Cumulative CCUS development tax credit for the previous tax year. Line 175.
+4	P4_content/Amount_C	Input_C		numeric	12	Amount C. Cumulative CCUS development tax credit for the current year. Line 170.
+4	P4_content/Line_400	Input_400	400	numeric	12	Line 400. Recovery of development tax credit. Amount B minus amount C. If negative, enter 0.
+4	P4_content/Amount_D	Input_D		numeric	12	Amount D. Cumulative CCUS development tax credit for the year that includes the first day of commercial operations.
+4	P4_content/Amount_E	Input_E		numeric	12	Amount E. Amount that would be determined for amount D if the projected eligible use percentage for the relevant project period were equal to its actual eligible use percentage.
+4	P4_content/Amount_F	Input_F		numeric	12	Amount F. CCUS development tax credits previously repaid, to the extent that it did not reduce tax payable in a previous tax year.
+4	P4_content/Line_405	Input_405	405	numeric	12	Line 405. Development credits recovery amount. Amount D minus amount E minus amount F. If negative, enter 0.
+4	P4_content/Amount_G	Input_G		numeric	12	Amount G. Total of all CCUS refurbishment tax credits for the current or previous tax years.
+4	P4_content/Amount_H	Input_H		numeric	12	Amount H. Amount that would be determined for amount G if the projected eligible use percentage for the relevant project period were equal to its actual eligible use percentage.
+4	P4_content/Amount_I	Input_I		numeric	12	Amount I. CCUS refurbishment tax credits previously repaid, to the extent that it did not reduce tax payable in a previous tax year.
+4	P4_content/Line_410	Input_410	410	numeric	12	Line 410. Refurbishment credits recovery amount. Amount G minus amount H minus amount I. If negative, enter 0.
+4	PageNumbers	CurrentPage		numeric		
+4	PageNumbers	PageCount		numeric		
+5	P4_contd_content/P4_table2/Row1	Cell1	415	choice		Line 415. Column 4A. CCA class number. Row 1.
+5	P4_contd_content/P4_table2/Row1	Cell2	420	choice		Line 420. Column 4B. Description of qualified CCUS expenditure. Select your option from the drop down menu. Row 1.
+5	P4_contd_content/P4_table2/Row1	Cell3	425	numeric	12	Line 425. Column 4C. CCUS ITC amount. Row 1.
+5	P4_contd_content/P4_table2/Row1	Cell4	430	numeric	12	Line 430. Column 4D. Proceeds of disposition or fair market value of property. Row 1.
+5	P4_contd_content/P4_table2/Row1	Cell5	435	numeric	12	Line 435. Column 4E. Capital cost. Row 1.
+5	P4_contd_content/P4_table2/Row1	Cell6	440	numeric	12	Line 440. Column 4F. Column 4C multiplied by column 4D divided by 4E. Row 1.
+5	P4_contd_content/P4_table2/Row1	Cell7	445	numeric	12	Line 445. Column 4G. CCUS development and refurbishment credits recovery amounts previously paid. Row 1.
+5	P4_contd_content/P4_table2/Row1	Cell8	450	numeric	12	Line 450. Column 4H. Column 4F minus column 4G. Row 1.
+5	P4_contd_content/P4_table2/Row2	Cell1	415	choice		Line 415. Column 4A. CCA class number. Row 2.
+5	P4_contd_content/P4_table2/Row2	Cell2	420	choice		Line 420. Column 4B. Description of qualified CCUS expenditure. Select your option from the drop down menu. Row 2.
+5	P4_contd_content/P4_table2/Row2	Cell3	425	numeric	12	Line 425. Column 4C. CCUS ITC amount. Row 2.
+5	P4_contd_content/P4_table2/Row2	Cell4	430	numeric	12	Line 430. Column 4D. Proceeds of disposition or fair market value of property. Row 2.
+5	P4_contd_content/P4_table2/Row2	Cell5	435	numeric	12	Line 435. Column 4E. Capital cost. Row 2.
+5	P4_contd_content/P4_table2/Row2	Cell6	440	numeric	12	Line 440. Column 4F. Column 4C multiplied by column 4D divided by 4E. Row 2.
+5	P4_contd_content/P4_table2/Row2	Cell7	445	numeric	12	Line 445. Column 4G. CCUS development and refurbishment credits recovery amounts previously paid. Row 2.
+5	P4_contd_content/P4_table2/Row2	Cell8	450	numeric	12	Line 450. Column 4H. Column 4F minus column 4G. Row 2.
+5	P4_contd_content/P4_table2/Row3	Cell1	415	choice		Line 415. Column 4A. CCA class number. Row 3.
+5	P4_contd_content/P4_table2/Row3	Cell2	420	choice		Line 420. Column 4B. Description of qualified CCUS expenditure. Select your option from the drop down menu. Row 3.
+5	P4_contd_content/P4_table2/Row3	Cell3	425	numeric	12	Line 425. Column 4C. CCUS ITC amount. Row 3.
+5	P4_contd_content/P4_table2/Row3	Cell4	430	numeric	12	Line 430. Column 4D. Proceeds of disposition or fair market value of property. Row 3.
+5	P4_contd_content/P4_table2/Row3	Cell5	435	numeric	12	Line 435. Column 4E. Capital cost. Row 3.
+5	P4_contd_content/P4_table2/Row3	Cell6	440	numeric	12	Line 440. Column 4F. Column 4C multiplied by column 4D divided by 4E. Row 3.
+5	P4_contd_content/P4_table2/Row3	Cell7	445	numeric	12	Line 445. Column 4G. CCUS development and refurbishment credits recovery amounts previously paid. Row 3.
+5	P4_contd_content/P4_table2/Row3	Cell8	450	numeric	12	Line 450. Column 4H. Column 4F minus column 4G. Row 3.
+5	P4_contd_content/P4_table2/Row4	Cell1	415	choice		Line 415. Column 4A. CCA class number. Row 4.
+5	P4_contd_content/P4_table2/Row4	Cell2	420	choice		Line 420. Column 4B. Description of qualified CCUS expenditure. Select your option from the drop down menu. Row 4.
+5	P4_contd_content/P4_table2/Row4	Cell3	425	numeric	12	Line 425. Column 4C. CCUS ITC amount. Row 4.
+5	P4_contd_content/P4_table2/Row4	Cell4	430	numeric	12	Line 430. Column 4D. Proceeds of disposition or fair market value of property. Row 4.
+5	P4_contd_content/P4_table2/Row4	Cell5	435	numeric	12	Line 435. Column 4E. Capital cost. Row 4.
+5	P4_contd_content/P4_table2/Row4	Cell6	440	numeric	12	Line 440. Column 4F. Column 4C multiplied by column 4D divided by 4E. Row 4.
+5	P4_contd_content/P4_table2/Row4	Cell7	445	numeric	12	Line 445. Column 4G. CCUS development and refurbishment credits recovery amounts previously paid. Row 4.
+5	P4_contd_content/P4_table2/Row4	Cell8	450	numeric	12	Line 450. Column 4H. Column 4F minus column 4G. Row 4.
+5	P4_contd_content/P4_table2/Row5	Cell1	415	choice		Line 415. Column 4A. CCA class number. Row 5.
+5	P4_contd_content/P4_table2/Row5	Cell2	420	choice		Line 420. Column 4B. Description of qualified CCUS expenditure. Select your option from the drop down menu. Row 5.
+5	P4_contd_content/P4_table2/Row5	Cell3	425	numeric	12	Line 425. Column 4C. CCUS ITC amount. Row 5.
+5	P4_contd_content/P4_table2/Row5	Cell4	430	numeric	12	Line 430. Column 4D. Proceeds of disposition or fair market value of property. Row 5.
+5	P4_contd_content/P4_table2/Row5	Cell5	435	numeric	12	Line 435. Column 4E. Capital cost. Row 5.
+5	P4_contd_content/P4_table2/Row5	Cell6	440	numeric	12	Line 440. Column 4F. Column 4C multiplied by column 4D divided by 4E. Row 5.
+5	P4_contd_content/P4_table2/Row5	Cell7	445	numeric	12	Line 445. Column 4G. CCUS development and refurbishment credits recovery amounts previously paid. Row 5.
+5	P4_contd_content/P4_table2/Row5	Cell8	450	numeric	12	Line 450. Column 4H. Column 4F minus column 4G. Row 5.
+5	P4_contd_content/Line_455	Input_455	455	numeric	12	Line 455. Development property disposition. Applicable amount from column 4H.
+5	P4_contd_content/Line_460	Input_460	460	numeric	12	Line 460. Refurbishment property disposition. Applicable amount from column 4H.
+5	P4_contd_content/Line_465	Input_465	465	numeric	12	Line 465. Part XII.7 tax allocated from partnerships. Amount from box 269 of each T5013 slip or from each letter.
+5	P4_contd_content/Amount_J	Input_J		numeric	12	Amount J. Total Part XII.7 tax payable. Total of lines 400, 405, 410, 455, 460, and 465. Enter amount J on line 726 of the T2 return.
+5	P5_content/P5_table/Row1	Cell1	500	text		Line 500. Column 5A. Partnership's name. Row 1.
+5	P5_content/P5_table/Row1	Cell2	505	text		Line 505. Column 5B. Partnership account number. Row 1.
+5	P5_content/P5_table/Row1	Cell3	510	numeric	12	Line 510. Column 5C. CCUS ITC allocated from partnership. Amount from box 245 of T5013 slip or from letter. Row 1.
+5	P5_content/P5_table/Row1	Cell4	515	numeric	12	Line 515. Column 5D. Labour requirements addition to tax allocated from partnership. Amount from box 246 of T5013 slip or from letter. Row 1.
+5	P5_content/P5_table/Row1	Cell5	520	numeric	12	Line 520. Column 5E. Part XII.7 tax allocated from partnership. Amount from box 269 of T5013 slip or from letter. Row 1.
+5	P5_content/P5_table/Row2	Cell1	500	text		Line 500. Column 5A. Partnership's name. Row 2.
+5	P5_content/P5_table/Row2	Cell2	505	text		Line 505. Column 5B. Partnership account number. Row 2.
+5	P5_content/P5_table/Row2	Cell3	510	numeric	12	Line 510. Column 5C. CCUS ITC allocated from partnership. Amount from box 245 of T5013 slip or from letter. Row 2.
+5	P5_content/P5_table/Row2	Cell4	515	numeric	12	Line 515. Column 5D. Labour requirements addition to tax allocated from partnership. Amount from box 246 of T5013 slip or from letter. Row 2.
+5	P5_content/P5_table/Row2	Cell5	520	numeric	12	Line 520. Column 5E. Part XII.7 tax allocated from partnership. Amount from box 269 of T5013 slip or from letter. Row 2.
+5	P5_content/P5_table/Row3	Cell1	500	text		Line 500. Column 5A. Partnership's name. Row 3.
+5	P5_content/P5_table/Row3	Cell2	505	text		Line 505. Column 5B. Partnership account number. Row 3.
+5	P5_content/P5_table/Row3	Cell3	510	numeric	12	Line 510. Column 5C. CCUS ITC allocated from partnership. Amount from box 245 of T5013 slip or from letter. Row 3.
+5	P5_content/P5_table/Row3	Cell4	515	numeric	12	Line 515. Column 5D. Labour requirements addition to tax allocated from partnership. Amount from box 246 of T5013 slip or from letter. Row 3.
+5	P5_content/P5_table/Row3	Cell5	520	numeric	12	Line 520. Column 5E. Part XII.7 tax allocated from partnership. Amount from box 269 of T5013 slip or from letter. Row 3.
+5	P5_content/P5_table/Row4	Cell1	500	text		Line 500. Column 5A. Partnership's name. Row 4.
+5	P5_content/P5_table/Row4	Cell2	505	text		Line 505. Column 5B. Partnership account number. Row 4.
+5	P5_content/P5_table/Row4	Cell3	510	numeric	12	Line 510. Column 5C. CCUS ITC allocated from partnership. Amount from box 245 of T5013 slip or from letter. Row 4.
+5	P5_content/P5_table/Row4	Cell4	515	numeric	12	Line 515. Column 5D. Labour requirements addition to tax allocated from partnership. Amount from box 246 of T5013 slip or from letter. Row 4.
+5	P5_content/P5_table/Row4	Cell5	520	numeric	12	Line 520. Column 5E. Part XII.7 tax allocated from partnership. Amount from box 269 of T5013 slip or from letter. Row 4.
+5	P5_content/P5_table/Row5	Cell1	500	text		Line 500. Column 5A. Partnership's name. Row 5.
+5	P5_content/P5_table/Row5	Cell2	505	text		Line 505. Column 5B. Partnership account number. Row 5.
+5	P5_content/P5_table/Row5	Cell3	510	numeric	12	Line 510. Column 5C. CCUS ITC allocated from partnership. Amount from box 245 of T5013 slip or from letter. Row 5.
+5	P5_content/P5_table/Row5	Cell4	515	numeric	12	Line 515. Column 5D. Labour requirements addition to tax allocated from partnership. Amount from box 246 of T5013 slip or from letter. Row 5.
+5	P5_content/P5_table/Row5	Cell5	520	numeric	12	Line 520. Column 5E. Part XII.7 tax allocated from partnership. Amount from box 269 of T5013 slip or from letter. Row 5.
+5	P5_content/P5_total	Input_550	550	numeric	12	Line 550. Total of column 5C.
+5	P5_content/P5_total	Input_555	555	numeric	12	Line 555. Total of column 5D.
+5	P5_content/P5_total	Input_560	560	numeric	12	Line 560. Total of column 5E.
+5	PageNumbers	CurrentPage		numeric		
+5	PageNumbers	PageCount		numeric		

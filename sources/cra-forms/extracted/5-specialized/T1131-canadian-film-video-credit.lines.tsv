@@ -1,0 +1,31 @@
+line	caption
+151	Name of person to contact for more information
+301	Title of production 302 Date principal photography began Year Month Day
+303	CAVCO reference number 304 CAVCO certificate number
+311	Is the production a Canadian co-production involving only qualified corporations?
+312	Is the production a treaty co-production?
+313	Is the production co-owned by a prescribed person?
+330	Were the activities of the corporation primarily the carrying on of a Canadian film or video production business through a permanent establishment in Canada?
+335	Was all or part of the corporation's taxable income exempt from Part I tax at any time in the tax year?
+340	Was the corporation at any time in the tax year controlled directly or indirectly in any way by one or more persons, all or part of whose taxable income was exempt from Part I tax?
+345	Was the corporation at any time in the tax year a prescribed labour-sponsored venture capital corporation?
+350	Is the production, or an interest in a person or partnership that directly or indirectly has an interest in the production, a tax shelter investment for purposes of section 143.2?
+651	The production commencement time, as defined in subsection 125.4(1) of the Income Tax Act, is the earliest of these dates: Year Month Day Year Month Day The date principal photography began, and
+652	i) the date the first script labour expenses were incurred
+653	ii) the date the production rights were acquired, and
+654	iii) two years before the date principal photography began
+421	Cumulative production cost as at the end of the tax year
+423	Total government and non-government assistance that the corporation has not repaid
+427	Qualified labour expenditures for all previous tax years
+430	Production cost limit (amount B minus line 427)
+601	Salary or wages paid that are directly attributable to the production
+603	individuals
+605	other taxable Canadian corporations
+606	taxable Canadian corporations (solely owned by an individual)
+607	partnerships carrying on business in Canada (for their members or employees)
+609	Labour expenditure transferred under a reimbursement agreement by the corporation, a wholly owned subsidiary, to the parent corporation that is a taxable Canadian corporation
+611	Labour expenditures for all previous tax years
+613	Qualified labour expenditures for all previous tax years
+615	Labour expenditure transferred under a reimbursement agreement by the parent corporation, that is a taxable Canadian corporation, to the corporation, a wholly owned subsidiary
+618	Labour expenditure for the tax year (amount D minus amount E)
+620	Canadian film or video production tax credit (amount F multiplied by 25%)

@@ -1,0 +1,20 @@
+line	caption
+151	Name of person to contact for more information
+304	CAVCO certificate number
+301	Title of production
+303	CAVCO reference number
+330	Were the activities of the corporation in Canada primarily the carrying on of a film or video production business or a film or video production services business through a permanent establishment in Canada?
+335	Was all or part of the corporation's taxable income exempt from Part I tax at any time in the tax year?
+340	Was the corporation at any time in the tax year controlled directly or indirectly in any manner whatever by one or more persons, all or part of whose taxable income was exempt from Part I tax?
+345	Was the corporation at any time in the tax year a prescribed labour-sponsored venture capital corporation?
+601	Salary or wages paid for services rendered in Canada and directly attributable to the production
+603	individuals resident in Canada
+605	other taxable Canadian corporations (for their employees who are resident in Canada)
+606	taxable Canadian corporations (solely owned by an individual resident in Canada)
+607	(for their members or employees who are resident in Canada)
+609	Canadian labour expenditure transferred under a reimbursement agreement by the corporation, a wholly owned subsidiary, to the parent corporation that is a taxable Canadian corporation
+611	Canadian labour expenditures for all previous tax years
+612	Total government and non-government assistance that the corporation has not repaid
+613	Qualified Canadian labour expenditures for all previous tax years
+618	Qualified Canadian labour expenditure (amount B minus amount C)
+620	Film or video production services tax credit (line 618 multiplied by 16%)

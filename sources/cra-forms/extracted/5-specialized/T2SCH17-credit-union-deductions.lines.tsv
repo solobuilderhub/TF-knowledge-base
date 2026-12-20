@@ -1,0 +1,13 @@
+line	caption
+305	Total allocations in proportion to borrowing
+315	Total bonus interest payments
+501	Taxable income for the tax year (from line 360 of the T2 Corporation Income Tax Return)
+601	4/3 × maximum cumulative reserve at the end of the tax year
+626	Amount on line 400, 405, 410 and 428 of the T2 return, whichever is the least
+701	Preferred-rate amount at the end of the previous tax year 1
+751	Preferred-rate amount transferred on amalgamation or wind-up
+801	Preferred-rate amount at the end of the tax year (amount 2E plus amount 2I)
+502	Taxable income for Manitoba for the tax year (amount 1A from Schedule 383, Manitoba Corporation Tax Calculation)
+602	4/3 × maximum cumulative reserve at the end of the tax year
+702	Preferred-rate amount at the end of the previous tax year
+752	Preferred-rate amount transferred on amalgamation or wind-up

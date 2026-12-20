@@ -1,0 +1,38 @@
+page	part	field	line	kind	digits	speak
+1		CorporationName		text		
+1		BusinessNumber		text		Business Number. 9 digits, 2 letters, and 4 digits.
+1	TaxYearEndDate	TaxYearEndDate_Comb		text		Tax year end. Year 4 digits. Month 2 digits. Day 2 digits.
+1	subPart1	P1_Line201Amount	201	numeric		Line 201. Reserves that were not deducted in computing income under Part 1 for the year.
+1	subPart1	P1_Line202Amount	202	numeric		Line 202. Long-term debt at the end of the year.
+1	subPart1	P1_Line203Amount	203	numeric		Line 203. Capital stock at the end of the year (or members' contributions if incorporated without share capital at the end of the year).
+1	subPart1	P1_Line204Amount	204	numeric		Line 204. Retained earnings at the end of the year.
+1	subPart1	P1_Line205Amount	205	numeric		Line 205. Contributed surplus at the end of the year.
+1	subPart1	P1_Line206Amount	206	numeric		Line 206. Any other surpluses at the end of the year.
+1	subPart1	P1_ASubtotalAmount		numeric		Amount A. Subtotal. Add lines 201 to 206. Instance 1.
+1	subPart1	P1_LineASubtotalAmount		numeric		Amount A. Subtotal. Instance 2.
+1	subPart1	P1_Line221Amount	221	numeric		Line 221. Deferred tax debit balance at the end of the year.
+1	subPart1	P1_Line222Amount	222	numeric		Line 222. Any deficit deducted in computing its shareholders' equity (including, for this purpose, the amount of any provision for redeeming preferred shares) at the end of the year.
+1	subPart1	P1_Line223Amount	223	numeric		Line 223. Any amount deducted under subsection 130.1(1) or 137(2) in computing income under Part 1 for the year, as long as the amount may reasonably be regarded as being included in any of the amounts determined at lines 201 to 206.
+1	subPart1	P1_BSubtotalAmount		numeric		Amount B. Subtotal. Add lines 221 to 223. Instance 1.
+1	subPart1	P1_LineBAmount		numeric		Amount B. Subtotal. Instance 2.
+1	subPart1	P1_Line290Amount	290	numeric		Line 290. Capital for the year. Amount A minus amount B. If negative, enter 0.
+1	subPart1_b	P1_Line301AmountI	301	numeric		Line 301. 10% of the bank's risk-weighted assets and exposures at the end of the year for the Canadian banking business, according to Office of the Superintendent of Financial Institutions risk-weighting guidelines, computed as if those guidelines applied.
+1	subPart1_b	P1_Line302AmountJ	302	numeric		Line 302. All amounts at the end of the year for the Canadian banking business that are not for a loss-protection facility respecting asset securitization and that the bank would deduct from its capital under Office of the Superintendent of Financial Institutions risk-based capital adequacy guidelines if it was listed in Schedule 2 to the Bank Act.
+1	subPart1_b	P1_Line390Amount	390	numeric		Line 390. Capital for the year. Line 301 plus line 302.
+2	subPart2	P2_Line401Amount	401	numeric		Line 401. The carrying value at the end of the year of all shares of the capital stock of related financial institutions.
+2	subPart2	P2_Line404Amount	404	numeric		Line 404. The carrying value at the end of the year of all long-term debts of related financial institutions.
+2	subPart2	P2_Line490Amount	490	numeric		Line 490. Investment allowance for the year. Line 401 plus line 404.
+2	subPart3	P3_AmountC		numeric		Amount C. Capital for the year. Amount from line 290 or 390 in part 1, whichever applies.
+2	subPart3	P3_AmountD		numeric		Amount D. Investment allowance for the year. Amount from line 490.
+2	subPart3	P3_Line500Amount	500	numeric		Line 500. Taxable capital for the year. Amount C minus amount D. If negative, enter 0.
+2	subPart4	P4_Line511Amount	511	numeric		Line 511. The total of all amounts each of which is the carrying value at the end of the year of an asset of the financial institution (other than property held by the institution primarily for the purpose of resale that was acquired by the financial institution, in the year or the preceding year, as a result of another person's default or anticipated default on a debt owed to the institution) that is tangible, or for civil law corporeal, property used in Canada.
+2	subPart4	P4_Line512Amount	512	numeric		Line 512. Where the financial institution has an interest in a partnership at the end of the year, its proportionate share of the total of all amounts, each of which is the carrying value of an asset of the partnership, that is tangible, or for civil law corporeal, property used in Canada.
+2	subPart4	P4_Amount500		numeric		Taxable capital for the year. Amount from line 500.
+2	subPart4	P4_Line611Amount	611	numeric		"Line 611. Canadian assets at year end. Note: The term ""Canadian assets"" is defined in Regulation 8600."
+2	subPart4	P4_Line612Amount	612	numeric		"Line 612. Total assets at year end. Note: The term ""total assets"" is defined in Regulation 8600."
+2	subPart4	P4_Line650Amount	650	numeric		Line 650. Line 500 multiplied by the result of line 611 divided by line 612.
+2	subPart4	P4_Line690Amount	690	numeric		Line 690. Taxable capital employed in Canada. Line 511 plus line 512 plus line 650.
+2	subPart5	P5_AmountE		numeric		Amount E. Taxable capital employed in Canada. Amount from line 690.
+2	subPart5	P5_AmountF		numeric		Amount F. $10,000,000.
+2	subPart5	P5_AmountG		numeric		Amount G. Excess. Amount E minus amount F. If negative, enter 0.
+2	subPart5	P5_AmountH		numeric		Amount H. Calculation for purposes of the small business deduction. Amount G multiplied by 0.00225. Enter this amount at line 415 of the T2 return.

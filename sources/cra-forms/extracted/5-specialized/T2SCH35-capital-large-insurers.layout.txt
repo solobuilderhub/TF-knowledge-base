@@ -1,0 +1,277 @@
+                    Taxable Capital Employed in Canada - Large Insurance Corporations                                                                                                                                                                                                                               Clear Data
+                                                   (2023 and later tax years)
+                                                                                                                                                                                                                                                                                                                     Schedule 35
+                                                                                                                                                                                                                                                                                                                        Code 2301
+                                                                                                                                                                                                                                                                                                                         Protected B
+
+                                                                                                                                                                                                                                                                                                                    when completed
+
+Corporation's name                                                         Business number                                                                                                                                                                                                                          Tax year-end
+
+                                                                                                                                                                                                                                   Year                                                                             Month Day
+
+· Use this schedule to determine if the total taxable capital employed in Canada of the insurance corporation and its related corporations is greater than
+
+   $10,000,000.
+
+· If the total taxable capital employed in Canada of the insurance corporation and its related corporations is greater than $10,000,000, file a completed
+
+   Schedule 35 with your T2 Corporation Income Tax Return no later than six months from the end of the tax year.
+
+· Unless otherwise stated, all legislative references are to the Income Tax Act or, where appropriate, the Income Tax Regulations.
+
+· The terms financial institution, long-term debt, and reserves are defined in subsection 181(1) of the Act, and the terms policyholders' liabilities and
+
+   contractual service margin are defined in subsection 138(12) of the Act.
+
+· Subsection 181(3) provides the basis to determine the carrying value of a corporation's assets or any other amount under Part I.3 for its capital, investment
+
+   allowance taxable capital, or taxable capital employed in Canada, or for a partnership in which it has an interest.
+
+   Part 1 - Capital
+
+                                  To be completed by an insurance corporation that was resident in Canada at any time in the year
+                                                           and carried on a life insurance business at any time in the year
+
+Add the following amounts at the end of the year:
+   Long-term debt . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 102
+   Capital stock (or members' contributions if an insurance corporation incorporated without 103
+   share capital) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+   Retained earnings . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 104
+   Contributed surplus . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 105
+   Any other surpluses . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 106
+   Accumulated other comprehensive income (AOCI) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 107
+   Policyholders' liabilities . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 108
+   90% of net contractual service margin (CSM) for groups of insurance contracts (other than in respect of segregated fund policies) (see note 1) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 109
+
+                              Subtotal (total of lines 102 to 109)                                                                                                                                                                                                                                                                1A
+
+Deduct the following amount:
+
+Any deficit deducted in computing its shareholders' equity (including, for this purpose, the amount of any provision for the redemption of preferred shares) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 122
+
+Capital for the year (amount 1A minus line 122) (if negative, enter "0") . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 190
+
+Note 1: The contractual service margin for groups of insurance contracts is reduced by the contractual service margin for groups of reinsurance contracts as
+           described in variables C and D of paragraph 181.3(3)(b).
+
+T2 SCH 35 E (23)              (Ce formulaire est disponible en français.)  Page 1 of 5
+                                                                                                                                                                                                Clear Data
+                                                                                                                                                                          Protected B when completed
+
+   Part 1 - Capital (continued)
+
+                                      To be completed by an insurance corporation that was resident in Canada at any time in the year
+                                                            and throughout the year did not carry on a life insurance business
+
+Add the following amounts at the end of the year:
+   Long-term debt . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 202
+   Capital stock (for a corporation incorporated without share capital, its members' contributions) 203
+   Retained earnings . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 204
+   Contributed surplus . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 205
+   Any other surpluses . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 206
+   Accumulated other comprehensive income (AOCI) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 207
+   Policyholders' liabilities . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 208
+
+90% of net contractual service margin (CSM) for a group of insurance contracts (other than in respect of segregated funds policies) (see note 2) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 209
+
+Reserves, net of reinsurance, except to the extent that they were deducted in computing income
+under Part I for the year or are reserves in respect of the CSM of a group of insurance contracts 210
+
+                  Subtotal (total of lines 202 to 210)                                                                                                                                                                            1B
+
+Deduct the following amount:
+   Any deficit deducted in computing its shareholders' equity (including, for this purpose, the amount of any provision for the
+   redemption of preferred shares) at the end of the year . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 222
+
+Capital for the year (amount 1B minus line 222) (if negative, enter "0") . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 290
+
+Note 2: The contractual service margin for groups of insurance contracts is reduced by the contractual service margin for groups of reinsurance contracts as
+           described in variables C and D of paragraph 181.3(3)(c).
+
+T2 SCH 35 E (23)                                                                                                                                                                                                                  Page 2 of 5
+                                                                                                                                                                                                                                                               Clear Data
+                                                                                                                                                                                                                                          Protected B when completed
+
+Part 1 - Capital (continued)
+
+                            To be completed by an insurance corporation that was a non-resident of Canada throughout the year
+                                                 and carried on an insurance business in Canada at any time in the year
+
+Surplus funds from operations, as adjusted (see note 3) . . . . . . . . . . . . 301
+
+The corporation's attributed surplus . . . . . . . . . . . . . . . . . . . . . . . . . . . . 302
+
+Line 301 or 302, whichever is greater . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                           1C
+
+Any other surpluses relating to insurance businesses carried on in Canada . . . . . . . . . . . . . . . . . . . 303
+
+Long-term debt that may reasonably be regarded as relating to insurance businesses carried on 304
+in Canada . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+                          Subtotal (amount 1C plus line 303 plus line 304)                                                                                                                                                                                              1D
+                                                                                                                                                                                                                                        
+Add the amount by which:
+                                                                                                                                                                                                                                                                      
+Reserves for the year (other than reserves for amounts payable out of segregated funds) that may
+reasonably be regarded as having been established for insurance businesses carried on in Canada (see note 4) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 331
+
+Exceed the total of the following amounts:
+
+Amounts included at line 331 above [other than a reserve described in
+subparagraph 138(3)(a)(i)] and deducted in computing income under 341
+Part I for the year . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Amounts included at line 331 above and deductible under
+subparagraph 138(3)(a)(i) in computing income under Part I for 342
+the year . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+                          Total deductions (line 341 plus line 342)                                                                                                                                                                       1E
+
+Difference (line 331 minus amount 1E) (if negative, enter "0") . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                      1F
+
+Capital for the year (amount 1D plus amount 1F) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 390
+
+Note 3: The amount, if any, by which the corporation's surplus funds derived from operations [as defined in subsection 138(12)] at the end of the year,
+           computed as if no tax were payable under Part I.3 or Part VI for the year, exceeds the total of all amounts, each of which is:
+
+           i) an amount on which it was required to pay, or would but for subsection 219(5.2) have been required to pay, tax under Part XIV for a preceding tax
+              year, except the portion, if any, of the amount on which tax was payable, or would have been payable, because of subparagraph 219(4)(a)(i.1); and
+
+           ii) an amount on which it was required to pay, or would but for subsection 219(5.2) have been required to pay, tax under subsection 219(5.1) for the
+              year because of the transfer of an insurance business to which subsection 138(11.5) or (11.92) has applied.
+
+Note 4: The amount at line 331 should be net of any amount recoverable through reinsurance, according to clause 181.3(3)(d)(iv)(F).
+
+   Part 2 - Investments allowance
+
+Add the carrying value at the end of the year of the following eligible investments of the insurance corporation that are non-segregated property within the
+meaning assigned by subsection 138(12):
+
+   All shares of the capital stock of related financial institutions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 401
+   All long-term debts of related financial institutions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 404
+Investment allowance for the year (line 401 plus line 404) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 490
+
+Notes
+   1) A share of the capital stock or long-term debt of another financial institution (including another insurance corporation) that is exempt from Part I.3 tax is to
+      be excluded from the value of any eligible investment determined above.
+   2) The eligible investments of the insurance corporation should include only those of related financial institutions that are resident in Canada or are using the
+      proceeds of the share or debt in a business carried on by the related financial institution through a permanent establishment in Canada.
+   3) In the case of an insurance corporation that was a non-resident of Canada throughout the year, its eligible investments should include only those used or
+      held by the corporation in the year in the course of carrying on an insurance business in Canada.
+
+     Part 3 - Taxable capital                                                                                                                                                                                                                                                      3A
+                                                                                                                                                                                                                                                                                   3B
+  Capital for the year (line 190, 290, or 390, whichever applies) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  Deduct: Investment allowance for the year (line 490) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                    Page 3 of 5
+  Taxable capital for the year (amount 3A minus amount 3B) (if negative, enter "0") . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 500
+T2 SCH 35 E (23)
+                                                                                                                                                                     Clear Data
+                                                                                                                                                Protected B when completed
+
+   Part 4 - Taxable capital employed in Canada
+
+The total of all amounts each of which is the carrying value at the end of the year of an asset (other than property held by the
+institution primarily for the purpose of resale that was acquired by the financial institution in the year or the preceding tax year as
+a consequence of another person's default, or anticipated default, for a debt owed to the institution) that is tangible, or for civil
+law corporeal, property used in Canada and that is non-segregated property within the meaning assigned by subsection 138(12) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 511
+
+Add:
+
+Where the insurance corporation has an interest in a partnership at the end of the year, its proportion of the total of all amounts,
+each of which is the carrying value of an asset of the partnership that is tangible, or for civil law corporeal, property used in Canada. This proportion is based on the financial institution's share of the partnership's income or loss for that period . . . . . . . . 512
+
+                                                                   Subtotal (line 511 plus line 512)                                                                                                                                                                                                        4A
+
+                  To be completed by an insurance corporation that was resident in Canada at any time in the year
+                                          and carried on a life insurance business at any time in the year
+
+Taxable capital for the year (from line 500) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Total of amounts described in subclause 181.3(1)(c)(ii)(A)(II) (total of column 5 from Table 1) . . . . . 521
+
+                              Subtotal (line 500 plus line 521)                                                                                 4B
+
+Total of amounts described in subclause 181.3(1)(c)(ii)(A)(III) (total of column 6 from Table 1) . . . . . 525
+
+                              Total (amount 4B minus line 525)                                                                                                                                                                                                                                              4C
+
+Canadian reserve liabilities at year-end . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 522
+Total reserve liabilities at year-end . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 523
+Total of amounts described in subclause 181.3(1)(c)(ii)(A)(V) (total of column 7 from Table 1) 524
+
+Proportion of capital over reserve liabilities (amount 4C × line 522) ÷ (line 523 + line 524) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 530
+
+Taxable capital employed in Canada (amount 4A plus line 530) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 590
+
+                  To be completed by an insurance corporation that was resident in Canada at any time in the
+                                year and throughout the year did not carry on a life insurance business
+
+Taxable capital for the year  × Canadian premiums for the year 611                                                                              = 650
+        (from line 500)
+                                        Total premiums for the year 612
+
+Taxable capital employed in Canada (amount 4A plus line 650) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 690
+
+                                 To be completed by an insurance corporation that was a non-resident of Canada throughout the year
+                                                      and carried on an insurance business in Canada at any time in the year
+
+Taxable capital employed in Canada (amount 4A plus line 500) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 790
+
+Part 5 - Calculation for purposes of the small business deduction
+
+This part is applicable to corporations that are not associated in the current year, but were associated in the prior year
+
+Taxable capital employed in Canada (line 590, 690, or 790, whichever applies) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5A
+
+Deduct: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . $10,000,000 5B
+
+                              Excess (amount 5A minus amount 5B) (if negative, enter "0")                                                                                                                                                                                                                   5C
+
+Calculation for purposes of the small business deduction (amount 5C × 0.00225) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5D
+
+Enter this amount at line 415 of the T2 return.
+
+T2 SCH 35 E (23)                                                                                                                                                                                                                                                                                            Page 4 of 5
+                                                                                                                                                                                     Clear Data
+                                                                                                                                                                Protected B when completed
+
+Complete the following tables to determine the amounts to use in Part 4, on page 4 to calculate the taxable capital employed in Canada of a Canadian resident corporation that carried on a life insurance business
+(see note 5).
+
+Table 1                                              2                                3                           4                         5                         6                           7
+                                    Capital of foreign insurance     Capital stock and long-term    Any additional surplus    Amounts to be included    Amounts to be included     Reserve liabilities of the
+                         1          subsidiary per variable A of   debt invested in the subsidiary
+               Name of foreign                                                                        contributed into the           in subclause              in subclause              subsidiary per
+            insurance subsidiary         Regulation 8605(1)                 per variable H of             subsidiary per        181.3(1)(c)(ii)(A)(II)   181.3(1)(c)(ii)(A)(III))   Regulation 8605(3) to
+                                    (from column 10 in Table 2)   Regulation 8605(1) (see note 6)
+                                                                                                    variable I of Regulation   Columns 2 - (3 + 4)       Columns (3 + 4) - 2             be included in
+                                                                  Capital stock Long-term debt                8605(1)                                                                       subclause
+                                                                                                                                     (see note 7)              (see note 7)
+                                                                                                                                                                                     181.3(1)(c)(ii)(A)(V)
+                                                                                                                                                                                          (see note 8)
+
+                                                                                                    Totals
+
+                                                                                                                              (enter on page 4)         (enter on page 4)          (enter on page 4)
+
+Table 2 (see note 9)                      2             3              4              5                     6                          7                 8                9                  10
+                                    Long-term  Capital stock or   Retained  90% of net CSM          Policyholders'                  AOCI,            Subtotal   Deficit deducted          Capital
+                          1                                       earnings                                                       contributed                                         Columns 8 - 9
+                 Name of foreign       debt       members'                   (see note 10)             Liabilities            surplus and any  Columns 2 + 3 +    in computing     Enter in column 2
+              insurance subsidiary              contributions                                                                  other surplus    4 + 5 + 6 + 7    shareholder's      in table 1 above
+
+                                                                                                                                                                      equity
+
+Note 5: Do not use the equity or consolidation method of accounting. Unless otherwise noted, amounts are those the foreign insurance subsidiary would report if it were to prepare financial statements in
+           accordance with Generally Accepted Accounting Principles (GAAP) or International Financial Reporting Standards (IFRS).
+
+Note 6: Include, in column 3 of table 1, the carrying value to its owner of the share of capital stock or long-term debt.
+Note 7: The amount in column 5 and column 6 of table 1, for each subsidiary, cannot be less than zero.
+Note 8: The amounts in column 7 of table 1 are those the foreign insurance subsidiary would report for its last tax year if it had to report to the Office of the Superintendent of Financial Institutions (OSFI).
+Note 9: The amounts in Table 2 refer to amounts determined at the subsidiary's last tax year. The terms foreign insurance subsidiary and subsidiary are defined in Regulation 8605(4).
+Note 10:The amount in column 5 of Table 2 refers to 90% of the CSM at the end of the subsidiary's last tax year for groups of insurance contracts reduced by 90% of the CSM for groups of reinsurance contracts
+
+           (other than segregated fund policies) at the end of the subsidiary's last tax year (variables E and F of Regulation 8605(1)).
+
+T2 SCH 35 E (23)                                                                                                                                                                   Page 5 of 5
+

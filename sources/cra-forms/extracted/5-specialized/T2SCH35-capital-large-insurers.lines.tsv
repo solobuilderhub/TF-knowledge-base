@@ -1,0 +1,40 @@
+line	caption
+102	Long-term debt
+104	Retained earnings
+105	Contributed surplus
+106	Any other surpluses
+107	Accumulated other comprehensive income (AOCI)
+108	Policyholders' liabilities
+109	90% of net contractual service margin (CSM) for groups of insurance contracts (other than in respect of segregated fund policies) (see note 1)
+122	Any deficit deducted in computing its shareholders' equity (including, for this purpose, the amount of any provision for the redemption of preferred shares)
+190	Capital for the year (amount 1A minus line 122) (if negative, enter "0")
+202	Long-term debt
+204	Retained earnings
+205	Contributed surplus
+206	Any other surpluses
+207	Accumulated other comprehensive income (AOCI)
+208	Policyholders' liabilities
+209	90% of net contractual service margin (CSM) for a group of insurance contracts (other than in respect of segregated funds policies) (see note 2)
+222	Any deficit deducted in computing its shareholders' equity (including, for this purpose, the amount of any provision for the redemption of preferred shares) at the end of the year
+290	Capital for the year (amount 1B minus line 222) (if negative, enter "0")
+301	Surplus funds from operations, as adjusted (see note 3)
+302	The corporation's attributed surplus
+303	Any other surpluses relating to insurance businesses carried on in Canada
+331	Reserves for the year (other than reserves for amounts payable out of segregated funds) that may reasonably be regarded as having been established for insurance businesses carried on in Canada (see note 4)
+390	Capital for the year (amount 1D plus amount 1F)
+401	All shares of the capital stock of related financial institutions
+404	All long-term debts of related financial institutions
+490	Investment allowance for the year (line 401 plus line 404)
+500	Taxable capital for the year (amount 3A minus amount 3B) (if negative, enter "0")
+511	The total of all amounts each of which is the carrying value at the end of the year of an asset (other than property held by the institution primarily for the purpose of resale that was acquired by the financial institution in the year or the preceding tax year as a consequence of another person's default, or anticipated default, for a debt owed to the institution) that is tangible, or for civil law corporeal, property used in Canada and that is non-segregated property within the meaning assigned by subsection 138(12)
+512	Where the insurance corporation has an interest in a partnership at the end of the year, its proportion of the total of all amounts, each of which is the carrying value of an asset of the partnership that is tangible, or for civil law corporeal, property used in Canada. This proportion is based on the financial institution's share of the partnership's income or loss for that period
+521	Total of amounts described in subclause 181.3(1)(c)(ii)(A)(II) (total of column 5 from Table 1)
+525	Total of amounts described in subclause 181.3(1)(c)(ii)(A)(III) (total of column 6 from Table 1)
+522	Canadian reserve liabilities at year-end
+523	Total reserve liabilities at year-end
+524	Total of amounts described in subclause 181.3(1)(c)(ii)(A)(V) (total of column 7 from Table 1)
+530	Proportion of capital over reserve liabilities (amount 4C × line 522) ÷ (line 523 + line 524)
+590	Taxable capital employed in Canada (amount 4A plus line 530)
+612	Total premiums for the year
+690	Taxable capital employed in Canada (amount 4A plus line 650)
+790	Taxable capital employed in Canada (amount 4A plus line 500)

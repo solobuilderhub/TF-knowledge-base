@@ -1,0 +1,137 @@
+Corporation's name                        Credit Union Deductions                                                        Clear Data
+                                          (2022 and later tax years)                                                         Schedule 17
+                                                                                                                                Code 2201
+                                                                                 Business number                              Protected B
+
+                                                                                                                         when completed
+
+                                                                                                                   Tax year-end
+                                                                                                               Year Month Day
+
+· If you are a credit union, use this schedule to calculate:
+ - the deduction from income for bonus interest payments and payments for allocations in proportion to borrowing under subsection 137(2)
+ - the preferred-rate amount under subsection 137(4.3) for provincial income tax purposes in British Columbia or Ontario
+ - the preferred-rate amount for Manitoba under subsection 7(4.2) of the Manitoba Income Tax Act
+
+· All legislative references are to the federal Income Tax Act, unless otherwise stated
+· The expressions allocation in proportion to borrowing, bonus interest payment, and maximum cumulative reserve are defined in subsection 137(6)
+· You can deduct bonus interest payments and payments for allocations in proportion to borrowing, if:
+
+ - the payments are made to the credit union's members within the tax year, or within the following 12 months
+ - the payments were not deductible under subsection 137(2) in calculating the income of the credit union for the previous tax year
+· For more information, see Guide T4012, T2 Corporation - Income Tax Guide
+· If you need more space, attach additional copies of this schedule
+
+     Part 1 - Deduction for the tax year
+
+Interest payable by all members of class  Amount of money borrowed by all members of class        Allocation in proportion to borrowing
+                       100                                                200                                          300
+
+                                          Total allocations in proportion to borrowing 305
+
+Interest payable to all members of class  Amount of money on deposit by all members of class      Bonus interest payments
+                       110                                                 210                                  310
+
+                                          Total bonus interest payments 315
+
+                                          Total (line 305 plus line 315)                                                                 1A
+
+Enter amount 1A on line 315 of Schedule 1, Net Income (Loss) for Income Tax Purposes.
+
+T2 SCH 17 E (22)                          (Ce formulaire est disponible en français.)             Page 1 of 3
+                                                                                                                                                                                 Clear Data
+                                                                                                                                                            Protected B when completed
+
+Part 2 - Ontario and British Columbia
+
+Complete this portion if you have a permanent establishment in Ontario or British Columbia
+
+Taxable income for the tax year (from line 360 of the T2 Corporation Income Tax Return) . . . . . . . . . . . . . . . . . . . . . . . . . . 501
+
+4/3 × maximum cumulative reserve at the end of the tax year . . . . . . . . . . . . . . . . . . . . . . . . . 601
+
+Preferred-rate amount at the end of the previous tax year, including any transfers (amount 2E) . . . . . .                                                  2A
+
+                  Total (line 601 minus amount 2A, if negative, enter "0")                                                                                                        2B
+
+Line 501 or amount 2B, whichever is less . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  2C
+
+Enter amount 2C at amount 4A of Schedule 500, Ontario Corporation Tax Calculation, or at amount 1F of Schedule 427, British Columbia
+Corporation Tax Calculation.
+
+Amount on line 400, 405, 410 and 428 of the T2 return, whichever is the least . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 626
+
+                                       Total (amount 2C minus line 626, if negative, enter "0")                                                                                   2D
+
+Amount 2D         × 19% . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . = 651
+
+Preferred-rate amount at the end of the previous tax year 1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 701
+
+Preferred-rate amount transferred on amalgamation or wind-up. . . . . . . . . . . . . . . . . . . . . . . . . . . 751
+
+                                       Subtotal (line 701 plus line 751)                                                                                                          2E
+
+Small business deduction for the tax year (line 430 of the T2 return) . . . . . . . . . . . . . . . . . . . . . . . . . . .                                 2F
+
+Line 651 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  2G
+
+                                       Total (amount 2F plus amount 2G)                                                                                     2H
+
+Amount 2H         ÷ 19% . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . =                                                               2I
+
+Preferred-rate amount at the end of the tax year (amount 2E plus amount 2I) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 801
+
+1 Your preferred-rate amount at the end of the previous tax year is the amount from line 801 of Schedule 17 from the previous tax year or nil if this is your
+  first year after incorporation.
+
+T2 SCH 17 E (22)                                                                                                                                                                  Page 2 of 3
+                                                                                                                                                                             Clear Data
+                                                                                                                                                        Protected B when completed
+
+Part 3 - Manitoba
+
+Complete this portion if you have a permanent establishment in Manitoba
+
+Taxable income for Manitoba for the tax year (amount 1A from Schedule 383, Manitoba Corporation Tax Calculation) . . . . 502
+
+4/3 × maximum cumulative reserve at the end of the tax year. . . . . . . . . . . . . . . . . . . . . . 602
+
+Preferred-rate amount at the end of the previous tax year, including                                                                                3A
+
+any transfers (amount 3K) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+                   Total (line 602 minus amount 3A, if negative, enter "0")                                                                                                       3B
+
+Line 502 or amount 3B, whichever is less . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  3C
+
+Amount 1E from Schedule 383 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3D
+
+                                                                      Total (amount 3C minus amount 3D, if negative, enter "0")                                                   3E
+
+Amount 3E          × Number of days in the tax year in 2021              × 40% =                                                                    3F
+
+                   Number of days in the tax year
+
+Amount 3E          × Number of days in the tax year in 2022              × 20% =                                                                    3G
+
+                   Number of days in the tax year
+
+                   Total (amount 3F plus amount 3G)                                                                                                                               3H
+
+Amount 3H          × 12% . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      = 652
+
+Enter amount from line 652 at amount 2B of Schedule 383, Manitoba Corporation Tax Calculation.
+
+Preferred-rate amount at the end of the previous tax year . . . . . . . . . . . . . . . . . . . . . . . . . 702
+
+Preferred-rate amount transferred on amalgamation or wind-up. . . . . . . . . . . . . . . . . . . . . 752
+
+                   Subtotal (line 702 plus line 752)                                                                                                3I
+
+Amount 1F from Schedule 383 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                   3J
+Amount 3H . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       3K
+Preferred-rate amount at the end of the tax year (total of amounts 3I, 3J and 3K) . . . . . . . . .
+                                                                                                                                                     802
+
+T2 SCH 17 E (22)                                                                                                                                                                  Page 3 of 3
+

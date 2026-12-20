@@ -1,0 +1,706 @@
+page	part	field	line	kind	digits	speak
+1	Business_Info	Corp_Nm		text		Corporation's name.
+1	Business_Info	BN		text		Business number. 9 digits, 2 letters, and 4 digits.
+1	Business_Info/DateYYYYMMDD_Comb_BordersAll	DateYYYYMMDD_Comb		text		Tax year-end. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+1	P1-Frm_sf/P1_table/P1_table_row1	cell3	101	numeric	13	Line 101. Net comprehensive income, loss, for the year, as reported to the relevant authority. Line 275.
+1	P1-Frm_sf/P1_table/P1_table_row3	cell3	102	numeric	13	Line 102. Net investment return as filed. Line 390.
+1	P1-Frm_sf/P1_table/P1_table_row4	cell4	103	numeric	13	Line 103. Net investment return per tax. Line 470.
+1	P1-Frm_sf/P1_table/P1_table_row6	cell3	104	numeric	13	Line 104. Change in policy reserves – accounting. Line 530.
+1	P1-Frm_sf/P1_table/P1_table_row7	cell3	105	numeric	13	Line 105. Change in policy reserves – tax. Line 560.
+1	P1-Frm_sf/P1_table/P1_table_row9	cell3	106	numeric	13	Line 106. Transition year income inclusion or deduction. Line 481 or line 482.
+1	P1-Frm_sf/P1_table/P1_table_row10	cell3	107	numeric	13	Line 107. Transition year income inclusion or deduction reversal. Line 483 or line 484.
+1	P1-Frm_sf/P1_table/P1_table_row12	cell3	108	numeric	13	Line 108. Net income, loss, from carrying on insurance business before extraordinary items. Sum of line 101 to line 107.
+1	P1-Frm_sf/P1_table/P1_table_row14	cell3	109	numeric	13	Line 109. Extraordinary items.
+1	P1-Frm_sf/P1_table/P1_table_row16	cell3	110	numeric	13	Line 110. Net income, loss, after extraordinary items. Line 108 plus line 109. Enter this amount as amount A on schedule 1.
+1	PageNumbers	CurrentPage		numeric		
+1	PageNumbers	PageCount		numeric		
+2	P2-frm_sf/P2_table/P2_table_row2	cell3	111	numeric	13	Line 111. Column 1. Total. Cash and cash equivalents.
+2	P2-frm_sf/P2_table/P2_table_row2	cell5	181	numeric	13	Line 181. Column 2. In Canada. Cash and cash equivalents.
+2	P2-frm_sf/P2_table/P2_table_row3	cell3	112	numeric	13	Line 112. Column 1. Total. Accrued investment income.
+2	P2-frm_sf/P2_table/P2_table_row3	cell5	182	numeric	13	Line 182. Column 2. In Canada. Accrued investment income.
+2	P2-frm_sf/P2_table/P2_table_row4	cell3	113	numeric	13	Line 113. Column 1. Total. Current tax assets.
+2	P2-frm_sf/P2_table/P2_table_row4	cell5	183	numeric	13	Line 183. Column 2. In Canada. Current tax assets.
+2	P2-frm_sf/P2_table/P2_table_row5	cell3	114	numeric	13	Line 114. Column 1. Total. Assets held for sale.
+2	P2-frm_sf/P2_table/P2_table_row5	cell5	184	numeric	13	Line 184. Column 2. In Canada. Assets held for sale.
+2	P2-frm_sf/P2_table/P2_table_row6	cell3	115	numeric	13	Line 115. Column 1. Total. Asset for insurance acquisition cash flows.
+2	P2-frm_sf/P2_table/P2_table_row6	cell5	185	numeric	13	Line 185. Column 2. In Canada. Asset for insurance acquisition cash flows.
+2	P2-frm_sf/P2_table/P2_table_row7	cell3	116	numeric	13	Line 116. Column 1. Total. Investments.
+2	P2-frm_sf/P2_table/P2_table_row7	cell5	186	numeric	13	Line 186. Column 2. In Canada. Investments.
+2	P2-frm_sf/P2_table/P2_table_row8	cell3	117	numeric	13	Line 117. Column 1. Total. Equity accounted investees.
+2	P2-frm_sf/P2_table/P2_table_row8	cell5	187	numeric	13	Line 187. Column 2. In Canada. Equity accounted investees.
+2	P2-frm_sf/P2_table/P2_table_row9	cell3	118	numeric	13	Line 118. Column 1. Total. Financial instrument derivative assets.
+2	P2-frm_sf/P2_table/P2_table_row9	cell5	188	numeric	13	Line 188. Column 2. In Canada. Financial instrument derivative assets.
+2	P2-frm_sf/P2_table/P2_table_row10	cell3	119	numeric	13	Line 119. Column 1. Total. Insurance contract assets.
+2	P2-frm_sf/P2_table/P2_table_row10	cell5	189	numeric	13	Line 189. Column 2. In Canada. Insurance contract assets.
+2	P2-frm_sf/P2_table/P2_table_row11	cell3	120	numeric	13	Line 120. Column 1. Total. Reinsurance contract held assets.
+2	P2-frm_sf/P2_table/P2_table_row11	cell5	190	numeric	13	Line 190. Column 2. In Canada. Reinsurance contract held assets.
+2	P2-frm_sf/P2_table/P2_table_row12	cell3	121	numeric	13	Line 121. Column 1. Total. Investment properties.
+2	P2-frm_sf/P2_table/P2_table_row12	cell5	191	numeric	13	Line 191. Column 2. In Canada. Investment properties.
+2	P2-frm_sf/P2_table/P2_table_row13	cell3	122	numeric	13	Line 122. Column 1. Total. Property and equipment.
+2	P2-frm_sf/P2_table/P2_table_row13	cell5	192	numeric	13	Line 192. Column 2. In Canada. Property and equipment.
+2	P2-frm_sf/P2_table/P2_table_row14	cell3	123	numeric	13	Line 123. Column 1. Total. Intangible assets.
+2	P2-frm_sf/P2_table/P2_table_row14	cell5	193	numeric	13	Line 193. Column 2. In Canada. Intangible assets.
+2	P2-frm_sf/P2_table/P2_table_row15	cell3	124	numeric	13	Line 124. Column 1. Total. Goodwill.
+2	P2-frm_sf/P2_table/P2_table_row15	cell5	194	numeric	13	Line 194. Column 2. In Canada. Goodwill.
+2	P2-frm_sf/P2_table/P2_table_row16	cell3	125	numeric	13	Line 125. Column 1. Total. Defined benefit pension plan.
+2	P2-frm_sf/P2_table/P2_table_row16	cell5	195	numeric	13	Line 195. Column 2. In Canada. Defined benefit pension plan.
+2	P2-frm_sf/P2_table/P2_table_row17	cell3	126	numeric	13	Line 126. Column 1. Total. Segregated funds net assets.
+2	P2-frm_sf/P2_table/P2_table_row17	cell5	196	numeric	13	Line 196. Column 2. In Canada. Segregated funds net assets.
+2	P2-frm_sf/P2_table/P2_table_row18	cell3	127	numeric	13	Line 127. Column 1. Total. Deferred tax assets.
+2	P2-frm_sf/P2_table/P2_table_row18	cell5	197	numeric	13	Line 197. Column 2. In Canada. Deferred tax assets.
+2	P2-frm_sf/P2_table/P2_table_row19	cell3	129	numeric	13	Line 129. Column 1. Total. Other.
+2	P2-frm_sf/P2_table/P2_table_row19	cell5	199	numeric	13	Line 199. Column 2. In Canada. Other.
+2	P2-frm_sf/P2_table/P2_table_row20	cell3	130	numeric	13	Line 130. Column 1. Total. Total assets. Sum of line 111 to line 129 in column 1.
+2	P2-frm_sf/P2_table/P2_table_row20	cell5	200	numeric	13	Line 200. Column 2. In Canada. Total assets. Sum of line 181 to line 199 in column 2.
+2	P2-frm_sf/P2_table/P2_table_row22	cell3	131	numeric	13	Line 131. Column 1. Total. Provisions, accruals and other liabilities.
+2	P2-frm_sf/P2_table/P2_table_row22	cell5	201	numeric	13	Line 201. Column 2. In Canada. Provisions, accruals and other liabilities.
+2	P2-frm_sf/P2_table/P2_table_row23	cell3	132	numeric	13	Line 132. Column 1. Total. Liabilities held for sale.
+2	P2-frm_sf/P2_table/P2_table_row23	cell5	202	numeric	13	Line 202. Column 2. In Canada. Liabilities held for sale.
+2	P2-frm_sf/P2_table/P2_table_row24	cell3	133	numeric	13	Line 133. Column 1. Total. Current tax liabilities.
+2	P2-frm_sf/P2_table/P2_table_row24	cell5	203	numeric	13	Line 203. Column 2. In Canada. Current tax liabilities.
+2	P2-frm_sf/P2_table/P2_table_row25	cell3	134	numeric	13	Line 134. Column 1. Total. Encumbrances on real estate and mortgage loans.
+2	P2-frm_sf/P2_table/P2_table_row25	cell5	204	numeric	13	Line 204. Column 2. In Canada. Encumbrances on real estate and mortgage loans.
+2	P2-frm_sf/P2_table/P2_table_row26	cell3	135	numeric	13	Line 135. Column 1. Total. Financial instrument derivative liabilities.
+2	P2-frm_sf/P2_table/P2_table_row26	cell5	205	numeric	13	Line 205. Column 2. In Canada. Financial instrument derivative liabilities.
+2	P2-frm_sf/P2_table/P2_table_row28	cell3	137	numeric	13	Line 137. Column 1. Total. Insurance contract liabilities – excluding segregated funds net liabilities.
+2	P2-frm_sf/P2_table/P2_table_row28	cell5	207	numeric	13	Line 207. Column 2. In Canada. Insurance contract liabilities – excluding segregated funds net liabilities.
+2	P2-frm_sf/P2_table/P2_table_row29	cell3	138	numeric	13	Line 138. Column 1. Total. Insurance contract liabilities – segregated fund guarantees.
+2	P2-frm_sf/P2_table/P2_table_row29	cell5	208	numeric	13	Line 208. Column 2. In Canada. Insurance contract liabilities – segregated fund guarantees.
+2	P2-frm_sf/P2_table/P2_table_row30	cell3	139	numeric	13	Line 139. Column 1. Total. Insurance contract liabilities – segregated funds net liabilities.
+2	P2-frm_sf/P2_table/P2_table_row30	cell5	209	numeric	13	Line 209. Column 2. In Canada. Insurance contract liabilities – segregated funds net liabilities.
+2	P2-frm_sf/P2_table/P2_table_row32	cell3	141	numeric	13	Line 141. Column 1. Total. Reinsurance contract held liabilities – excluding segregated funds net liabilities.
+2	P2-frm_sf/P2_table/P2_table_row32	cell5	211	numeric	13	Line 211. Column 2. In Canada. Reinsurance contract held liabilities – excluding segregated funds net liabilities.
+2	P2-frm_sf/P2_table/P2_table_row33	cell3	142	numeric	13	Line 142. Column 1. Total. Reinsurance contract held liabilities – segregated fund guarantees.
+2	P2-frm_sf/P2_table/P2_table_row33	cell5	212	numeric	13	Line 212. Column 2. In Canada. Reinsurance contract held liabilities – segregated fund guarantees.
+2	P2-frm_sf/P2_table/P2_table_row34	cell3	143	numeric	13	Line 143. Column 1. Total. Reinsurance contract held liabilities – segregated funds net liabilities.
+2	P2-frm_sf/P2_table/P2_table_row34	cell5	213	numeric	13	Line 213. Column 2. In Canada. Reinsurance contract held liabilities – segregated funds net liabilities.
+2	P2-frm_sf/P2_table/P2_table_row35	cell3	145	numeric	13	Line 145. Column 1. Total. Trust and banking deposits.
+2	P2-frm_sf/P2_table/P2_table_row35	cell5	215	numeric	13	Line 215. Column 2. In Canada. Trust and banking deposits.
+2	P2-frm_sf/P2_table/P2_table_row36	cell3	146	numeric	13	Line 146. Column 1. Total. Other.
+2	P2-frm_sf/P2_table/P2_table_row36	cell5	216	numeric	13	Line 216. Column 2. In Canada. Other.
+2	P2-frm_sf/P2_table/P2_table_row37	cell3	147	numeric	13	Line 147. Column 1. Total. Defined benefit pension plan.
+2	P2-frm_sf/P2_table/P2_table_row37	cell5	217	numeric	13	Line 217. Column 2. In Canada. Defined benefit pension plan.
+2	P2-frm_sf/P2_table/P2_table_row38	cell3	148	numeric	13	Line 148. Column 1. Total. Employment benefits, not including amounts on line 147.
+2	P2-frm_sf/P2_table/P2_table_row38	cell5	218	numeric	13	Line 218. Column 2. In Canada. Employment benefits, not including amounts on line 217.
+2	P2-frm_sf/P2_table/P2_table_row39	cell3	149	numeric	13	Line 149. Column 1. Total. Subordinated debt.
+2	P2-frm_sf/P2_table/P2_table_row39	cell5	219	numeric	13	Line 219. Column 2. In Canada. Subordinated debt.
+2	P2-frm_sf/P2_table/P2_table_row40	cell3	150	numeric	13	Line 150. Column 1. Total. Preferred shares – debt.
+2	P2-frm_sf/P2_table/P2_table_row40	cell5	220	numeric	13	Line 220. Column 2. In Canada. Preferred shares – debt.
+2	P2-frm_sf/P2_table/P2_table_row41	cell3	151	numeric	13	Line 151. Column 1. Total. Deferred tax liabilities.
+2	P2-frm_sf/P2_table/P2_table_row41	cell5	221	numeric	13	Line 221. Column 2. In Canada. Deferred tax liabilities.
+2	P2-frm_sf/P2_table/P2_table_row43	cell3	153	numeric	13	Line 153. Column 1. Total. Investment contract liabilities – excluding segregated funds net liabilities.
+2	P2-frm_sf/P2_table/P2_table_row43	cell5	223	numeric	13	Line 223. Column 2. In Canada. Investment contract liabilities – excluding segregated funds net liabilities.
+2	P2-frm_sf/P2_table/P2_table_row44	cell3	154	numeric	13	Line 154. Column 1. Total. Investment contract liabilities – segregated funds net liabilities.
+2	P2-frm_sf/P2_table/P2_table_row44	cell5	224	numeric	13	Line 224. Column 2. In Canada. Investment contract liabilities – segregated funds net liabilities.
+2	P2-frm_sf/P2_table/P2_table_row46	cell3	156	numeric	13	Line 156. Column 1. Total. Residual interest, non-stock.
+2	P2-frm_sf/P2_table/P2_table_row46	cell5	226	numeric	13	Line 226. Column 2. In Canada. Residual interest, non-stock.
+2	P2-frm_sf/P2_table/P2_table_row47	cell3	157	numeric	13	Line 157. Column 1. Total. Participating account.
+2	P2-frm_sf/P2_table/P2_table_row47	cell5	227	numeric	13	Line 227. Column 2. In Canada. Participating account.
+2	P2-frm_sf/P2_table/P2_table_row48	cell3	158	numeric	13	Line 158. Column 1. Total. Non-participating account, non-stock.
+2	P2-frm_sf/P2_table/P2_table_row48	cell5	228	numeric	13	Line 228. Column 2. In Canada. Non-participating account, non-stock.
+2	P2-frm_sf/P2_table/P2_table_row49	cell3	160	numeric	13	Line 160. Column 1. Total. Total liabilities. Sum of line 131 to line 158 in column 1.
+2	P2-frm_sf/P2_table/P2_table_row49	cell5	230	numeric	13	Line 230. Column 2. In Canada. Total liabilities. Sum of line 201 to line 228 in column 2.
+2	PageNumbers	CurrentPage		numeric		
+2	PageNumbers	PageCount		numeric		
+3	P2-frm_sf/P2_table/P3_table_row4	cell3	161	numeric	13	Line 161. Column 1. Total. Residual interest, non-stock.
+3	P2-frm_sf/P2_table/P3_table_row4	cell5	231	numeric	13	Line 231. Column 2. In Canada. Residual interest, non-stock.
+3	P2-frm_sf/P2_table/P3_table_row5	cell3	162	numeric	13	Line 162. Column 1. Total. Participating account.
+3	P2-frm_sf/P2_table/P3_table_row5	cell5	232	numeric	13	Line 232. Column 2. In Canada. Participating account.
+3	P2-frm_sf/P2_table/P3_table_row6	cell3	163	numeric	13	Line 163. Column 1. Total. Participating account – accumulated OCI, loss.
+3	P2-frm_sf/P2_table/P3_table_row6	cell5	233	numeric	13	Line 233. Column 2. In Canada. Participating account – accumulated OCI, loss.
+3	P2-frm_sf/P2_table/P3_table_row7	cell3	164	numeric	13	Line 164. Column 1. Total. Non-participating account.
+3	P2-frm_sf/P2_table/P3_table_row7	cell5	234	numeric	13	Line 234. Column 2. In Canada. Non-participating account.
+3	P2-frm_sf/P2_table/P3_table_row8	cell3	165	numeric	13	Line 165. Column 1. Total. Non-participating account – accumulated OCI, loss.
+3	P2-frm_sf/P2_table/P3_table_row8	cell5	235	numeric	13	Line 235. Column 2. In Canada. Non-participating account – accumulated OCI, loss.
+3	P2-frm_sf/P2_table/P3_table_row10	cell3	167	numeric	13	Line 167. Column 1. Total. Common shares.
+3	P2-frm_sf/P2_table/P3_table_row10	cell5	237	numeric	13	Line 237. Column 2. In Canada. Common shares.
+3	P2-frm_sf/P2_table/P3_table_row11	cell3	168	numeric	13	Line 168. Column 1. Total. Preferred shares.
+3	P2-frm_sf/P2_table/P3_table_row11	cell5	238	numeric	13	Line 238. Column 2. In Canada. Preferred shares.
+3	P2-frm_sf/P2_table/P3_table_row12	cell3	169	numeric	13	Line 169. Column 1. Total. Contributed surplus.
+3	P2-frm_sf/P2_table/P3_table_row12	cell5	239	numeric	13	Line 239. Column 2. In Canada. Contributed surplus.
+3	P2-frm_sf/P2_table/P3_table_row13	cell3	170	numeric	13	Line 170. Column 1. Total. Other.
+3	P2-frm_sf/P2_table/P3_table_row13	cell5	240	numeric	13	Line 240. Column 2. In Canada. Other.
+3	P2-frm_sf/P2_table/P3_table_row14	cell3	171	numeric	13	Line 171. Column 1. Total. Retained earnings.
+3	P2-frm_sf/P2_table/P3_table_row14	cell5	241	numeric	13	Line 241. Column 2. In Canada. Retained earnings.
+3	P2-frm_sf/P2_table/P3_table_row15	cell3	172	numeric	13	Line 172. Column 1. Total. Nuclear and other reserves.
+3	P2-frm_sf/P2_table/P3_table_row15	cell5	242	numeric	13	Line 242. Column 2. In Canada. Nuclear and other reserves.
+3	P2-frm_sf/P2_table/P3_table_row16	cell3	173	numeric	13	Line 173. Column 1. Total. Accumulated other comprehensive income, loss.
+3	P2-frm_sf/P2_table/P3_table_row16	cell5	243	numeric	13	Line 243. Column 2. In Canada. Accumulated other comprehensive income, loss.
+3	P2-frm_sf/P2_table/P3_table_row18	cell3	175	numeric	13	Line 175. Column 1. Total. Head office account, HOA.
+3	P2-frm_sf/P2_table/P3_table_row18	cell5	245	numeric	13	Line 245. Column 2. In Canada. Head office account, HOA.
+3	P2-frm_sf/P2_table/P3_table_row19	cell3	176	numeric	13	Line 176. Column 1. Total. Reserves.
+3	P2-frm_sf/P2_table/P3_table_row19	cell5	246	numeric	13	Line 246. Column 2. In Canada. Reserves.
+3	P2-frm_sf/P2_table/P3_table_row20	cell3	177	numeric	13	Line 177. Column 1. Total. Other.
+3	P2-frm_sf/P2_table/P3_table_row20	cell5	247	numeric	13	Line 247. Column 2. In Canada. Other.
+3	P2-frm_sf/P2_table/P3_table_row21	cell3	178	numeric	13	Line 178. Column 1. Total. Accumulated other comprehensive income, loss, – foreign insurers.
+3	P2-frm_sf/P2_table/P3_table_row21	cell5	248	numeric	13	Line 248. Column 2. In Canada. Accumulated other comprehensive income, loss, – foreign insurers.
+3	P2-frm_sf/P2_table/P3_table_row22	cell3	179	numeric	13	Line 179. Column 1. Total. Total equity and HOA. Sum of line 161 to line 178 in column 1.
+3	P2-frm_sf/P2_table/P3_table_row22	cell5	249	numeric	13	Line 249. Column 2. In Canada. Total equity and HOA. Sum of line 231 to line 248 in column 2.
+3	P2-frm_sf/P2_table/P3_table_row24	cell3	180	numeric	13	Line 180. Column 1. Total. Total liabilities, equity and HOA. Line 160 plus line 179 in column 1.
+3	P2-frm_sf/P2_table/P3_table_row24	cell5	250	numeric	13	Line 250. Column 2. In Canada. Total liabilities, equity and HOA. Line 230 plus line 249 in column 2.
+3	PageNumbers	CurrentPage		numeric		
+3	PageNumbers	PageCount		numeric		
+4	P3-frm_sf/P3_table/P4_table_row2	cell3	251	numeric	13	Line 251. Total. Net income, loss. Line 325.
+4	P3-frm_sf/P3_table/P4_table_row7	cell3	252	numeric	13	Line 252. Total. Loans.
+4	P3-frm_sf/P3_table/P4_table_row8	cell3	253	numeric	13	Line 253. Total. Bonds and debentures.
+4	P3-frm_sf/P3_table/P4_table_row9	cell3	254	numeric	13	Line 254. Total. Reclassification of, gains, losses to net income.
+4	P3-frm_sf/P3_table/P4_table_row11	cell3	255	numeric	13	Line 255. Total. Change in unrealized gains and losses.
+4	P3-frm_sf/P3_table/P4_table_row12	cell3	256	numeric	13	Line 256. Total. Reclassification of, gains, losses to net income.
+4	P3-frm_sf/P3_table/P4_table_row14	cell3	257	numeric	13	Line 257. Total. Change in unrealized gains and losses.
+4	P3-frm_sf/P3_table/P4_table_row15	cell3	258	numeric	13	Line 258. Total. Reclassification of, gains, losses to net income.
+4	P3-frm_sf/P3_table/P4_table_row16	cell3	259	numeric	13	Line 259. Total. Impact of hedging.
+4	P3-frm_sf/P3_table/P4_table_row17	cell3	260	numeric	13	Line 260. Total. Share of other comprehensive income, loss, of equity accounted investees.
+4	P3-frm_sf/P3_table/P4_table_row18	cell3	261	numeric	13	Line 261. Total. Insurance finance income, expenses, from insurance contracts.
+4	P3-frm_sf/P3_table/P4_table_row19	cell3	262	numeric	13	Line 262. Total. Insurance finance income, expenses, from reinsurance contract held.
+4	P3-frm_sf/P3_table/P4_table_row21	cell3	264	numeric	13	Line 264. Total. Other.
+4	P3-frm_sf/P3_table/P4_table_row25	cell3	265	numeric	13	Line 265. Total. Equities.
+4	P3-frm_sf/P3_table/P4_table_row26	cell3	266	numeric	13	Line 266. Total. Revaluation surplus.
+4	P3-frm_sf/P3_table/P4_table_row27	cell3	267	numeric	13	Line 267. Total. Remeasurements of defined benefit pension plans.
+4	P3-frm_sf/P3_table/P4_table_row28	cell3	268	numeric	13	Line 268. Total. Other.
+4	P3-frm_sf/P3_table/P4_table_row29	cell3	270	numeric	13	Line 270. Total. Total other comprehensive income, loss. Sum of line 252 to line 268.
+4	P3-frm_sf/P3_table/P4_table_row30	cell3	275	numeric	13	Line 275. Total. Total comprehensive income, loss. Line 251 plus line 270. Enter amount on line 101.
+4	P3-frm_sf/P3_table/P4_table_row35	cell3	276	numeric	13	Line 276. Total. Fair value through other comprehensive income, FVOCI.
+4	P3-frm_sf/P3_table/P4_table_row36	cell3	277	numeric	13	Line 277. Total. Derivatives designated as cash flow hedges.
+4	P3-frm_sf/P3_table/P4_table_row37	cell3	278	numeric	13	Line 278. Total. Foreign currency translation, net of hedging activities.
+4	P3-frm_sf/P3_table/P4_table_row38	cell3	279	numeric	13	Line 279. Total. Share of other comprehensive income, loss, of equity accounted investees.
+4	P3-frm_sf/P3_table/P4_table_row39	cell3	280	numeric	13	Line 280. Total. Insurance finance income, expenses, from insurance contracts.
+4	P3-frm_sf/P3_table/P4_table_row40	cell3	281	numeric	13	Line 281. Total. Insurance finance income, expenses, from reinsurance contract held.
+4	P3-frm_sf/P3_table/P4_table_row41	cell3	283	numeric	13	Line 283. Total. Other.
+4	P3-frm_sf/P3_table/P4_table_row43	cell3	285	numeric	13	Line 285. Total. Fair value through other comprehensive income, FVOCI.
+4	P3-frm_sf/P3_table/P4_table_row44	cell3	286	numeric	13	Line 286. Total. Revaluation surplus.
+4	P3-frm_sf/P3_table/P4_table_row45	cell3	287	numeric	13	Line 287. Total. Remeasurements of defined benefit pension plans.
+4	P3-frm_sf/P3_table/P4_table_row47	cell3	289	numeric	13	Line 289. Total. Other.
+4	P3-frm_sf/P3_table/P4_table_row48	cell3	290	numeric	13	Line 290. Total. Balance at end of period. Sum of line 276 to line 289.
+4	PageNumbers	CurrentPage		numeric		
+4	PageNumbers	PageCount		numeric		
+5	P4-frm_sf/P4_table/P4_table_row1	cell3	291	numeric	13	Line 291. In Canada. Revenue from PAA contracts.
+5	P4-frm_sf/P4_table/P5_table_row2	cell3	292	numeric	13	Line 292. In Canada. Revenue from GMM contracts, excluding VFA contracts.
+5	P4-frm_sf/P4_table/P5_table_row3	cell3	293	numeric	13	Line 293. In Canada. Revenue from VFA contracts.
+5	P4-frm_sf/P4_table/P5_table_row4	cell3	295	numeric	13	Line 295. In Canada. Total insurance revenue. Sum of line 291 to line 293.
+5	P4-frm_sf/P4_table/P5_table_row5	cell3	296	numeric	13	Line 296. In Canada. Insurance service expenses.
+5	P4-frm_sf/P4_table/P5_table_row6	cell3	297	numeric	13	Line 297. In Canada. Net expenses from reinsurance contracts held.
+5	P4-frm_sf/P4_table/P5_table_row7	cell3	300	numeric	13	Line 300. In Canada. Insurance service result, Line 295 minus line 296 minus line 297.
+5	P4-frm_sf/P4_table/P5_table_row9	cell3	301	numeric	13	Line 301. In Canada. Interest revenue on financial assets not measured at FVTPL.
+5	P4-frm_sf/P4_table/P5_table_row10	cell3	302	numeric	13	Line 302. In Canada. Net investment income excluding segregated funds.
+5	P4-frm_sf/P4_table/P5_table_row11	cell3	303	numeric	13	Line 303. In Canada. Net investment income – segregated funds.
+5	P4-frm_sf/P4_table/P5_table_row12	cell3	304	numeric	13	Line 304. In Canada. Provision for credit losses.
+5	P4-frm_sf/P4_table/P5_table_row13	cell3	305	numeric	13	Line 305. In Canada. Investment return. Sum of 301 to line 304.
+5	P4-frm_sf/P4_table/P5_table_row14	cell3	306	numeric	13	Line 306. In Canada. Net finance income, expenses, from insurance contracts excluding segregated funds.
+5	P4-frm_sf/P4_table/P5_table_row15	cell3	307	numeric	13	Line 307. In Canada. Net finance income, expenses, from segregated funds.
+5	P4-frm_sf/P4_table/P5_table_row16	cell3	308	numeric	13	Line 308. In Canada. Net finance income, expenses, from reinsurance contracts held.
+5	P4-frm_sf/P4_table/P5_table_row17	cell3	309	numeric	13	Line 309. In Canada. Movement in investment contract liabilities.
+5	P4-frm_sf/P4_table/P5_table_row18	cell3	310	numeric	13	Line 310. In Canada. Net investment result. Sum of line 305 to line 309.
+5	P4-frm_sf/P4_table/P5_table_row20	cell3	311	numeric	13	Line 311. In Canada. Other.
+5	P4-frm_sf/P4_table/P5_table_row21	cell3	312	numeric	13	Line 312. In Canada. Share of net income, loss, of equity accounted investees.
+5	P4-frm_sf/P4_table/P5_table_row22	cell3	313	numeric	13	Line 313. In Canada. General and operating expenses, line 480.
+5	P4-frm_sf/P4_table/P5_table_row23	cell3	315	numeric	13	Line 315. In Canada. Other income and expenses. Line 311 plus line 312 minus line 313.
+5	P4-frm_sf/P4_table/P5_table_row25	cell3	316	numeric	13	Line 316. In Canada. Profit, loss, before taxes. Line 300 plus line 310 plus line 315.
+5	P4-frm_sf/P4_table/P5_table_row26	cell3	317	numeric	13	Line 317. In Canada. Current taxes.
+5	P4-frm_sf/P4_table/P5_table_row27	cell3	318	numeric	13	Line 318. In Canada. Deferred taxes.
+5	P4-frm_sf/P4_table/P5_table_row28	cell3	319	numeric	13	Line 319. In Canada. Profit, loss, after taxes. Line 316 minus line 317 minus line 318.
+5	P4-frm_sf/P4_table/P5_table_row29	cell3	321	numeric	13	Line 321. In Canada. Discontinued operations.
+5	P4-frm_sf/P4_table/P5_table_row30	cell3	325	numeric	13	Line 325. In Canada. Net income, loss, for the year. Line 319 plus line 321, enter amount on line 251.
+5	PageNumbers	CurrentPage		numeric		
+5	PageNumbers	PageCount		numeric		
+6	P5-frm_sf/P5_table/P5_table_row3	cell3	326	numeric	13	Line 326. Column 1. Net Income from Regulatory Statement. Interest earned and accrued.
+6	P5-frm_sf/P5_table/P5_table_row3	cell5	391	numeric	13	Line 391. Column 2. Income, loss, for tax purposes. Interest earned and accrued.
+6	P5-frm_sf/P5_table/P5_table_row4	cell3	327	numeric	13	Line 327. Column 1. Net Income from Regulatory Statement. Fair value unrealized gains, losses.
+6	P5-frm_sf/P5_table/P5_table_row5	cell5	392	numeric	13	Line 392. Column 2. Income, loss, for tax purposes. Amounts to include (deduct) from specified debt obligations – subsection 142.3(1).
+6	P5-frm_sf/P5_table/P5_table_row6	cell5	393	numeric	13	Line 393. Column 2. Income, loss, for tax purposes. Dispositions of specified debt obligations – subsection 142.4(4).
+6	P5-frm_sf/P5_table/P5_table_row7	cell5	394	numeric	13	Line 394. Column 2. Income, loss, for tax purposes. Dispositions of specified debt obligations – subsection 142.4(5).
+6	P5-frm_sf/P5_table/P5_table_row8	cell3	328	numeric	13	Line 328. Column 1. Net Income from Regulatory Statement. Realized gains, losses, from sales.
+6	P5-frm_sf/P5_table/P5_table_row9	cell5	395	numeric	13	Line 395. Column 2. Income, loss, for tax purposes. Mark-to-Market, MTM, properties: Profits, losses, from deemed dispositions of MTM properties – subsection 142.5(2).
+6	P5-frm_sf/P5_table/P5_table_row10	cell5	396	numeric	13	Line 396. Column 2. Income, loss, for tax purposes. Mark-to-Market, MTM, properties: Profits, losses, from actual dispositions of MTM properties – subsection 142.5(1).
+6	P5-frm_sf/P5_table/P5_table_row11	cell5	397	numeric	13	Line 397. Column 2. Income, loss, for tax purposes. Net taxable capital gains.
+6	P5-frm_sf/P5_table/P5_table_row12	cell3	330	numeric	13	Line 330. Column 1. Net Income from Regulatory Statement. Other.
+6	P5-frm_sf/P5_table/P5_table_row12	cell5	398	numeric	13	Line 398. Column 2. Income, loss, for tax purposes. Other.
+6	P5-frm_sf/P5_table/P5_table_row15	cell3	331	numeric	13	Line 331. Column 1. Net Income from Regulatory Statement. Taxable dividends deductible – subsection 138(6).
+6	P5-frm_sf/P5_table/P5_table_row15	cell5	401	numeric	13	Line 401. Column 2. Income, loss, for tax purposes. Taxable dividends deductible–subsection 138(6).
+6	P5-frm_sf/P5_table/P5_table_row16	cell3	332	numeric	13	Line 332. Column 1. Net Income from Regulatory Statement. Taxable dividends deductible from foreign affiliates.
+6	P5-frm_sf/P5_table/P5_table_row16	cell5	402	numeric	13	Line 402. Column 2. Income, loss, for tax purposes. Taxable dividends deductible from foreign affiliates.
+6	P5-frm_sf/P5_table/P5_table_row17	cell3	333	numeric	13	Line 333. Column 1. Net Income from Regulatory Statement. Other.
+6	P5-frm_sf/P5_table/P5_table_row17	cell5	403	numeric	13	Line 403. Column 2. Income, loss, for tax purposes. Other.
+6	P5-frm_sf/P5_table/P5_table_row18	cell3	334	numeric	13	Line 334. Column 1. Net Income from Regulatory Statement. Fair value unrealized gains, losses.
+6	P5-frm_sf/P5_table/P5_table_row19	cell5	404	numeric	13	Line 404. Column 2. Income, loss, for tax purposes. Mark-to-Market, MTM, properties: profits, losses, from deemed dispositions of MTM properties – subsection 142.5(2).
+6	P5-frm_sf/P5_table/P5_table_row20	cell5	405	numeric	13	Line 405. Column 2. Income, loss, for tax purposes. Mark-to-Market, MTM, properties: profits, losses, from actual dispositions of MTM properties – subsection 142.5(1).
+6	P5-frm_sf/P5_table/P5_table_row21	cell3	335	numeric	13	Line 335. Column 1. Net Income from Regulatory Statement. Realized gains, losses, from sales.
+6	P5-frm_sf/P5_table/P5_table_row22	cell5	406	numeric	13	Line 406. Column 2. Income, loss, for tax purposes. Net taxable capital gains.
+6	P5-frm_sf/P5_table/P5_table_row23	cell5	407	numeric	13	Line 407. Column 2. Income, loss, for tax purposes. Preferred and common shares: foreign accrual property income – section 91.
+6	P5-frm_sf/P5_table/P5_table_row24	cell3	340	numeric	13	Line 340. Column 1. Net Income from Regulatory Statement. Other.
+6	P5-frm_sf/P5_table/P5_table_row24	cell5	408	numeric	13	Line 408. Column 2. Income, loss, for tax purposes. Other.
+6	P5-frm_sf/P5_table/P5_table_row27	cell3	341	numeric	13	Line 341. Column 1. Total. Interest earned and accrued.
+6	P5-frm_sf/P5_table/P5_table_row27	cell5	411	numeric	13	Line 411. Column 2. Income, loss, for tax purposes. Interest earned and accrued.
+6	P5-frm_sf/P5_table/P5_table_row28	cell3	342	numeric	13	Line 342. Column 1. Net Income from Regulatory Statement. Fair value unrealized gains, losses.
+6	P5-frm_sf/P5_table/P5_table_row29	cell5	412	numeric	13	Line 412. Column 2. Income, loss, for tax purposes. Income from specified debt obligations – subsection 142.3(1).
+6	P5-frm_sf/P5_table/P5_table_row30	cell5	413	numeric	13	Line 413. Column 2. Income, loss, for tax purposes. Dispositions of specified debt obligations – subsection 142.4(4).
+6	P5-frm_sf/P5_table/P5_table_row31	cell5	414	numeric	13	Line 414. Column 2. Income, loss, for tax purposes. Dispositions of specified debt obligations – subsection 142.4(5).
+6	P5-frm_sf/P5_table/P5_table_row32	cell3	343	numeric	13	Line 343. Column 1. Net Income from Regulatory Statement. Income gains and, losses, from sales.
+6	P5-frm_sf/P5_table/P5_table_row33	cell5	415	numeric	13	Line 415. Column 2. Income, loss, for tax purposes. Net taxable capital gains.
+6	P5-frm_sf/P5_table/P5_table_row34	cell3	345	numeric	13	Line 345. Column 1. Net Income from Regulatory Statement. Other.
+6	P5-frm_sf/P5_table/P5_table_row34	cell5	416	numeric	13	Line 416. Column 2. Income, loss, for tax purposes. Other.
+6	P5-frm_sf/P5_table/P5_table_row37	cell3	346	numeric	13	Line 346. Column 1. Net Income from Regulatory Statement. Gross income from real estate, excluding imputed rent included on line 347.
+6	P5-frm_sf/P5_table/P5_table_row37	cell5	420	numeric	13	Line 420. Column 2. Income, loss, for tax purposes. Gross income from real estate, excluding imputed rent included on line 347.
+6	P5-frm_sf/P5_table/P5_table_row38	cell3	347	numeric	13	Line 347. Column 1. Net Income from Regulatory Statement. Imputed rent for company owned premises.
+6	P5-frm_sf/P5_table/P5_table_row39	cell5	421	numeric	13	Line 421. Column 2. Income, loss, for tax purposes. Imputed interest benefit on real property – subsection 138(4.4).
+6	P5-frm_sf/P5_table/P5_table_row40	cell3	448	numeric	13	Line 448. Column 1. Net Income from Regulatory Statement. Income gains and, losses, from sales.
+6	P5-frm_sf/P5_table/P5_table_row41	cell5	423	numeric	13	Line 423. Column 2. Income, loss, for tax purposes. Net taxable capital gains.
+6	P5-frm_sf/P5_table/P5_table_row42	cell3	350	numeric	13	Line 350. Column 1. Net Income from Regulatory Statement. Other.
+6	P5-frm_sf/P5_table/P5_table_row42	cell5	424	numeric	13	Line 424. Column 2. Income, loss, for tax purposes. Other.
+6	PageNumbers	CurrentPage		numeric		
+6	PageNumbers	PageCount		numeric		
+7	P5-Frm_sf/P5_table/P5_table_row2	cell3	351	numeric	13	Line 351. Column 1. Net Income from Regulatory Statement. Interest received on policy loans – paragraph 138(4)(c).
+7	P5-Frm_sf/P5_table/P5_table_row2	cell5	426	numeric	13	Line 426. Column 2. Income, loss, for tax purposes. Interest received on policy loans – paragraph 138(4)(c).
+7	P5-Frm_sf/P5_table/P5_table_row3	cell3	352	numeric	13	Line 352. Column 1. Net Income from Regulatory Statement. Interest on short-term deposits and certificates.
+7	P5-Frm_sf/P5_table/P5_table_row3	cell5	427	numeric	13	Line 427. Column 2. Income, loss, for tax purposes. Interest on short-term deposits and certificates.
+7	P5-Frm_sf/P5_table/P5_table_row4	cell3	353	numeric	13	Line 353. Column 1. Net Income from Regulatory Statement. Interest on overdue premiums.
+7	P5-Frm_sf/P5_table/P5_table_row4	cell5	428	numeric	13	Line 428. Column 2. Income, loss, for tax purposes. Interest on overdue premiums.
+7	P5-Frm_sf/P5_table/P5_table_row5	cell3	354	numeric	13	Line 354. Column 1. Net Income from Regulatory Statement. Income from derivative activities.
+7	P5-Frm_sf/P5_table/P5_table_row5	cell5	429	numeric	13	Line 429. Column 2. Income, loss, for tax purposes. Income from derivative activities.
+7	P5-Frm_sf/P5_table/P5_table_row6	cell3	355	numeric	13	Line 355. Column 1. Net Income from Regulatory Statement. Income from partnerships and trusts.
+7	P5-Frm_sf/P5_table/P5_table_row6	cell5	430	numeric	13	Line 430. Column 2. Income, loss, for tax purposes. Income from partnerships and trusts.
+7	P5-Frm_sf/P5_table/P5_table_row7	cell3	356	numeric	13	Line 356. Column 1. Net Income from Regulatory Statement. Income from joint ventures.
+7	P5-Frm_sf/P5_table/P5_table_row7	cell5	431	numeric	13	Line 431. Column 2. Income, loss, for tax purposes. Income from joint ventures.
+7	P5-Frm_sf/P5_table/P5_table_row8	cell3	357	numeric	13	Line 357. Column 1. Net Income from Regulatory Statement. Resource property income.
+7	P5-Frm_sf/P5_table/P5_table_row8	cell5	432	numeric	13	Line 432. Column 2. Income, loss, for tax purposes. Resource property income.
+7	P5-Frm_sf/P5_table/P5_table_row9	cell3	358	numeric	13	Line 358. Column 1. Net Income from Regulatory Statement. Interest on bank deposits.
+7	P5-Frm_sf/P5_table/P5_table_row9	cell5	433	numeric	13	Line 433. Column 2. Income, loss, for tax purposes. Interest on bank deposits.
+7	P5-Frm_sf/P5_table/P5_table_row10	cell3	359	numeric	13	Line 359. Column 1. Net Income from Regulatory Statement. Income earned on leased equipment.
+7	P5-Frm_sf/P5_table/P5_table_row10	cell5	434	numeric	13	Line 434. Column 2. Income, loss, for tax purposes. Income earned on leased equipment.
+7	P5-Frm_sf/P5_table/P5_table_row11	cell3	360	numeric	13	Line 360. Column 1. Net Income from Regulatory Statement. Income earned on other assets.
+7	P5-Frm_sf/P5_table/P5_table_row11	cell5	435	numeric	13	Line 435. Column 2. Income, loss, for tax purposes. Income earned on other assets.
+7	P5-Frm_sf/P5_table/P5_table_row12	cell3	361	numeric	13	Line 361. Column 1. Net Income from Regulatory Statement. Non-amortizable capital gains and, losses, from the sale of investments.
+7	P5-Frm_sf/P5_table/P5_table_row13	cell3	362	numeric	13	Line 362. Column 1. Net Income from Regulatory Statement. Income gains and, losses, from sales.
+7	P5-Frm_sf/P5_table/P5_table_row14	cell5	437	numeric	13	Line 437. Column 2. Income, loss, for tax purposes. Net taxable capital gains.
+7	P5-Frm_sf/P5_table/P5_table_row15	cell5	438	numeric	13	Line 438. Column 2. Income, loss, for tax purposes. Income from non-investment property deemed to be designated by regulation 2401(6).
+7	P5-Frm_sf/P5_table/P5_table_row16	cell5	439	numeric	13	Line 439. Column 2. Income, loss, for tax purposes. Additional amount from minimum revenue requirement – paragraph 138(9)(b).
+7	P5-Frm_sf/P5_table/P5_table_row17	cell3	364	numeric	13	Line 364. Column 1. Net Income from Regulatory Statement. Other.
+7	P5-Frm_sf/P5_table/P5_table_row17	cell5	440	numeric	13	Line 440. Column 2. Income, loss, for tax purposes. Other.
+7	P5-Frm_sf/P5_table/P5_table_row19	cell3	365	numeric	13	Line 365. Column 1. Net Income from Regulatory Statement. Total. Sum of line 326 to line 364 in column 1.
+7	P5-Frm_sf/P5_table/P5_table_row19	cell5	445	numeric	13	Line 445. Column 2. Income, loss, for tax purposes. Total. Sum of line 391 to line 440 in column 2.
+7	P5-Frm_sf/P5_table/P5_table_row22	cell3	366	numeric	13	Line 366. Column 1. Net Income from Regulatory Statement. General investment expenses.
+7	P5-Frm_sf/P5_table/P5_table_row22	cell5	446	numeric	13	Line 446. Column 2. Income, loss, for tax purposes. General investment expenses.
+7	P5-Frm_sf/P5_table/P5_table_row23	cell3	367	numeric	13	Line 367. Column 1. Net Income from Regulatory Statement. Real estate expenses.
+7	P5-Frm_sf/P5_table/P5_table_row23	cell5	447	numeric	13	Line 447. Column 2. Income, loss, for tax purposes. Real estate expenses.
+7	P5-Frm_sf/P5_table/P5_table_row24	cell3	368	numeric	13	Line 368. Column 1. Net Income from Regulatory Statement. Investment taxes including Part XII.3 tax deductible under paragraph 138(3)(c). Exclude amounts in general expenses.
+7	P5-Frm_sf/P5_table/P5_table_row24	cell5	448	numeric	13	Line 448. Column 2. Income, loss, for tax purposes. Investment taxes including Part XII.3 tax deductible under paragraph 138(3)(c). Exclude amounts in general expenses.
+7	P5-Frm_sf/P5_table/P5_table_row25	cell3	369	numeric	13	Line 369. Column 1. Net Income from Regulatory Statement. Interest on subordinated debt – subparagraphs 138(5)(b)(i) and (ii).
+7	P5-Frm_sf/P5_table/P5_table_row25	cell5	449	numeric	13	Line 449. Column 2. Income, loss, for tax purposes. Interest on subordinated debt – subparagraphs 138(5)(b)(i) and (ii).
+7	P5-Frm_sf/P5_table/P5_table_row26	cell3	370	numeric	13	Line 370. Column 1. Net Income from Regulatory Statement. Other interest expense – subparagraphs 138(5)(b)(i) and (ii).
+7	P5-Frm_sf/P5_table/P5_table_row26	cell5	450	numeric	13	Line 450. Column 2. Income, loss, for tax purposes. Other interest expense – subparagraphs 138(5)(b)(i) and (ii).
+7	P5-Frm_sf/P5_table/P5_table_row27	cell3	371	numeric	13	Line 371. Column 1. Net Income from Regulatory Statement. Depreciation/CCA and terminal loss, net of recapture. Exclude amounts in general expenses.
+7	P5-Frm_sf/P5_table/P5_table_row27	cell5	451	numeric	13	Line 451. Column 2. Income, loss, for tax purposes. Depreciation/CCA and terminal loss, net of recapture. Exclude amounts in general expenses.
+7	P5-Frm_sf/P5_table/P5_table_row28	cell5	452	numeric	13	Line 452. Column 2. Income, loss, for tax purposes. Resource property deductions.
+7	P5-Frm_sf/P5_table/P5_table_row29	cell3	374	numeric	13	Line 374. Column 1. Net Income from Regulatory Statement. Other.
+7	P5-Frm_sf/P5_table/P5_table_row29	cell5	454	numeric	13	Line 454. Column 2. Income, loss, for tax purposes. Other.
+7	P5-Frm_sf/P5_table/P5_table_row30	cell3	375	numeric	13	Line 375. Column 1. Net Income from Regulatory Statement. Subtotal. Sum of line 366 to line 374 in column 1.
+7	P5-Frm_sf/P5_table/P5_table_row30	cell5	455	numeric	13	Line 455. Column 2. Income, loss, for tax purposes. Subtotal. Sum of line 446 to line 454 in column 2.
+7	P5-Frm_sf/P5_table/P5_table_row33	cell3	380	numeric	13	Line 380. Column 1. Net Income from Regulatory Statement. Provision for credit losses – prior year.
+7	P5-Frm_sf/P5_table/P5_table_row34	cell5	456	numeric	13	Line 456. Column 2. Income, loss, for tax purposes. Reserve for doubtful or impaired debts – prior year – paragraph 12(1)(d).
+7	P5-Frm_sf/P5_table/P5_table_row35	cell5	457	numeric	13	Line 457. Column 2. Income, loss, for tax purposes. Reserve for guarantees – prior year – paragraph 12(1)(d.1).
+7	P5-Frm_sf/P5_table/P5_table_row36	cell5	458	numeric	13	Line 458. Column 2. Income, loss, for tax purposes. Bad debts recovered – paragraph 12(1)(i).
+7	P5-Frm_sf/P5_table/P5_table_row37	cell5	459	numeric	13	Line 459. Column 2. Income, loss, for tax purposes. Valuation of real estate inventory – increase – subsection 10(1).
+7	P5-Frm_sf/P5_table/P5_table_row38	cell5	460	numeric	13	Line 460. Column 2. Income, Loss, for tax purposes. Subtotal. Sum of line 456 to line 459.
+7	P5-Frm_sf/P5_table/P5_table_row40	cell3	385	numeric	13	Line 385. Column 1. Net Income from Regulatory Statement. Provision for credit losses – current year.
+7	P5-Frm_sf/P5_table/P5_table_row41	cell5	461	numeric	13	Line 461. Column 2. Income, loss, for tax purposes. Reserve for doubtful or impaired debts – current year – paragraph 20(1)(l).
+7	P5-Frm_sf/P5_table/P5_table_row42	cell5	462	numeric	13	Line 462. Column 2. Income, loss, for tax purposes. Reserve for guarantees – current year – paragraph 20(1)(l.1).
+7	P5-Frm_sf/P5_table/P5_table_row43	cell5	463	numeric	13	Line 463. Column 2. Income, loss, for tax purposes. Bad debts – paragraph 20(1)(p).
+7	P5-Frm_sf/P5_table/P5_table_row44	cell5	464	numeric	13	Line 464. Column 2. Income, loss, for tax purposes. Valuation of real estate inventory – decrease – subsection 10(1).
+7	P5-Frm_sf/P5_table/P5_table_row45	cell5	465	numeric	13	Line 465. Column 2. Income, loss, for tax purposes. Subtotal. Sum of lines 461 to line 464.
+7	P5-Frm_sf/P5_table/P5_table_row47	cell3	390	numeric	13	Line 390. Column 1. Net Income from Regulatory Statement. Investment return. Line 365 minus line 375 in column 1 plus line 380 minus line 385 in column 1. See note 1.
+7	P5-Frm_sf/P5_table/P5_table_row48	cell5	470	numeric	13	Line 470. Column 2. Income, loss, for tax purposes. Investment return. Line 445 minus line 455 in column 2 plus line 460 minus line 465 in column 2. Enter amount on line 103.
+7	PageNumbers	CurrentPage		numeric		
+7	PageNumbers	PageCount		numeric		
+8	P6-Frm_sf/P6_table/P8_table_row2	cell3	471	numeric	13	Line 471. Total. Employee expenses.
+8	P6-Frm_sf/P6_table/P8_table_row3	cell3	472	numeric	13	Line 472. Total. Commissions.
+8	P6-Frm_sf/P6_table/P8_table_row4	cell3	473	numeric	13	Line 473. Total. Claims adjustment expenses.
+8	P6-Frm_sf/P6_table/P8_table_row5	cell3	474	numeric	13	Line 474. Total. Depreciation and amortization. Exclude amounts at line 371.
+8	P6-Frm_sf/P6_table/P8_table_row6	cell3	475	numeric	13	Line 475. Total. Audit, legal and other professional fees.
+8	P6-Frm_sf/P6_table/P8_table_row7	cell3	476	numeric	13	Line 476. Total. Other expenses.
+8	P6-Frm_sf/P6_table/P8_table_row8	cell3	477	numeric	13	Line 477. Total. Investment income tax, Part XII.3, excluding amount included in investment expenses.
+8	P6-Frm_sf/P6_table/P8_table_row9	cell3	478	numeric	13	Line 478. Total. Other miscellaneous taxes.
+8	P6-Frm_sf/P6_table/P8_table_row10	cell3	479	numeric	13	Line 479. Total. Other.
+8	P6-Frm_sf/P6_table/P8_table_row12	cell3	480	numeric	13	Line 480. Total. Total general and operating expenses. Sum of line 471 to line 479, Enter amount on line 313.
+8	P7-Frm_sf/P7_table/P1_table_row3	cell3	481	numeric	13	Line 481. Income, loss, for tax purposes. Transition year income inclusion – subsection 138(16), See note 2.
+8	P7-Frm_sf/P7_table/P1_table_row4	cell3	482	numeric	13	Line 482. Income, loss, for tax purposes. Transition year income deduction – subsection 138(17). See note 2.
+8	P7-Frm_sf/P7_table/P1_table_row6	cell3	483	numeric	13	Line 483. Income, loss, for tax purposes. Transition year income inclusion reversal – subsection 138(18). See note 3.
+8	P7-Frm_sf/P7_table/P1_table_row7	cell3	484	numeric	13	Line 484. Income, loss, for tax purposes. Transition year income deduction reversal – subsection 138(19). See note 3.
+8	PageNumbers	CurrentPage		numeric		
+8	PageNumbers	PageCount		numeric		
+9	P8-frm_sf/P8_table/P8_table_row2	cell3	501	numeric	13	Line 501. Column 1. Regulatory statement. Canadian liabilities. A equals Liability for remaining coverage.
+9	P8-frm_sf/P8_table/P8_table_row2	cell5	531	numeric	13	Line 531. Column 2. Tax Reserves. Maximum tax actuarial reserves. A equals Liability for remaining coverage.
+9	P8-frm_sf/P8_table/P8_table_row3	cell3	502	numeric	13	Line 502. Column 1. Regulatory statement. Canadian liabilities. B equals Liability for incurred claims.
+9	P8-frm_sf/P8_table/P8_table_row3	cell5	532	numeric	13	Line 532. Column 2. Tax Reserves. Maximum tax actuarial reserves. B equals Liability for incurred claims.
+9	P8-frm_sf/P8_table/P8_table_row4	cell3	503	numeric	13	Line 503. Column 1. Regulatory statement. Canadian liabilities. C equals Liability for incurred claims not included in amount B.
+9	P8-frm_sf/P8_table/P8_table_row5	cell5	533	numeric	13	Line 533. Column 2. Tax Reserves. Maximum tax actuarial reserves. C equals 95% of the liability for incurred claims not included in amount B.
+9	P8-frm_sf/P8_table/P8_table_row6	cell5	534	numeric	13	Line 534. Column 2. Tax Reserves. Maximum tax actuarial reserves. D equals 90% of the CSM in respect of accident and sickness insurance, mortgage insurance, title insurance.
+9	P8-frm_sf/P8_table/P8_table_row7	cell3	505	numeric	13	Line 505. Column 1. Regulatory statement. Canadian liabilities. E equals Additional reserve in respect of a fidelity risk, a surety risk, a nuclear risk, or mortgage insurance.
+9	P8-frm_sf/P8_table/P8_table_row7	cell5	535	numeric	13	Line 535. Column 2. Tax Reserves. Maximum tax actuarial reserves. E equals Additional reserve in respect of a fidelity risk, a surety risk, a nuclear risk, or mortgage insurance.
+9	P8-frm_sf/P8_table/P8_table_row8	cell3	506	numeric	13	Line 506. Column 1. Regulatory statement. Canadian liabilities. F equals Guarantee fund in respect of mortgage insurance.
+9	P8-frm_sf/P8_table/P8_table_row8	cell5	536	numeric	13	Line 536. Column 2. Tax Reserves. Maximum tax actuarial reserves. F equals Guarantee fund in respect of mortgage insurance.
+9	P8-frm_sf/P8_table/P8_table_row9	cell3	507	numeric	13	Line 507. Column 1. Regulatory statement. Canadian liabilities. G equals Additional reserve in respect of earthquake risk.
+9	P8-frm_sf/P8_table/P8_table_row9	cell5	537	numeric	13	Line 537. Column 2. Tax Reserves. Maximum tax actuarial reserves. G equals Additional reserve in respect of earthquake risk.
+9	P8-frm_sf/P8_table/P8_table_row10	cell3	508	numeric	13	Line 508. Column 1. Regulatory statement. Canadian liabilities. H equals Reinsurance contract held amount in respect of amounts A, B, C, D, E, G.
+9	P8-frm_sf/P8_table/P8_table_row10	cell5	538	numeric	13	Line 538. Column 2. Tax Reserves. Maximum tax actuarial reserves. H equals Reinsurance contract held amount in respect of amounts A, B, C, D, E, G.
+9	P8-frm_sf/P8_table/P8_table_row11	cell5	539	numeric	13	Line 539. Column 2. Tax Reserves. Maximum tax actuarial reserves. I equals 90% of the CSM in respect of reinsurance contract held amount in respect of amount D.
+9	P8-frm_sf/P8_table/P8_table_row12	cell5	546	numeric	13	Line 546. Column 2. Tax Reserves. Maximum tax actuarial reserves. J equals 5% of the reinsurance contract held amount included in H and in respect of incurred claims included in C.
+9	P8-frm_sf/P8_table/P8_table_row14	cell3	510	numeric	13	Line 510. Column 1. Regulatory statement. Canadian liabilities. Regulation 1400. A plus B plus C minus D plus E plus F plus G minus H plus I minus J.
+9	P8-frm_sf/P8_table/P8_table_row14	cell5	540	numeric	13	Line 540. Column 2. Tax Reserves. Maximum tax actuarial reserves. Regulation 1400. A plus B plus C minus D plus E plus F plus G minus H plus I minus J.
+9	P8-frm_sf/P8_table/P8_table_row18	cell3	511	numeric	13	Line 511. Column 1. Regulatory statement. Canadian liabilities. A equals Liability for remaining coverage.
+9	P8-frm_sf/P8_table/P8_table_row18	cell5	541	numeric	13	Line 541. Column 2. Tax Reserves. Maximum tax actuarial reserves. A equals Liability for remaining coverage.
+9	P8-frm_sf/P8_table/P8_table_row19	cell3	512	numeric	13	Line 512. Column 1. Regulatory statement. Canadian liabilities. B equals Liability for incurred claims.
+9	P8-frm_sf/P8_table/P8_table_row19	cell5	542	numeric	13	Line 542. Column 2. Tax Reserves. Maximum tax actuarial reserves. B equals Liability for incurred claims.
+9	P8-frm_sf/P8_table/P8_table_row20	cell5	543	numeric	13	Line 543. Column 2. Tax Reserves. Maximum tax actuarial reserves. C equals 90% of the CSM in respect of amounts A and B.
+9	P8-frm_sf/P8_table/P8_table_row21	cell3	514	numeric	13	Line 514. Column 1. Regulatory statement. Canadian liabilities. D equals Reinsurance contract held amount in respect of amounts A and B.
+9	P8-frm_sf/P8_table/P8_table_row21	cell5	544	numeric	13	Line 544. Column 2. Tax Reserves. Maximum tax actuarial reserves. D equals Reinsurance contract held amount in respect of amounts A and B.
+9	P8-frm_sf/P8_table/P8_table_row22	cell5	545	numeric	13	Line 545. Column 2. Tax Reserves. Maximum tax actuarial reserves. E equals 90% of the CSM in respect of Reinsurance contract held amount in respect of amount C.
+9	P8-frm_sf/P8_table/P8_table_row24	cell3	520	numeric	13	Line 520. Column 1. Regulatory statement. Canadian liabilities. Regulation 1404. A plus B minus C minus D plus E.
+9	P8-frm_sf/P8_table/P8_table_row24	cell5	550	numeric	13	Line 550. Column 2. Tax Reserves. Maximum tax actuarial reserves. Regulation 1404. A plus B minus C minus D plus E.
+9	P8-frm_sf/P8_table/P8_table_row26	cell3	525	numeric	13	Line 525. Column 1. Regulatory statement. Canadian liabilities. Total Insurance Liability. Regulation 1400 plus Regulation 1404.
+9	P8-frm_sf/P8_table/P8_table_row26	cell5	555	numeric	13	Line 555. Column 2. Tax Reserves. Maximum tax available reserves. Total Insurance Liability. Regulation 1400 plus Regulation 1404.
+9	P8-frm_sf/P8_table/P8_table_row29	cell5	556	numeric	13	Line 556. Column 2. Tax Reserves. Maximum tax available reserves. Subparagraph 138(3)(a)(i) deduction or paragraph 138(4)(b) income inclusion.
+9	P8-frm_sf/P8_table/P8_table_row30	cell5	557	numeric	13	Line 557. Column 2. Tax Reserves. Maximum tax available reserves. Paragraph 20(7)(c) deduction or paragraph 12(1)(e.1) income inclusion.
+9	P8-frm_sf/P8_table/P8_table_row31	cell5	558	numeric	13	Line 558. Column 2. Tax Reserves. Maximum tax available reserves. Total current year reserve deduction or income inclusion. Line 556 plus line 557. See note 4.
+9	P8-frm_sf/P8_table/P8_table_row32	cell3	529	numeric	13	Line 529. Column 1. Regulatory statement. Canadian liabilities. Prior year's reserves deduction or income inclusion.
+9	P8-frm_sf/P8_table/P8_table_row32	cell5	559	numeric	13	Line 559. Column 2. Tax Reserves. Maximum tax available reserves. Prior year's reserves deduction or income inclusion.
+9	P8-frm_sf/P8_table/P8_table_row34	cell3	530	numeric	13	Line 530. Column 1. Regulatory statement. Canadian liabilities. Increase, decrease, in reserves. Line 525 minus line 529. Enter amount on line 104. See note 5.
+9	P8-frm_sf/P8_table/P8_table_row35	cell5	560	numeric	13	Line 560. Column 2. Tax Reserves. Maximum tax available reserves. Increase, decrease, in tax reserves. Line 558 minus line 559. Enter amount on line 105. See note 5.
+9	PageNumbers	CurrentPage		numeric		
+9	PageNumbers	PageCount		numeric		
+10	P9-frm_sf/P9_table/P9_table_row2	cell3		numeric	13	Element A. Line 561. Column 1. Expected present value of future Cash flows. Opening balance insurance contract assets.
+10	P9-frm_sf/P9_table/P9_table_row2	cell5		numeric	13	Element A. Line 581. Column 2. Risk adjustment. Opening balance insurance contract assets.
+10	P9-frm_sf/P9_table/P9_table_row2	cell7		numeric	13	Element A. Line 601. Column 3. Contractual service margin, CSM. Opening balance insurance contract assets.
+10	P9-frm_sf/P9_table/P9_table_row2	cell9		numeric	13	Element A. Line 621. Column 4. Total. Opening balance insurance contract assets.
+10	P9-frm_sf/P9_table/P9_table_row3	cell3		numeric	13	Element B. Line 562. Column 1. Expected present value of future Cash flows. Opening balance insurance contract liabilities.
+10	P9-frm_sf/P9_table/P9_table_row3	cell5		numeric	13	Element B. Line 582. Column 2. Risk adjustment. Opening balance insurance contract liabilities.
+10	P9-frm_sf/P9_table/P9_table_row3	cell7		numeric	13	Element B. Line 602. Column 3. Contractual service margin, CSM. Opening balance insurance contract liabilities.
+10	P9-frm_sf/P9_table/P9_table_row3	cell9		numeric	13	Element B. Line 622. Column 4. Total. Opening balance insurance contract liabilities.
+10	P9-frm_sf/P9_table/P9_table_row4	cell3		numeric	13	Element C. Line 563. Column 1. Expected present value of future Cash flows. Net opening insurance contract balances. C equals A plus B.
+10	P9-frm_sf/P9_table/P9_table_row4	cell5		numeric	13	Element C. Line 583. Column 2. Risk adjustment. Net opening insurance contract balances. C equals A plus B.
+10	P9-frm_sf/P9_table/P9_table_row4	cell7		numeric	13	Element C. Line 603. Column 3. Contractual service margin, CSM. Net opening insurance contract balances. C equals A plus B.
+10	P9-frm_sf/P9_table/P9_table_row4	cell9		numeric	13	Element C. Line 623. Column 4. Total. Net opening insurance contract balances. C equals A plus B.
+10	P9-frm_sf/P9_table/P9_table_row6	cell3		numeric	13	Element D. Line 564. Column 1. Expected present value of future Cash flows. Current service provided in the period.
+10	P9-frm_sf/P9_table/P9_table_row6	cell5		numeric	13	Element D. Line 584. Column 2. Risk adjustment. Current service provided in the period.
+10	P9-frm_sf/P9_table/P9_table_row6	cell7		numeric	13	Element D. Line 604. Column 3. Contractual service margin, CSM. Current service provided in the period.
+10	P9-frm_sf/P9_table/P9_table_row6	cell9		numeric	13	Element D. Line 624. Column 4. Total. Current service provided in the period.
+10	P9-frm_sf/P9_table/P9_table_row7	cell3		numeric	13	Element E. Line 565. Column 1. Expected present value of future Cash flows. Future service yet to be provided.
+10	P9-frm_sf/P9_table/P9_table_row7	cell5		numeric	13	Element E. Line 585. Column 2. Risk adjustment. Future service yet to be provided.
+10	P9-frm_sf/P9_table/P9_table_row7	cell7		numeric	13	Element E. Line 605. Column 3. Contractual service margin, CSM. Future service yet to be provided.
+10	P9-frm_sf/P9_table/P9_table_row7	cell9		numeric	13	Element E. Line 625. Column 4. Total. Future service yet to be provided.
+10	P9-frm_sf/P9_table/P9_table_row8	cell3		numeric	13	Element F. Line 566. Column 1. Expected present value of future Cash flows. Past service provided in the prior periods.
+10	P9-frm_sf/P9_table/P9_table_row8	cell5		numeric	13	Element F. Line 586. Column 2. Risk adjustment. Past service provided in the prior periods.
+10	P9-frm_sf/P9_table/P9_table_row8	cell7		numeric	13	Element F. Line 606. Column 3. Contractual service margin, CSM. Past service provided in the prior periods.
+10	P9-frm_sf/P9_table/P9_table_row8	cell9		numeric	13	Element F. Line 626. Column 4. Total. Past service provided in the prior periods.
+10	P9-frm_sf/P9_table/P9_table_row9	cell3		numeric	13	Element G. Line 567. Column 1. Expected present value of future Cash flows. Net finance, income, expenses from insurance contracts held.
+10	P9-frm_sf/P9_table/P9_table_row9	cell5		numeric	13	Element G. Line 587. Column 2. Risk adjustment. Net finance, income, expenses from insurance contracts held.
+10	P9-frm_sf/P9_table/P9_table_row9	cell7		numeric	13	Element G. Line 607. Column 3. Contractual service margin, CSM. Net finance, income, expenses from insurance contracts held.
+10	P9-frm_sf/P9_table/P9_table_row9	cell9		numeric	13	Element G. Line 627. Column 4. Total. Net finance, income, expenses from insurance contracts held.
+10	P9-frm_sf/P9_table/P9_table_row10	cell3		numeric	13	Element H. Line 568. Column 1. Expected present value of future Cash flows. Effects of movements in exchange rates.
+10	P9-frm_sf/P9_table/P9_table_row10	cell5		numeric	13	Element H. Line 588. Column 2. Risk adjustment. Effects of movements in exchange rates.
+10	P9-frm_sf/P9_table/P9_table_row10	cell7		numeric	13	Element H. Line 608. Column 3. Contractual service margin, CSM. Effects of movements in exchange rates.
+10	P9-frm_sf/P9_table/P9_table_row10	cell9		numeric	13	Element H. Line 628. Column 4. Total. Effects of movements in exchange rates.
+10	P9-frm_sf/P9_table/P9_table_row12	cell3		numeric	13	Element I. Line 571. Column 1. Expected present value of future Cash flows. Premiums received for insurance contracts.
+10	P9-frm_sf/P9_table/P9_table_row12	cell5		numeric	13	Element I. Line 591. Column 2. Risk adjustment. Premiums received for insurance contracts.
+10	P9-frm_sf/P9_table/P9_table_row12	cell7		numeric	13	Element I. Line 611. Column 3. Contractual service margin, CSM. Premiums received for insurance contracts.
+10	P9-frm_sf/P9_table/P9_table_row12	cell9		numeric	13	Element I. Line 631. Column 4. Total. Premiums received for insurance contracts.
+10	P9-frm_sf/P9_table/P9_table_row13	cell3		numeric	13	Element J. Line 572. Column 1. Expected present value of future Cash flows. Claims, benefits and other expenses paid.
+10	P9-frm_sf/P9_table/P9_table_row13	cell5		numeric	13	Element J. Line 592. Column 2. Risk adjustment. Claims, benefits and other expenses paid.
+10	P9-frm_sf/P9_table/P9_table_row13	cell7		numeric	13	Element J. Line 612. Column 3. Contractual service margin, CSM. Claims, benefits and other expenses paid.
+10	P9-frm_sf/P9_table/P9_table_row13	cell9		numeric	13	Element J. Line 632. Column 4. Total. Claims, benefits and other expenses paid.
+10	P9-frm_sf/P9_table/P9_table_row14	cell3		numeric	13	Element K. Line 573. Column 1. Expected present value of future Cash flows. Insurance acquisition cash flows.
+10	P9-frm_sf/P9_table/P9_table_row14	cell5		numeric	13	Element K. Line 593. Column 2. Risk adjustment. Insurance acquisition cash flows.
+10	P9-frm_sf/P9_table/P9_table_row14	cell7		numeric	13	Element K. Line 613. Column 3. Contractual service margin, CSM. Insurance acquisition cash flows.
+10	P9-frm_sf/P9_table/P9_table_row14	cell9		numeric	13	Element K. Line 633. Column 4. Total. Insurance acquisition cash flows.
+10	P9-frm_sf/P9_table/P9_table_row16	cell3		numeric	13	Element L. Line 575. Column 1. Expected present value of future Cash flows. Other changes in the net carrying amount of the insurance contract liabilities.
+10	P9-frm_sf/P9_table/P9_table_row16	cell5		numeric	13	Element L. Line 595. Column 2. Risk adjustment. Other changes in the net carrying amount of the insurance contract liabilities.
+10	P9-frm_sf/P9_table/P9_table_row16	cell7		numeric	13	Element L. Line 615. Column 3. Contractual service margin, CSM. Other changes in the net carrying amount of the insurance contract liabilities.
+10	P9-frm_sf/P9_table/P9_table_row16	cell9		numeric	13	Element L. Line 635. Column 4. Total. Other changes in the net carrying amount of the insurance contract liabilities.
+10	P9-frm_sf/P9_table/P9_table_row18	cell3		numeric	13	Element M. Line 577. Column 1. Expected present value of future Cash flows. Net ending insurance contract balances. M equals the sum of C to L.
+10	P9-frm_sf/P9_table/P9_table_row18	cell5		numeric	13	Element M. Line 597. Column 2. Risk adjustment. Net ending insurance contract balances. M equals the sum of C to L.
+10	P9-frm_sf/P9_table/P9_table_row18	cell7		numeric	13	Element M. Line 617. Column 3. Contractual service margin, CSM. Net ending insurance contract balances. M equals the sum of C to L.
+10	P9-frm_sf/P9_table/P9_table_row18	cell9		numeric	13	Element M. Line 637. Column 4. Total. Net ending insurance contract balances. M equals the sum of C to L.
+10	P9-frm_sf/P9_table/P9_table_row20	cell3		numeric	13	Element N. Line 578. Column 1. Expected present value of future Cash flows. Ending balance insurance contract held assets.
+10	P9-frm_sf/P9_table/P9_table_row20	cell5		numeric	13	Element N. Line 598. Column 2. Risk adjustment. Ending balance insurance contract held assets.
+10	P9-frm_sf/P9_table/P9_table_row20	cell7		numeric	13	Element N. Line 618. Column 3. Contractual service margin, CSM. Ending balance insurance contract held assets.
+10	P9-frm_sf/P9_table/P9_table_row20	cell9		numeric	13	Element N. Line 638. Column 4. Total. Ending balance insurance contract held assets.
+10	P9-frm_sf/P9_table/P9_table_row21	cell3		numeric	13	Element O. Line 579. Column 1. Expected present value of future Cash flows. Ending balance insurance contract held liabilities.
+10	P9-frm_sf/P9_table/P9_table_row21	cell5		numeric	13	Element O. Line 599. Column 2. Risk adjustment. Ending balance insurance contract held liabilities.
+10	P9-frm_sf/P9_table/P9_table_row21	cell7		numeric	13	Element O. Line 619. Column 3. Contractual service margin, CSM. Ending balance insurance contract held liabilities.
+10	P9-frm_sf/P9_table/P9_table_row21	cell9		numeric	13	Element O. Line 639. Column 4. Total. Ending balance insurance contract held liabilities.
+10	P9-frm_sf/P9_table/P9_table_row22	cell3		numeric	13	Element P. Line 580. Column 1. Expected present value of future Cash flows. Net ending insurance contract held balances. P equals N plus O.
+10	P9-frm_sf/P9_table/P9_table_row22	cell5		numeric	13	Element P. Line 600. Column 2. Risk adjustment. Net ending insurance contract held balances. P equals N plus O.
+10	P9-frm_sf/P9_table/P9_table_row22	cell7		numeric	13	Element P. Line 620. Column 3. Contractual service margin, CSM. Net ending insurance contract held balances. P equals N plus O.
+10	P9-frm_sf/P9_table/P9_table_row22	cell9		numeric	13	Element P. Line 640. Column 4. Total. Net ending insurance contract held balances. P equals N plus O.
+10	PageNumbers	CurrentPage		numeric		
+10	PageNumbers	PageCount		numeric		
+11	P10-frm_sf/P10_table/P10_table_row2	cell3		numeric	13	Element A. Line 641. Column 1. Expected present value of future cash flows. Opening balance reinsurance contract held assets.
+11	P10-frm_sf/P10_table/P10_table_row2	cell5		numeric	13	Element A. Line 661. Column 2. Risk adjustment. Opening balance reinsurance contract held assets.
+11	P10-frm_sf/P10_table/P10_table_row2	cell7		numeric	13	Element A. Line 681. Column 3. Contractual service margin, CSM. Opening balance reinsurance contract held assets.
+11	P10-frm_sf/P10_table/P10_table_row2	cell9		numeric	13	Element A. Line 701. Column 4. Total. Opening balance reinsurance contract held assets.
+11	P10-frm_sf/P10_table/P10_table_row3	cell3		numeric	13	Element B. Line 642. Column 1. Expected present value of future cash flows. Opening balance reinsurance contract held liabilities.
+11	P10-frm_sf/P10_table/P10_table_row3	cell5		numeric	13	Element B. Line 662. Column 2. Risk adjustment. Opening balance reinsurance contract held liabilities.
+11	P10-frm_sf/P10_table/P10_table_row3	cell7		numeric	13	Element B. Line 682. Column 3. Contractual service margin, CSM. Opening balance reinsurance contract held liabilities.
+11	P10-frm_sf/P10_table/P10_table_row3	cell9		numeric	13	Element B. Line 702. Column 4. Total. Opening balance reinsurance contract held liabilities.
+11	P10-frm_sf/P10_table/P10_table_row4	cell3		numeric	13	Element C. Line 643. Column 1. Expected present value of future cash flows. Net opening reinsurance contract held balances. C equals A plus B.
+11	P10-frm_sf/P10_table/P10_table_row4	cell5		numeric	13	Element C. Line 663. Column 2. Risk adjustment. Net opening reinsurance contract held balances. C equals A plus B.
+11	P10-frm_sf/P10_table/P10_table_row4	cell7		numeric	13	Element C. Line 683. Column 3. Contractual service margin, CSM. Net opening reinsurance contract held balances. C equals A plus B.
+11	P10-frm_sf/P10_table/P10_table_row4	cell9		numeric	13	Element C. Line 703. Column 4. Total. Net opening reinsurance contract held balances. C equals A plus B.
+11	P10-frm_sf/P10_table/P10_table_row6	cell3		numeric	13	Element D. Line 644. Column 1. Expected present value of future cash flows. Current service provided in the period.
+11	P10-frm_sf/P10_table/P10_table_row6	cell5		numeric	13	Element D. Line 664. Column 2. Risk adjustment. Current service provided in the period.
+11	P10-frm_sf/P10_table/P10_table_row6	cell7		numeric	13	Element D. Line 684. Column 3. Contractual service margin, CSM. Current service provided in the period.
+11	P10-frm_sf/P10_table/P10_table_row6	cell9		numeric	13	Element D. Line 704. Column 4. Total. Current service provided in the period.
+11	P10-frm_sf/P10_table/P10_table_row7	cell3		numeric	13	Element E. Line 645. Column 1. Expected present value of future cash flows. Future service yet to be provided.
+11	P10-frm_sf/P10_table/P10_table_row7	cell5		numeric	13	Element E. Line 665. Column 2. Risk adjustment. Future service yet to be provided.
+11	P10-frm_sf/P10_table/P10_table_row7	cell7		numeric	13	Element E. Line 685. Column 3. Contractual service margin, CSM. Future service yet to be provided.
+11	P10-frm_sf/P10_table/P10_table_row7	cell9		numeric	13	Element E. Line 705. Column 4. Total. Future service yet to be provided.
+11	P10-frm_sf/P10_table/P10_table_row8	cell3		numeric	13	Element G. Line 646. Column 1. Expected present value of future cash flows. Past service provided in the prior periods.
+11	P10-frm_sf/P10_table/P10_table_row8	cell5		numeric	13	Element G. Line 666. Column 2. Risk adjustment. Past service provided in the prior periods.
+11	P10-frm_sf/P10_table/P10_table_row8	cell7		numeric	13	Element G. Line 686. Column 3. Contractual service margin, CSM. Past service provided in the prior periods.
+11	P10-frm_sf/P10_table/P10_table_row8	cell9		numeric	13	Element G. Line 706. Column 4. Total. Past service provided in the prior periods.
+11	P10-frm_sf/P10_table/P10_table_row9	cell3		numeric	13	Element G. Line 647. Column 1. Expected present value of future cash flows. Effect of changes in non-performance risk of reinsurers.
+11	P10-frm_sf/P10_table/P10_table_row9	cell5		numeric	13	Element G. Line 667. Column 2. Risk adjustment. Effect of changes in non-performance risk of reinsurers.
+11	P10-frm_sf/P10_table/P10_table_row9	cell7		numeric	13	Element G. Line 687. Column 3. Contractual service margin, CSM. Effect of changes in non-performance risk of reinsurers.
+11	P10-frm_sf/P10_table/P10_table_row9	cell9		numeric	13	Element G. Line 707. Column 4. Total. Effect of changes in non-performance risk of reinsurers.
+11	P10-frm_sf/P10_table/P10_table_row10	cell3		numeric	13	Element H. Line 648. Column 1. Expected present value of future cash flows. Net finance, income, expenses from reinsurance contracts held.
+11	P10-frm_sf/P10_table/P10_table_row10	cell5		numeric	13	Element H. Line 668. Column 2. Risk adjustment. Net finance, income, expenses from reinsurance contracts held.
+11	P10-frm_sf/P10_table/P10_table_row10	cell7		numeric	13	Element H. Line 688. Column 3. Contractual service margin, CSM. Net finance, income, expenses from reinsurance contracts.
+11	P10-frm_sf/P10_table/P10_table_row10	cell9		numeric	13	Element H. Line 708. Column 4. Total. Net finance, income, expenses from reinsurance contracts.
+11	P10-frm_sf/P10_table/P10_table_row11	cell3		numeric	13	Element I. Line 649. Column 1. Expected present value of future cash flows. Effects of movements in exchange rates.
+11	P10-frm_sf/P10_table/P10_table_row11	cell5		numeric	13	Element I. Line 669. Column 2. Risk adjustment. Effects of movements in exchange rates.
+11	P10-frm_sf/P10_table/P10_table_row11	cell7		numeric	13	Element I. Line 689. Column 3. Contractual service margin, CSM. Effects of movements in exchange rates.
+11	P10-frm_sf/P10_table/P10_table_row11	cell9		numeric	13	Element I. Line 709. Column 4. Total. Effects of movements in exchange rates.
+11	P10-frm_sf/P10_table/P10_table_row13	cell3		numeric	13	Element J. Line 651. Column 1. Expected present value of future cash flows. Premiums paid.
+11	P10-frm_sf/P10_table/P10_table_row13	cell5		numeric	13	Element J. Line 671. Column 2. Risk adjustment. Premiums paid.
+11	P10-frm_sf/P10_table/P10_table_row13	cell7		numeric	13	Element J. Line 691. Column 3. Contractual service margin, CSM. Premiums paid.
+11	P10-frm_sf/P10_table/P10_table_row13	cell9		numeric	13	Element J. Line 711. Column 4. Total. Premiums paid.
+11	P10-frm_sf/P10_table/P10_table_row14	cell3		numeric	13	Element K. Line 652. Column 1. Expected present value of future cash flows. Amounts received.
+11	P10-frm_sf/P10_table/P10_table_row14	cell5		numeric	13	Element K. Line 672. Column 2. Risk adjustment. Amounts received.
+11	P10-frm_sf/P10_table/P10_table_row14	cell7		numeric	13	Element K. Line 692. Column 3. Contractual service margin, CSM. Amounts received.
+11	P10-frm_sf/P10_table/P10_table_row14	cell9		numeric	13	Element K. Line 712. Column 4. Total. Amounts received.
+11	P10-frm_sf/P10_table/P10_table_row15	cell3		numeric	13	Element L. Line 653. Column 1. Expected present value of future cash flows. Reinsurance acquisition cash flows.
+11	P10-frm_sf/P10_table/P10_table_row15	cell5		numeric	13	Element L. Line 673. Column 2. Risk adjustment. Reinsurance acquisition cash flows.
+11	P10-frm_sf/P10_table/P10_table_row15	cell7		numeric	13	Element L. Line 693. Column 3. Contractual service margin, CSM. Reinsurance acquisition cash flows.
+11	P10-frm_sf/P10_table/P10_table_row15	cell9		numeric	13	Element L. Line 713. Column 4. Total. Reinsurance acquisition cash flows.
+11	P10-frm_sf/P10_table/P10_table_row17	cell3		numeric	13	Element M. Line 655. Column 1. Expected present value of future cash flows. Other changes in the net carrying amount of the reinsurance contract held.
+11	P10-frm_sf/P10_table/P10_table_row17	cell5		numeric	13	Element M. Line 675. Column 2. Risk adjustment. Other changes in the net carrying amount of the reinsurance contract held.
+11	P10-frm_sf/P10_table/P10_table_row17	cell7		numeric	13	Element M. Line 695. Column 3. Contractual service margin, CSM. Other changes in the net carrying amount of the reinsurance contract held.
+11	P10-frm_sf/P10_table/P10_table_row17	cell9		numeric	13	Element M. Line 715. Column 4. Total. Other changes in the net carrying amount of the reinsurance contract held.
+11	P10-frm_sf/P10_table/P10_table_row19	cell3		numeric	13	Element N. Line 657. Column 1. Expected present value of future cash flows. Net ending reinsurance contract held balances. N equals the sum of C to M.
+11	P10-frm_sf/P10_table/P10_table_row19	cell5		numeric	13	Element N. Line 677. Column 2. Risk adjustment. Net ending reinsurance contract held balances. N equals the sum of C to M.
+11	P10-frm_sf/P10_table/P10_table_row19	cell7		numeric	13	Element N. Line 697. Column 3. Contractual service margin, CSM. Net ending reinsurance contract held balances. N equals the sum of C to M.
+11	P10-frm_sf/P10_table/P10_table_row19	cell9		numeric	13	Element N. Line 717. Column 4. Total. Net ending reinsurance contract held balances. N equals the sum of C to M.
+11	P10-frm_sf/P10_table/P10_table_row21	cell3		numeric	13	Element O. Line 658. Column 1. Expected present value of future cash flows. Ending balance reinsurance contract held assets.
+11	P10-frm_sf/P10_table/P10_table_row21	cell5		numeric	13	Element O. Line 678. Column 2. Risk adjustment. Ending balance reinsurance contract held assets.
+11	P10-frm_sf/P10_table/P10_table_row21	cell7		numeric	13	Element O. Line 698. Column 3. Contractual service margin, CSM. Ending balance reinsurance contract held assets.
+11	P10-frm_sf/P10_table/P10_table_row21	cell9		numeric	13	Element O. Line 718. Column 4. Total. Ending balance reinsurance contract held assets.
+11	P10-frm_sf/P10_table/P10_table_row22	cell3		numeric	13	Element P. Line 659. Column 1. Expected present value of future cash flows. Ending balance reinsurance contract held liabilities.
+11	P10-frm_sf/P10_table/P10_table_row22	cell5		numeric	13	Element P. Line 679. Column 2. Risk adjustment. Ending balance reinsurance contract held liabilities.
+11	P10-frm_sf/P10_table/P10_table_row22	cell7		numeric	13	Element P. Line 699. Column 3. Contractual service margin, CSM. Ending balance reinsurance contract held liabilities.
+11	P10-frm_sf/P10_table/P10_table_row22	cell9		numeric	13	Element P. Line 719. Column 4. Total. Ending balance reinsurance contract held liabilities.
+11	P10-frm_sf/P10_table/P10_table_row23	cell3		numeric	13	Element Q. Line 660. Column 1. Expected present value of future cash flows. Net ending reinsurance contract held balances. Q equals O plus P.
+11	P10-frm_sf/P10_table/P10_table_row23	cell5		numeric	13	Element Q. Line 680. Column 2. Risk adjustment. Net ending reinsurance contract held balances. Q equals O plus P.
+11	P10-frm_sf/P10_table/P10_table_row23	cell7		numeric	13	Element Q. Line 700. Column 3. Contractual service margin, CSM. Net ending reinsurance contract held balances. Q equals O plus P.
+11	P10-frm_sf/P10_table/P10_table_row23	cell9		numeric	13	Element Q. Line 720. Column 4. Total. Net ending reinsurance contract held balances. Q equals O plus P.
+11	PageNumbers	CurrentPage		numeric		
+11	PageNumbers	PageCount		numeric		
+12	P11-frm_sf/P11_table/P6_table_row2	cell3		numeric	13	Element A. Line 741. Column 1. Liabilities for remaining coverage. Excluding loss component. Opening balance insurance contract assets.
+12	P11-frm_sf/P11_table/P6_table_row2	cell5		numeric	13	Element A. Line 761. Column 1. Liabilities for remaining coverage. Loss component. Opening balance insurance contract assets.
+12	P11-frm_sf/P11_table/P6_table_row2	cell7		numeric	13	Element A. Line 781. Column 2. Liabilities for incurred claims not under PAA. Opening balance insurance contract assets.
+12	P11-frm_sf/P11_table/P6_table_row2	cell9		numeric	13	Element A. Line 801. Column 3. Liabilities for incurred claims under PAA. Expected present value of future cash flows. Opening balance insurance contract assets.
+12	P11-frm_sf/P11_table/P6_table_row2	cell11		numeric	13	Element A. Line 821. Column 3. Liabilities for incurred claims under PAA. Risk adjustment. Opening balance insurance contract assets.
+12	P11-frm_sf/P11_table/P6_table_row2	cell13		numeric	13	Element A. Line 841. Column 4. Total. Opening balance insurance contract assets.
+12	P11-frm_sf/P11_table/P6_table_row3	cell3		numeric	13	Element B. Line 742. Column 1. Liabilities for remaining coverage. Excluding loss component. Opening balance insurance contract liabilities.
+12	P11-frm_sf/P11_table/P6_table_row3	cell5		numeric	13	Element B. Line 762. Column 1. Liabilities for remaining coverage. Loss component. Opening balance insurance contract liabilities.
+12	P11-frm_sf/P11_table/P6_table_row3	cell7		numeric	13	Element B. Line 782. Column 2. Liabilities for incurred claims not under PAA. Opening balance insurance contract liabilities.
+12	P11-frm_sf/P11_table/P6_table_row3	cell9		numeric	13	Element B. Line 802. Column 3. Liabilities for incurred claims under PAA. Expected present value of future cash flows. Opening balance insurance contract liabilities.
+12	P11-frm_sf/P11_table/P6_table_row3	cell11		numeric	13	Element B. Line 822. Column 3. Liabilities for incurred claims under PAA. Risk adjustment. Opening balance insurance contract liabilities.
+12	P11-frm_sf/P11_table/P6_table_row3	cell13		numeric	13	Element B. Line 842. Column 4. Total. Opening balance insurance contract liabilities.
+12	P11-frm_sf/P11_table/P6_table_row4	cell3		numeric	13	Element C. Line 743. Column 1. Assets for remaining coverage. Excluding loss component. Net opening insurance contract balances. C equals A plus B.
+12	P11-frm_sf/P11_table/P6_table_row4	cell5		numeric	13	Element C. Line 763. Column 1. Assets for remaining coverage. Loss component. Net opening insurance contract balances. C equals A plus B.
+12	P11-frm_sf/P11_table/P6_table_row4	cell7		numeric	13	Element C. Line 783. Column 2. Liabilities for incurred claims not under PAA. Net opening insurance contract balances. C equals A plus B.
+12	P11-frm_sf/P11_table/P6_table_row4	cell9		numeric	13	Element C. Line 803. Column 3. Liabilities for incurred claims under PAA. Expected present value of future cash flows. Net opening insurance contract balances. C equals A plus B.
+12	P11-frm_sf/P11_table/P6_table_row4	cell11		numeric	13	Element C. Line 823. Column 3. Liabilities for incurred claims under PAA. Risk adjustment. Net opening insurance contract balances. C equals A plus B.
+12	P11-frm_sf/P11_table/P6_table_row4	cell13		numeric	13	Element C. Line 843. Column 4. Total. Net opening insurance contract balances. C equals A plus B.
+12	P11-frm_sf/P11_table/P6_table_row6	cell3		numeric	13	Element D. Line 744. Column 1. Liabilities for remaining coverage. Excluding loss component. Insurance revenue.
+12	P11-frm_sf/P11_table/P6_table_row6	cell5		numeric	13	Element D. Line 764. Column 1. Liabilities for remaining coverage. Excluding loss component. Insurance revenue.
+12	P11-frm_sf/P11_table/P6_table_row6	cell7		numeric	13	Element D. Line 784. Column 2. Liabilities for incurred claims not under PAA. Insurance revenue.
+12	P11-frm_sf/P11_table/P6_table_row6	cell9		numeric	13	Element D. Line 804. Column 3. Liabilities for incurred claims under PAA. Expected present value of future cash flows. Insurance revenue.
+12	P11-frm_sf/P11_table/P6_table_row6	cell11		numeric	13	Element D. Line 824. Column 3. Liabilities for incurred claims under PAA. Risk adjustment. Insurance revenue.
+12	P11-frm_sf/P11_table/P6_table_row6	cell13		numeric	13	Element D. Line 844. Column 4. Total. Insurance revenue.
+12	P11-frm_sf/P11_table/P6_table_row7	cell3		numeric	13	Element E. Line 745. Column 1. Liabilities for remaining coverage. Excluding loss component. Insurance service expenses.
+12	P11-frm_sf/P11_table/P6_table_row7	cell5		numeric	13	Element E. Line 765. Column 1. Liabilities for remaining coverage. Loss component. Insurance service expenses.
+12	P11-frm_sf/P11_table/P6_table_row7	cell7		numeric	13	Element E. Line 785. Column 2. Liabilities for incurred claims not under PAA. Insurance service expenses.
+12	P11-frm_sf/P11_table/P6_table_row7	cell9		numeric	13	Element E. Line 805. Column 3. Liabilities for incurred claims under PAA. Expected present value of future cash flows. Insurance service expenses.
+12	P11-frm_sf/P11_table/P6_table_row7	cell11		numeric	13	Element E. Line 825. Column 3. Liabilities for incurred claims under PAA. Risk adjustment. Insurance service expenses.
+12	P11-frm_sf/P11_table/P6_table_row7	cell13		numeric	13	Element E. Line 845. Column 4. Total. Insurance service expenses.
+12	P11-frm_sf/P11_table/P6_table_row8	cell3		numeric	13	Element F. Line 746. Column 1. Liabilities for remaining coverage. Excluding loss component. Investment components.
+12	P11-frm_sf/P11_table/P6_table_row8	cell5		numeric	13	Element F. Line 766. Column 1. Liabilities for remaining coverage. Loss component. Investment components.
+12	P11-frm_sf/P11_table/P6_table_row8	cell7		numeric	13	Element F. Line 786. Column 2. Liabilities for incurred claims not under PAA. Investment components.
+12	P11-frm_sf/P11_table/P6_table_row8	cell9		numeric	13	Element F. Line 806. Column 3. Liabilities for incurred claims under PAA. Expected present value of future cash flows. Investment components.
+12	P11-frm_sf/P11_table/P6_table_row8	cell11		numeric	13	Element F. Line 826. Column 3. Liabilities for incurred claims under PAA. Risk adjustment. Investment components.
+12	P11-frm_sf/P11_table/P6_table_row8	cell13		numeric	13	Element F. Line 846. Column 4. Total. Investment components.
+12	P11-frm_sf/P11_table/P6_table_row9	cell3		numeric	13	Element G. Line 747. Column 1. Liabilities for remaining coverage. Excluding loss component. Net finance, income, expenses from insurance contracts.
+12	P11-frm_sf/P11_table/P6_table_row9	cell5		numeric	13	Element G. Line 767. Column 1. Liabilities for remaining coverage. Loss component. Net finance, income, expenses from insurance contracts.
+12	P11-frm_sf/P11_table/P6_table_row9	cell7		numeric	13	Element G. Line 787. Column 2. Liabilities for incurred claims not under PAA. Net finance, income, expenses from insurance contracts.
+12	P11-frm_sf/P11_table/P6_table_row9	cell9		numeric	13	Element G. Line 807. Column 3. Liabilities for incurred claims under PAA. Expected present value of future cash flows. Net finance, income, expenses from insurance contracts.
+12	P11-frm_sf/P11_table/P6_table_row9	cell11		numeric	13	Element G. Line 827. Column 3. Liabilities for incurred claims under PAA. Risk adjustment. Net finance, income, expenses from insurance contracts.
+12	P11-frm_sf/P11_table/P6_table_row9	cell13		numeric	13	Element G. Line 847. Column 4. Total. Net finance, Income, expenses from insurance contracts.
+12	P11-frm_sf/P11_table/P6_table_row10	cell3		numeric	13	Element H. Line 748. Column 1. Liabilities for remaining coverage. Excluding loss component. Effect of movements in exchange rates.
+12	P11-frm_sf/P11_table/P6_table_row10	cell5		numeric	13	Element H. Line 768. Column 1. Liabilities for remaining coverage. Loss component. Effect of movements in exchange rates.
+12	P11-frm_sf/P11_table/P6_table_row10	cell7		numeric	13	Element H. Line 788. Column 2. Liabilities for incurred claims not under PAA. Effect of movements in exchange rates.
+12	P11-frm_sf/P11_table/P6_table_row10	cell9		numeric	13	Element H. Line 808. Column 3. Liabilities for incurred claims under PAA. Expected present value of future cash flows. Effect of movements in exchange rates.
+12	P11-frm_sf/P11_table/P6_table_row10	cell11		numeric	13	Element H. Line 828. Column 3. Liabilities for incurred claims under PAA. Risk adjustment. Effect of movements in exchange rates.
+12	P11-frm_sf/P11_table/P6_table_row10	cell13		numeric	13	Element H. Line 848. Column 4. Total. Effect of movements in exchange rates.
+12	P11-frm_sf/P11_table/P6_table_row17	cell3		numeric	13	Element I. Line 751. Column 1. Liabilities for remaining coverage. Excluding loss component. Premiums received for insurance contracts.
+12	P11-frm_sf/P11_table/P6_table_row17	cell5		numeric	13	Element I. Line 771. Column 1. Liabilities for remaining coverage. Loss component. Premiums received for insurance contracts.
+12	P11-frm_sf/P11_table/P6_table_row17	cell7		numeric	13	Element I. Line 791. Column 2. Liabilities for incurred claims not under PAA. Premiums received for insurance contracts.
+12	P11-frm_sf/P11_table/P6_table_row17	cell9		numeric	13	Element I. Line 811. Column 3. Liabilities for incurred claims under PAA. Expected present value of future cash flows. Premiums received for insurance contracts.
+12	P11-frm_sf/P11_table/P6_table_row17	cell11		numeric	13	Element I. Line 831. Column 3. Liabilities for incurred claims under PAA. Risk adjustment. Premiums received for insurance contracts.
+12	P11-frm_sf/P11_table/P6_table_row17	cell13		numeric	13	Element I. Line 851. Column 4. Total. Premiums received for insurance contracts.
+12	P11-frm_sf/P11_table/P6_table_row18	cell3		numeric	13	Element J. Line 752. Column 1. Liabilities for remaining coverage. Excluding loss component. Claims, benefits and other expenses paid.
+12	P11-frm_sf/P11_table/P6_table_row18	cell5		numeric	13	Element J. Line 772. Column 1. Liabilities for remaining coverage. Loss component. Claims, benefits and other expenses paid.
+12	P11-frm_sf/P11_table/P6_table_row18	cell7		numeric	13	Element J. Line 792. Column 2. Liabilities for incurred claims not under PAA. Claims, benefits and other expenses paid.
+12	P11-frm_sf/P11_table/P6_table_row18	cell9		numeric	13	Element J. Line 812. Column 3. Liabilities for incurred claims under PAA. Expected present value of future cash flows. Claims, benefits and other expenses paid.
+12	P11-frm_sf/P11_table/P6_table_row18	cell11		numeric	13	Element J. Line 832. Column 3. Liabilities for incurred claims under PAA. Risk adjustment. Claims, benefits and other expenses paid.
+12	P11-frm_sf/P11_table/P6_table_row18	cell13		numeric	13	Element J. Line 852. Column 4. Total. Claims, benefits and other expenses paid.
+12	P11-frm_sf/P11_table/P6_table_row19	cell3		numeric	13	Element K. Line 753. Column 1. Liabilities for remaining coverage. Excluding loss component. Insurance acquisition cash flows.
+12	P11-frm_sf/P11_table/P6_table_row19	cell5		numeric	13	Element K. Line 773. Column 1. Liabilities for remaining coverage. Loss component. Insurance acquisition cash flows.
+12	P11-frm_sf/P11_table/P6_table_row19	cell7		numeric	13	Element K. Line 793. Column 2. Liabilities for incurred claims not under PAA. Insurance acquisition cash flows.
+12	P11-frm_sf/P11_table/P6_table_row19	cell9		numeric	13	Element K. Line 813. Column 3. Liabilities for incurred claims under PAA. Expected present value of future cash flows. Insurance acquisition cash flows.
+12	P11-frm_sf/P11_table/P6_table_row19	cell11		numeric	13	Element K. Line 833. Column 3. Liabilities for incurred claims under PAA. Risk adjustment. Insurance acquisition cash flows.
+12	P11-frm_sf/P11_table/P6_table_row19	cell13		numeric	13	Element K. Line 853. Column 4. Total. Insurance acquisition cash flows.
+12	P11-frm_sf/P11_table/P6_table_row21	cell3		numeric	13	Element L. Line 755. Column 1. Liabilities for remaining coverage. Excluding loss component. Other changes in the net carrying amount of the insurance contract.
+12	P11-frm_sf/P11_table/P6_table_row21	cell5		numeric	13	Element L. Line 775. Column 1. Liabilities for remaining coverage. Loss component. Other changes in the net carrying amount of the insurance contract.
+12	P11-frm_sf/P11_table/P6_table_row21	cell7		numeric	13	Element L. Line 795. Column 2. Liabilities for incurred claims not under PAA. Other changes in the net carrying amount of the insurance contract.
+12	P11-frm_sf/P11_table/P6_table_row21	cell9		numeric	13	Element L. Line 815. Column 3. Liabilities for incurred claims under PAA. Expected present value of future cash flows. Other changes in the net carrying amount of the insurance contract.
+12	P11-frm_sf/P11_table/P6_table_row21	cell11		numeric	13	Element L. Line 835. Column 3. Liabilities for incurred claims under PAA. Risk adjustment. Other changes in the net carrying amount of the insurance contract.
+12	P11-frm_sf/P11_table/P6_table_row21	cell13		numeric	13	Element L. Line 855. Column 4. Total. Other changes in the net carrying amount of the insurance contract.
+12	P11-frm_sf/P11_table/P6_table_row22	cell3		numeric	13	Element M. Line 757. Column 1. Liabilities for remaining coverage. Excluding loss component. Net ending insurance contract balances. M equals the sum of C to L.
+12	P11-frm_sf/P11_table/P6_table_row22	cell5		numeric	13	Element M. Line 777. Column 1. Liabilities for remaining coverage. Loss component. Net ending insurance contract balances. M equals the sum of C to L.
+12	P11-frm_sf/P11_table/P6_table_row22	cell7		numeric	13	Element M. Line 797. Column 2. Liabilities for incurred claims not under PAA. Net ending insurance contract balances. M equals the sum of C to L.
+12	P11-frm_sf/P11_table/P6_table_row22	cell9		numeric	13	Element M. Line 817. Column 3. Liabilities for incurred claims under PAA. Expected present value of future cash flows. Net ending insurance contract balances. M equals the sum of C to L.
+12	P11-frm_sf/P11_table/P6_table_row22	cell11		numeric	13	Element M. Line 837. Column 3. Liabilities for incurred claims under PAA. Risk adjustment. Net ending insurance contract balances. M equals the sum of C to L.
+12	P11-frm_sf/P11_table/P6_table_row22	cell13		numeric	13	Element M. Line 857. Column 4. Total. Net ending insurance contract balances. M equals the sum of C to L.
+12	P11-frm_sf/P11_table/P6_table_row24	cell3		numeric	13	Element N. Line 758. Column 1. Liabilities for remaining coverage. Excluding loss- recovery component. Ending balance insurance contract assets.
+12	P11-frm_sf/P11_table/P6_table_row24	cell5		numeric	13	Element N. Line 778. Column 1. Liabilities for remaining coverage. Loss-recovery component. Ending balance insurance contract assets.
+12	P11-frm_sf/P11_table/P6_table_row24	cell7		numeric	13	Element N. Line 798. Column 2. Liabilities for incurred claims not under PAA. Ending balance insurance contract assets.
+12	P11-frm_sf/P11_table/P6_table_row24	cell9		numeric	13	Element N. Line 818. Column 3. Liabilities for incurred claims under PAA. Expected present value of future cash flows. Ending balance insurance contract assets.
+12	P11-frm_sf/P11_table/P6_table_row24	cell11		numeric	13	Element N. Line 838. Column 3. Liabilities for incurred claims under PAA. Risk adjustment. Ending balance insurance contract assets.
+12	P11-frm_sf/P11_table/P6_table_row24	cell13		numeric	13	Element N. Line 858. Column 4. Total. Ending balance insurance contract assets.
+12	P11-frm_sf/P11_table/P6_table_row25	cell3		numeric	13	Element O. Line 759. Column 1. Liabilities for remaining coverage. Excluding loss component. Ending balance insurance contract liabilities.
+12	P11-frm_sf/P11_table/P6_table_row25	cell5		numeric	13	Element O. Line 779. Column 1. Liabilities for remaining coverage. Loss component. Ending balance insurance contract liabilities.
+12	P11-frm_sf/P11_table/P6_table_row25	cell7		numeric	13	Element O. Line 799. Column 2. Liabilities for incurred claims not under PAA. Ending balance insurance contract liabilities.
+12	P11-frm_sf/P11_table/P6_table_row25	cell9		numeric	13	Element O. Line 819. Column 3. Liabilities for incurred claims under PAA. Expected present value of future cash flows. Ending balance insurance contract liabilities.
+12	P11-frm_sf/P11_table/P6_table_row25	cell11		numeric	13	Element O. Line 839. Column 3. Liabilities for incurred claims under PAA. Risk adjustment. Ending balance insurance contract liabilities.
+12	P11-frm_sf/P11_table/P6_table_row25	cell13		numeric	13	Element O. Line 859. Column 4. Total. Ending balance insurance contract liabilities.
+12	P11-frm_sf/P11_table/P6_table_row26	cell3		numeric	13	Element P. Line 760. Column 1. Liabilities for remaining coverage. Excluding loss component. Net ending insurance contract balances. P equals N plus O.
+12	P11-frm_sf/P11_table/P6_table_row26	cell5		numeric	13	Element P. Line 780. Column 1. Liabilities for remaining coverage. Loss component. Net ending insurance contract balances. P equals N plus O.
+12	P11-frm_sf/P11_table/P6_table_row26	cell7		numeric	13	Element P. Line 800. Column 2. Liabilities for incurred claims not under PAA. Net ending insurance contract balances. P equals N plus O.
+12	P11-frm_sf/P11_table/P6_table_row26	cell9		numeric	13	Element P. Line 820. Column 3. Liabilities for incurred claims under PAA. Expected present value of future cash flows. Net ending insurance contract balances. P equals N plus O.
+12	P11-frm_sf/P11_table/P6_table_row26	cell11		numeric	13	Element P. Line 840. Column 3. Liabilities for incurred claims under PAA. Risk adjustment. Net ending insurance contract balances. P equals N plus O.
+12	P11-frm_sf/P11_table/P6_table_row26	cell13		numeric	13	Element P. Line 860. Column 4. Total. Net ending insurance contract balances. P equals N plus O.
+12	PageNumbers	CurrentPage		numeric		
+12	PageNumbers	PageCount		numeric		
+13	P12-frm_sf/P12_table1/P12_table1_row2	cell3		numeric	13	Element A. Line 871. Column 1. Assets for remaining coverage. Excluding loss-recovery component. Opening balance reinsurance contract held assets.
+13	P12-frm_sf/P12_table1/P12_table1_row2	cell5		numeric	13	Element A. Line 891. Column 1. Assets for remaining coverage. Loss-recovery component. Opening balance reinsurance contract held assets.
+13	P12-frm_sf/P12_table1/P12_table1_row2	cell7		numeric	13	Element A. Line 911. Column 2. Assets for incurred claims not under PAA. Opening balance reinsurance contract held assets.
+13	P12-frm_sf/P12_table1/P12_table1_row2	cell9		numeric	13	Element A. Line 931. Column 3. Assets for incurred claims under PAA. Expected present value of future cash flows. Opening balance reinsurance contract held assets.
+13	P12-frm_sf/P12_table1/P12_table1_row2	cell11		numeric	13	Element A. Line 951. Column 3. Assets for incurred claims under PAA. Risk adjustment. Opening balance reinsurance contract held assets.
+13	P12-frm_sf/P12_table1/P12_table1_row2	cell13		numeric	13	Element A. Line 971. Column 4. Total. Opening balance reinsurance contract held assets.
+13	P12-frm_sf/P12_table1/P12_table1_row3	cell3		numeric	13	Element B. Line 872. Column 1. Assets for remaining coverage. Excluding loss-recovery component. Opening balance reinsurance contract held liabilities.
+13	P12-frm_sf/P12_table1/P12_table1_row3	cell5		numeric	13	Element B. Line 892. Column 1. Assets for remaining coverage. Loss-recovery component. Opening balance reinsurance contract held liabilities.
+13	P12-frm_sf/P12_table1/P12_table1_row3	cell7		numeric	13	Element B. Line 912. Column 2. Assets for incurred claims not under PAA. Opening balance reinsurance contract held liabilities.
+13	P12-frm_sf/P12_table1/P12_table1_row3	cell9		numeric	13	Element B. Line 932. Column 3. Assets for incurred claims under PAA. Expected present value of future cash flows. Opening balance reinsurance contract held liabilities.
+13	P12-frm_sf/P12_table1/P12_table1_row3	cell11		numeric	13	Element B. Line 952. Column 3. Assets for incurred claims under PAA. Risk adjustment. Opening balance reinsurance contract held liabilities.
+13	P12-frm_sf/P12_table1/P12_table1_row3	cell13		numeric	13	Element B. Line 972. Column 4. Total. Opening balance reinsurance contract held liabilities.
+13	P12-frm_sf/P12_table1/P12_table1_row4	cell3		numeric	13	Element C. Line 873. Column 1. Assets for remaining coverage. Excluding loss-recovery component. Net opening reinsurance contract held balances. C equals A plus B.
+13	P12-frm_sf/P12_table1/P12_table1_row4	cell5		numeric	13	Element C. Line 893. Column 1. Column 1. Assets for remaining coverage. Loss-recovery component. Net opening reinsurance contract held balances. C equals A plus B.
+13	P12-frm_sf/P12_table1/P12_table1_row4	cell7		numeric	13	Element C. Line 913. Column 2. Assets for incurred claims not under PAA. Net opening reinsurance contract held balances. C equals A plus B.
+13	P12-frm_sf/P12_table1/P12_table1_row4	cell9		numeric	13	Element C. Line 933. Column 3. Assets for incurred claims under PAA. Expected present value of future cash flows. Net opening reinsurance contract held balances. C equals A plus B.
+13	P12-frm_sf/P12_table1/P12_table1_row4	cell11		numeric	13	Element C. Line 953. Column 3. Assets for incurred claims under PAA. Risk adjustment. Net opening reinsurance contract held balances. C equals A plus B.
+13	P12-frm_sf/P12_table1/P12_table1_row4	cell13		numeric	13	Element C. Line 973. Column 4. Total. Net opening reinsurance contract held balances. C equals A plus B.
+13	P12-frm_sf/P12_table1/P12_table1_row6	cell3		numeric	13	Element D. Line 874. Column 1. Assets for remaining coverage. Excluding loss-recovery component. Allocation of reinsurance premiums paid.
+13	P12-frm_sf/P12_table1/P12_table1_row6	cell5		numeric	13	Element D. Line 894. Column 1. Assets for remaining coverage. Loss-recovery component. Allocation of reinsurance premiums paid.
+13	P12-frm_sf/P12_table1/P12_table1_row6	cell7		numeric	13	Element D. Line 914. Column 2. Assets for incurred claims not under PAA. Allocation of reinsurance premiums paid.
+13	P12-frm_sf/P12_table1/P12_table1_row6	cell9		numeric	13	Element D. Line 934. Column 3. Assets for incurred claims under PAA. Expected present value of future cash flows. Allocation of reinsurance premiums paid.
+13	P12-frm_sf/P12_table1/P12_table1_row6	cell11		numeric	13	Element D. Line 954. Column 3. Assets for incurred claims under PAA. Risk adjustment. Allocation of reinsurance premiums paid.
+13	P12-frm_sf/P12_table1/P12_table1_row6	cell13		numeric	13	Element D. Line 974. Column 4. Total. Allocation of reinsurance premiums paid.
+13	P12-frm_sf/P12_table1/P12_table1_row7	cell3		numeric	13	Element E. Line 875. Column 1. Liability for remaining coverage. Excluding loss component. Amounts recoverable from reinsurers.
+13	P12-frm_sf/P12_table1/P12_table1_row7	cell5		numeric	13	Element E. Line 895. Column 1. Assets for remaining coverage. Loss-recovery component. Amounts recoverable from reinsurers.
+13	P12-frm_sf/P12_table1/P12_table1_row7	cell7		numeric	13	Element E. Line 915. Column 2. Assets for incurred claims not under PAA. Amounts recoverable from reinsurers.
+13	P12-frm_sf/P12_table1/P12_table1_row7	cell9		numeric	13	Element E. Line 935. Column 3. Assets for incurred claims under PAA. Expected present value of future cash flows. Amounts recoverable from reinsurers.
+13	P12-frm_sf/P12_table1/P12_table1_row7	cell11		numeric	13	Element E. Line 955. Column 3. Assets for incurred claims under PAA. Risk adjustment. Amounts recoverable from reinsurers.
+13	P12-frm_sf/P12_table1/P12_table1_row7	cell13		numeric	13	Element E. Line 975. Column 4. Total. Amounts recoverable from reinsurers.
+13	P12-frm_sf/P12_table1/P12_table1_row8	cell3		numeric	13	Element F. Line 876. Column 1. Assets for remaining coverage. Excluding loss-recovery component. Investment components.
+13	P12-frm_sf/P12_table1/P12_table1_row8	cell5		numeric	13	Element F. Line 896. Column 1. Assets for remaining coverage. Loss-recovery component. Investment components.
+13	P12-frm_sf/P12_table1/P12_table1_row8	cell7		numeric	13	Element F. Line 916. Column 2. Assets for incurred claims not under PAA. Investment components.
+13	P12-frm_sf/P12_table1/P12_table1_row8	cell9		numeric	13	Element F. Line 936. Column 3. Assets for incurred claims under PAA. Expected present value of future cash flows. Investment components.
+13	P12-frm_sf/P12_table1/P12_table1_row8	cell11		numeric	13	Element F. Line 956. Column 3. Assets for incurred claims under PAA. Risk adjustment. Investment components.
+13	P12-frm_sf/P12_table1/P12_table1_row8	cell13		numeric	13	Element F. Line 976. Column 4. Total. Investment components.
+13	P12-frm_sf/P12_table1/P12_table1_row9	cell3		numeric	13	Element G. Line 877. Column 1. Assets for remaining coverage. Excluding loss-recovery component. Effect of changes in non-performance risk of reinsurers.
+13	P12-frm_sf/P12_table1/P12_table1_row9	cell5		numeric	13	Element G. Line 897. Column 1. Assets for remaining coverage. Loss-recovery component. Effect of changes in non-performance risk of reinsurers.
+13	P12-frm_sf/P12_table1/P12_table1_row9	cell7		numeric	13	Element G. Line 917. Column 2. Assets for incurred claims not under PAA. Effect of changes in non-performance risk of reinsurers.
+13	P12-frm_sf/P12_table1/P12_table1_row9	cell9		numeric	13	Element G. Line 937. Column 3. Assets for incurred claims under PAA. Expected present value of future cash flows. Effect of changes in non-performance risk of reinsurers.
+13	P12-frm_sf/P12_table1/P12_table1_row9	cell11		numeric	13	Element G. Line 957. Column 3. Assets for incurred claims under PAA. Risk adjustment. Effect of changes in non-performance risk of reinsurers.
+13	P12-frm_sf/P12_table1/P12_table1_row9	cell13		numeric	13	Element G. Line 977. Column 4. Total. Effect of changes in non-performance risk of reinsurers.
+13	P12-frm_sf/P12_table1/P12_table1_row11	cell3		numeric	13	Element H. Line 878. Column 1. Assets for remaining coverage. Excluding loss-recovery component. Net finance, income, expenses from reinsurance contracts held.
+13	P12-frm_sf/P12_table1/P12_table1_row11	cell5		numeric	13	Element H. Line 898. Column 1. Assets for remaining coverage. Loss-recovery component. Net finance, income, expenses from reinsurance contracts held.
+13	P12-frm_sf/P12_table1/P12_table1_row11	cell7		numeric	13	Element H. Line 918. Column 2. Assets for incurred claims not under PAA. Net finance, income, expenses from reinsurance contracts held.
+13	P12-frm_sf/P12_table1/P12_table1_row11	cell9		numeric	13	Element H. Line 938. Column 3. Assets for incurred claims under PAA. Expected present value of future cash flows. Net finance, income, expenses from reinsurance contracts held.
+13	P12-frm_sf/P12_table1/P12_table1_row11	cell11		numeric	13	Element H. Line 958. Column 3. Assets for incurred claims under PAA. Risk adjustment. Net finance, income, expenses from reinsurance contracts held.
+13	P12-frm_sf/P12_table1/P12_table1_row11	cell13		numeric	13	Element H. Line 978. Column 4. Total. Net finance, income, expenses from reinsurance contracts held.
+13	P12-frm_sf/P12_table1/P12_table1_row12	cell3		numeric	13	Element I. Line 879. Column 1. Assets for remaining coverage. Excluding loss-recovery component. Effect of movements in exchange rates.
+13	P12-frm_sf/P12_table1/P12_table1_row12	cell5		numeric	13	Element I. Line 899. Column 1. Assets for remaining coverage. Loss-recovery component. Effect of movements in exchange rates.
+13	P12-frm_sf/P12_table1/P12_table1_row12	cell7		numeric	13	Element I. Line 919. Column 2. Assets for incurred claims not under PAA. Effect of movements in exchange rates.
+13	P12-frm_sf/P12_table1/P12_table1_row12	cell9		numeric	13	Element I. Line 939. Column 3. Assets for incurred claims under PAA. Expected present value of future cash flows. Effect of movements in exchange rates.
+13	P12-frm_sf/P12_table1/P12_table1_row12	cell11		numeric	13	Element I. Line 959. Column 3. Assets for incurred claims under PAA. Risk adjustment. Effect of movements in exchange rates.
+13	P12-frm_sf/P12_table1/P12_table1_row12	cell13		numeric	13	Element I. Line 979. Column 4. Total. Effect of movements in exchange rates.
+13	P12-frm_sf/P12_table1/P12_table1_row15	cell3		numeric	13	Element J. Line 881. Column 1. Assets for remaining coverage. Excluding loss-recovery component. Premiums paid.
+13	P12-frm_sf/P12_table1/P12_table1_row15	cell5		numeric	13	Element J. Line 901. Column 1. Assets for remaining coverage. Loss-recovery component. Premiums paid.
+13	P12-frm_sf/P12_table1/P12_table1_row15	cell7		numeric	13	Element J. Line 921. Column 2. Assets for incurred claims not under PAA. Premiums paid.
+13	P12-frm_sf/P12_table1/P12_table1_row15	cell9		numeric	13	Element J. Line 941. Column 3. Assets for incurred claims under PAA. Expected present value of future cash flows. Premiums paid.
+13	P12-frm_sf/P12_table1/P12_table1_row15	cell11		numeric	13	Element J. Line 961. Column 3. Assets for incurred claims under PAA. Risk adjustment. Premiums paid.
+13	P12-frm_sf/P12_table1/P12_table1_row15	cell13		numeric	13	Element J. Line 981. Column 4. Total. Premiums paid.
+13	P12-frm_sf/P12_table1/P12_table1_row16	cell3		numeric	13	Element K. Line 882. Column 1. Assets for remaining coverage. Excluding loss-recovery component. Amounts received.
+13	P12-frm_sf/P12_table1/P12_table1_row16	cell5		numeric	13	Element K. Line 902. Column 1. Assets for remaining coverage. Loss-recovery component. Amounts received.
+13	P12-frm_sf/P12_table1/P12_table1_row16	cell7		numeric	13	Element K. Line 922. Column 2. Assets for incurred claims not under PAA. Amounts received.
+13	P12-frm_sf/P12_table1/P12_table1_row16	cell9		numeric	13	Element K. Line 942. Column 3. Assets for incurred claims under PAA. Expected present value of future cash flows. Amounts received.
+13	P12-frm_sf/P12_table1/P12_table1_row16	cell11		numeric	13	Element K. Line 962. Column 3. Assets for incurred claims under PAA. Risk adjustment. Amounts received.
+13	P12-frm_sf/P12_table1/P12_table1_row16	cell13		numeric	13	Element K. Line 982. Column 4. Total. Amounts received.
+13	P12-frm_sf/P12_table1/P12_table1_row17	cell3		numeric	13	Element L. Line 883. Column 1. Assets for remaining coverage. Excluding loss-recovery component. Reinsurance acquisition cash flows.
+13	P12-frm_sf/P12_table1/P12_table1_row17	cell5		numeric	13	Element L. Line 903. Column 1. Assets for remaining coverage. Loss-recovery component. Reinsurance acquisition cash flows.
+13	P12-frm_sf/P12_table1/P12_table1_row17	cell7		numeric	13	Element L. Line 923. Column 2. Assets for incurred claims not under PAA. Reinsurance acquisition cash flows.
+13	P12-frm_sf/P12_table1/P12_table1_row17	cell9		numeric	13	Element L. Line 943. Column 3. Assets for incurred claims under PAA. Expected present value of future cash flows. Reinsurance acquisition cash flows.
+13	P12-frm_sf/P12_table1/P12_table1_row17	cell11		numeric	13	Element L. Line 963. Column 3. Assets for incurred claims under PAA. Risk adjustment. Reinsurance acquisition cash flows.
+13	P12-frm_sf/P12_table1/P12_table1_row17	cell13		numeric	13	Element L. Line 983. Column 4. Total. Reinsurance acquisition cash flows.
+13	P12-frm_sf/P12_table1/P12_table1_row19	cell3		numeric	13	Element M. Line 885. Column 1. Assets for remaining coverage. Excluding loss-recovery component. Other changes in the net carrying amount of the reinsurance contract held.
+13	P12-frm_sf/P12_table1/P12_table1_row19	cell5		numeric	13	Element M. Line 905. Column 1. Assets for remaining coverage. Loss-recovery component. Other changes in the net carrying amount of the reinsurance contract held.
+13	P12-frm_sf/P12_table1/P12_table1_row19	cell7		numeric	13	Element M. Line 925. Column 2. Assets for incurred claims not under PAA. Other changes in the net carrying amount of the reinsurance contract held.
+13	P12-frm_sf/P12_table1/P12_table1_row19	cell9		numeric	13	Element M. Line 945. Column 3. Assets for incurred claims under PAA. Expected present value of future cash flows. Other changes in the net carrying amount of the reinsurance contract held.
+13	P12-frm_sf/P12_table1/P12_table1_row19	cell11		numeric	13	Element M. Line 965. Column 3. Assets for incurred claims under PAA. Risk adjustment. Other changes in the net carrying amount of the reinsurance contract held.
+13	P12-frm_sf/P12_table1/P12_table1_row19	cell13		numeric	13	Element M. Line 985. Column 4. Total. Other changes in the net carrying amount of the reinsurance contract held.
+13	P12-frm_sf/P12_table1/P12_table1_row20	cell3		numeric	13	Element N. Line 887. Column 1. Assets for remaining coverage. Excluding loss-recovery component. Net ending reinsurance contract held balances. N equals the sum of C to M.
+13	P12-frm_sf/P12_table1/P12_table1_row20	cell5		numeric	13	Element N. Line 907. Column 1. Assets for remaining coverage. Loss-recovery component. Net ending reinsurance contract held balances. N equals the sum of C to M.
+13	P12-frm_sf/P12_table1/P12_table1_row20	cell7		numeric	13	Element N. Line 927. Column 2. Assets for incurred claims not under PAA. Net ending reinsurance contract held balances. N equals the sum of C to M.
+13	P12-frm_sf/P12_table1/P12_table1_row20	cell9		numeric	13	Element N. Line 947. Column 3. Assets for incurred claims under PAA. Expected present value of future cash flows. Net ending reinsurance contract held balances. N equals the sum of C to M.
+13	P12-frm_sf/P12_table1/P12_table1_row20	cell11		numeric	13	Element N. Line 967. Column 3. Assets for incurred claims under PAA. Risk adjustment. Net ending reinsurance contract held balances. N equals the sum of C to M.
+13	P12-frm_sf/P12_table1/P12_table1_row20	cell13		numeric	13	Element N. Line 987. Column 4. Total. Net ending reinsurance contract held balances. N equals the sum of C to M.
+13	P12-frm_sf/P12_table1/P12_table1_row22	cell3		numeric	13	Element O. Line 888. Column 1. Assets for remaining coverage. Excluding loss-recovery component. Ending balance reinsurance contract held assets.
+13	P12-frm_sf/P12_table1/P12_table1_row22	cell5		numeric	13	Element O. Line 908. Column 1. Assets for remaining coverage. Loss-recovery component. Ending balance reinsurance contract held assets.
+13	P12-frm_sf/P12_table1/P12_table1_row22	cell7		numeric	13	Element O. Line 928. Column 2. Assets for incurred claims not under PAA. Ending balance reinsurance contract held assets.
+13	P12-frm_sf/P12_table1/P12_table1_row22	cell9		numeric	13	Element O. Line 948. Column 3. Assets for incurred claims under PAA. Expected present value of future cash flows. Ending balance reinsurance contract held assets.
+13	P12-frm_sf/P12_table1/P12_table1_row22	cell11		numeric	13	Element O. Line 968. Column 3. Assets for incurred claims under PAA. Risk adjustment. Ending balance reinsurance contract held assets.
+13	P12-frm_sf/P12_table1/P12_table1_row22	cell13		numeric	13	Element O. Line 988. Column 4. Total. Ending balance reinsurance contract held assets.
+13	P12-frm_sf/P12_table1/P12_table1_row23	cell3		numeric	13	Element P. Line 889. Column 1. Assets for remaining coverage. Excluding loss-recovery component. Ending balance reinsurance contract held liabilities.
+13	P12-frm_sf/P12_table1/P12_table1_row23	cell5		numeric	13	Element P. Line 909. Column 1. Assets for remaining coverage. Loss-recovery component. Ending balance reinsurance contract held liabilities.
+13	P12-frm_sf/P12_table1/P12_table1_row23	cell7		numeric	13	Element P. Line 929. Column 2. Assets for incurred claims not under PAA. Ending balance reinsurance contract held liabilities.
+13	P12-frm_sf/P12_table1/P12_table1_row23	cell9		numeric	13	Element P. Line 949. Column 3. Assets for incurred claims under PAA. Expected present value of future cash flows. Ending balance reinsurance contract held liabilities.
+13	P12-frm_sf/P12_table1/P12_table1_row23	cell11		numeric	13	Element P. Line 969. Column 3. Assets for incurred claims under PAA. Risk adjustment. Ending balance reinsurance contract held liabilities.
+13	P12-frm_sf/P12_table1/P12_table1_row23	cell13		numeric	13	Element P. Line 989. Column 4. Total. Ending balance reinsurance contract held liabilities.
+13	P12-frm_sf/P12_table1/P12_table1_row24	cell3		numeric	13	Element Q. Line 890. Column 1. Assets for remaining coverage. Excluding loss-recovery component. Net ending reinsurance contract held balances. Q equals O plus P.
+13	P12-frm_sf/P12_table1/P12_table1_row24	cell5		numeric	13	Element Q. Line 910. Column 1. Assets for remaining coverage. Loss-recovery component. Net ending reinsurance contract held balances. Q equals O plus P.
+13	P12-frm_sf/P12_table1/P12_table1_row24	cell7		numeric	13	Element Q. Line 930. Column 2. Assets for incurred claims not under PAA. Net ending reinsurance contract held balances. Q equals O plus P.
+13	P12-frm_sf/P12_table1/P12_table1_row24	cell9		numeric	13	Element Q. Line 950. Column 3. Assets for incurred claims under PAA. Expected present value of future cash flows. Net ending reinsurance contract held balances. Q equals O plus P.
+13	P12-frm_sf/P12_table1/P12_table1_row24	cell11		numeric	13	Element Q. Line 970. Column 3. Assets for incurred claims under PAA. Risk adjustment. Net ending reinsurance contract held balances. Q equals O plus P.
+13	P12-frm_sf/P12_table1/P12_table1_row24	cell13		numeric	13	Element Q. Line 990. Column 4. Total. Net ending reinsurance contract held balances. Q equals O plus P.
+13	PageNumbers	CurrentPage		numeric		
+13	PageNumbers	PageCount		numeric		

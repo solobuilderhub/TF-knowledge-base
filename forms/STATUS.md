@@ -8,9 +8,9 @@ CRA's list captured 2026-11-26 from https://www.canada.ca/en/revenue-agency/serv
 |---|---|---|---|
 | 1 - Core (every return) | 8 | 8 | 6 |
 | 2 - Basic CCPC | 19 | 19 | 17 |
-| 3 - Common additions | 19 | 18 | 5 |
+| 3 - Common additions | 19 | 18 | 10 |
 | 4 - Provincial | 97 | 97 | 16 |
-| 5 - Specialized | 40 | 8 | 3 |
+| 5 - Specialized | 40 | 38 | 3 |
 | Retired by the authority (archived) | 30 | 0 | 0 |
 
 Lines column: line numbers found by the text extractor / by the fillable form's own fields / by both.
@@ -66,16 +66,16 @@ A form where the two disagree widely is a grid form: its numbers are column head
 | T1263 | Third-party payments for scientific research and experimental developm | FED | yes |  | 2022-07-06 | 16 / 16 / 16 |  |  |  |
 | T2057 | Election on Disposition of Property by a Taxpayer to a Taxable Canadia | FED | yes |  | 2025-08-13 | 20 / 135 / 20 |  |  |  |
 | T661 | Scientific Research and Experimental Development (SR&ED) Expenditures  | FED | yes |  | 2026-05-15 | 0 / 179 / 0 |  |  |  |
-| T2SCH19 | Non-Resident Shareholder Information | FED | yes | T2 SCH 19 E (09) | 2009-12-21 | 1 / 1 / 0 |  |  |  |
-| T2SCH21 | Federal and Provincial or Territorial Foreign Income Tax Credits and F | FED | yes | T2 SCH 21 E (26) | 2026-05-19 | 4 / 27 / 4 | yes | schedule21-definition.ts | schedule21-bases.ts, schedule21-compute.ts, schedule21-credits.ts, schedule21-jacket.ts |
-| T2SCH27 | Calculation of Canadian Manufacturing and Processing Profits Deduction | FED | yes | T2 SCH 27 E (22) | 2023-02-21 | 17 / 18 / 17 | yes |  | schedule27-mp.ts, schedule27-part9.ts, schedule27-zetm.ts |
-| T2SCH29 | Payments to Non-Residents | FED | yes |  | 2000-01-25 |  |  |  |  |
-| T2SCH31 | Investment Tax Credit - Corporations | FED | yes |  | 2026-10-14 | 76 / 105 / 76 | yes | schedule31.ts | schedule31-expenditure-limit.ts, schedule31-itc-recapture.ts, schedule31-sred-itc.ts |
+| T2SCH19 | Non-Resident Shareholder Information | FED | yes | T2 SCH 19 E (09) | 2009-12-21 | 1 / 1 / 0 |  | schedule19-definition.ts | schedule19-compute.ts |
+| T2SCH21 | Federal and Provincial or Territorial Foreign Income Tax Credits and F | FED | yes | T2 SCH 21 E (26) | 2026-05-19 | 4 / 27 / 4 | yes | schedule21-definition.ts | schedule21-bases.ts, schedule21-compute.ts, schedule21-credits.ts, schedule21-jacket.ts, schedule21-logging.ts |
+| T2SCH27 | Calculation of Canadian Manufacturing and Processing Profits Deduction | FED | yes | T2 SCH 27 E (22) | 2023-02-21 | 17 / 18 / 17 | yes | schedule27-definition.ts | schedule27-compute.ts, schedule27-mp.ts, schedule27-part9.ts, schedule27-parts.ts |
+| T2SCH29 | Payments to Non-Residents | FED | yes |  | 2000-01-25 |  |  | schedule29-definition.ts | schedule29-compute.ts |
+| T2SCH31 | Investment Tax Credit - Corporations | FED | yes |  | 2026-10-14 | 76 / 105 / 76 | yes | schedule31-definition.ts | schedule31-compute.ts, schedule31-expenditure-limit.ts, schedule31-itc-recapture.ts, schedule31-sred-itc.ts |
 | T2SCH33 | Taxable Capital Employed in Canada - Large Corporations | FED | yes | T2 SCH33 E (15) | 2015-12-03 | 30 / 0 / 0 | yes | schedule33.ts | schedule33-taxable-capital.ts |
-| T2SCH44 | Non-Arm's Length Transactions | FED | yes | T2 SCH 44 E (07) | 2007-02-26 | 1 / 0 / 0 | yes |  |  |
-| T2SCH49 | Agreement Among Associated Canadian-Controlled Private Corporations to | FED | yes | T2 SCH 49 E (26) | 2026-05-29 | 3 / 9 / 3 | yes |  |  |
+| T2SCH44 | Non-Arm's Length Transactions | FED | yes | T2 SCH 44 E (07) | 2007-02-26 | 1 / 0 / 0 | yes | schedule44-definition.ts | schedule44-compute.ts |
+| T2SCH49 | Agreement Among Associated Canadian-Controlled Private Corporations to | FED | yes | T2 SCH 49 E (26) | 2026-05-29 | 3 / 9 / 3 | yes | schedule49-definition.ts | schedule49-compute.ts |
 | T2SCH55 | Part III.1 Tax on Excessive Eligible Dividend Designations | FED | yes | T2 SCH 55 E (19) | 2020-02-28 | 8 / 8 / 8 | yes | schedule55.ts | schedule55-part3-1.ts |
-| T2SCH73 | Income Inclusion Summary for Corporations that are Members of Partners | FED | yes | T2 SCH 73 E (19) | 2019-12-05 | 3 / 11 / 3 | yes |  |  |
+| T2SCH73 | Income Inclusion Summary for Corporations that are Members of Partners | FED | yes | T2 SCH 73 E (19) | 2019-12-05 | 3 / 11 / 3 | yes | schedule73-definition.ts | schedule73-compute.ts |
 
 ## 4 - Provincial
 
@@ -183,46 +183,46 @@ A form where the two disagree widely is a grid form: its numbers are column head
 
 | Form | Title | Where | PDF held | Revision | CRA updated | Lines (text / fields / both) | Captions | Form definition | Engine |
 |---|---|---|---|---|---|---|---|---|---|
-| RC3133 | Reportable Uncertain Tax Treatments Information Return (2023 and later | FED |  |  | 2025-08-19 |  |  |  |  |
-| T1044 | Non-Profit Organization (NPO) Information Return | FED |  |  | 2023-10-19 |  |  |  |  |
-| T1131 | Canadian Film or Video Production Tax Credit | FED |  |  | 2018-11-09 |  |  |  |  |
+| RC3133 | Reportable Uncertain Tax Treatments Information Return (2023 and later | FED | yes |  | 2025-08-19 |  |  |  |  |
+| T1044 | Non-Profit Organization (NPO) Information Return | FED | yes |  | 2023-10-19 | 19 / 23 / 19 |  |  |  |
+| T1131 | Canadian Film or Video Production Tax Credit | FED | yes |  | 2018-11-09 | 30 / 33 / 30 |  |  |  |
 | T1134 | Information Return Relating to Controlled and Non-Controlled Foreign A | FED | yes |  | 2024-07-12 |  |  |  |  |
-| T1177 | Film or Video Production Services Tax Credit | FED |  |  | 2018-11-09 |  |  |  |  |
+| T1177 | Film or Video Production Services Tax Credit | FED | yes |  | 2018-11-09 | 19 / 22 / 19 |  |  |  |
 | T2002 | Election, or Revocation of an Election, Not to Be a Canadian-Controlle | FED |  |  | 2016-11-11 |  |  |  |  |
-| T2SHORT | T2 Short Return | FED |  |  | 2020-01-09 |  |  |  |  |
+| T2SHORT | T2 Short Return | FED | yes |  | 2020-01-09 | 69 / 102 / 69 |  |  |  |
 | T2SCH12 | Resource-Related Deductions | FED | yes | T2 SCH 12 E (26) | 2026-05-29 | 10 / 0 / 0 | yes |  | schedule12-resource-deductions.ts |
-| T2SCH16 | Patronage Dividend Deduction | FED |  |  | 2026-09-04 |  |  |  |  |
-| T2SCH17 | Credit Union Deductions | FED |  |  | 2022-12-07 |  |  |  |  |
-| T2SCH18 | Federal and Provincial or Territorial Capital Gains Refund | FED |  |  | 2020-03-03 |  |  |  |  |
-| T2SCH20 | Part XIV - Additional Tax on Non-Resident Corporations | FED |  |  | 2017-12-13 |  |  |  |  |
-| T2SCH22 | Non-Resident Discretionary Trust | FED |  |  | 2011-10-24 |  |  |  |  |
+| T2SCH16 | Patronage Dividend Deduction | FED | yes | T2 SCH 16 E (26) | 2026-09-04 | 19 / 24 / 19 |  |  |  |
+| T2SCH17 | Credit Union Deductions | FED | yes | T2 SCH 17 E (22) | 2022-12-07 | 12 / 21 / 12 |  |  |  |
+| T2SCH18 | Federal and Provincial or Territorial Capital Gains Refund | FED | yes | T2 SCH 18 E (19) | 2020-03-03 | 22 / 25 / 22 |  |  |  |
+| T2SCH20 | Part XIV - Additional Tax on Non-Resident Corporations | FED | yes | T2 SCH 20 E (17) | 2017-12-13 | 45 / 54 / 45 |  |  |  |
+| T2SCH22 | Non-Resident Discretionary Trust | FED | yes | T2 SCH 22 E (11) | 2011-10-24 |  |  |  |  |
 | T2SCH25 | Investment in Foreign Affiliates | FED | yes | T2 SCH 25 E (20) | 2021-01-25 | 0 / 3 / 0 | yes |  |  |
 | T2SCH28 | Election not to be Associated Through a Third Corporation | FED | yes | T2 SCH 28 E (18) | 2018-06-21 | 3 / 7 / 3 | yes |  |  |
-| T2SCH34 | Taxable Capital Employed in Canada - Financial Institutions | FED |  |  | 2014-11-13 |  |  |  |  |
-| T2SCH35 | Taxable Capital Employed in Canada - Large Insurance Corporations | FED |  |  | 2024-01-03 |  |  |  |  |
+| T2SCH34 | Taxable Capital Employed in Canada - Financial Institutions | FED | yes | T2 SCH 34 E (14) | 2014-11-13 | 21 / 23 / 21 |  |  |  |
+| T2SCH35 | Taxable Capital Employed in Canada - Large Insurance Corporations | FED | yes | T2 SCH 35 E (23) | 2024-01-03 | 39 / 47 / 39 |  |  |  |
 | T2SCH37 | Calculation of Unused Surtax Credit | FED |  |  | 2010-03-25 |  |  |  |  |
-| T2SCH38 | Part VI Tax on Capital of Financial Institutions | FED |  |  | 2024-01-03 |  |  |  |  |
-| T2SCH39 | Agreement Among Related Financial Institutions - Part VI Tax | FED |  |  | 2020-01-10 |  |  |  |  |
-| T2SCH42 | Calculation of Unused Part I Tax Credit | FED |  |  | 2021-11-05 |  |  |  |  |
+| T2SCH38 | Part VI Tax on Capital of Financial Institutions | FED | yes | T2 SCH 38 E (23) | 2024-01-03 | 48 / 53 / 48 |  |  |  |
+| T2SCH39 | Agreement Among Related Financial Institutions - Part VI Tax | FED | yes | T2 SCH 39 E (19) | 2020-01-10 | 4 / 4 / 4 |  |  |  |
+| T2SCH42 | Calculation of Unused Part I Tax Credit | FED | yes | T2 SCH 42 E (21) | 2021-11-05 | 6 / 9 / 6 |  |  |  |
 | T2SCH43 | Calculation of Parts IV.1 and VI.1 Taxes | FED | yes | T2 SCH 43 E (19) | 2019-08-21 | 20 / 25 / 20 | yes | schedule43.ts | schedule43-part6-1.ts |
-| T2SCH45 | Agreement Respecting Liability for Part VI.1 Tax | FED |  |  | 2007-02-16 |  |  |  |  |
-| T2SCH56 | Part II.2 Tax on Repurchases of Equity | FED |  |  | 2026-11-23 |  |  |  |  |
-| T2SCH58 | Canadian Journalism Labour Tax Credit (2023 and later tax years) | FED |  |  | 2024-11-06 |  |  |  |  |
-| T2SCH59 | Information Return for Non-Qualified Securities | FED |  |  | 2022-04-01 |  |  |  |  |
-| T2SCH67 | Canada Recovery Dividend | FED |  |  | 2023-04-04 |  |  |  |  |
-| T2SCH68 | Additional Tax on Banks and Life Insurers | FED |  |  | 2023-04-14 |  |  |  |  |
+| T2SCH45 | Agreement Respecting Liability for Part VI.1 Tax | FED | yes | T2 SCH 45 E (07) | 2007-02-16 | 3 / 8 / 2 |  |  |  |
+| T2SCH56 | Part II.2 Tax on Repurchases of Equity | FED | yes | T2 SCH 56 E (26) | 2026-11-23 | 3 / 3 / 3 |  |  |  |
+| T2SCH58 | Canadian Journalism Labour Tax Credit (2023 and later tax years) | FED | yes | T2 SCH 58 E (24) | 2024-11-06 | 5 / 6 / 5 |  |  |  |
+| T2SCH59 | Information Return for Non-Qualified Securities | FED | yes |  | 2022-04-01 | 3 / 0 / 0 |  |  |  |
+| T2SCH67 | Canada Recovery Dividend | FED | yes |  | 2023-04-04 | 10 / 11 / 10 |  |  |  |
+| T2SCH68 | Additional Tax on Banks and Life Insurers | FED | yes |  | 2023-04-14 | 7 / 10 / 7 |  |  |  |
 | T2SCH71 | Income Inclusion for Corporations that are Members of Single-Tier Part | FED | yes | T2 SCH 71 E (19) | 2019-12-06 |  |  |  |  |
 | T2SCH72 | Income Inclusion for Corporations that are Members of Multi-Tier Partn | FED | yes | T2 SCH 72 E (19) | 2019-12-16 |  |  |  |  |
-| T2SCH74 | Clean Hydrogen Investment Tax Credit | FED |  |  | 2026-10-26 |  |  |  |  |
-| T2SCH75 | Clean Technology Investment Tax Credit | FED |  |  | 2026-05-08 |  |  |  |  |
-| T2SCH76 | Clean Technology Manufacturing Investment Tax Credit | FED |  |  | 2026-05-08 |  |  |  |  |
-| T2SCH77 | Clean Electricity Investment Tax Credit | FED |  |  | 2026-10-09 |  |  |  |  |
-| T2SCH78 | Carbon Capture, Utilization, and Storage Investment Tax Credit | FED |  |  | 2026-05-04 |  |  |  |  |
-| T2SCH91 | Information Concerning Claims for Treaty-Based Exemptions | FED |  |  | 2022-01-27 |  |  |  |  |
-| T2SCH97 | Additional Information on Non-Resident Corporations in Canada | FED |  |  | 2022-03-11 |  |  |  |  |
+| T2SCH74 | Clean Hydrogen Investment Tax Credit | FED | yes | T2 SCH 74 E (26) | 2026-10-26 | 29 / 82 / 29 |  |  |  |
+| T2SCH75 | Clean Technology Investment Tax Credit | FED | yes |  | 2026-05-08 | 0 / 48 / 0 |  |  |  |
+| T2SCH76 | Clean Technology Manufacturing Investment Tax Credit | FED | yes | T2 SCH 76 E (26) | 2026-05-08 | 6 / 31 / 6 |  |  |  |
+| T2SCH77 | Clean Electricity Investment Tax Credit | FED | yes |  | 2026-10-09 | 24 / 82 / 24 |  |  |  |
+| T2SCH78 | Carbon Capture, Utilization, and Storage Investment Tax Credit | FED | yes | T2 SCH 78 E (25) | 2026-05-04 | 27 / 64 / 27 |  |  |  |
+| T2SCH91 | Information Concerning Claims for Treaty-Based Exemptions | FED | yes | T2 SCH 91 E (21) | 2022-01-27 | 22 / 36 / 22 |  |  |  |
+| T2SCH97 | Additional Information on Non-Resident Corporations in Canada | FED | yes | T2 SCH 97 E (21) | 2022-03-11 | 3 / 3 / 3 |  |  |  |
 | T2SCH130 | Excessive Interest and Financing Expenses Limitation (2023 and later t | FED | yes |  | 2025-01-30 | 98 / 105 / 95 | yes | schedule130.ts |  |
-| T2SCH150 | Net Income (loss) for Income Tax Purposes for Insurance Companies (202 | FED |  |  | 2026-05-04 |  |  |  |  |
-| T2SCH151 | Investment Revenue From Designated Insurance Property for Insurance Co | FED |  |  | 2025-10-31 |  |  |  |  |
+| T2SCH150 | Net Income (loss) for Income Tax Purposes for Insurance Companies (202 | FED | yes | T2 SCH 150 E (25) | 2026-05-04 | 14 / 345 / 14 |  |  |  |
+| T2SCH151 | Investment Revenue From Designated Insurance Property for Insurance Co | FED | yes | T2 SCH 151 E (25) | 2025-10-31 | 11 / 208 / 9 |  |  |  |
 
 ## Retired by the authority (archived)
 

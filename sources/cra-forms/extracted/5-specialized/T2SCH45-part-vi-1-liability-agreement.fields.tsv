@@ -1,0 +1,26 @@
+page	part	field	line	kind	digits	speak
+1	Agreement_Sub	Agreement_Line_105_Amount	105	numeric	12	Line 105. It is herby agreed that Part 6.1 tax in the amount of. Enter amount. is transferred from the transferor corporation to the related transferee corporation(s).
+1	Agreement_Sub	Agreement_Line110_Name	110	text		Line 110. Name of transferor corporation.
+1	Agreement_Sub	Agreement_Line115_BN	115	text		Line 115. Business number. 9 digits, 2 letters, and 4 digits.
+1	Agreement_Sub/TaxYearEndDate	Agreement_Line120_Date	120	text		Line 120. Tax year-end. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Agreement_Sub/Agreement_Table/Agreement_Row1_Sub	Cell1	225	text		Line 225. Row 1. Name of transferee corporation(s).
+1	Agreement_Sub/Agreement_Table/Agreement_Row1_Sub	Cell2	230	text		Line 230. Row 1. Business Number. 9 digits, 2 letters, and 4 digits.
+1	Agreement_Sub/Agreement_Table/Agreement_Row1_Sub	Cell3	233	numeric	12	Line 233. Row 1. Part 6.1 tax transferred. Amount.
+1	Agreement_Sub/Agreement_Table/Agreement_Row1_Sub	Cell4	235	text		Line 235. Row 1. Tax year end to which this agreement applies. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Agreement_Sub/Agreement_Table/Agreement_Row2_Sub	Cell1	225	text		Line 225. Row 2. Name of transferee corporation(s).
+1	Agreement_Sub/Agreement_Table/Agreement_Row2_Sub	Cell2	230	text		Line 230. Row 2. Business Number. 9 digits, 2 letters, and 4 digits.
+1	Agreement_Sub/Agreement_Table/Agreement_Row2_Sub	Cell3	233	numeric	12	Line 233. Row 2. Part 6.1 tax transferred. Amount.
+1	Agreement_Sub/Agreement_Table/Agreement_Row2_Sub	Cell4	235	text		Line 235. Row 2. Tax year end to which this agreement applies. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Agreement_Sub/Agreement_Table/Agreement_Row3_Sub	Cell1	225	text		Line 225. Row 3. Name of transferee corporation(s).
+1	Agreement_Sub/Agreement_Table/Agreement_Row3_Sub	Cell2	230	text		Line 230. Row 3. Business Number. 9 digits, 2 letters, and 4 digits.
+1	Agreement_Sub/Agreement_Table/Agreement_Row3_Sub	Cell3	233	numeric	12	Line 233. Row 3. Part 6.1 tax transferred. Amount.
+1	Agreement_Sub/Agreement_Table/Agreement_Row3_Sub	Cell4	235	text		Line 235. Row 3. Tax year end to which this agreement applies. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Agreement_Sub/Agreement_Table/Agreement_Row4_Sub	Cell1	225	text		Line 225. Row 4. Name of transferee corporation(s).
+1	Agreement_Sub/Agreement_Table/Agreement_Row4_Sub	Cell2	230	text		Line 230. Row 4. Business Number. 9 digits, 2 letters, and 4 digits.
+1	Agreement_Sub/Agreement_Table/Agreement_Row4_Sub	Cell3	233	numeric	12	Line 233. Row 4. Part 6.1 tax transferred. Amount.
+1	Agreement_Sub/Agreement_Table/Agreement_Row4_Sub	Cell4	235	text		Line 235. Row 4. Tax year end to which this agreement applies. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Agreement_Sub/Agreement_Table/Agreement_Row5_Sub	Cell1	225	text		Line 225. Row 5. Name of transferee corporation(s).
+1	Agreement_Sub/Agreement_Table/Agreement_Row5_Sub	Cell2	230	text		Line 230. Row 5. Business Number. 9 digits, 2 letters, and 4 digits.
+1	Agreement_Sub/Agreement_Table/Agreement_Row5_Sub	Cell3	233	numeric	12	Line 233. Row 5. Part 6.1 tax transferred. Amount.
+1	Agreement_Sub/Agreement_Table/Agreement_Row5_Sub	Cell4	235	text		Line 235. Row 5. Tax year end to which this agreement applies. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Agreement_Sub	Agreement_Total_Amount		numeric	12	Total. Cannot be more than the Part 6.1 tax on line 105.

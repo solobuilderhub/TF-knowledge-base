@@ -1,0 +1,36 @@
+page	part	field	line	kind	digits	speak
+1	Corp_Info_sf	Corporation_Name		text		Corporation's name.
+1	Corp_Info_sf	BusinessNumber1		text		Business Number. 9 digits, 2 letters, and 4 digits.
+1	Corp_Info_sf/TaxYearEndDate	TaxYearEndDate_Comb		text		Tax year-end. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Prt_1_SF/Info_sf	ContactPersonName	151	text		Line 151. Name of person to contact for more information.
+1	Prt_1_SF/Info_sf	ContactPhoneNumber	153	text		Line 153. Telephone number including area code. 10 digits.
+1	Prt2_SF/Production_info_sf/Line301_sf	TitleProduction	301	text		Line 301. Title of production.
+1	Prt2_SF/Production_info_sf/Line302_sf/DatePrincipal_Group	DatePrincipal_Comb	302	text		Line 302. Date principal photography began. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Prt2_SF/Production_info_sf/Line303_sf/Line_303_Group	LineNumber_303_Comb5	303	text		Line 303. Canadian Audio-Visual Certification Office reference number. TC.
+1	Prt2_SF/Production_info_sf/Line304_sf/CAVCOnumber_Comb	CAVCOnumber_CV1	304	text		Line 304. First part of the Canadian Audio-Visual Certification Office certificate number.
+1	Prt2_SF/Production_info_sf/Line304_sf/CAVCOnumber_Comb	CAVCOnumber_CV3	304	text		Line 304. Second part of the Canadian Audio-Visual Certification Office certificate number.
+1	Part3_Eligibility_SF/List2_sf/Line330_Yes_No_sf/RadioButton330	Yes	330	check		Line 330. Were the activities of the corporation in Canada primarily the carrying on of a film or video production business or a film or video production services business through a permanent establishment in Canada? Yes.
+1	Part3_Eligibility_SF/List2_sf/Line330_Yes_No_sf/RadioButton330	No	330	check		Line 330. Were the activities of the corporation in Canada primarily the carrying on of a film or video production business or a film or video production services business through a permanent establishment in Canada? No.
+1	Part3_Eligibility_SF/List2_sf/Line335_Yes_No_sf/RadioButton335	Yes	335	check		Line 335. Was all or part of the corporation's taxable income exempt from Part I tax at any time in the tax year? Yes.
+1	Part3_Eligibility_SF/List2_sf/Line335_Yes_No_sf/RadioButton335	No	335	check		Line 335. Was all or part of the corporation's taxable income exempt from Part I tax at any time in the tax year? No.
+1	Part3_Eligibility_SF/List2_sf/Line340_Yes_No_sf/RadioButton340	Yes	340	check		Line 340. Was the corporation at any time in the tax year controlled directly or indirectly in any manner whatever by one or more persons, all or part of whose taxable income was exempt from Part I tax? Yes.
+1	Part3_Eligibility_SF/List2_sf/Line340_Yes_No_sf/RadioButton340	No	340	check		Line 340. Was the corporation at any time in the tax year controlled directly or indirectly in any manner whatever by one or more persons, all or part of whose taxable income was exempt from Part I tax? No.
+1	Part3_Eligibility_SF/List2_sf/Line345_Yes_No_sf/RadioButton345	Yes	345	check		Line 345. Was the corporation at any time in the tax year a prescribed labour-sponsored venture capital corporation? Yes.
+1	Part3_Eligibility_SF/List2_sf/Line345_Yes_No_sf/RadioButton345	No	345	check		Line 345. Was the corporation at any time in the tax year a prescribed labour-sponsored venture capital corporation? No.
+	form1/Page_2/Prt4_SF/Part4_Amt_A_Calc_sf	Line_601_AmtField	601	numeric	12	Line 601. Salary or wages paid for services rendered in Canada and directly attributable to the production.
+	form1/Page_2/Prt4_SF/Part4_Amt_A_Calc_sf	Line_603_AmtField	603	numeric	12	Line 603. Remuneration for services rendered in Canada directly attributable to the production and paid to individuals resident in Canada.
+	form1/Page_2/Prt4_SF/Part4_Amt_A_Calc_sf	Line_605_AmtField	605	numeric	12	Line 605. Remuneration for services rendered in Canada directly attributable to the production and paid to other taxable Canadian corporations, for their employees who are resident in Canada.
+	form1/Page_2/Prt4_SF/Part4_Amt_A_Calc_sf	Line_606_AmtField	606	numeric	12	Line 606. Remuneration for services rendered in Canada directly attributable to the production and paid to Taxable Canadian corporations, solely owned by an individual resident in Canada.
+	form1/Page_2/Prt4_SF/Part4_Amt_A_Calc_sf	Line_607_AmtField	607	numeric	12	Line 607. Remuneration for services rendered in Canada directly attributable to the production and paid to Partnerships carrying on business in Canada, for their members or employees who are resident in Canada.
+	form1/Page_2/Prt4_SF/Part4_Amt_A_Calc_sf	Line_609_AmtField	609	numeric	12	Line 609. Canadian labour expenditure transferred under a reimbursement agreement by the corporation, a wholly owned subsidiary, to the parent corporation that is a taxable Canadian corporation.
+	form1/Page_2/Prt4_SF/Part4_Amt_A_Calc_sf	Amount_601_to_609		numeric	12	Amount A. Canadian labour expenditure for the tax year. Total of lines 601 to 609. Instance 1.
+	form1/Page_2/Prt4_SF/Part4_Amt_A_Calc_sf	Amount_A		numeric	12	Amount A. Instance 2.
+	form1/Page_2/Prt4_SF/Labour_Exp_sf	Line_611_AmtField	611	numeric	12	Line 611. Canadian labour expenditures for all previous tax years.
+	form1/Page_2/Prt4_SF/Labour_Exp_sf	Amount_B		numeric	12	Amount B. Total Canadian labour expenditures. Amount A plus line 611.
+	form1/Page_2/Prt4_SF/Amount_C_sf	Line612_AmtField	612	numeric	12	Line 612. Total government and non government assistance that the corporation has not repaid.
+	form1/Page_2/Prt4_SF/Amount_C_sf	Line613_AmtField	613	numeric	12	Line 613. Qualified Canadian labour expenditures for all previous tax years.
+	form1/Page_2/Prt4_SF/Amount_C_sf	Line615_AmtField	615	numeric	12	Line 615. Canadian labour expenditure transferred under a reimbursement agreement by the parent corporation, that is a taxable Canadian corporation, to the corporation, a wholly owned subsidiary.
+	form1/Page_2/Prt4_SF/Amount_C_sf	Amount_612_to_615		numeric	12	Amount C. Subtotal. Total of lines 612 to 615. Instance 1.
+	form1/Page_2/Prt4_SF/Amount_C_sf	Amount_C		numeric	12	Amount C. Instance 2.
+	form1/Page_2/Prt4_SF/Qualified_Can_labour_exp_sf	Line618_AmtField	618	numeric	12	Line 618. Qualified Canadian labour expenditure. Amount B minus amount C.
+	form1/Page_2/Part5_sf/Line_620_sf	Line620_AmtField	620	numeric	12	Line 620. Film or video production services tax credit. Line 618 multiplied by 16%.

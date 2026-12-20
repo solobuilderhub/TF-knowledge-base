@@ -1,0 +1,242 @@
+page	part	field	line	kind	digits	speak
+1	Ident	Corp_name		text		Corporation's name.
+1	Ident	BN		text		Business number. 9 digits, 2 letters, and 4 digits.
+1	Ident/TY_end	Info_grp_Field		text		Tax year-end. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Line_095/Input_095	Yes	095	check		Line 095. If you are a tax exempt corporation, did you file Form T2018, Agreement for tax exempt corporations claiming the clean electricity investment tax credit? Yes.
+1	Line_095/Input_095	No	095	check		Line 095. If you are a tax exempt corporation, did you file Form T2018, Agreement for tax exempt corporations claiming the clean electricity investment tax credit? No.
+1	Line_097	Input_097	097	numeric	10	Line 097. Natural Resources Canada (NRCan) system code.
+1	Line_098/Input_098	DateYYYYMMDD_Comb	098	text		Line 098. Start-up date. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Line_099/Input_099	Yes	099	check		Line 099. Did you receive a system evaluation from NRCan? Yes.
+1	Line_099/Input_099	No	099	check		Line 099. Did you receive a system evaluation from NRCan? No.
+1	PageNumbers	CurrentPage		numeric		
+1	PageNumbers	PageCount		numeric		
+2	P1_content/P1_table/Row1	Cell1	100	choice		Line 100. Column 1A. Capital cost allowance (CCA) class number. Row 1.
+2	P1_content/P1_table/Row1	Cell2	105	text		Line 105. Column 1B. Clean electricity property description. Row 1.
+2	P1_content/P1_table/Row1	Cell3	106	choice		Line 106. Column 1C. Clean electricity property asset code. See descriptions on page 5. Select your option from the drop down menu. Row 1.
+2	P1_content/P1_table/Row1	Cell4	110	choice		Line 110. Column 1D. Province or territory. Select your option from the drop down menu. Row 1.
+2	P1_content/P1_table/Row1	Cell5	115	text		Line 115. Column 1E. Available for use date. Year 4 digits. Month 2 digits. Day 2 digits. Row 1.
+2	P1_content/P1_table/Row1	Cell6	122	text		Line 122. Column 1F. Designated work sites. Row 1.
+2	P1_content/P1_table/Row1	Cell7	125	numeric	12	Line 125. Column 1G. Capital cost. Row 1.
+2	P1_content/P1_table/Row1	Cell8	130	numeric	12	Line 130. Column 1H. Adjustments. Row 1.
+2	P1_content/P1_table/Row1	Cell9	135	numeric	12	Line 135. Column 1I. Assistance repaid. Row 1.
+2	P1_content/P1_table/Row1	Cell10	140	numeric	12	Line 140. Column 1J. Amount eligible for ITC. Column 1G minus 1H plus 1I. Row 1.
+2	P1_content/P1_table/Row1	Cell11	145	choice		Line 145. Column 1K. Specified percentage. Select your option from the drop down menu. Row 1.
+2	P1_content/P1_table/Row1	Cell12	150	numeric	12	Line 150. Column 1L. Clean electricity investment tax credit (ITC) amount. Column 1J multiplied by column 1K. Row 1.
+2	P1_content/P1_table/Row1	Cell13	155	choice		Line 155. Column 1M. Electing under subsection 127.46(2) to meet the labour requirements for the designated work sites? Yes (Y) or no (N). Select your option from the drop down menu. Row 1.
+2	P1_content/P1_table/Row2	Cell1	100	choice		Line 100. Column 1A. CCA class number. Row 2.
+2	P1_content/P1_table/Row2	Cell2	105	text		Line 105. Column 1B. Clean electricity property description. Row 2.
+2	P1_content/P1_table/Row2	Cell3	106	choice		Line 106. Column 1C. Clean electricity property asset code. See descriptions on page 5. Select your option from the drop down menu. Row 2.
+2	P1_content/P1_table/Row2	Cell4	110	choice		Line 110. Column 1D. Province or territory. Select your option from the drop down menu. Row 2.
+2	P1_content/P1_table/Row2	Cell5	115	text		Line 115. Column 1E. Available for use date. Year 4 digits. Month 2 digits. Day 2 digits. Row 2.
+2	P1_content/P1_table/Row2	Cell6	122	text		Line 122. Column 1F. Designated work sites. Row 2.
+2	P1_content/P1_table/Row2	Cell7	125	numeric	12	Line 125. Column 1G. Capital cost. Row 2.
+2	P1_content/P1_table/Row2	Cell8	130	numeric	12	Line 130. Column 1H. Adjustments. Row 2.
+2	P1_content/P1_table/Row2	Cell9	135	numeric	12	Line 135. Column 1I. Assistance repaid. Row 2.
+2	P1_content/P1_table/Row2	Cell10	140	numeric	12	Line 140. Column 1J. Amount eligible for ITC. Column 1G minus 1H plus 1I. Row 2.
+2	P1_content/P1_table/Row2	Cell11	145	choice		Line 145. Column 1K. Specified percentage. Select your option from the drop down menu. Row 2.
+2	P1_content/P1_table/Row2	Cell12	150	numeric	12	Line 150. Column 1L. Clean electricity ITC amount. Column 1J multiplied by column 1K. Row 2.
+2	P1_content/P1_table/Row2	Cell13	155	choice		Line 155. Column 1M. Electing under subsection 127.46(2) to meet the labour requirements for the designated work sites? Y or N. Select your option from the drop down menu. Row 2.
+2	P1_content/P1_table/Row3	Cell1	100	choice		Line 100. Column 1A. CCA class number. Row 3.
+2	P1_content/P1_table/Row3	Cell2	105	text		Line 105. Column 1B. Clean electricity property description. Row 3.
+2	P1_content/P1_table/Row3	Cell3	106	choice		Line 106. Column 1C. Clean electricity property asset code. See descriptions on page 5. Select your option from the drop down menu. Row 3.
+2	P1_content/P1_table/Row3	Cell4	110	choice		Line 110. Column 1D. Province or territory. Select your option from the drop down menu. Row 3.
+2	P1_content/P1_table/Row3	Cell5	115	text		Line 115. Column 1E. Available for use date. Year 4 digits. Month 2 digits. Day 2 digits. Row 3.
+2	P1_content/P1_table/Row3	Cell6	122	text		Line 122. Column 1F. Designated work sites. Row 3.
+2	P1_content/P1_table/Row3	Cell7	125	numeric	12	Line 125. Column 1G. Capital cost. Row 3.
+2	P1_content/P1_table/Row3	Cell8	130	numeric	12	Line 130. Column 1H. Adjustments. Row 3.
+2	P1_content/P1_table/Row3	Cell9	135	numeric	12	Line 135. Column 1I. Assistance repaid. Row 3.
+2	P1_content/P1_table/Row3	Cell10	140	numeric	12	Line 140. Column 1J. Amount eligible for ITC. Column 1G minus 1H plus 1I. Row 3.
+2	P1_content/P1_table/Row3	Cell11	145	choice		Line 145. Column 1K. Specified percentage. Select your option from the drop down menu. Row 3.
+2	P1_content/P1_table/Row3	Cell12	150	numeric	12	Line 150. Column 1L. Clean electricity ITC amount. Column 1J multiplied by column 1K. Row 3.
+2	P1_content/P1_table/Row3	Cell13	155	choice		Line 155. Column 1M. Electing under subsection 127.46(2) to meet the labour requirements for the designated work sites? Y or N. Select your option from the drop down menu. Row 3.
+2	P1_content/P1_table/Row4	Cell1	100	choice		Line 100. Column 1A. CCA class number. Row 4.
+2	P1_content/P1_table/Row4	Cell2	105	text		Line 105. Column 1B. Clean electricity property description. Row 4.
+2	P1_content/P1_table/Row4	Cell3	106	choice		Line 106. Column 1C. Clean electricity property asset code. See descriptions on page 5. Select your option from the drop down menu. Row 4.
+2	P1_content/P1_table/Row4	Cell4	110	choice		Line 110. Column 1D. Province or territory. Select your option from the drop down menu. Row 4.
+2	P1_content/P1_table/Row4	Cell5	115	text		Line 115. Column 1E. Available for use date. Year 4 digits. Month 2 digits. Day 2 digits. Row 4.
+2	P1_content/P1_table/Row4	Cell6	122	text		Line 122. Column 1F. Designated work sites. Row 4.
+2	P1_content/P1_table/Row4	Cell7	125	numeric	12	Line 125. Column 1G. Capital cost. Row 4.
+2	P1_content/P1_table/Row4	Cell8	130	numeric	12	Line 130. Column 1H. Adjustments. Row 4.
+2	P1_content/P1_table/Row4	Cell9	135	numeric	12	Line 135. Column 1I. Assistance repaid. Row 4.
+2	P1_content/P1_table/Row4	Cell10	140	numeric	12	Line 140. Column 1J. Amount eligible for ITC. Column 1G minus 1H plus 1I. Row 4.
+2	P1_content/P1_table/Row4	Cell11	145	choice		Line 145. Column 1K. Specified percentage. Select your option from the drop down menu. Row 4.
+2	P1_content/P1_table/Row4	Cell12	150	numeric	12	Line 150. Column 1L. Clean electricity ITC amount. Column 1J multiplied by column 1K. Row 4.
+2	P1_content/P1_table/Row4	Cell13	155	choice		Line 155. Column 1M. Electing under subsection 127.46(2) to meet the labour requirements for the designated work sites? Y or N. Select your option from the drop down menu. Row 4.
+2	P1_content/P1_table/Row5	Cell1	100	choice		Line 100. Column 1A. CCA class number. Row 5.
+2	P1_content/P1_table/Row5	Cell2	105	text		Line 105. Column 1B. Clean electricity property description. Row 5.
+2	P1_content/P1_table/Row5	Cell3	106	choice		Line 106. Column 1C. Clean electricity property asset code. See descriptions on page 5. Select your option from the drop down menu. Row 5.
+2	P1_content/P1_table/Row5	Cell4	110	choice		Line 110. Column 1D. Province or territory. Select your option from the drop down menu. Row 5.
+2	P1_content/P1_table/Row5	Cell5	115	text		Line 115. Column 1E. Available for use date. Year 4 digits. Month 2 digits. Day 2 digits. Row 5.
+2	P1_content/P1_table/Row5	Cell6	122	text		Line 122. Column 1F. Designated work sites. Row 5.
+2	P1_content/P1_table/Row5	Cell7	125	numeric	12	Line 125. Column 1G. Capital cost. Row 5.
+2	P1_content/P1_table/Row5	Cell8	130	numeric	12	Line 130. Column 1H. Adjustments. Row 5.
+2	P1_content/P1_table/Row5	Cell9	135	numeric	12	Line 135. Column 1I. Assistance repaid. Row 5.
+2	P1_content/P1_table/Row5	Cell10	140	numeric	12	Line 140. Column 1J. Amount eligible for ITC. Column 1G minus 1H plus 1I. Row 5.
+2	P1_content/P1_table/Row5	Cell11	145	choice		Line 145. Column 1K. Specified percentage. Select your option from the drop down menu. Row 5.
+2	P1_content/P1_table/Row5	Cell12	150	numeric	12	Line 150. Column 1L. Clean electricity ITC amount. Column 1J multiplied by column 1K. Row 5.
+2	P1_content/P1_table/Row5	Cell13	155	choice		Line 155. Column 1M. Electing under subsection 127.46(2) to meet the labour requirements for the designated work sites? Y or N. Select your option from the drop down menu. Row 5.
+2	P1_content/Amount_A	Input_A		numeric	12	Amount A. Total of column 1L.
+2	P1_content/Line_160	Input_160	160	numeric	12	Line 160. Clean electricity ITC allocated from partnerships. Amount from box 298 of each T5013 slip or from each letter.
+2	P1_content/Line_165	Input_165	165	numeric	12	Line 165. Clean electricity ITC. Amount A plus line 160. Enter the amount from line 165 on line 185 of Schedule 31, Investment Tax Credit – Corporations.
+2	PageNumbers	CurrentPage		numeric		
+2	PageNumbers	PageCount		numeric		
+3	P2_content	Input_200	200	text		Line 200. Last name.
+3	P2_content	Input_201	201	text		Line 201. First name.
+3	P2_content	Input_202	202	text		Line 202. Position, office, or title.
+3	P2_content	Input_203	203	text		Line 203. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+3	P2_content	Input_204	204	text		Line 204. Telephone number. 10 digits.
+3	P3_content/Line_300/Input_300	Yes	300	check		Line 300. If you previously elected to meet the labour requirements in respect of a clean electricity ITC claim, did you meet the prevailing wage requirements under subsection 127.46(3) and the apprenticeship requirements under subsection 127.46(5), including deemed reasonable efforts under subsection 127.46(16), in respect of that clean electricity ITC claim? If yes, the rest of this part does not apply to you. Yes.
+3	P3_content/Line_300/Input_300	No	300	check		Line 300. If you previously elected to meet the labour requirements in respect of a clean electricity ITC claim, did you meet the prevailing wage requirements under subsection 127.46(3) and the apprenticeship requirements under subsection 127.46(5), including deemed reasonable efforts under subsection 127.46(16), in respect of that clean electricity ITC claim? If no, fill out the rest of this part to calculate your labour requirements addition to tax. No.
+3	P3_content/Line_305	Input_305	305	numeric	12	Line 305. Number of covered workers paid below the prevailing wage requirements.
+3	P3_content/Line_310	Input_310	310	numeric	12	Line 310. Total number of days that covered workers were paid below the prevailing wage requirements.
+3	P3_content/Line_315	Input_315	315	numeric	12	Line 315. Wage requirements addition to tax. Line 310 multiplied by $20.
+3	P3_content/Line_320	Input_320	320	numeric	12	Line 320. Total hours of labour required to be performed by apprentices registered in a Red Seal trade.
+3	P3_content/Line_325	Input_325	325	numeric	12	Line 325. Total hours of labour performed by apprentices registered in a Red Seal trade plus any other hours for which you met the apprenticeship requirements in paragraph 127.46(5)(a) or (b).
+3	P3_content/Line_330	Input_330	330	numeric	12	Line 330. Apprenticeship requirements addition to tax. Line 320 minus line 325, multiplied by $50.
+3	P3_content/Line_335	Input_335	335	numeric	12	Line 335. Labour requirements addition to tax allocated from partnerships. Amount from box 299 of each T5013 slip or from each letter.
+3	P3_content/Line_340	Input_340	340	numeric	12	Line 340. Labour requirements addition to tax. Total of lines 315, 330, and 335. Enter the amount from line 340 on line 580 of the T2 return.
+3	PageNumbers	CurrentPage		numeric		
+3	PageNumbers	PageCount		numeric		
+4	P4_content/P4_table/Row1/Cell2	Input_400	400	text		Line 400. First operating year. Start of operating year. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+4	P4_content/P4_table/Row1/Cell3	Input_405	405	numeric	3	Line 405. First operating year. Number of days system was not operating.
+4	P4_content/P4_table/Row1/Cell4	Input_410	410	text		Line 410. First operating year. End of operating year. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+4	P4_content/P4_table/Row2/Cell2	Input_415	415	text		Line 415. Second operating year. Start of operating year. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+4	P4_content/P4_table/Row2/Cell3	Input_420	420	numeric	3	Line 420. Second operating year. Number of days system was not operating.
+4	P4_content/P4_table/Row2/Cell4	Input_425	425	text		Line 425. Second operating year. End of operating year. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+4	P4_content/P4_table/Row3/Cell2	Input_430	430	text		Line 430. Third operating year. Start of operating year. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+4	P4_content/P4_table/Row3/Cell3	Input_435	435	numeric	3	Line 435. Third operating year. Number of days system was not operating.
+4	P4_content/P4_table/Row3/Cell4	Input_440	440	text		Line 440. Third operating year. End of operating year. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+4	P4_content/P4_table/Row4/Cell2	Input_445	445	text		Line 445. Fourth operating year. Start of operating year. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+4	P4_content/P4_table/Row4/Cell3	Input_450	450	numeric	3	Line 450. Fourth operating year. Number of days system was not operating.
+4	P4_content/P4_table/Row4/Cell4	Input_455	455	text		Line 455. Fourth operating year. End of operating year. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+4	P4_content/P4_table/Row5/Cell2	Input_460	460	text		Line 460. Fifth operating year. Start of operating year. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+4	P4_content/P4_table/Row5/Cell3	Input_465	465	numeric	3	Line 465. Fifth operating year. Number of days system was not operating.
+4	P4_content/P4_table/Row5/Cell4	Input_470	470	text		Line 470. Fifth operating year. End of operating year. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+4	P4_content/Line_490/Input_490	DateYYYYMMDD_Comb	490	text		Line 490. If your compliance period has started, when did you submit your last annual emission intensity compliance report? See subsection 127.491(19). Date. Year 4 digits. Month 2 digits. Day 2 digits.
+4	P5_content/P5_table/Row1	Cell1	500	choice		Line 500. Column 5A. CCA class number. Row 1.
+4	P5_content/P5_table/Row1	Cell2	505	choice		Line 505. Column 5B. Clean electricity property asset code. See descriptions on page 5. Select your option from the drop down menu. Row 1.
+4	P5_content/P5_table/Row1	Cell3	510	choice		Line 510. Column 5C. Province or territory. Select your option from the drop down menu. Row 1.
+4	P5_content/P5_table/Row1	Cell4	512	text		Line 512. Column 5D. Available for use date. Year 4 digits. Month 2 digits. Day 2 digits. Row 1.
+4	P5_content/P5_table/Row1	Cell5	515	numeric	12	Line 515. Column 5E. Clean electricity ITC amount. Row 1.
+4	P5_content/P5_table/Row1	Cell6	520	numeric	12	Line 520. Column 5F. Recovery tax previously paid under subsection 127.491(18). Row 1.
+4	P5_content/P5_table/Row1	Cell7	525	numeric	12	Line 525. Column 5G. Proceeds of disposition or fair market value of property. Row 1.
+4	P5_content/P5_table/Row1	Cell8	527	choice		Line 527. Column 5H. Identification of amount in column 5G. Select your option from the drop down menu. Row 1.
+4	P5_content/P5_table/Row1	Cell9	530	numeric	12	Line 530. Column 5I. Capital cost. Row 1.
+4	P5_content/P5_table/Row1	Cell10	535	numeric	12	Line 535. Column 5J. Column 5E minus column 5F. Row 1.
+4	P5_content/P5_table/Row1	Cell11	540	numeric	12	Line 540. Column 5K. Clean electricity ITC recaptured. Column 5J multiplied by the result of column 5G divided by 5I. Row 1.
+4	P5_content/P5_table/Row2	Cell1	500	choice		Line 500. Column 5A. CCA class number. Row 2.
+4	P5_content/P5_table/Row2	Cell2	505	choice		Line 505. Column 5B. Clean electricity property asset code. See descriptions on page 5. Select your option from the drop down menu. Row 2.
+4	P5_content/P5_table/Row2	Cell3	510	choice		Line 510. Column 5C. Province or territory. Select your option from the drop down menu. Row 2.
+4	P5_content/P5_table/Row2	Cell4	512	text		Line 512. Column 5D. Available for use date. Year 4 digits. Month 2 digits. Day 2 digits. Row 2.
+4	P5_content/P5_table/Row2	Cell5	515	numeric	12	Line 515. Column 5E. Clean electricity ITC amount. Row 2.
+4	P5_content/P5_table/Row2	Cell6	520	numeric	12	Line 520. Column 5F. Recovery tax previously paid under subsection 127.491(18). Row 2.
+4	P5_content/P5_table/Row2	Cell7	525	numeric	12	Line 525. Column 5G. Proceeds of disposition or fair market value of property. Row 2.
+4	P5_content/P5_table/Row2	Cell8	527	choice		Line 527. Column 5H. Identification of amount in column 5G. Select your option from the drop down menu. Row 2.
+4	P5_content/P5_table/Row2	Cell9	530	numeric	12	Line 530. Column 5I. Capital cost. Row 2.
+4	P5_content/P5_table/Row2	Cell10	535	numeric	12	Line 535. Column 5J. Column 5E minus column 5F. Row 2.
+4	P5_content/P5_table/Row2	Cell11	540	numeric	12	Line 540. Column 5K. Clean electricity ITC recaptured. Column 5J multiplied by the result of column 5G divided by 5I. Row 2.
+4	P5_content/P5_table/Row3	Cell1	500	choice		Line 500. Column 5A. CCA class number. Row 3.
+4	P5_content/P5_table/Row3	Cell2	505	choice		Line 505. Column 5B. Clean electricity property asset code. See descriptions on page 5. Select your option from the drop down menu. Row 3.
+4	P5_content/P5_table/Row3	Cell3	510	choice		Line 510. Column 5C. Province or territory. Select your option from the drop down menu. Row 3.
+4	P5_content/P5_table/Row3	Cell4	512	text		Line 512. Column 5D. Available for use date. Year 4 digits. Month 2 digits. Day 2 digits. Row 3.
+4	P5_content/P5_table/Row3	Cell5	515	numeric	12	Line 515. Column 5E. Clean electricity ITC amount. Row 3.
+4	P5_content/P5_table/Row3	Cell6	520	numeric	12	Line 520. Column 5F. Recovery tax previously paid under subsection 127.491(18). Row 3.
+4	P5_content/P5_table/Row3	Cell7	525	numeric	12	Line 525. Column 5G. Proceeds of disposition or fair market value of property. Row 3.
+4	P5_content/P5_table/Row3	Cell8	527	choice		Line 527. Column 5H. Identification of amount in column 5G. Select your option from the drop down menu. Row 3.
+4	P5_content/P5_table/Row3	Cell9	530	numeric	12	Line 530. Column 5I. Capital cost. Row 3.
+4	P5_content/P5_table/Row3	Cell10	535	numeric	12	Line 535. Column 5J. Column 5E minus column 5F. Row 3.
+4	P5_content/P5_table/Row3	Cell11	540	numeric	12	Line 540. Column 5K. Clean electricity ITC recaptured. Column 5J multiplied by the result of column 5G divided by 5I. Row 3.
+4	P5_content/P5_table/Row4	Cell1	500	choice		Line 500. Column 5A. CCA class number. Row 4.
+4	P5_content/P5_table/Row4	Cell2	505	choice		Line 505. Column 5B. Clean electricity property asset code. See descriptions on page 5. Select your option from the drop down menu. Row 4.
+4	P5_content/P5_table/Row4	Cell3	510	choice		Line 510. Column 5C. Province or territory. Select your option from the drop down menu. Row 4.
+4	P5_content/P5_table/Row4	Cell4	512	text		Line 512. Column 5D. Available for use date. Year 4 digits. Month 2 digits. Day 2 digits. Row 4.
+4	P5_content/P5_table/Row4	Cell5	515	numeric	12	Line 515. Column 5E. Clean electricity ITC amount. Row 4.
+4	P5_content/P5_table/Row4	Cell6	520	numeric	12	Line 520. Column 5F. Recovery tax previously paid under subsection 127.491(18). Row 4.
+4	P5_content/P5_table/Row4	Cell7	525	numeric	12	Line 525. Column 5G. Proceeds of disposition or fair market value of property. Row 4.
+4	P5_content/P5_table/Row4	Cell8	527	choice		Line 527. Column 5H. Identification of amount in column 5G. Select your option from the drop down menu. Row 4.
+4	P5_content/P5_table/Row4	Cell9	530	numeric	12	Line 530. Column 5I. Capital cost. Row 4.
+4	P5_content/P5_table/Row4	Cell10	535	numeric	12	Line 535. Column 5J. Column 5E minus column 5F. Row 4.
+4	P5_content/P5_table/Row4	Cell11	540	numeric	12	Line 540. Column 5K. Clean electricity ITC recaptured. Column 5J multiplied by the result of column 5G divided by 5I. Row 4.
+4	P5_content/P5_table/Row5	Cell1	500	choice		Line 500. Column 5A. CCA class number. Row 5.
+4	P5_content/P5_table/Row5	Cell2	505	choice		Line 505. Column 5B. Clean electricity property asset code. See descriptions on page 5. Select your option from the drop down menu. Row 5.
+4	P5_content/P5_table/Row5	Cell3	510	choice		Line 510. Column 5C. Province or territory. Select your option from the drop down menu. Row 5.
+4	P5_content/P5_table/Row5	Cell4	512	text		Line 512. Column 5D. Available for use date. Year 4 digits. Month 2 digits. Day 2 digits. Row 5.
+4	P5_content/P5_table/Row5	Cell5	515	numeric	12	Line 515. Column 5E. Clean electricity ITC amount. Row 5.
+4	P5_content/P5_table/Row5	Cell6	520	numeric	12	Line 520. Column 5F. Recovery tax previously paid under subsection 127.491(18). Row 5.
+4	P5_content/P5_table/Row5	Cell7	525	numeric	12	Line 525. Column 5G. Proceeds of disposition or fair market value of property. Row 5.
+4	P5_content/P5_table/Row5	Cell8	527	choice		Line 527. Column 5H. Identification of amount in column 5G. Select your option from the drop down menu. Row 5.
+4	P5_content/P5_table/Row5	Cell9	530	numeric	12	Line 530. Column 5I. Capital cost. Row 5.
+4	P5_content/P5_table/Row5	Cell10	535	numeric	12	Line 535. Column 5J. Column 5E minus column 5F. Row 5.
+4	P5_content/P5_table/Row5	Cell11	540	numeric	12	Line 540. Column 5K. Clean electricity ITC recaptured. Column 5J multiplied by the result of column 5G divided by 5I. Row 5.
+4	P5_content/Amount_B	Input_B		numeric	12	Amount B. Total of column 5K.
+4	P5_content/Line_545	Input_545	545	numeric	12	Line 545. Clean electricity ITC recapture allocated from partnerships. Amount from box 301 of each T5013 slip or from each letter.
+4	P5_content/Line_550	Input_550	550	numeric	12	Line 550. Clean electricity ITC recapture. Amount B plus line 545. Enter the amount from line 550 on Schedule 31, Investment Tax Credit – Corporations.
+4	PageNumbers	CurrentPage		numeric		
+4	PageNumbers	PageCount		numeric		
+5	P6_content/Line_600	Input_600	600	numeric		Line 600. Expected emission intensity as documented in the most recent qualified natural gas energy system plan.
+5	P6_content/Line_605/Input_605	DateYYYYMMDD_Comb	605	text		Line 605. Date compliance period ended. Year 4 digits. Month 2 digits. Day 2 digits.
+5	P6_content/Line_610	Input_610	610	numeric		Line 610. Average actual emission intensity. See subsection 127.491(1).
+5	P6_content/P6_table/Row1	Cell1	625	choice		Line 625. Column 6A. CCA class number. Row 1.
+5	P6_content/P6_table/Row1	Cell3	635	choice		Line 635. Column 6B. Province or territory. Select your option from the drop down menu. Row 1.
+5	P6_content/P6_table/Row1	Cell4	640	numeric	12	Line 640. Column 6C. Clean electricity ITC amount previously received. Row 1.
+5	P6_content/P6_table/Row1	Cell5	645	numeric	12	Line 645. Column 6D. Clean electricity ITC recapture amount previously paid under subsection 127.491(17). Row 1.
+5	P6_content/P6_table/Row1	Cell6	655	numeric	12	Line 655. Column 6E. Recovery tax. Column 6C minus column 6D. Row 1.
+5	P6_content/P6_table/Row2	Cell1	625	choice		Line 625. Column 6A. CCA class number. Row 2.
+5	P6_content/P6_table/Row2	Cell3	635	choice		Line 635. Column 6B. Province or territory. Select your option from the drop down menu. Row 2.
+5	P6_content/P6_table/Row2	Cell4	640	numeric	12	Line 640. Column 6C. Clean electricity ITC amount previously received. Row 2.
+5	P6_content/P6_table/Row2	Cell5	645	numeric	12	Line 645. Column 6D. Clean electricity ITC recapture amount previously paid under subsection 127.491(17). Row 2.
+5	P6_content/P6_table/Row2	Cell6	655	numeric	12	Line 655. Column 6E. Recovery tax. Column 6C minus column 6D. Row 2.
+5	P6_content/P6_table/Row3	Cell1	625	choice		Line 625. Column 6A. CCA class number. Row 3.
+5	P6_content/P6_table/Row3	Cell3	635	choice		Line 635. Column 6B. Province or territory. Select your option from the drop down menu. Row 3.
+5	P6_content/P6_table/Row3	Cell4	640	numeric	12	Line 640. Column 6C. Clean electricity ITC amount previously received. Row 3.
+5	P6_content/P6_table/Row3	Cell5	645	numeric	12	Line 645. Column 6D. Clean electricity ITC recapture amount previously paid under subsection 127.491(17). Row 3.
+5	P6_content/P6_table/Row3	Cell6	655	numeric	12	Line 655. Column 6E. Recovery tax. Column 6C minus column 6D. Row 3.
+5	P6_content/P6_table/Row4	Cell1	625	choice		Line 625. Column 6A. CCA class number. Row 4.
+5	P6_content/P6_table/Row4	Cell3	635	choice		Line 635. Column 6B. Province or territory. Select your option from the drop down menu. Row 4.
+5	P6_content/P6_table/Row4	Cell4	640	numeric	12	Line 640. Column 6C. Clean electricity ITC amount previously received. Row 4.
+5	P6_content/P6_table/Row4	Cell5	645	numeric	12	Line 645. Column 6D. Clean electricity ITC recapture amount previously paid under subsection 127.491(17). Row 4.
+5	P6_content/P6_table/Row4	Cell6	655	numeric	12	Line 655. Column 6E. Recovery tax. Column 6C minus column 6D. Row 4.
+5	P6_content/P6_table/Row5	Cell1	625	choice		Line 625. Column 6A. CCA class number. Row 5.
+5	P6_content/P6_table/Row5	Cell3	635	choice		Line 635. Column 6B. Province or territory. Select your option from the drop down menu. Row 5.
+5	P6_content/P6_table/Row5	Cell4	640	numeric	12	Line 640. Column 6C. Clean electricity ITC amount previously received. Row 5.
+5	P6_content/P6_table/Row5	Cell5	645	numeric	12	Line 645. Column 6D. Clean electricity ITC recapture amount previously paid under subsection 127.491(17). Row 5.
+5	P6_content/P6_table/Row5	Cell6	655	numeric	12	Line 655. Column 6E. Recovery tax. Column 6C minus column 6D. Row 5.
+5	P6_content/Amount_C	Input_C		numeric	12	Amount C. Total of column 6E.
+5	P6_content/Line_660	Input_660	660	numeric	12	Line 660. Clean electricity ITC recovery tax allocated from partnerships. Amount from box 300 of each T5013 slip or from each letter.
+5	P6_content/Line_665	Input_665	665	numeric	12	Line 665. Clean electricity ITC recovery tax. Amount C plus line 660. Enter the amount from line 665 on Schedule 31, Investment Tax Credit – Corporations.
+5	P7_content/P7_table/Row1	Cell1	700	text		Line 700. Column 7A. Partnership's name. Row 1.
+5	P7_content/P7_table/Row1	Cell2	705	text		Line 705. Column 7B. Partnership account number. Row 1.
+5	P7_content/P7_table/Row1	Cell3	710	numeric	12	Line 710. Column 7C. Clean electricity ITC allocated from partnership. Amount from box 298 of T5013 slip or from letter. Row 1.
+5	P7_content/P7_table/Row1	Cell4	715	numeric	12	Line 715. Column 7D. Labour requirements addition to tax allocated from partnership. Amount from box 299 of T5013 slip or from letter. Row 1.
+5	P7_content/P7_table/Row1	Cell5	720	numeric	12	Line 720. Column 7E. Clean electricity ITC recapture allocated from partnership. Amount from box 301 of T5013 slip or from letter. Row 1.
+5	P7_content/P7_table/Row1	Cell6	725	numeric	12	Line 725. Column 7F. Clean electricity ITC recovery tax allocated from partnership. Amount from box 300 of T5013 slip or from letter. Row 1.
+5	P7_content/P7_table/Row2	Cell1	700	text		Line 700. Column 7A. Partnership's name. Row 2.
+5	P7_content/P7_table/Row2	Cell2	705	text		Line 705. Column 7B. Partnership account number. Row 2.
+5	P7_content/P7_table/Row2	Cell3	710	numeric	12	Line 710. Column 7C. Clean electricity ITC allocated from partnership. Amount from box 298 of T5013 slip or from letter. Row 2.
+5	P7_content/P7_table/Row2	Cell4	715	numeric	12	Line 715. Column 7D. Labour requirements addition to tax allocated from partnership. Amount from box 299 of T5013 slip or from letter. Row 2.
+5	P7_content/P7_table/Row2	Cell5	720	numeric	12	Line 720. Column 7E. Clean electricity ITC recapture allocated from partnership. Amount from box 301 of T5013 slip or from letter. Row 2.
+5	P7_content/P7_table/Row2	Cell6	725	numeric	12	Line 725. Column 7F. Clean electricity ITC recovery tax allocated from partnership. Amount from box 300 of T5013 slip or from letter. Row 2.
+5	P7_content/P7_table/Row3	Cell1	700	text		Line 700. Column 7A. Partnership's name. Row 3.
+5	P7_content/P7_table/Row3	Cell2	705	text		Line 705. Column 7B. Partnership account number. Row 3.
+5	P7_content/P7_table/Row3	Cell3	710	numeric	12	Line 710. Column 7C. Clean electricity ITC allocated from partnership. Amount from box 298 of T5013 slip or from letter. Row 3.
+5	P7_content/P7_table/Row3	Cell4	715	numeric	12	Line 715. Column 7D. Labour requirements addition to tax allocated from partnership. Amount from box 299 of T5013 slip or from letter. Row 3.
+5	P7_content/P7_table/Row3	Cell5	720	numeric	12	Line 720. Column 7E. Clean electricity ITC recapture allocated from partnership. Amount from box 301 of T5013 slip or from letter. Row 3.
+5	P7_content/P7_table/Row3	Cell6	725	numeric	12	Line 725. Column 7F. Clean electricity ITC recovery tax allocated from partnership. Amount from box 300 of T5013 slip or from letter. Row 3.
+5	P7_content/P7_table/Row4	Cell1	700	text		Line 700. Column 7A. Partnership's name. Row 4.
+5	P7_content/P7_table/Row4	Cell2	705	text		Line 705. Column 7B. Partnership account number. Row 4.
+5	P7_content/P7_table/Row4	Cell3	710	numeric	12	Line 710. Column 7C. Clean electricity ITC allocated from partnership. Amount from box 298 of T5013 slip or from letter. Row 4.
+5	P7_content/P7_table/Row4	Cell4	715	numeric	12	Line 715. Column 7D. Labour requirements addition to tax allocated from partnership. Amount from box 299 of T5013 slip or from letter. Row 4.
+5	P7_content/P7_table/Row4	Cell5	720	numeric	12	Line 720. Column 7E. Clean electricity ITC recapture allocated from partnership. Amount from box 301 of T5013 slip or from letter. Row 4.
+5	P7_content/P7_table/Row4	Cell6	725	numeric	12	Line 725. Column 7F. Clean electricity ITC recovery tax allocated from partnership. Amount from box 300 of T5013 slip or from letter. Row 4.
+5	P7_content/P7_table/Row5	Cell1	700	text		Line 700. Column 7A. Partnership's name. Row 5.
+5	P7_content/P7_table/Row5	Cell2	705	text		Line 705. Column 7B. Partnership account number. Row 5.
+5	P7_content/P7_table/Row5	Cell3	710	numeric	12	Line 710. Column 7C. Clean electricity ITC allocated from partnership. Amount from box 298 of T5013 slip or from letter. Row 5.
+5	P7_content/P7_table/Row5	Cell4	715	numeric	12	Line 715. Column 7D. Labour requirements addition to tax allocated from partnership. Amount from box 299 of T5013 slip or from letter. Row 5.
+5	P7_content/P7_table/Row5	Cell5	720	numeric	12	Line 720. Column 7E. Clean electricity ITC recapture allocated from partnership. Amount from box 301 of T5013 slip or from letter. Row 5.
+5	P7_content/P7_table/Row5	Cell6	725	numeric	12	Line 725. Column 7F. Clean electricity ITC recovery tax allocated from partnership. Amount from box 300 of T5013 slip or from letter. Row 5.
+5	P7_content/P7_total	Input_750	750	numeric	12	Line 750. Total of column 7C.
+5	P7_content/P7_total	Input_755	755	numeric	12	Line 755. Total of column 7D.
+5	P7_content/P7_total	Input_760	760	numeric	12	Line 760. Total of column 7E.
+5	P7_content/P7_total	Input_765	765	numeric	12	Line 765. Total of column 7F.
+5	PageNumbers	CurrentPage		numeric		
+5	PageNumbers	PageCount		numeric		

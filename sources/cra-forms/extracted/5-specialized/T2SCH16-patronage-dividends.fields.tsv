@@ -1,0 +1,79 @@
+page	part	field	line	kind	digits	speak
+1	Ident_bar	Corp_name		text		Corporation's name.
+1	Ident_bar	BN		text		Business number. 9 digits, 2 letters, and 4 digits.
+1	Ident_bar/Tax_y-e	DateYYYYMMDD_Comb		text		Tax year end. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Part1_content/Prt1_Tbl_sf/Table1/Row1	Amt_Ln_101	101	numeric	12	Line 101. Member customers. Payments to customers of the year.
+1	Part1_content/Prt1_Tbl_sf/Table1/Row1	Amt_Ln_104	104	numeric	12	Line 104. Non-member customers. Payments to customers of the year.
+1	Part1_content/Prt1_Tbl_sf/Table1/Row2	Amt_Ln_102	102	numeric	12	Line 102. Member customers. Payments to customers of a previous year.
+1	Part1_content/Prt1_Tbl_sf/Table1/Row2	Amt_Ln_105	105	numeric	12	Line 105. Non-member customers. Payments to customers of a previous year.
+1	Part1_content/Prt1_Tbl_sf/Tbl_Tot_sf	Amt_1A		numeric	12	Amount 1A. Total payments to member customers.
+1	Part1_content/Prt1_Tbl_sf/Tbl_Tot_sf	Amt_1B		numeric	12	Amount 1B. Total payments to non-member customers.
+1	Part1_content/Ln150_109_sf/RadioButtonGroup	Option1	150	check		Line 150. Were any of the above patronage dividends paid by an agricultural cooperative corporation in the form of tax deferred cooperative shares? Yes.
+1	Part1_content/Ln150_109_sf/RadioButtonGroup	Option2	150	check		Line 150. Were any of the above patronage dividends paid by an agricultural cooperative corporation in the form of tax deferred cooperative shares? No.
+1	Part1_content/Ln150_109_sf	Amt_Ln_109	109	numeric	12	Line 109. Total patronage dividends paid to all customers. Total of amounts 1A and 1B.
+1	Part1_content/Tot_Trsct_sf	Amt_Ln_110	110	numeric	12	Line 110. Total business transacted with member customers.
+1	Part1_content/Tot_Trsct_sf	Prct_1C		numeric		Amount 1C. Percentage of total business transacted with member customers. Instance 1.
+1	Part1_content/Tot_Trsct_sf	Amt_Ln_111	111	numeric	12	Line 111. Total business transacted with non-member customers.
+1	Part1_content/Tot_Trsct_sf	Prct_1D		numeric		Amount 1D. Percentage of total business transacted with non-member customers.
+1	Part1_content/Tot_Trsct_sf	Tot_Amt_110_111		numeric	12	Amount 1E. Total business transacted. Line 110 plus line 111.
+1	Part1_content/Tot_Trsct_sf	Prct_1E		numeric		
+1	Part1_content/Ln112_to_Note_sf	Amt_Ln_112	112	numeric	12	Line 112. Net income before patronage dividend deduction. Instance 1.
+1	Part1_content/Ln112_to_Note_sf	Prct1C_inst2		numeric		Percentage 1C. Instance 2.
+1	Part1_content/Ln112_to_Note_sf	Amt_Ln_112_inst2	112	numeric	12	Line 112. Instance 2.
+1	Part1_content/Ln112_to_Note_sf	Amt_1F		numeric	12	Amount 1F. Percentage 1C multiplied by line 112. Instance 1.
+1	Part1_content/Ln200_sf/RadioButtonGroup	Option1	200	check		Line 200. Were the patronage dividends calculated at the same rate to all customers, members and non-members, except to allow for different types, classes, grades or qualities of products, or services? Yes.
+1	Part1_content/Ln200_sf/RadioButtonGroup	Option2	200	check		Line 200. Were the patronage dividends calculated at the same rate to all customers, members and non-members, except to allow for different types, classes, grades or qualities of products, or services? No.
+1	Part2_content/Amt2A_2B_sf	Amt_Ln_209	209	numeric	12	Line 209. Patronage dividends paid in the form of tax deferred cooperative shares.
+1	Part2_content/Amt2A_2B_sf	Amt_1E_inst2		numeric	12	Amount 1F. Instance 2.
+1	Part2_content/Amt2A_2B_sf	Amt_2A		numeric	12	Amount 2A. Amount 1F multiplied by 85%.
+1	Part2_content/Amt2A_2B_sf	Amt_2B		numeric	12	Amount 2B. Enter line 209 or amount 2A, whichever is less.
+1	Part2_content/Amt2C_2D_sf	Amt_2C		numeric	12	Amount 2C. Patronage dividends paid in the form of property other than tax deferred cooperative shares. Line 109 minus line 209.
+1	Part2_content/Amt2C_2D_sf	Amt_2D		numeric	12	Amount 2D. Amount used in the calculation of the patronage dividend deduction of an agricultural cooperative corporation. Amount 2B plus amount 2C.
+1	Page1_of_3	CurrentPage		numeric		
+1	Page1_of_3	PageCount		numeric		
+2	Part3_content/Amt3A_sf	Amt_3A		numeric	12	Amount 3A. Total patronage dividends paid to all customers.
+2	Part3_content/If_Yes_sf	Amt_3B		numeric	12	Amount 3B. Income attributable to member customers business. Amount 1F from Part 1.
+2	Part3_content/If_Yes_sf	Amt_3C		numeric	12	Amount 3C. Patronage dividends credited to non-member customers of the year. Line 104 in Part 1.
+2	Part3_content/If_Yes_sf	Amt_3D		numeric	12	Amount 3D. Total. Amount 3B plus amount 3C.
+2	Part3_content/If_Yes_sf	Amt_3E		numeric	12	Amount 3E. Enter amount 3A or amount 3D, whichever is less. Enter this amount at line 113.
+2	Part3_content/If_Yes_sf	Amt_Ln_113	113	numeric	12	Line 113. Patronage dividend deduction for current-year payments.
+2	Part3_content/Amt3F_sf	Amt_Ln_114	114	numeric	12	Line 114. Balance of undeducted amounts carried forward from a previous year.
+2	Part3_content/Amt3F_sf	Amt_Ln_130	130	numeric	12	Line 130. Undeducted amounts transferred on amalgamation or wind-up of a subsidiary.
+2	Part3_content/Amt3F_sf	Amt_3F		numeric	12	Amount 3F. Total. Line 114 plus line 130.
+2	Part3_content/Amt3I_sf	Amt_3G		numeric	12	Amount 3G. Income attributable to member customers business. Amount 1F from Part 1.
+2	Part3_content/Amt3I_sf	Amt_3H		numeric	12	Amount 3H. Line 113 minus line 104 from part 1.
+2	Part3_content/Amt3I_sf	Amt_3I_inst1		numeric	12	Amount 3I. Total. Amount 3G minus amount 3H. Instance 1.
+2	Part3_content/Amt3I_sf	Amt_3I_inst2		numeric	12	Amount 3I. Instance 2.
+2	Part3_content/Ln115_116_sf	Amt_Ln_115	115	numeric	12	Line 115. Portion of amount carried forward that is deductible in the current year. Amount 3F or amount 3I, whichever is less.
+2	Part3_content/Ln115_116_sf	Amt_Ln_116	116	numeric	12	Line 116. Patronage dividend deduction. Line 113 plus line 115. Enter the amount from line 116 at line 416 of Schedule 1.
+2	Part4_content/Amt_4C_sf	Amt_4A		numeric	12	Amount 4A. Amount 3A.
+2	Part4_content/Amt_4C_sf	Amt_4B		numeric	12	Amount 4B. Line 113.
+2	Part4_content/Amt_4C_sf	Amt_4C_Inst1		numeric	12	Amount 4C. Portion of current-year payments eligible for carryforward. Amount 4A minus amount 4B. Instance 1.
+2	Part4_content/Amt_4C_sf	Amt_4C_Inst2		numeric	12	Amount 4C. Instance 2.
+2	Part4_content/Sbtot_4F_sf	Amt_4D		numeric	12	Amount 4D. Amount 3F.
+2	Part4_content/Sbtot_4F_sf	Amt_4E		numeric	12	Amount 4E. Line 115.
+2	Part4_content/Sbtot_4F_sf	Amt_4F_Inst1		numeric	12	Amount 4F. Portion of undeducted amounts from a previous year eligible for carryforward. Amount 4D minus amount 4E. Instance 1.
+2	Part4_content/Sbtot_4F_sf	Amt_4F_Inst2		numeric	12	Amount 4F. Instance 2.
+2	Part4_content/Line_117_sf	Amt_Ln_117	117	numeric	12	Line 117. Balance of patronage dividends available for carryforward. Amount 4C plus amount 4F.
+2	Page2_of_3	CurrentPage		numeric		
+2	Page2_of_3	PageCount		numeric		
+3	Part5_content/Ln_118_Amt5A_sf	Amt_Ln_118	118	numeric	12	Line 118. Active business income, ABI, before patronage dividend deduction. Instance 1.
+3	Part5_content/Ln_118_Amt5A_sf	Amt_5A		numeric	12	Amount 5A. If line 118 is equal to line 112 in Part 1, enter the patronage dividend deduction from line 116 in Part 3. If line 118 is different from line 112, complete the following.
+3	Part5_content/Calc_121_sf	Amt_Ln_119	119	numeric	12	Line 119. Total patronage dividends, paid to all customers, attributable to the ABI.
+3	Part5_content/Calc_121_sf	Prct1C_inst2		numeric		Percentage 1C from part 1. Instance 3.
+3	Part5_content/Calc_121_sf	Amt_Ln_118_inst2	118	numeric	12	Line 118. Instance 2.
+3	Part5_content/Calc_121_sf	Amt_5B		numeric	12	Amount 5B. Percentage 1C from part 1 multiplied by line 118.
+3	Part5_content/Calc_121_sf	Amt_Ln_120	120	numeric	12	Line 120. Patronage dividends credited to non-member customers of the year and attributable to income earned from an active business.
+3	Part5_content/Calc_121_sf	Amt_5C		numeric	12	Amount 5C. Total. Amount 5B plus line 120.
+3	Part5_content/Calc_121_sf	Amt_Ln_121	121	numeric	12	Line 121. Patronage dividend deduction for current-year payments. Line 119 or amount 5C, whichever is less.
+3	Part5_content/Calc_5F_sf	Amt_5D		numeric	12	Amount 5D. ABI attributable to member customer business. Amount 5B.
+3	Part5_content/Calc_5F_sf	Amt_5E		numeric	12	Amount 5E. Line 121 minus line 120.
+3	Part5_content/Calc_5F_sf	Amt_5F_inst1		numeric	12	Amount 5F. Total. Amount 5D minus amount 5E. Instance 1.
+3	Part5_content/Calc_5F_sf	Amt_5F_Inst2		numeric	12	Amount 5F. Instance 2.
+3	Part5_content/Calc_5G_sf	Amt_Ln_122	122	numeric	12	Line 122. Portion of amount carried forward that relates to the active business carried on in Canada.
+3	Part5_content/Calc_5G_sf	Amt_Ln_123	123	numeric	12	Line 123. Amount carried forward that is deductible in the current year. Amount 5F or line 122, whichever is less.
+3	Part5_content/Calc_5G_sf	Amt_5G		numeric	12	Amount 5G. Total of lines 121 and 123.
+3	Part5_content/Amt5H_Ln124_sf	Amt_5H		numeric	12	Amount 5H. Patronage dividend deduction. Amount 5A or amount 5G, whichever applies.
+3	Part5_content/Amt5H_Ln124_sf	Amt_Ln_124	124	numeric	12	Line 124. Income from active business carried on in Canada. Line 118 minus amount 5H. Enter the amount from line 124 at line 400 of the T2 return.
+3	Page3_of_3	CurrentPage		numeric		
+3	Page3_of_3	PageCount		numeric		

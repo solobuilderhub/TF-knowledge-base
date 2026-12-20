@@ -1,0 +1,289 @@
+                                                                                                                                                 Clear Data
+
+                                                                                                                                                    Protected B
+                                                                                                                                                 when completed
+
+                            Reportable Uncertain Tax Treatments Information Return
+                                                  (2023 and later tax years)
+
+· Use this return if you are a reporting corporation required to disclose reportable uncertain tax treatments under section 237.5 of the federal Income Tax Act.
+· All legislative references on this return are to the federal Income Tax Act (the Act).
+· Reporting corporation and reportable uncertain tax treatment (RUTT) are defined on page 6.
+· Failure to disclose a RUTT on time can result in a penalty and an extended normal reassessment period.
+· For more information to help you file this return, including the filing deadline and where to send it, see pages 4 to 6.
+
+Is this an amended return? . . . . . . . . . . . . . . . . . . . .  Yes          No
+
+     Part 1 - Identification of the reporting corporation                                                             Business number
+
+Corporation's name
+
+                                                                                                                                                 RC
+
+Tax year of corporation     Month Day                               Year Month Day
+                      Year
+                                         End:
+   Start:
+
+Address:
+
+Number                                                                   Street                                                                        City
+                                                                                                                                             Telephone number
+          Province, territory, or state                                  Postal or ZIP code                      Country code
+
+     Part 2 - Relevant financial statements reflecting the corporation's RUTTs
+
+The corporation's RUTTs are reflected in the audited financial statements prepared in accordance with the International Financial Reporting
+Standards (IFRS) (or other country-specific generally accepted accounting principles (GAAP) relevant to domestic public companies) of the:
+
+        reporting corporation (go to Part 3)
+        consolidated group of which the corporation is a member (fill out the rest of this part)
+
+Name of entity with relevant financial statements                                                                     Tax identification number
+
+Period covered by the relevant financial statements                 Year Month Day
+                      Year Month Day
+
+Start:                                   End:
+
+Type of entity:             Partnership  Trust                                               Residency:                        Non-resident
+      Corporation                                                                                  Canadian resident
+
+Address:
+
+Number                                                                   Street                                                                  City
+
+          Province, territory, or state                                  Postal or ZIP code                      Country code                Telephone number
+
+RC3133 E                                                            (Ce formulaire est disponible en français.)       Page 1 of 6
+                                                                                                                                                          Clear Data
+                                                                                                                                      Protected B when completed
+
+     Part 3 - RUTTs reflected in the relevant financial statements
+
+· To fill out this part, see the instructions on page 5.
+· If you need more space, attach additional sheets.
+
+ RUTT     Tax year to which  Applicable legislation     Applicable legislative   RUTT amount      Temporary (T)       Involved tax    Involves property      Classification:
+Number      RUTT pertains                                 reference (section,       (in CAD)               or          attributes?        valuation?         International (I)
+                             (the Act, Reg, ITAR,    paragraph, article number)                                    Yes (Y) or No (N)
+           (YYYY-MM-DD)           Treaty, other)                                              Non-temporary (NT)?                     Yes (Y) or No (N)              or
+                                                                                                                                                              Domestic (D)
+
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+
+ RUTT                        Description of the relevant facts                                Tax treatment taken                     CRA official filings?    RC312 filed?
+Number                                                                                                                                 Yes (Y) or No (N)     Yes (Y) or No (N)
+
+    1
+    2
+    3
+    4
+    5
+    6
+    7
+    8
+    9
+   10
+
+          Total number of RUTTs being reported
+
+RC3133 E                                                                                                                                                     Page 2 of 6
+                                                                                                                                                                            Clear Data
+                                                                                                                                                        Protected B when completed
+
+     Part 4 - Late-filing penalty
+
+· If this return is filed after its due date, it is subject to a late-filing penalty.
+· According to subsection 237.5(5), if you fail to file this return in respect of a RUTT on or before the day required under subsection 237.5(3) you must
+
+  calculate and pay a late-filing penalty for each RUTT to disclose.
+
+· If you do not believe that you are responsible to pay the late filing penalty (for example, due diligence defence, etc.), attach a letter describing as such.
+
+    Number of weeks (up to a maximum of 50 weeks) * . . . . . . . . . . .  × $2,000 =                                                                   A
+
+    Total number of RUTTs being reported . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                B
+
+    Late-filing penalty (amount A multiplied by amount B) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Payment enclosed . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+* Number of weeks is the total number of complete weeks in the period from the filing due date to the actual date filed.
+
+     Part 5 - Certification              Last name                                                                                                      Telephone number
+
+Person to contact for more information:
+First name
+
+I,                                       certify that the information given on this return and in any attached documents,
+
+          First and last name
+
+is correct and complete in every respect, to the best of my knowledge.
+
+    Year Month Day  Authorized signing officer's, person's or representative's signature                                                  Position, title, or officer's rank
+
+     Privacy notice
+
+Personal information (including the SIN) is collected and used to administer or enforce the Income Tax Act and related programs and activities including
+administering tax, benefits, audit, compliance, and collection. The information collected may be disclosed to other federal, provincial, territorial, aboriginal or
+foreign government institutions to the extent authorized by law. Failure to provide this information may result in paying interest or penalties, or in other actions.
+Under the Privacy Act, individuals have a right of protection, access to and correction of their personal information, or to file a complaint with the Privacy
+Commissioner of Canada regarding the handling of their personal information. Refer to Personal Information Bank CRA PPU 035 on Information about
+Programs and Information Holdings at canada.ca/cra-information-about-programs.
+
+RC3133 E                                                                                                                                                                      Page 3 of 6
+                                                                                                                                                                                                Clear Data
+
+                                                                       General information
+
+Amended return
+Submit an amended return only if there was an error on a previous disclosure.
+
+Effective date
+This return applies to tax years that begin after 2022.
+
+Requirement to file return
+Subsection 237.5(2) provides that a reporting corporation (see definitions) that has one or more RUTTs (see definitions) for a tax year shall file with the
+Minister of National Revenue an information return in prescribed form and containing prescribed information in respect of each RUTT. This information is
+expected to be readily available given the need to analyze uncertain tax treatments as part of the preparation of relevant financial statements (see definitions).
+
+Return - not an admission
+The filing of an information return in respect of a reportable uncertain tax treatment as required under the Act by a corporation is not an admission by the
+corporation that
+
+      (a) the tax treatment is not in accordance with the Act or the regulations; or
+      (b) any transaction is part of a series of transactions.
+
+Filing deadline
+Subsection 237.5(3) provides that a corporation required to file an information return under subsection 237.5(2), in respect of a RUTT of the corporation for a
+tax year, must file the return with the Minister of National Revenue on or before the corporation's tax return filing-due date for the year.
+
+Failure to file on time
+Penalty
+Subsection 237.5(5) provides that when a corporation fails to file, on or before the day required under subsection 237.5(3), an information return in respect of
+each RUTT, the corporation is liable to a penalty equal to $2,000 for each complete week during which each failure continues, up to a maximum
+of $100,000 per failure.
+
+Extended reassessment period
+Where this return has not been filed as and when required, the reassessment period may be extended.
+
+Filing this return
+Send your completed return with all supporting documents to:
+
+     Winnipeg Tax Centre
+     Data Assessment and Evaluation Programs
+     Validation and Verification Section
+     Foreign Reporting Returns
+     66 Stapon Road
+     Winnipeg MB R3C 3M2
+Your return will undergo a preliminary review. We may contact you if more information is needed. We may select some returns for a more comprehensive
+review.
+
+RC3133 E  Page 4 of 6
+                                                                                                                                                                                                Clear Data
+
+                                                                            Instructions
+
+Tax year to which RUTT pertains
+The tax year to which a RUTT pertains is the tax year for the return of income or information return that the RUTT is used in or is planned to be used in or
+would be used in, if the return of income or information return was filed.
+
+Applicable legislation and legislative reference
+With respect to the transaction to which the RUTT relates, provide a description of the provisions relied upon for determining the tax payable under the Act, or
+the refund of tax or other amount under the Act, of any one or more of:
+
+    · the Act
+    · the Income Tax Regulations (Reg)
+    · the Income Tax Application Rules (ITAR)
+    · a tax treaty (Treaty)
+    · any other enactment that is relevant in computing tax or any other amount payable or refundable to a person under the Act or in determining any
+
+         amount that is relevant for the purposes of that computation (other)
+
+RUTT amount
+The differences between the tax payable under the Act, or the refund of tax or other amount under the Act, determined in accordance with:
+
+    · the relevant financial statements of the corporation for the tax year
+    · the tax treatment of the corporation
+
+If the financial statements are in another currency, convert the RUTT amount to Canadian dollars at the appropriate rate.
+
+Temporary (T) or non-temporary (NT)?
+Does the RUTT amount represent a temporary or non-temporary difference? If the RUTT amount represents a temporary difference, indicate "T".
+If non-temporary, indicate "NT".
+
+Involves tax attributes?
+Indicate if the RUTT involves any tax attributes (for example, adjusted cost base, undepreciated capital cost, paid-up capital, losses, credits, etc.). If the RUTT
+amount involves any tax attributes, indicate "Y" for yes. In any other case, indicate "N" for no.
+
+Involves property valuation?
+Indicate whether the RUTT involves the determination of the value of any property. If the RUTT amount involves the determination of the value of any
+property, indicate "Y" for yes. In any other case, indicate "N" for no.
+
+Classification: International (I) or domestic (D)
+Does the RUTT involve a cross-border transaction or non-resident entity? If yes, indicate "I" for International (for example, transfer pricing, foreign accrual
+property income (FAPI), Regulation 105, Part XIII, etc.) In any other situation, indicate "D" for Domestic.
+
+Description of the relevant facts
+Provide a brief description of the transaction and indicate the tax treatments considered (for example, capital gain/loss vs business income/loss on the sale of
+an asset). Alternatively, you can reference and attach previously submitted documents.
+
+Tax treatment taken
+Indicate the tax treatment that was applied to the transactions (for example, capital gain on the sale of an asset).
+
+CRA official filings?
+Has this matter already been disclosed to the CRA through official filings, such as a notice of objection, an advance income tax ruling, or a previously filed
+RC312 or RC3133 return? Indicate "Y" for yes. In any other case, indicate "N" for no. If yes, attach a copy of the document to the return.
+
+RC312 filed?
+Has an RC312 Reportable Transaction and Notifiable Transaction Information Return has been filed in respect of a notifiable transaction or a reportable
+transaction associated with the RUTT. Indicate "Y" for yes. In any other case, indicate "N" for no.
+
+Guidance
+For additional details, go to canada.ca/mandatory-disclosure-rules.
+
+RC3133 E  Page 5 of 6
+                                                                                                                                                                                                Clear Data
+
+                                                                             Definitions
+
+Consolidated financial statements has the same meaning as in subsection 233.8(1).
+
+Person includes a partnership.
+
+Relevant financial statements of a corporation for a tax year, means audited financial statements that are prepared
+      (a) in respect of
+                 (i) the corporation; or
+                 (ii) a group, of which the corporation is a member, of two or more persons required to prepare consolidated financial statements for financial
+                      reporting purposes under applicable accounting principles;
+      (b) in accordance with
+                 (i) IFRS; or
+                 (ii) other country-specific GAAP (such as U.S. GAAP) relevant for corporations that are listed on a stock exchange outside Canada; and
+      (c) for a period of time that ends in the tax year.
+
+Reportable uncertain tax treatment (RUTT) of a corporation for a tax year, means a tax treatment of the corporation in respect of which uncertainty is
+reflected in relevant financial statements of the corporation for the year.
+
+Reporting corporation for a tax year means any corporation that:
+      (a) has relevant financial statements for the year,
+      (b) has assets with a carrying value greater than or equal to $50 million at the end of the year, and
+      (c) is required to file a return of income for the year under section 150.
+
+Tax treatment of a corporation means a treatment in respect of a transaction or series of transactions that the corporation uses, or plans to use, in a return of
+income or an information return (or would use in a return of income or an information return if a return of income or an information return were filed) and
+includes the corporation's decision not to include a particular amount in a return of income or an information return.
+
+Transaction has the same meaning as in subsection 245(1).
+
+RC3133 E  Page 6 of 6
+

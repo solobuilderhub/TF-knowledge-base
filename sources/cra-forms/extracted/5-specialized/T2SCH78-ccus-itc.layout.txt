@@ -1,0 +1,347 @@
+Corporation's name      Carbon Capture, Utilization, and Storage Investment Tax Credit                                                                           Clear Data
+                                                   (2022 and later tax years)                                                                                      Schedule 78
+                                                                                                                                                                         Code 2202
+                                                                                                                           Business number                          Protected B
+
+                                                                                                                                                                  when completed
+
+                                                                                                                                                             Tax year-end
+                                                                                                                                                          Year Month Day
+
+· Use this schedule to calculate your carbon capture, utilization, and storage investment tax credit (CCUS ITC) if you are a taxable Canadian corporation or a
+
+  taxable Canadian corporation that is a member of a partnership that has incurred eligible expenses after 2021 and before 2041.
+
+· File a separate schedule for each project that is assigned a project code by Natural Resources Canada (NRCan).
+
+· The terms dual-use equipment, eligible use, first day of commercial operations, non-government assistance, projected eligible use percentage,
+
+  qualified CCUS expenditure, specified percentage, and total CCUS project review period are defined in subsection 127.44(1).
+
+· The terms apprenticeship requirements, covered worker, designated work site, installation taxation year, prevailing wage requirements, Red Seal
+
+  trade, Red Seal worker, reduced tax credit rate, regular tax credit rate, and specified property are defined in subsection 127.46(1).
+
+· The specified percentages to calculate your cumulative CCUS development tax credit or your CCUS refurbishment tax credit for a tax year are:
+
+Carbon capture (ambient air)  After 2021 and             After 2035 and  After 2040
+Carbon capture (other)          before 2036                before 2041
+Carbon transportation                                                         0%
+Carbon storage                       60%                        30%           0%
+Carbon use                           50%                        25%           0%
+                                    37.5%                     18.75%          0%
+                                    37.5%                     18.75%          0%
+                                    37.5%                     18.75%
+
+· Labour requirements apply to specified property prepared or installed after November 27, 2023. If you do not elect to meet the labour requirements
+
+  in Part 2, you can only claim the CCUS ITC at the reduced tax credit rate, which equals the regular tax credit rate (specified percentage) minus
+
+  10 percentage points.
+
+· Expenditures incurred before the first day of commercial operations are eligible for the CCUS development tax credit. Expenditures incurred on or after the first
+
+  day of commercial operations and during the total CCUS project review period are eligible for the CCUS refurbishment tax credit. Expenditures that are eligible
+  for the CCUS refurbishment tax credit are subject to a limit of 10% of the total of all qualified CCUS expenditures incurred by the taxpayer before the first day of
+  commercial operations of the CCUS project.
+
+· You cannot claim the CCUS ITC for an amount in respect of an expenditure for which a CCUS ITC was previously deducted by any person, or for which any
+
+  other clean economy tax credit (as defined in subsection 127.47(1)) or an ITC in section 127 is deducted. You cannot claim the CCUS ITC for any amount
+  related to a specified natural gas energy system (as defined in subsection 127.491(1)) if a clean electricity ITC is deducted by any person in respect of any
+  property that is part of the system.
+
+· All legislative references are to the Income Tax Act.
+
+· File this schedule with your corporation income tax return (T2 return) for each year of the CCUS project on or before the later of December 31, 2026, and
+
+  one year after your filing due date for the tax year.
+
+· For more information, go to canada.ca/clean-economy-credits.
+
+· If you need more space, attach additional sheets.
+
+NRCan project code 100                                                   First day of commercial operations 101
+
+Are you required to file a climate risk disclosure (CRD) report? . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 102  Year  Month Day
+What is the date of the latest CRD report that has been produced and disclosed? . . . . . . . . . . . . . . . . . . . . . . . . 103                 Yes     No
+
+                                                                                                                                                    Year Month Day
+
+T2 SCH 78 E (25)                                         (Ce formulaire est disponible en français.)  Page 1 of 5
+                                                                                                                                                                         Clear Data
+                                                                                                                                                     Protected B when completed
+
+Part 1 - CCUS ITC
+
+         1A                       1B                       1C                        1D             1E                            1F                        1G                                                                                                                         1H
+                           Description of                                         Province     Designated              Current year CCUS             Adjustments 3                                                                                                                 Assistance
+   Capital cost   qualified CCUS expenditure           Dual-use                  or territory  work sites 1
+allowance (CCA)                                       equipment                                                            expenditure 2                   130                                                                                                                       repaid 4
+                                 110              Yes (Y) or no (N)                 120             122
+  class number                                                                                                                   125                                                                                                                                                   135
+                                                          115
+        105
+
+                1I                     1J                       1K                    1L                    1M                          1N
+                                                                                  Specified         CCUS ITC for
+Eligible CCUS expenditure          Qualified           Qualified CCUS            percentage           current year              Electing under
+   (column 1F minus 1G     expenditure formula 5          expenditure                        (column 1K multiplied by  subsection 127.46(2) to meet
+           plus 1H)                                                                  155                                labour requirements for the
+                                                  (column 1I multiplied by                            column 1L)
+                                                           column 1J)                                                      designated work sites?
+                                                                                                           160                 Yes (Y) or no (N)
+140                        145                    150
+                                                                                                                                        165
+
+Cumulative CCUS development tax credit for current year (total of column 1M for expenditures incurred before the first day of commercial operations plus line 170
+of the previous year) 6 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 170
+
+Cumulative CCUS development tax credit for previous year (line 170 of the previous year). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 175
+
+CCUS development tax credit for the current year (line 170 minus line 175) 7 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 180
+
+CCUS refurbishment tax credit (total of column 1M for expenditures incurred on or after the first day of commercial operations) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 185
+
+CCUS ITC allocated from partnerships (amount from box 245 of each T5013 slip or from each letter) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 190
+
+CCUS ITC (total of lines 180, 185, and 190) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                        A
+
+Enter amount A on line 200 of Schedule 31, Investment Tax Credit - Corporations
+
+1 Assign a number to each designated work site and keep a record in case the Canada Revenue Agency (CRA) asks to see it later. If there is more than one designated work site associated with the property
+  and you elect to meet the labour requirements, you must meet them at each of your designated work sites to claim at the regular tax credit rate.
+
+2 If any part of the qualified expenditure of the CCUS project is unpaid 180 days after the end of the tax year in which the expenditure is otherwise incurred, the expenditure is deemed to be incurred at the time it
+  is paid (see subsection 127.44(12)). Also see special rules in subsection 127.44(9).
+
+3 Include non-government assistance that you received, that you are entitled to receive, or that you can reasonably expect to receive in respect of the property (see subsection 127.44(9)).
+4 Include non-government assistance that you repaid (or that you have not received and can no longer reasonably expect to receive) that was applied to reduce the capital cost of a property for a
+
+  preceding tax year (see subsection 127.44(10)).
+
+5 If the entry in column 1B is carbon capture or carbon transportation, enter the result of the formula [(B + C + D +E) ×F] for projected eligible use described under qualified carbon capture expenditure or
+
+  qualified carbon transportation expenditure in subsection 127.44(1). Otherwise, enter "1".
+
+6 If the projected eligible use percentage is reduced prior to the first day of commercial operations, recalculate the cumulative CCUS development tax credit for the current year (see subsection 127.44(6)).
+7 If this amount is negative, enter "0" and fill out Part 4 (see subsection 211.92(2)).
+
+T2 SCH 78 E (25)                                                                                                                                                                                                                                                                   Page 2 of 5
+                                                                                                                                                                                                 Clear Data
+                                                                                                                                                         Protected B when completed
+
+    Part 2 - Attestation and election to meet labour requirements
+
+By responding yes in column 1N in Part 1, the corporation elects, under subsection 127.46(2), to meet the prevailing wage requirements under
+subsection 127.46(3) and the apprenticeship requirements under subsection 127.46(5) for each installation taxation year in respect of the CCUS ITC claimed.
+There is no means under the Income Tax Act by which the corporation can revoke this election.
+
+I,                     205 First name                                                                                                                                        ,
+    200 Last name                                                                                                   210 Position, office, or title
+
+am an authorized signing officer of the corporation. I attest that I have sufficient information and knowledge that, in each installation taxation year in respect of
+the CCUS ITC, the corporation has met the prevailing wage requirements in subparagraph 127.46(3)(b)(i) for its own employees who are covered workers, if
+any, at the designated work sites, has taken reasonable steps to meet those requirements for any other covered worker employed by another person or
+partnership at the designated work sites, and has met the apprenticeship requirements in paragraph 127.46(5)(a) or (b) in respect of Red Seal workers at the
+designated work sites. I understand that the corporation is expected to maintain documentation to support this attestation and any failure to provide
+it to the CRA upon request may result in application of the gross negligence penalty under subsection 127.46(9).
+
+215 Date (yyyy/mm/dd)  Signature of authorized signing officer                                                      220 Telephone number
+
+Part 3 - Labour requirements addition to tax
+
+If you elected to meet the labour requirements, did you meet the prevailing wage requirements under subsection 127.46(3)
+
+and the apprenticeship requirements under subsection 127.46(5) (including deemed reasonable efforts under
+
+subsection 127.46(16))? If yes, the rest of this part does not apply to you. If no, fill out the rest of this part                                                                  Yes  No
+to calculate your labour requirements addition to tax. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 300
+
+Wage requirements (subsection 127.46(6))
+Number of covered workers paid below the prevailing wage requirements. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 305
+Total number of days that covered workers were paid below the prevailing wage requirements 8 . . . . . . . . . . . . . . . . . . . . . . . . . . 310
+Wage requirements addition to tax (line 310 multiplied by $20 9) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 312
+
+Apprenticeship requirements (subsection 127.46(7))
+
+For each designated work site where Red Seal workers were engaged in the preparation or installation of specified property for which you claimed the
+regular tax credit rate and determined that less than 10% (or the maximum percentage of apprentices to journeypersons 10) of the total hours worked in
+such activities were worked by apprentices registered in a Red Seal trade, perform the following calculation:
+
+Total hours of labour required to be performed by apprentices registered in a Red Seal trade. . . . . . . . . . . . . . . . . . . . . . . . . . . . . 315
+
+Total hours of labour performed by apprentices registered in a Red Seal trade plus any other hours for which you met the
+apprenticeship requirements in paragraph 127.46(5)(a) or (b) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 320
+
+Apprenticeship requirements addition to tax (line 315 minus line 320, multiplied by $50 9) . . . . . . . . . . . . . . . . . . . . . . . . . . . 322
+
+Labour requirements addition to tax allocated from partnerships (amount from box 246 of each T5013 slip or from each letter) 325
+Labour requirements addition to tax (total of lines 312, 322, and 325) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 330
+Enter the amount from line 330 on line 580 of the T2 return.
+
+8 For each covered worker at each designated work site, calculate the number of days they were paid below the prevailing wage requirements. Add these
+  amounts together and enter the result on line 310.
+
+9 For any part of a tax year after December 31, 2023, adjust this amount for inflation using the consumer price index and prorate it accordingly (see
+  subsection 127.46(8)). For more information, go to canada.ca/clean-economy-credits-employer-compliance.
+
+10 The maximum percentage of apprentices to journeypersons is based on the applicable law or collective agreement (see paragraph 127.46(5)(b)).
+
+T2 SCH 78 E (25)                                                                                                                                                                         Page 3 of 5
+                                                                                                                                        Clear Data
+                                                                                                                    Protected B when completed
+
+Part 4 - Part XII.7 tax
+
+· You may be subject to Part XII.7 tax:
+  - for a tax year that includes the first day of commercial operations or a preceding tax year, if your cumulative CCUS development tax credit for the
+
+       immediately preceding tax year exceeds your cumulative CCUS development tax credit for the current tax year (see subsection 211.92(2))
+
+  - if your actual eligible use percentage is more than five percentage points lower than your projected eligible use percentage for the relevant project
+
+       period in respect of a particular recovery taxation year (see subsections 211.92(4) and (5))
+
+  - if you dispose of or export property for which the qualified CCUS expenditure resulted in the determination of a CCUS development tax credit or a
+
+       CCUS refurbishment tax credit for a previous year (see subsections 211.92(9) and (10))
+
+· Part XII.7 tax is accelerated if the actual eligible use percentage is less than 10% during any year during the project's total CCUS project
+
+  review period (see subsection 211.92(3)).
+
+· You may not be subject to the full amount of Part XII.7 tax due to extraordinary circumstances or shutdown (see subsections 211.92(6), (7), and (8)).
+
+· The terms actual eligible use percentage, project period, recovery taxation year, and relevant project period are defined in subsection 211.92(1).
+
+· Part XII.7 tax applies to recover some or all of the cumulative CCUS development tax credit and the CCUS refurbishment tax credit in certain
+
+  circumstances where the actual eligible use percentage is less than the projected eligible use percentage. Fill out this table for the current project period:
+
+   Project period (1 - 4) 001
+
+Calendar year Projected eligible Actual eligible use       Quantity of captured  Total quantity of captured carbon
+                  use percentage  percentage               carbon in tonnes for     in tonnes for storage or use
+                                                                                          in both eligible use
+                                                             storage or use in           and ineligible use 11
+                                                               eligible use 11
+
+                  002             003                            004             005
+
+1
+2
+3
+4
+5
+
+11 Columns 004 and 005 satisfy the requirements under subsection 211.93(7).
+
+Recovery of development tax credit (subsection 211.92(2))
+
+Cumulative CCUS development tax credit for the previous tax year (line 175) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                              B
+
+Cumulative CCUS development tax credit for the current year (line 170) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                           C
+
+Recovery of development tax credit (amount B minus amount C) (if negative, enter "0") . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 400
+
+Development credits recovery amount (subsection 211.92(4)) 12
+
+Cumulative CCUS development tax credit for the year that includes the first day of commercial operations . . . . . . . . . . . . . . . . . . . . . .                                               D
+
+Amount that would be determined for amount D if the projected eligible use percentage for the relevant project period were equal to its                                                            E
+
+actual eligible use percentage. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+CCUS development tax credits previously repaid, to the extent that it did not reduce tax payable in a previous tax year . . . . . . . . . . . .                                                    F
+
+Development credits recovery amount (amount D minus amount E minus amount F) (if negative, enter "0") . . . . . . . . . . . . . . 405
+
+Refurbishment credits recovery amount (subsection 211.92(5)) 12
+
+Total of all CCUS refurbishment tax credits for the current or previous tax years . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                            G
+
+Amount that would be determined for amount G if the projected eligible use percentage for the relevant project period were equal to                                                                H
+
+its actual eligible use percentage . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+CCUS refurbishment tax credits previously repaid, to the extent that it did not reduce tax payable in a previous tax year . . . . . . . . . . . .                                                  I
+
+Refurbishment credits recovery amount (amount G minus amount H minus amount I) (if negative, enter "0") . . . . . . . . . . . . . 410
+
+12 This amount is calculated for a recovery taxation year if the actual eligible use percentage for the relevant project period is more than 5 percentage points
+   lower than the projected eligible use percentage of the CCUS project for that period. If the actual eligible use percentage for any period described in
+   subparagraph (c)(i) or (ii) of the definition of qualified CCUS project is less than 10%, then the actual eligible use percentage of the project for the relevant
+   project period to which the period relates (and for each subsequent project period) is NIL. Additionally, the relevant project period for the particular
+   recovery taxation year is deemed to include each subsequent project period (see subsection 211.92(3)).
+
+T2 SCH 78 E (25)                                                                                                                                                                                   Page 4 of 5
+                                                                                                                                     Clear Data
+                                                                                                                 Protected B when completed
+
+Part 4 - Part XII.7 tax (continued)
+
+Property disposition (subsections 211.92(9) and (10))
+
+For a disposition or export before the total CCUS project review period, the expenditure is deemed not to be a qualified CCUS expenditure of the CCUS project
+for the purpose of determining your cumulative CCUS development tax credit for the year and any subsequent tax years (see paragraph 211.92(9)(a)).
+Recalculate the cumulative CCUS development tax credit for the current year (line 170). Do not fill out this table.
+
+Fill out this table if you dispose of the property or export the property from Canada during the total CCUS project review period (see paragraph 211.92(9)(b) and
+subsection 211.92(10)).
+
+     4A                                         4B                                               4C                  4D                                                             4E
+CCA class             Description of qualified CCUS expenditure                              CCUS ITC                                                                          Capital cost
+                                                                                                               Proceeds of
+ number                                        420                                             amount       disposition or fair                                                    435
+                                                                                                             market value of
+    415                                                                                          425
+                                                                                                                property 13
+
+                                                                                                                    430
+
+             4F                      4G                    4H
+                                                     Column 4F
+Column 4C multiplied      CCUS development       minus column 4G
+     by column 4D     and refurbishment credits
+     divided by 4E                                        450
+                           recovery amounts
+                            previously paid
+
+440                   445
+
+Development property disposition (applicable amount from column 4H) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 455
+
+Refurbishment property disposition (applicable amount from column 4H). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 460
+
+Part XII.7 tax allocated from partnerships (amount from box 269 of each T5013 slip or from each letter) . . . . . . . . . . . . . . . . . . . . 465
+
+Total Part XII.7 tax payable (total of lines 400, 405, 410, 455, 460, and 465) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                     J
+
+Enter amount J on line 726 of the T2 return.
+
+13 If the property is disposed of to a person who deals at arm's length with the corporation, enter the proceeds of disposition. If the property is disposed of to
+   a person who does not deal at arm's length with the corporation, or is exported from Canada but not disposed of, enter the fair market value. The amount
+   cannot exceed the capital cost of the property.
+
+Part 5 - Amounts allocated from partnerships
+
+Fill out this table for the amounts allocated from partnerships on lines 190, 325, and 465.
+
+                             5A                                5B                            5C             5D                                                                 5E
+                  Partnership's name                      Partnership
+                                                       account number   CCUS ITC allocated              Labour requirements                                               Part XII.7 tax allocated
+                            500                                           from partnership             addition to tax allocated                                              from partnership
+                                                              505
+                                                                       (amount from box 245                from partnership                                               (amount from box 269
+                                                                             of T5013 slip              (amount from box 246                                                    of T5013 slip
+                                                                            or from letter)                                                                                     or from letter)
+                                                                                                              of T5013 slip
+                                                                                                             or from letter)
+
+                                                                                             510            515                                                                520
+
+                                                                  Total 550                            555                                                                560
+
+T2 SCH 78 E (25)                                                                                                                                                                    Page 5 of 5
+

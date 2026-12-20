@@ -1,0 +1,98 @@
+page	part	field	line	kind	digits	speak
+1	Ident_bar	Corp_Name		text		Corporation's name.
+1	Ident_bar	BN		text		Business number. 9 digits, 2 letters, and 4 digits.
+1	Ident_bar/Tax_y-e	DateYYYYMMDD_Comb		text		Tax year end. Year 4 digits. Month 2 digits. Day 2 digits.
+1		P1_Ln105_inpt	105	text		Line 105. Taxpayer identification number in country of residence.
+1	P1_Ln110_inpt/Tax_year-e_Comb_sf	DateYYYYMMDD_Comb	110	text		Line 110. Tax year-end in country of residence. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+1	P1_Part1_sf/P1_Ln111_rdo	Option1	111	check		Line 111. The province or territory where revenue was earned in Canada. Alberta.
+1	P1_Part1_sf/P1_Ln111_rdo	Option2		check		British Columbia.
+1	P1_Part1_sf/P1_Ln111_rdo	Option3		check		Manitoba.
+1	P1_Part1_sf/P1_Ln111_rdo	Option4		check		New Brunswick.
+1	P1_Part1_sf/P1_Ln111_rdo	Option5		check		Newfoundland and Labrador.
+1	P1_Part1_sf/P1_Ln111_rdo	Option6		check		Northwest Territories.
+1	P1_Part1_sf/P1_Ln111_rdo	Option7		check		Nova Scotia.
+1	P1_Part1_sf/P1_Ln111_rdo	Option8		check		Nunavut.
+1	P1_Part1_sf/P1_Ln111_rdo	Option9		check		Ontario.
+1	P1_Part1_sf/P1_Ln111_rdo	Option10		check		Prince Edward Island.
+1	P1_Part1_sf/P1_Ln111_rdo	Option11		check		Quebec.
+1	P1_Part1_sf/P1_Ln111_rdo	Option12		check		Saskatchewan.
+1	P1_Part1_sf/P1_Ln111_rdo	Option13		check		Yukon.
+1	P1_Part1_sf/P1_Ln111_rdo	Option14		check		Multiple jurisdiction.
+1	P1_Part1_sf/Business_Activity_sf	CheckBox1	112	check		Line 112. Type of business activity carried on in Canada. Entertainment.
+1	P1_Part1_sf/Business_Activity_sf	CheckBox2		check		Sports/recreation.
+1	P1_Part1_sf/Business_Activity_sf	CheckBox3		check		Construction.
+1	P1_Part1_sf/Business_Activity_sf	CheckBox4		check		Petroleum and gas.
+1	P1_Part1_sf/Business_Activity_sf	CheckBox5		check		Transportation.
+1	P1_Part1_sf/Business_Activity_sf	CheckBox6		check		Communications.
+1	P1_Part1_sf/Business_Activity_sf	CheckBox7		check		Business Professional.
+1	P1_Part1_sf/Business_Activity_sf	CheckBox8		check		Architectural/engineering/scientific/technical.
+1	P1_Part1_sf/Business_Activity_sf	CheckBox9		check		Education.
+1	P1_Part1_sf/Business_Activity_sf	CheckBox10		check		Health.
+1	P1_Part1_sf/Business_Activity_sf	CheckBox11		check		Other.
+1	P1_Part1_sf/Business_Activity_sf	P1_Ln113_inpt	113	text		Line 113. Type of business activity carried on in Canada. Other. Please specify.
+1	P1_Part1_sf	P1_Ln115_inpt	115	numeric		Line 115. Canadian revenues derived by sale of goods.
+1	P1_Part1_sf	P1_Ln116_inpt	116	numeric		Line 116. Canadian revenues derived by services provided in Canada.
+1	P1_Part1_sf	P1_Ln117_inpt	117	numeric		Line 117. Canadian revenues derived by financing activities.
+1	P1_Part1_sf	P1_Ln118_inpt	118	numeric		Line 118. Canadian revenues derived by other.
+1	P1_Part1_sf	P1_Ln125_inpt	125	numeric		Line 125. Total Canadian revenues. Add lines 115, 116, 117 and 118.
+1	P1_Part1_sf/P1_Ln135_rdo	Option1	135	check		Line 135. Did you rent, lease, or own any physical facilities in Canada during the tax year? Yes.
+1	P1_Part1_sf/P1_Ln135_rdo	Option2	135	check		Line 135. Did you rent, lease, or own any physical facilities in Canada during the tax year? No.
+1	P1_Part1_sf	P1_Ln146_inpt	146	text		Line 146. Article and paragraph of the tax treaty under which an exemption is claimed.
+1	P1_Part1_sf/Table/Row1	Cell1	155	text		Line 155. Corporation's name. Row 1.
+1	P1_Part1_sf/Table/Row1/Cell2/Started_Comb	DateYYYYMMDD_Comb	158	text		Line 158. Contract or project started. Date. Year 4 digits. Month 2 digits. Day 2 digits. Row 1.
+1	P1_Part1_sf/Table/Row1/Cell3/Completed_Comb	DateYYYYMMDD_Comb	159	text		Line 159. Contract or project completed. Date. Year 4 digits. Month 2 digits. Day 2 digits. Row 1.
+1	P1_Part1_sf/Table/Row2	Cell1	155	text		Line 155. Corporation's name. Row 2.
+1	P1_Part1_sf/Table/Row2/Cell2/Started_Comb	DateYYYYMMDD_Comb	158	text		Line 158. Contract or project started. Date. Year 4 digits. Month 2 digits. Day 2 digits. Row 2.
+1	P1_Part1_sf/Table/Row2/Cell3/Completed_Comb	DateYYYYMMDD_Comb	159	text		Line 159. Contract or project completed. Date. Year 4 digits. Month 2 digits. Day 2 digits. Row 2.
+1	P1_Part1_sf/Table/Row3	Cell1	155	text		Line 155. Corporation's name. Row 3.
+1	P1_Part1_sf/Table/Row3/Cell2/Started_Comb	DateYYYYMMDD_Comb	158	text		Line 158. Contract or project started. Date. Year 4 digits. Month 2 digits. Day 2 digits. Row 3.
+1	P1_Part1_sf/Table/Row3/Cell3/Completed_Comb	DateYYYYMMDD_Comb	159	text		Line 159. Contract or project completed. Date. Year 4 digits. Month 2 digits. Day 2 digits. Row 3.
+1	P1_Part1_sf/Table/Row4	Cell1	155	text		Line 155. Corporation's name. Row 4.
+1	P1_Part1_sf/Table/Row4/Cell2/Started_Comb	DateYYYYMMDD_Comb	158	text		Line 158. Contract or project started. Date. Year 4 digits. Month 2 digits. Day 2 digits. Row 4.
+1	P1_Part1_sf/Table/Row4/Cell3/Completed_Comb	DateYYYYMMDD_Comb	159	text		Line 159. Contract or project completed. Date. Year 4 digits. Month 2 digits. Day 2 digits. Row 4.
+1	P1_Part1_sf/Table/Row5	Cell1	155	text		Line 155. Corporation's name. Row 5.
+1	P1_Part1_sf/Table/Row5/Cell2/Started_Comb	DateYYYYMMDD_Comb	158	text		Line 158. Contract or project started. Date. Year 4 digits. Month 2 digits. Day 2 digits. Row 5.
+1	P1_Part1_sf/Table/Row5/Cell3/Completed_Comb	DateYYYYMMDD_Comb	159	text		Line 159. Contract or project completed. Date. Year 4 digits. Month 2 digits. Day 2 digits. Row 5.
+1	PageNumbers	CurrentPage		numeric		
+1	PageNumbers	PageCount		numeric		
+2	P2_Part1_Cont_sf	P1_Ln160_inpt	160	numeric	12	Line 160. Services provided in Canada by employees during the tax year. Salary, wages, and remuneration paid to Canadian resident employees. Number of employees.
+2	P2_Part1_Cont_sf	P1_Ln161_inpt	161	numeric		Line 161. Services provided in Canada by employees during the tax year. Salary, wages, and remuneration paid to Canadian resident employees. Amount paid.
+2	P2_Part1_Cont_sf	P1_Ln165_inpt	165	numeric	12	Line 165. Services provided in Canada by employees during the tax year. Salary, wages, and remuneration paid to non-resident employees. Number of employees.
+2	P2_Part1_Cont_sf	P1_Ln166_inpt	166	numeric		Line 166. Services provided in Canada by employees during the tax year. Salary, wages, and remuneration paid to non-resident employees. Amount paid.
+2	P2_Part1_Cont_sf/P1_Ln170_inpt/Started_Comb_ln170_sf	DateYYYYMMDD_Comb	170	text		Line 170. Services provided in Canada by employees during the tax year. Employee employment period in Canada. Started. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+2	P2_Part1_Cont_sf/P1_Ln171_inpt/Completed_Comb_ln171_sf	DateYYYYMMDD_Comb	171	text		Line 171. Services provided in Canada by employees during the tax year. Employee employment period in Canada. Completed. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+2	P2_Part1_Cont_sf	P1_Ln175_inpt	175	numeric		Line 175. Services provided in Canada by employees during the tax year. Number of calendar days, or part days, during the tax year, that any non-resident employee was physically present in Canada to provide services to, or for, the corporation.
+2	P2_Part1_Cont_sf	P1_Ln180_inpt	180	numeric	12	Line 180. Services provided in Canada by subcontractors during the tax year. Fees, charges, reimbursements of expenses, or other payments made to Canadian resident subcontractors. Number of subcontractors.
+2	P2_Part1_Cont_sf	P1_Ln181_inpt	181	numeric		Line 181. Services provided in Canada by subcontractors during the tax year. Fees, charges, reimbursements of expenses, or other payments made to Canadian resident subcontractors. Amount paid.
+2	P2_Part1_Cont_sf	P1_Ln185_inpt	185	numeric	12	Line 185. Services provided in Canada by subcontractors during the tax year. Fees, charges, reimbursements of expenses, or other payments made to non-resident subcontractors. Number of subcontractors.
+2	P2_Part1_Cont_sf	P1_Ln186_inpt	186	numeric		Line 186. Services provided in Canada by subcontractors during the tax year. Fees, charges, reimbursements of expenses, or other payments made to non-resident subcontractors. Amount paid.
+2	P2_Part1_Cont_sf/P1_Ln190_inpt/Started_Comb_ln190_sf	DateYYYYMMDD_Comb	190	text		Line 190. Services provided in Canada by subcontractors during the tax year. Subcontractor employment period in Canada. Started. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+2	P2_Part1_Cont_sf/P1_Ln191_inpt/Completed_Comb_ln191_sf	DateYYYYMMDD_Comb	191	text		Line 191. Services provided in Canada by subcontractors during the tax year. Subcontractor employment period in Canada. Completed. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+2	P2_Part1_Cont_sf	P1_Ln192_inpt	192	numeric	3	Line 192. Services provided in Canada by subcontractors during the tax year. Number of calendar days, or part days, during the tax year, that any non-resident subcontractor was physically present in Canada to provide services to, or for, the corporation.
+2	P2_Part1_Cont_sf/P1_Ln195_rdo	Option1	195	check		Line 195. Has the corporation applied for a waiver of the withholding requirement under Regulation 105? Yes.
+2	P2_Part1_Cont_sf/P1_Ln195_rdo	Option2	195	check		Line 195. Has the corporation applied for a waiver of the withholding requirement under Regulation 105? No.
+2	P2_Part1_Cont_sf/P1_Ln196_rdo	Option1	196	check		Line 196. If yes, did the Canada Revenue Agency waive or reduce the withholding requirement? Yes.
+2	P2_Part1_Cont_sf/P1_Ln196_rdo	Option2	196	check		Line 196. If yes, did the Canada Revenue Agency waive or reduce the withholding requirement? No.
+2	P2_Part2_sf/Table/Row1	Cell1	201	text		Line 201. Description of taxable Canadian property disposed of. Row 1.
+2	P2_Part2_sf/Table/Row1	Cell2	202	numeric		Line 202. Proceeds. Row 1.
+2	P2_Part2_sf/Table/Row1	Cell3	203	numeric		Line 203. Cost or adjusted cost base. Row 1.
+2	P2_Part2_sf/Table/Row1	Cell4	204	numeric		Line 204. Income, gain, or loss. Row 1.
+2	P2_Part2_sf/Table/Row2	Cell1	201	text		Line 201. Description of taxable Canadian property disposed of. Row 2.
+2	P2_Part2_sf/Table/Row2	Cell2	202	numeric		Line 202. Proceeds. Row 2.
+2	P2_Part2_sf/Table/Row2	Cell3	203	numeric		Line 203. Cost or adjusted cost base. Row 2.
+2	P2_Part2_sf/Table/Row2	Cell4	204	numeric		Line 204. Income, gain, or loss. Row 2.
+2	P2_Part2_sf/Table/Row3	Cell1	201	text		Line 201. Description of taxable Canadian property disposed of. Row 3.
+2	P2_Part2_sf/Table/Row3	Cell2	202	numeric		Line 202. Proceeds. Row 3.
+2	P2_Part2_sf/Table/Row3	Cell3	203	numeric		Line 203. Cost or adjusted cost base. Row 3.
+2	P2_Part2_sf/Table/Row3	Cell4	204	numeric		Line 204. Income, gain, or loss. Row 3.
+2	P2_Part2_sf/Table/Row4	Cell1	201	text		Line 201. Description of taxable Canadian property disposed of. Row 4.
+2	P2_Part2_sf/Table/Row4	Cell2	202	numeric		Line 202. Proceeds. Row 4.
+2	P2_Part2_sf/Table/Row4	Cell3	203	numeric		Line 203. Cost or adjusted cost base. Row 4.
+2	P2_Part2_sf/Table/Row4	Cell4	204	numeric		Line 204. Income, gain, or loss. Row 4.
+2	P2_Part2_sf/Table/Row5	Cell1	201	text		Line 201. Description of taxable Canadian property disposed of. Row 5.
+2	P2_Part2_sf/Table/Row5	Cell2	202	numeric		Line 202. Proceeds. Row 5.
+2	P2_Part2_sf/Table/Row5	Cell3	203	numeric		Line 203. Cost or adjusted cost base. Row 5.
+2	P2_Part2_sf/Table/Row5	Cell4	204	numeric		Line 204. Income, gain, or loss. Row 5.
+2	P2_Part2_sf	P2_Ln211_inpt	211	text		Line 211. Article and paragraph of the tax treaty under which an exemption is claimed.
+2	PageNumbers	CurrentPage		numeric		
+2	PageNumbers	PageCount		numeric		

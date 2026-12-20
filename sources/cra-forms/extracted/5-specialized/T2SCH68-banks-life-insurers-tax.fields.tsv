@@ -1,0 +1,52 @@
+page	part	field	line	kind	digits	speak
+1	Business_Info	Corp_Nm		text		Corporation's name.
+1	Business_Info	BN		text		Business number. 9 digits, 2 letters, and 4 digits.
+1	Business_Info/DateYYYYMMDD_Comb_BordersAll	DateYYYYMMDD_Comb		text		Tax year-end. Date. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Part1_content_sf1/Ln010_sf/RadioButtonGroup	Option1	010	check		Line 010. Was this corporation related to another bank or life insurer group member at the end of its tax year? Yes.
+1	Part1_content_sf1/Ln010_sf/RadioButtonGroup	Option2	010	check		Line 010. Was this corporation related to another bank or life insurer group member at the end of its tax year? No.
+1	Part1_content_sf1/Line025_Subform/DateYYYYMMDD_Comb_BordersAll	DateYYYYMMDD_Comb	025	text		Line 025. Date filed. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Part1_content_sf1/Line050_Subform/DateYYYY_Comb_BordersAll	DateYYYY_Comb	050	text	4	Line 050. Enter the calendar year to which the agreement applies. Year 4 digits.
+1	Part1_content_sf1/Line075_Subform/RadioButtonGroup	Option1	075	check		Line 075. Is this an amended agreement? Yes.
+1	Part1_content_sf1/Line075_Subform/RadioButtonGroup	Option2	075	check		Line 075. Is this an amended agreement? No.
+1	Part1_content_sf1/P1_Table/P3_Table_row1	cell1	100	text		Line 100. Column 1. Name of each corporation that is member of the related group. Row 1.
+1	Part1_content_sf1/P1_Table/P3_Table_row1	cell2	110	text		Line 110. Column 2. Business number. If the corporation is not registered, enter NR. Row 1.
+1	Part1_content_sf1/P1_Table/P3_Table_row1	cell3	120	numeric		Line 120. Column 3. Allocation of the income deduction. Row 1.
+1	Part1_content_sf1/P1_Table/P3_Table_row2	cell1	100	text		Line 100. Column 1. Name of each corporation that is member of the related group. Row 2.
+1	Part1_content_sf1/P1_Table/P3_Table_row2	cell2	110	text		Line 110. Column 2. Business number. If the corporation is not registered, enter NR. Row 2.
+1	Part1_content_sf1/P1_Table/P3_Table_row2	cell3	120	numeric		Line 120. Column 3. Allocation of the income deduction. Row 2.
+1	Part1_content_sf1/P1_Table/P3_Table_row3	cell1	100	text		Line 100. Column 1. Name of each corporation that is member of the related group. Row 3.
+1	Part1_content_sf1/P1_Table/P3_Table_row3	cell2	110	text		Line 110. Column 2. Business number. If the corporation is not registered, enter NR. Row 3.
+1	Part1_content_sf1/P1_Table/P3_Table_row3	cell3	120	numeric		Line 120. Column 3. Allocation of the income deduction. Row 3.
+1	Part1_content_sf1/P1_Table/P3_Table_row4	cell1	100	text		Line 100. Column 1. Name of each corporation that is member of the related group. Row 4.
+1	Part1_content_sf1/P1_Table/P3_Table_row4	cell2	110	text		Line 110. Column 2. Business number. If the corporation is not registered, enter NR. Row 4.
+1	Part1_content_sf1/P1_Table/P3_Table_row4	cell3	120	numeric		Line 120. Column 3. Allocation of the income deduction. Row 4.
+1	Part1_content_sf1/P1_Table/P3_Table_row5	cell1	100	text		Line 100. Column 1. Name of each corporation that is member of the related group. Row 5.
+1	Part1_content_sf1/P1_Table/P3_Table_row5	cell2	110	text		Line 110. Column 2. Business number. If the corporation is not registered, enter NR. Row 5.
+1	Part1_content_sf1/P1_Table/P3_Table_row5	cell3	120	numeric		Line 120. Column 3. Allocation of the income deduction. Row 5.
+1	Part1_content_sf1/P1_Table/P3_Table_row6	cell1	100	text		Line 100. Column 1. Name of each corporation that is member of the related group. Row 6.
+1	Part1_content_sf1/P1_Table/P3_Table_row6	cell2	110	text		Line 110. Column 2. Business number. If the corporation is not registered, enter NR. Row 6.
+1	Part1_content_sf1/P1_Table/P3_Table_row6	cell3	120	numeric		Line 120. Column 3. Allocation of the income deduction. Row 6.
+1	Part1_content_sf1/P1_Table/P3_Table_row7	cell1	100	text		Line 100. Column 1. Name of each corporation that is member of the related group. Row 7.
+1	Part1_content_sf1/P1_Table/P3_Table_row7	cell2	110	text		Line 110. Column 2. Business number. If the corporation is not registered, enter NR. Row 7.
+1	Part1_content_sf1/P1_Table/P3_Table_row7	cell3	120	numeric		Line 120. Column 3. Allocation of the income deduction. Row 7.
+1	Part1_content_sf1/P1_Table/P3_Table_row8	cell1	100	text		Line 100. Column 1. Name of each corporation that is member of the related group. Row 8.
+1	Part1_content_sf1/P1_Table/P3_Table_row8	cell2	110	text		Line 110. Column 2. Business number. If the corporation is not registered, enter NR. Row 8.
+1	Part1_content_sf1/P1_Table/P3_Table_row8	cell3	120	numeric		Line 120. Column 3. Allocation of the income deduction. Row 8.
+1	Part1_content_sf1/P1_Table/P3_Table_row9	cell1	100	text		Line 100. Column 1. Name of each corporation that is member of the related group. Row 9.
+1	Part1_content_sf1/P1_Table/P3_Table_row9	cell2	110	text		Line 110. Column 2. Business number. If the corporation is not registered, enter NR. Row 9.
+1	Part1_content_sf1/P1_Table/P3_Table_row9	cell3	120	numeric		Line 120. Column 3. Allocation of the income deduction. Row 9.
+1	Part1_content_sf1/P1_Table/P3_Table_row10	cell1	100	text		Line 100. Column 1. Name of each corporation that is member of the related group. Row 10.
+1	Part1_content_sf1/P1_Table/P3_Table_row10	cell2	110	text		Line 110. Column 2. Business number. If the corporation is not registered, enter NR. Row 10.
+1	Part1_content_sf1/P1_Table/P3_Table_row10	cell3	120	numeric		Line 120. Column 3. Allocation of the income deduction. Row 10.
+1	Part1_content_sf1/P1_Amnt1A_sf	P1_Total_inpt		numeric		Amount 1A. Total income deduction allocated to members of the related group. Cannot be more than $100 million.
+1	PageNumbers	CurrentPage		numeric		
+1	PageNumbers	PageCount		numeric		
+2	Part2_content_sf/Line250_sf	Input_250	250	numeric	13	Line 250. Taxable income.
+2	Part2_content_sf/Line275_sf	Input_275	275	numeric	13	Line 275. Income deduction.
+2	Part2_content_sf/P2_Amnt2A_sf	Input3_A		numeric	13	Amount 2A. Subtotal. Line 250 minus line 275. Instance 1.
+2	Part2_content_sf/P2_Ln300_sf	Ln300_Inpt1		numeric	13	Amount 2A. Instance 2.
+2	Part2_content_sf/P2_Ln300_sf	Ln300_Inpt2		numeric	3	Number of days in the tax year after April 7, 2022.
+2	Part2_content_sf/P2_Ln300_sf	Ln300_Inpt3		numeric	3	Number of days in the tax year.
+2	Part2_content_sf/P2_Ln300_sf	Ln300_Inpt4	300	numeric	13	Line 300. Additional tax on banks and life insurers. Amount 2A multiplied by the result of number of days in the tax year after April 7, 2022 divided by number of days in the tax year multiplied by 1.5 percent. Enter the amount from line 300 on line 565 of T2 return.
+2	PageNumbers	CurrentPage		numeric		
+2	PageNumbers	PageCount		numeric		

@@ -1,0 +1,22 @@
+line	caption
+201	Reserves that were not deducted in computing income under Part I for the year
+202	Long-term debt
+203	Capital stock (or members' contributions if incorporated without share capital)
+204	Retained earnings
+205	Contributed surplus
+206	Any other surpluses
+221	Deferred tax debit balance at the end of the year
+222	Any deficit deducted in computing its shareholders' equity (including, for this purpose, the amount of any provision for redeeming preferred shares) at the end of the year
+223	included in any of the amounts determined at lines 201 to 206
+290	Capital for the year (amount A minus amount B) (if negative, enter "0")
+301	10% of the bank's risk-weighted assets and exposures according to Office of the Superintendent of Financial Institutions (OSFI) risk-weighting guidelines, computed as if those guidelines applied
+302	All amounts that are not for a loss-protection facility respecting asset securitization and that the bank would deduct from its capital under OSFI risk-based capital adequacy guidelines if it was listed in Schedule II to the Bank Act
+390	Capital for the year (line 301 plus line 302)
+401	All shares of the capital stock of related financial institutions
+404	All long-term debts of related financial institutions
+490	Investment allowance for the year (line 401 plus line 404)
+500	Taxable capital for the year (amount C minus amount D) (if negative, enter "0")
+511	The total of all amounts each of which is the carrying value at the end of the year of an asset of the financial institution (other than property held by the institution primarily for the purpose of resale that was acquired by the financial institution, in the year or the preceding year, as a result of another person's default or anticipated default on a debt owed to the institution) that is tangible, or for civil law corporeal, property used in Canada
+512	Where the financial institution has an interest in a partnership at the end of the year, its proportionate share of the total of all amounts, each of which is the carrying value of an asset of the partnership, that is tangible, or for civil law corporeal, property used in Canada
+612	Total assets at year end
+690	Taxable capital employed in Canada

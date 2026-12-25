@@ -1,0 +1,152 @@
+page	part	field	line	kind	digits	speak
+1	info	Info_inpt1		text		Corporation's name.
+1	info	Info_inpt2		text		Business number. 9 digits, 2 letters, and 4 digits.
+1	info/Info_grp	Info_grp_Field		text		Tax year-end. Year 4 digits. Month 2 digits. Day 2 digits.
+1	P1_sf/P1_Grp_sf/P1_Grp_Ln151_sf	P1_Grp_Ln151_inpt	151	text		Line 151. Name of person to contact for more information.
+1	P1_sf/P1_Grp_sf/P1_Grp_Ln153_sf	P1_Grp_Ln153_inpt	153	text		Line 153. Telephone number. 10 digits.
+1	P2_sf/P2_Grp1_sf/P2_Grp1_Ln301_sf	P2_Grp1_Ln301_inpt	301	text		Line 301. Title of production.
+1	P2_sf/P2_Grp1_sf/P2_Grp1_Ln301_sf/P2_Grp1_Ln302_grp	P2_Grp1_Ln302_grp_Field	302	text		Line 302. Date principal photography began. Year 4 digits. Month 2 digits. Day 2 digits.
+1	P2_sf/P2_Grp2_Ln304_sf	P2_Grp2_Ln304_inpt	304	text		Line 304. Title of production, from eligibility certificate if different than line 301.
+1	P2_sf/P2_Grp2_Ln303_sf/P2_Grp2_Ln303_grp	P2_Grp2_Ln303_grp_Field	303	text		Line 303. Eligibility certificate number. 5 characters.
+1	P2_sf/P2_306/P2_Grp1_Ln302_grp	P2_Grp1_Ln302_grp_Field	306	text		Line 306. Actual or anticipated production completion date. Year 4 digits. Month 2 digits. Day 2 digits.
+1	P2_sf/P2_Ln310_sf/cbGrp1	cb1	310	check		Line 310. Was the production completed in the tax year? Yes.
+1	P2_sf/P2_Ln310_sf/cbGrp1	cb2	310	check		Line 310. Was the production completed in the tax year? No.
+1	P2_sf/P2_Ln311_sf/cbGrp2	cb1	311	check		Line 311. Has a completion certificate been obtained? Yes.
+1	P2_sf/P2_Ln311_sf/cbGrp2	cb2	311	check		Line 311. Has a completion certificate been obtained? No.
+1	P2_sf/P2_Ln312_sf/cbGrp3	cb1	312	check		Line 312. Is the production an interprovincial co-production? Yes.
+1	P2_sf/P2_Ln312_sf/cbGrp3	cb2	312	check		Line 312. Is the production an interprovincial co-production? No.
+1	P2_sf/P2_Ln313_sf/cbGrp4	cb1	313	check		Line 313. Is the production a treaty co-production? Yes.
+1	P2_sf/P2_Ln313_sf/cbGrp4	cb2	313	check		Line 313. Is the production a treaty co-production? No.
+1	PageNumbers	CurrentPage		numeric		
+1	PageNumbers	PageCount		numeric		
+2	P3_sf/P3_Ln220_sf/cbGrp5	cb1	220	check		Line 220. At any time in the tax year, was the corporation controlled directly or indirectly in any manner whatsoever by one or more persons, all or part of whose taxable income was exempt from tax under section 27 of the Income Tax Act British Columbia, or Part I of the federal Income Tax Act? Yes.
+2	P3_sf/P3_Ln220_sf/cbGrp5	cb2	220	check		Line 220. At any time in the tax year, was the corporation controlled directly or indirectly in any manner whatsoever by one or more persons, all or part of whose taxable income was exempt from tax under section 27 of the Income Tax Act British Columbia, or Part I of the federal Income Tax Act? No.
+2	P3_sf/P3_Ln222_sf/cbGrp6	cb1	222	check		Line 222. At any time in the tax year, was all or part of the corporation's taxable income exempt from tax under section 27 of the Income Tax Act British Columbia, or Part I of the federal Act? Yes.
+2	P3_sf/P3_Ln222_sf/cbGrp6	cb2	222	check		Line 222. At any time in the tax year, was all or part of the corporation's taxable income exempt from tax under section 27 of the Income Tax Act British Columbia, or Part I of the federal Act? No.
+2	P3_sf/P3_Ln230_sf/cbGrp7	cb1	230	check		Line 230. At any time in the tax year, was the corporation a prescribed labour-sponsored venture capital corporation for the purposes of section 127.4 of the federal Act? Yes.
+2	P3_sf/P3_Ln230_sf/cbGrp7	cb2	230	check		Line 230. At any time in the tax year, was the corporation a prescribed labour-sponsored venture capital corporation for the purposes of section 127.4 of the federal Act? No.
+2	P3_sf/P3_Ln235_sf/cbGrp8	cb1	235	check		Line 235. At any time in the tax year, was the corporation a small business venture capital corporation registered under section 3 of the Small Business Venture Capital Act? Yes.
+2	P3_sf/P3_Ln235_sf/cbGrp8	cb2	235	check		Line 235. At any time in the tax year, was the corporation a small business venture capital corporation registered under section 3 of the Small Business Venture Capital Act? No.
+2	P3_sf/P3_Ln240_sf/cbGrp9	cb1	240	check		Line 240. At any time in the tax year, was the corporation a corporation that has an employee share ownership plan registered under section 2 of the Employee Investment Act? Yes.
+2	P3_sf/P3_Ln240_sf/cbGrp9	cb2	240	check		Line 240. At any time in the tax year, was the corporation a corporation that has an employee share ownership plan registered under section 2 of the Employee Investment Act? No.
+2	P3_sf/P3_Ln245_sf/cbGrp10	cb1	245	check		Line 245. At any time in the tax year, was the corporation registered as an employee venture capital corporation under section 8 of the Employee Investment Act? Yes.
+2	P3_sf/P3_Ln245_sf/cbGrp10	cb2	245	check		Line 245. At any time in the tax year, was the corporation registered as an employee venture capital corporation under section 8 of the Employee Investment Act? No.
+2	P3_sf/P3_Ln250_sf/cbGrp11	cb1	250	check		Line 250. Has the corporation claimed a British Columbia production services tax credit for this production? Yes.
+2	P3_sf/P3_Ln250_sf/cbGrp11	cb2	250	check		Line 250. Has the corporation claimed a British Columbia production services tax credit for this production? No.
+2	P3_sf/P3_Ln255_sf/cbGrp12	cb1	255	check		Line 255. In the case of an interprovincial co-production, is 50% or less of the copyright in the production owned by the corporation or owned by the corporation and one or both of an eligible production corporation related to the corporation, and the Creative BC Society? Yes.
+2	P3_sf/P3_Ln255_sf/cbGrp12	cb2	255	check		Line 255. In the case of an interprovincial co-production, is 50% or less of the copyright in the production owned by the corporation or owned by the corporation and one or both of an eligible production corporation related to the corporation, and the Creative BC Society? No.
+2	P4_sf/P4_Ln405_sf	P4_Ln405_inpt	405	numeric	12	Line 405. Cumulative production cost at the end of the tax year, include current and prior year production costs.
+2	P4_sf/P4_Ln410_sf	P4_Ln410_inpt	410	numeric	12	Line 410. Government or non-government assistance that the corporation has not repaid.
+2	P4_sf/P4_Ln4A_sf	P4_Ln4A_inpt		numeric	12	Amount 4A. Subtotal, line 405 minus line 410.
+2	P4_sf/P4_Ln4B_sf	P4_Ln4B_inpt1		numeric	12	Amount 4A.
+2	P4_sf/P4_Ln4B_sf	P4_Ln4B_inpt2		numeric	12	Amount 4B. Amount 4A multiplied by 60%.
+2	P4_sf/P4_Ln420_sf	P4_Ln420_inpt	420	numeric	12	Line 420. Qualified BC labour expenditure claimed in all previous tax years.
+2	P4_sf/P4_Ln480_sf	P4_Ln480_inpt	480	numeric	12	Line 480. Production cost limit, amount 4B minus line 420.
+2	PageNumbers	CurrentPage		numeric		
+2	PageNumbers	PageCount		numeric		
+3	P5_sf/P5_Ln505_sf	P5_Ln505_inpt	505	numeric	12	Line 505. Salary or wages paid that are directly attributable to the production.
+3	P5_sf/Section5List/P5_Ln515_sf	P5_Ln515_inpt	515	numeric	12	Line 515. Remuneration directly attributable to the production paid to BC-based individuals.
+3	P5_sf/Section5List/P5_Ln516_sf	P5_Ln516_inpt	516	numeric	12	Line 516. Remuneration directly attributable to the production paid to taxable Canadian corporations, solely owned by a BC-based individual.
+3	P5_sf/Section5List/P5_Ln520_sf	P5_Ln520_inpt	520	numeric	12	Line 520. Remuneration directly attributable to the production paid to other taxable Canadian corporations, for their BC-based employees.
+3	P5_sf/Section5List/P5_Ln521_sf	P5_Ln521_inpt	521	numeric	12	Line 521. Remuneration directly attributable to the production paid to partnerships carrying on business in Canada, for their BC-based members or employees.
+3	P5_sf/P5_Ln5A_sf	P5_Ln5A_inpt1		numeric	12	Amount 5A. Subtotal, total of lines 515 to 521. Instance 1.
+3	P5_sf/P5_Ln5A_sf	P5_Ln5A_inpt2		numeric	12	Amount 5A. Instance 2.
+3	P5_sf/P5_Ln525_sf	P5_Ln525_inpt	525	numeric	12	Line 525. Labour expenditure that would have qualified as a BC labour expenditure transferred under a reimbursement agreement by the corporation, a wholly-owned subsidiary, to the parent corporation that is a taxable Canadian corporation.
+3	P5_sf/P5_Ln5B_sf	P5_Ln5B_inpt		numeric	12	Amount 5B. BC labour expenditure for the tax year, line 505 plus amount 5A plus line 525.
+3	P5_sf/P5_Ln530_sf	P5_Ln530_inpt	530	numeric	12	Line 530. Total BC labour expenditure for the previous tax year, amount 5E from previous tax year.
+3	P5_sf/P5_Ln535_sf	P5_Ln535_inpt	535	numeric	12	Line 535. Qualified BC labour expenditure claimed in the previous tax year, line 590 from the previous tax year.
+3	P5_sf/P5_Ln5C_sf	P5_Ln5C_inpt1		numeric	12	Amount 5C. Subtotal, line 530 minus line 535, if negative, enter 0. Instance 1.
+3	P5_sf/P5_Ln5C_sf	P5_Ln5C_inpt2		numeric	12	Amount 5C. Instance 2.
+3	P5_sf/P5_Ln5D_sf	P5_Ln5D_inpt		numeric	12	Amount 5D. Subtotal, amount 5B plus amount 5C.
+3	P5_sf/P5_Ln550_sf	P5_Ln550_inpt	550	numeric	12	Line 550. BC labour expenditure transferred under a reimbursement agreement by the parent corporation, that is a taxable Canadian corporation, to the corporation, a wholly-owned subsidiary.
+3	P5_sf/P5_Ln5E_sf	P5_Ln5E_inpt		numeric	12	Amount 5E. Total BC labour expenditure for the tax year, amount 5D minus line 550.
+3	P5_sf/P5_Ln590_sf	P5_Ln590_inpt	590	numeric	12	Line 590. Qualified BC labour expenditure for the tax year, the lesser of line 480 in Part 4 and amount 5E.
+3	PageNumbers	CurrentPage		numeric		
+3	PageNumbers	PageCount		numeric		
+4	P6_sf/P6_Ln860_sf	P6_Ln860_inpt	860	numeric	12	Line 860. Salary or wages paid to scriptwriters that are directly attributable to the development of script material for the production.
+4	P6_sf/Section6List/P6_Ln865_sf	P6_Ln865_inpt	865	numeric	12	Line 865. Remuneration of scriptwriters directly attributable to the development of script material for the production paid to BC-based individuals.
+4	P6_sf/Section6List/P6_Ln870_sf	P6_Ln870_inpt	870	numeric	12	Line 870. Remuneration of scriptwriters directly attributable to the development of script material for the production paid to taxable Canadian corporations, solely owned by a BC-based individual.
+4	P6_sf/Section6List/P6_Ln875_sf	P6_Ln875_inpt	875	numeric	12	Line 875. Remuneration of scriptwriters directly attributable to the development of script material for the production paid to other taxable Canadian corporations, for their BC-based employees.
+4	P6_sf/Section6List/P6_Ln880_sf	P6_Ln880_inpt	880	numeric	12	Line 880. Remuneration of scriptwriters directly attributable to the development of script material for the production paid to partnerships carrying on business in Canada, for their BC-based members or employees.
+4	P6_sf/P6_Ln6A_sf	P6_Ln6A_inpt1		numeric	12	Amount 6A. Subtotal, total of lines 865 to 880. Instance 1.
+4	P6_sf/P6_Ln6A_sf	P6_Ln6A_inpt2		numeric	12	Amount 6A. Instance 2.
+4	P6_sf/P6_Ln885_sf	P6_Ln885_inpt	885	numeric	12	Line 885. Labour expenditure that would have qualified as a BC scriptwriting expenditure transferred under a reimbursement agreement by the corporation, a wholly-owned subsidiary, to the parent corporation that is a taxable Canadian corporation.
+4	P6_sf/P6_Ln890_sf	P6_Ln890_inpt	890	numeric	12	Line 890. Eligible BC scriptwriting expenditure. Line 860 plus amount 6A plus line 885.
+4	P7_sf/P7_Ln710_sf	P7_Ln710_inpt	710	numeric	12	Line 710. Salary or wages paid that are directly attributable to the production's digital animation, visual effects and post-production DAVE activities.
+4	P7_sf/Section7List/P7_Ln715_sf	P7_Ln715_inpt	715	numeric	12	Line 715. Remuneration directly attributable to the production's DAVE activities paid to BC-based individuals.
+4	P7_sf/Section7List/P7_Ln720_sf	P7_Ln720_inpt	720	numeric	12	Line 720. Remuneration directly attributable to the production's DAVE activities paid to taxable Canadian corporations, solely owned by a BC-based individual.
+4	P7_sf/Section7List/P7_Ln725_sf	P7_Ln725_inpt	725	numeric	12	Line 725. Remuneration directly attributable to the production's DAVE activities paid to other taxable Canadian corporations, for their BC-based employees.
+4	P7_sf/Section7List/P7_Ln726_sf	P7_Ln726_inpt	726	numeric	12	Line 726. Remuneration directly attributable to the production's DAVE activities paid to partnerships carrying on business in Canada, for their BC-based members or employees.
+4	P7_sf/P7_Ln7A_sf	P7_Ln7A_inpt1		numeric	12	Amount 7A. Subtotal, total of lines 715 to 726. Instance 1.
+4	P7_sf/P7_Ln7A_sf	P7_Ln7A_inpt2		numeric	12	Amount 7A. Instance 2.
+4	P7_sf/P7_Ln730_sf	P7_Ln730_inpt	730	numeric	12	Line 730. Labour expenditure that would have qualified as a DAVE BC labour expenditure transferred under a reimbursement agreement by the corporation, a wholly-owned subsidiary, to the parent corporation that is a taxable Canadian corporation.
+4	P7_sf/P7_Ln7B_sf	P7_Ln7B_inpt		numeric	12	Amount 7B. DAVE BC labour expenditure for the current tax year, line 710 plus amount 7A plus line 730.
+4	P7_sf/P7_Ln733_sf	P7_Ln733_inpt	733	numeric	12	Line 733. DAVE BC labour expenditure for the previous tax years.
+4	P7_sf/P7_Ln735_sf	P7_Ln735_inpt	735	numeric	12	Line 735. DAVE BC labour expenditure for the current tax year and previous tax years, amount 7B plus line 733.
+4	P7_sf/P7_Ln740_sf	P7_Ln740_inpt	740	numeric	12	Line 740. All government or non-government assistance that the corporation has not repaid and can be reasonably considered to be attributable to DAVE BC labour expenditure.
+4	P7_sf/P7_Ln745_sf	P7_Ln745_inpt	745	numeric	12	Line 745. All DAVE BC labour expenditure claimed in the previous tax years.
+4	P7_sf/P7_Ln750_sf	P7_Ln750_inpt	750	numeric	12	Line 750. DAVE BC labour expenditure transferred under a reimbursement agreement by the parent corporation, that is a taxable Canadian corporation, to the corporation, a wholly-owned subsidiary.
+4	P7_sf/P7_Ln7C_sf	P7_Ln7C_inpt1		numeric	12	Amount 7C. Subtotal, total of lines 740 to 750. Instance 1.
+4	P7_sf/P7_Ln7C_sf	P7_Ln7C_inpt2		numeric	12	Amount 7C. Instance 2.
+4	P7_sf/P7_Ln755_sf	P7_Ln755_inpt	755	numeric	12	Line 755. DAVE BC labour expenditure for the tax year. Line 735 minus amount 7C.
+4	PageNumbers	CurrentPage		numeric		
+4	PageNumbers	PageCount		numeric		
+5	P8_sf/Amount_8A	Field1	590	numeric	12	Line 590 from Part 5.
+5	P8_sf/Amount_8A	Field_2		numeric	12	Amount 8A. Basic tax credit for productions that start principal photography before January 1, 2025. Line 590 from Part 5 multiplied by 35%.
+5	P8_sf/Amount_8B	Field_1	590	numeric	12	Line 590 from Part 5.
+5	P8_sf/Amount_8B	Field_2		numeric	12	Amount 8B. Basic tax credit for productions that start principal photography after December 31, 2024 Line 590 from Part 5 multiplied by 40%.
+5	P8_sf/Line620	Field_1	620	numeric	12	Line 620. Basic tax credit. Amount 8A or amount 8B whichever applies. Enter the amount from line 620 at amount 14A in Part 14.
+5	P9_sf/P9_Ln9A_sf	P9_Ln9A_inpt		numeric	12	Amount 9A. Eligible BC scriptwriting expenditure for the tax year. Line 890 from Part 6.
+5	P9_sf/P9_Ln895_sf	P9_Ln895_inpt	895	numeric	12	Line 895. All government or non-government assistance that the corporation has not repaid and can be reasonably considered to be attributable to BC scriptwriting expenditure.
+5	P9_sf/P9_Ln900_sf	P9_Ln900_inpt	900	numeric	12	Line 900. BC scriptwriting expenditure transferred under a reimbursement agreement by the parent corporation, that is a taxable Canadian corporation, to the corporation, a wholly-owned subsidiary.
+5	P9_sf/P9_Ln9B_sf	P9_Ln9B_inpt1		numeric	12	Amount 9B. Subtotal. Line 895 plus line 900. Instance 1.
+5	P9_sf/P9_Ln9B_sf	P9_Ln9B_inpt2		numeric	12	Amount 9B. Instance 2.
+5	P9_sf/P9_Ln9C_sf	P9_Ln9C_inpt		numeric	12	Amount 9C. Total. Amount 9A minus amount 9B.
+5	P9_sf/P9_Ln905_sf	P9_Ln905_inpt	905	numeric	12	Line 905. Scriptwriting tax credit. Amount 9C multiplied by 35%. Enter the amount from line 905 at amount 14B in Part 14.
+5	P10_sf/P10_Ln10A_sf	P10_Ln10A_inpt		numeric	12	Amount 10A. Qualified BC labour expenditure for the tax year, line 590 from Part 5.
+5	P10_sf/P10_Ln690_sf	P10_Ln690_inpt	690	numeric	12	Line 690. Qualified BC labour expenditure related to episodes that do not qualify for the regional tax credit, if this is a series intended for television broadcast, see note 1.
+5	P10_sf/P10_Ln10B_sf	P10_Ln10B_inpt1		numeric	12	Amount 10B. Qualified BC labour expenditure for the purpose of the regional tax credit calculation, amount 10A minus line 690. Instance 1.
+5	P10_sf/P10_Ln10B_sf	P10_Ln10B_inpt2		numeric	12	Amount 10B. Instance 2.
+5	P10_sf/P10_Ln10C_sf/L695	P10_Ln10C_inpt1	695	numeric	3	Line 695. Number of principal photography days outside the designated Vancouver area, see Note 2.
+5	P10_sf/P10_Ln10C_sf/L700	P10_Ln10C_inpt2	700	numeric	3	Line 700. Total number of principal photography days, see Note 2.
+5	P10_sf/P10_Ln10C_sf	P10_Ln10C_inpt3		numeric		Amount 10C. Line 695 divided by line 700.
+5	P10_sf/P10_Ln10D_sf	P10_Ln10D_inpt1	702	numeric	12	Line 702. British Columbia labour expenditure, BCLE for the tax year incurred in BC outside the designated Vancouver area, see note 3.
+5	P10_sf/P10_Ln10D_sf	P10_Ln10D_inpt2	704	numeric	12	Line 704. BCLE for the tax year.
+5	P10_sf/P10_Ln10D_sf	P10_Ln10D_inpt3		numeric		Amount 10D. Line 702 divided by line 704.
+5	P10_sf/P10_Ln10E_sf	P10_Ln10E_inpt		numeric	12	Amount 10E. Prorated qualified BC labour expenditure, amount 10B multiplied by amount 10C or 10D, whichever applies.
+5	P10_sf/P10_Ln705_sf	P10_Ln705_inpt	705	numeric	12	Line 705. Regional tax credit. Amount 10E multiplied by 12.5%. Enter the amount from line 705 at amount 14C in Part 14.
+5	PageNumbers	CurrentPage		numeric		
+5	PageNumbers	PageCount		numeric		
+6	P11_sf/P11_Ln11A_sf	P11_Ln11A_inpt		numeric	12	Amount 11A. Qualified BC labour expenditure for the tax year, line 590 from Part 5.
+6	P11_sf/P11_Ln655_sf	P11_Ln655_inpt	655	numeric	12	Line 655. Qualified BC labour expenditure related to episodes that do not qualify for the distant location regional tax credit, if this is a series intended for television broadcast, see note 4.
+6	P11_sf/P11_Ln11B_sf	P11_Ln11B_inpt1		numeric	12	Amount 11B. Qualified BC labour expenditure for the purpose of the distant location regional tax credit calculation, amount 11A minus line 655. Instance 1.
+6	P11_sf/P11_Ln11B_sf	P11_Ln11B_inpt2		numeric	12	Amount 11B. Instance 2.
+6	P11_sf/P11_Ln11C_sf/L660	P11_Ln11C_inpt1	660	numeric	3	Line 660. Number of principal photography days in a distant location, see note 5.
+6	P11_sf/P11_Ln11C_sf/L665	P11_Ln11C_inpt2	665	numeric	3	Line 665. Total number of principal photography days, see note 5.
+6	P11_sf/P11_Ln11C_sf	P11_Ln11C_inpt3		numeric		Amount 11C. Line 660 divided by line 665.
+6	P11_sf/P11_Ln11D_sf	P11_Ln11D_inpt1	667	numeric	12	Line 667. BCLE for the tax year incurred in a distant location, see note 6.
+6	P11_sf/P11_Ln11D_sf	P11_Ln11D_inpt2	669	numeric	12	Line 669. BCLE for the tax year.
+6	P11_sf/P11_Ln11D_sf	P11_Ln11D_inpt3		numeric		Amount 11D. Line 667 divided by line 669.
+6	P11_sf/Line11E	P11_Ln11E_inpt		numeric	12	Amount 11E. Prorated qualified BC labour expenditure, amount 11B multiplied by amount 11C or 11D, whichever applies.
+6	P11_sf/P11_Ln670_sf	P11_Ln670_inpt	670	numeric	12	Line 670. Distant location regional tax credit. Amount 11E multiplied by 6% percent. Enter the amount from line 670 at amount 14D in Part 14.
+6	P12_sf/P12_Ln674_sf	P12_Ln674_inpt	674	numeric	12	Line 674. Payments made in the tax year to BC-based individuals in an approved training program.
+6	P12_sf/P12_Ln678_sf	P12_Ln678_inpt	678	numeric	12	Line 678. Any assistance for the training program or the BC-based individuals.
+6	P12_sf/P12_Ln12A_sf	P12_Ln12A_inpt		numeric	12	Amount 12A. Net payments made in the tax year to BC-based individuals in an approved training program, line 674 minus line 678. Instance 1.
+6	P12_sf/P12_Ln12B_sf	P12_Ln12B_inpt1		numeric	12	Amount 12A. Instance 2.
+6	P12_sf/P12_Ln12B_sf	P12_Ln12B_inpt2		numeric	12	Amount 12B. Amount 12A multiplied by 30%.
+6	P12_sf/P12_Ln12C_sf	P12_Ln12C_inpt1		numeric	12	Qualified BC labour expenditure for the tax year, line 590 from Part 5.
+6	P12_sf/P12_Ln12C_sf	P12_Ln12C_inpt2		numeric	12	Amount 12C. Qualified BC labour expenditure for the tax year, line 590 from Part 5 multiplied by 3%.
+6	P12_sf/P12_Ln685_sf	P12_Ln685_inpt	685	numeric	12	Line 685. Film training tax credit. The lesser of amount 12B and amount 12C. Enter the amount from line 685 at amount 14E in Part 14.
+6	P13_Ln760_sf	P13_Ln755_inpt1	755	numeric	12	Line 755 from Part 7.
+6	P13_Ln760_sf	P13_Ln760_inpt2	760	numeric	12	Line 760. Digital animation, visual effects and post-production tax credit. Line 755 from Part 7 multiplied by 16%. Enter the amount from line 760 at amount 14F in Part 14.
+6	PageNumbers	CurrentPage		numeric		
+6	PageNumbers	PageCount		numeric		
+7	P14_sf/P14_Ln14A_sf	P14_Ln14A_inpt		numeric	12	Amount 14A. Basic tax credit, line 620 from Part 8.
+7	P14_sf/P14_Ln14B_sf	P14_Ln14B_inpt		numeric	12	Amount 14B. Scriptwriting tax credit, line 905 from Part 9.
+7	P14_sf/P14_Ln14C_sf	P14_Ln14C_inpt		numeric	12	Amount 14C. Regional tax credit, line 705 from Part 10.
+7	P14_sf/P14_Ln14D_sf	P14_Ln14D_inpt		numeric	12	Amount 14D. Distant location regional tax credit, line 670 from Part 11.
+7	P14_sf/P14_Ln14E_sf	P14_Ln14E_inpt		numeric	12	Amount 14E. Film training tax credit, line 685 from Part 12.
+7	P14_sf/P14_Ln14F_sf	P14_Ln14F_inpt		numeric	12	Amount 14F. Digital animation, visual effects and post-production tax credit, line 760 from Part 13.
+7	P14_sf/P14_Ln800_sf	P14_Ln800_inpt	800	numeric	12	Line 800. British Columbia film and television tax credit. Total of amounts 14A to 14F. Enter the amount from line 800 on line 671 of Schedule 5, Tax Calculation Supplementary – Corporations. If you are filing more than one of these forms, add all line 800 amounts from all of the forms and enter the total on line 671 of Schedule 5.
+7	PageNumbers	CurrentPage		numeric		
+7	PageNumbers	PageCount		numeric		

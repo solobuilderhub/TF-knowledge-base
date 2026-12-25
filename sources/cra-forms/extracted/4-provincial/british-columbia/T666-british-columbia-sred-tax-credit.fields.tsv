@@ -1,0 +1,140 @@
+page	part	field	line	kind	digits	speak
+1	Part1	Corporate_Name		text		Corporation's name.
+1	Part1	PartnershipNumber		text		Partnership's identification number. If you are claiming an amount from a partnership. 9 digits, 2 letters, and 4 digits.
+1	Part1	BusinessNumber		text		Business Number. 9 digits, 2 letters, and 4 digits.
+1	Part1/From_To_Dates	FromDate		text		Tax year start. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Part1/From_To_Dates	ToDate		text		Tax year end. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Part1	Contact		text		Contact person's name.
+1	Part1	Telephone		text		Telephone Number. 10 digits.
+1	Part1	Fax		text		Fax Number. 10 digits.
+1	Part2/RadioButton_Q1	Option1		check		Was the corporation exempt from tax under section 27 of the Income Tax Act, British Columbia, or Part I of the federal Act? Yes.
+1	Part2/RadioButton_Q1	Option2		check		Was the corporation exempt from tax under section 27 of the Income Tax Act, British Columbia, or Part I of the federal Act? No.
+1	Part2/RadioButton_Q2	Option1		check		Was the corporation at any time in the year controlled directly or indirectly in any manner whatever by one or more persons, all or part of whose income was exempt from tax under section 27 of the Income Tax Act, British Columbia, or Part I of the federal Act? Yes.
+1	Part2/RadioButton_Q2	Option2		check		Was the corporation at any time in the year controlled directly or indirectly in any manner whatever by one or more persons, all or part of whose income was exempt from tax under section 27 of the Income Tax Act, British Columbia, or Part I of the federal Act? No.
+1	Part2/Q3_list/Q3a/RadioButton_Q3a	Option1		check		Was the corporation at any time in the year a small business venture capital corporation registered under section 3 of the Small Business Venture Capital Act? Yes.
+1	Part2/Q3_list/Q3a/RadioButton_Q3a	Option2		check		Was the corporation at any time in the year a small business venture capital corporation registered under section 3 of the Small Business Venture Capital Act? No.
+1	Part2/Q3_list/Q3b/RadioButton_Q3b	Option1		check		Was the corporation at any time in the year an employee venture capital corporation registered under section 8 of the Employee Investment Act? Yes.
+1	Part2/Q3_list/Q3b/RadioButton_Q3b	Option2		check		Was the corporation at any time in the year an employee venture capital corporation registered under section 8 of the Employee Investment Act? No.
+1	Part3/Line350	Amount_350	350	numeric	12	Line 350. Total current BC qualified expenditures in the tax year.
+1	Part3/Line360	Amount_360	360	numeric	12	Line 360. Total capital BC qualified expenditures in the tax year.
+1	Part3/Line370	Amount_370	370	numeric	12	Line 370. Eligible repayment made in the tax year.
+1	Part3/Line380	Amount_380	380	numeric	12	Line 380. Scientific research and experimental development qualified BC expenditure for the year. Add lines 350 to 370.
+1		CurrentPage		numeric		
+1		PageCount		numeric		
+2	Part4/AmountA	Amount_A		numeric	12	Amount A. Corporation's expenditure limit as referred to in paragraph 127(10.1)(c) of the federal Act.
+2	Part4/AmountB	Amount_B		numeric	12	Amount B. Corporation's SR&ED qualified BC expenditure for the year. From line 380 in Part 3.
+2	Part4/AmountC	Amount_C		numeric	12	Amount C. Enter the lesser of amount A and amount B.
+2	Part4/AmountD	Amount_D		numeric		Amount D. Applicable rate. 10%.
+2	Part4/AmountE	Amount_E		numeric	12	Amount E. Refundable tax credit available. Amount C multiplied by percentage D.
+2	Part4/AmountF	Amount_F		numeric	12	Amount F. Refundable tax credit claim. Enter an amount up to amount E on line 674 of Schedule 5, Tax Calculation Supplementary – Corporations.
+2	Part5/AmountG	Amount_G		numeric	12	Amount G. Corporation's SR&ED qualified BC expenditure for the year, from line 380 in Part 3.
+2	Part5/AmountH	Amount_H		numeric		Amount H. Applicable rate. 10%.
+2	Part5/AmountI	Amount_I		numeric	12	Amount I. Tax credit earned in the year. Multiply amount G by percentage H.
+2	Part5/Amounta	Amount_a		numeric	12	Amount lowercase a. Tax credit allocated from a partnership.
+2	Part5/Amountb	Amount_b		numeric	12	Amount lowercase b. Recaptured BC SR&ED tax credit allocated to the corporation from a partnership of which the corporation is a member.
+2	Part5/AmountJ	Amount_tentative_J		numeric	12	Amount J. Subtotal. Amount lowercase a minus lowercase b. If amount lowercase b exceeds amount lowercase a, enter nil at amount J, and enter the subtotal as a positive amount on amount EE in Part 10 of this form. Instance 1.
+2	Part5/AmountJ	Amount_J		numeric	12	Amount J. Instance 2.
+2	Part5/Amountc	Amount_c		numeric	12	Amount lowercase c. Refundable tax credit claimed, from amount F in part 4.
+2	Part5/Amountd	Amount_d		numeric	12	Amount lowercase d. Tax credit renounced for the current tax year, from amount Q in part 6.
+2	Part5/AmountK	Amount_K1		numeric	12	Amount K. Subtotal. Amount lowercase c plus amount lowercase d. Instance 1.
+2	Part5/AmountK	Amount_K2		numeric	12	Amount K. Instance 2.
+2	Part5/AmountL	Amount_L		numeric	12	Amount L. Annual non-refundable tax credit for the year. Amount I plus amount J minus amount K.
+2	Part5/Amounte	Amount_e		numeric	12	Amount lowercase e. Tax credit balance at the beginning of the tax year. From line 520 in Part 7.
+2	Part5/Amountf	Amount_f		numeric	12	Amount lowercase f. Tax credit transferred on amalgamation or windup of a subsidiary.
+2	Part5/AmountM	Amount_M		numeric	12	Amount M. Subtotal. Amount lowercase e plus amount lowercase f. Instance 1.
+2	Part5/AmountM	Amount_M2		numeric	12	Amount M. Instance 2.
+2	Part5/AmountN	Amount_N		numeric	12	Amount N. Total non-refundable tax credit available for deduction. Amount L plus amount M.
+2	Part5/AmountO	Amount_O		numeric	12	Amount O. BC income tax otherwise payable. BC tax payable from line 240 on Schedule 5 less BC foreign tax credit, BC logging tax credit, BC farmers' food donation tax credit, and BC small business venture capital tax credit.
+2	Part5/AmountP	Amount_P		numeric	12	Amount P. Non-refundable tax credit claim. Enter this amount on line 659 of Schedule 5. Claim the amount that is the lesser of amount N and amount O.
+2	Part6/LineQ	Amount_Q		numeric	12	Amount Q. Amount of non-refundable tax credit that the corporation elects to renounce. The amount renounced cannot exceed the total credit earned in the year less the refundable credit claimed in the year, amount I minus amount lowercase c from Part 5.
+2		CurrentPage		numeric		
+2		PageCount		numeric		
+3	Part7/LineR	Amount_R		numeric	12	Amount R. Tax credit balance at the end of the previous year.
+3	Part7/Line504	Amount_504	504	numeric	12	Line 504. Tax credit expired after 10 years.
+3	Part7/Line520	Amount_520	520	numeric	12	Line 520. Tax credit at the beginning of the year. Amount R minus line 504.
+3	Part7/Line530	Amount_530	530	numeric	12	Line 530. Tax credit transferred on amalgamation or windup. From amount lowercase f in Part 5.
+3	Part7/Line535	Amount_535	535	numeric	12	Line 535. Tax credit amount in respect of a partnership. From amount J in Part 5.
+3	Part7/Line540	Amount_540	540	numeric	12	Line 540. Tax credit earned in the current year. From amount I in part 5.
+3	Part7/LineS	Amount_S		numeric	12	Amount S. Subtotal. Add lines 530 to 540. Instance 1.
+3	Part7/LineS	Amount_S2		numeric	12	Amount S. Instance 2.
+3	Part7/LineT	Amount_T		numeric	12	Amount T. Tax credit available. Line 520 plus amount S.
+3	Part7/Line580	Amount_580	580	numeric	12	Line 580. Tax credit renounced. From amount Q in part 6.
+3	Part7/Line610	Amount610	610	numeric	12	Line 610. Refundable tax credit claimed. From amount F in Part 4.
+3	Part7/Line560	Amount_560	560	numeric	12	Line 560. Non-refundable tax credit claimed. From amount P in Part 5.
+3	Part7/Lineg	Amount_g		numeric	12	Amount lowercase g. Non-refundable tax credit carried back to previous years. From Amount W in Part 9.
+3	Part7/LineU	Amount_U		numeric	12	Amount U. Subtotal. Add line 580, line 610, line 560, and amount lowercase g. Instance 1.
+3	Part7/LineU	Amount_U2		numeric	12	Amount U. Instance 2.
+3	Part7/Line620	Amount_620	620	numeric	12	Line 620. Tax credit balance at the end of the year. Amount T minus amount U.
+3	Part8/Previousyearamounts/Amounth/DateYYYYMMDD_Comb_Top_h	DateYYYYMMDD_Comb_h		text		Year of origin for amount lowercase h. Year 4 digits. Month 2 digits. Day 2 digits.
+3	Part8/Previousyearamounts/Amounth	Amount_h		numeric	12	Amount lowercase h. Amount to be applied.
+3	Part8/Previousyearamounts/Amounti/DateYYYYMMDD_Comb_Top_i	DateYYYYMMDD_Comb_i		text		Year of origin for amount lowercase i. Year 4 digits. Month 2 digits. Day 2 digits.
+3	Part8/Previousyearamounts/Amounti	Amount_i		numeric	12	Amount lowercase i. Amount to be applied.
+3	Part8/Previousyearamounts/Amountj/DateYYYYMMDD_Comb_Top_j	DateYYYYMMDD_Comb_j		text		Year of origin for amount lowercase j. Year 4 digits. Month 2 digits. Day 2 digits.
+3	Part8/Previousyearamounts/Amountj	Amount_j		numeric	12	Amount lowercase j. Amount to be applied.
+3	Part8/Previousyearamounts/Amountk/DateYYYYMMDD_Comb_Top_k	DateYYYYMMDD_Comb_k		text		Year of origin for amount lowercase k. Year 4 digits. Month 2 digits. Day 2 digits.
+3	Part8/Previousyearamounts/Amountk	Amount_k		numeric	12	Amount lowercase k. Amount to be applied.
+3	Part8/Previousyearamounts/Amountl/DateYYYYMMDD_Comb_Top_l	DateYYYYMMDD_Comb_l		text		Year of origin for amount lowercase l. Year 4 digits. Month 2 digits. Day 2 digits.
+3	Part8/Previousyearamounts/Amountl	Amount_l		numeric	12	Amount lowercase l. Amount to be applied.
+3	Part8/Previousyearamounts/Amountm/DateYYYYMMDD_Comb_Top_m	DateYYYYMMDD_Comb_m		text		Year of origin for amount lowercase m. Year 4 digits. Month 2 digits. Day 2 digits.
+3	Part8/Previousyearamounts/Amountm	Amount_m		numeric	12	Amount lowercase m. Amount to be applied.
+3	Part8/Previousyearamounts/Amountn/DateYYYYMMDD_Comb_Top_n	DateYYYYMMDD_Comb_n		text		Year of origin for amount lowercase n. Year 4 digits. Month 2 digits. Day 2 digits.
+3	Part8/Previousyearamounts/Amountn	Amount_n		numeric	12	Amount lowercase n. Amount to be applied.
+3	Part8/Previousyearamounts/Amounto/DateYYYYMMDD_Comb_Top_o	DateYYYYMMDD_Comb_o		text		Year of origin for amount lowercase o. Year 4 digits. Month 2 digits. Day 2 digits.
+3	Part8/Previousyearamounts/Amounto	Amount_o		numeric	12	Amount lowercase o. Amount to be applied.
+3	Part8/Previousyearamounts/Amountp/DateYYYYMMDD_Comb_Top_p	DateYYYYMMDD_Comb_p		text		Year of origin for amount lowercase p. Year 4 digits. Month 2 digits. Day 2 digits.
+3	Part8/Previousyearamounts/Amountp	Amount_p		numeric	12	Amount lowercase p. Amount to be applied.
+3	Part8/Previousyearamounts/Amountq/DateYYYYMMDD_Comb_Top_q	DateYYYYMMDD_Comb_q		text		Year of origin for amount lowercase q. Year 4 digits. Month 2 digits. Day 2 digits.
+3	Part8/Previousyearamounts/Amountq	Amount_q		numeric	12	Amount lowercase q. Amount to be applied.
+3	Part8/Previousyearamounts/AmountV	Amount_V		numeric	12	Amount V. Total to be applied. Add amounts lowercase h to lowercase q. Instance 1.
+3	Part8/Previousyearamounts/AmountV	Amount_V_2		numeric	12	Amount V. Instance 2.
+3	Part9/previoustaxyear/Amount911/DateYYYYMMDD_Comb_Top_911	DateYYYYMMDD_Comb_911		text		Date of the first previous tax year. Year 4 digits. Month 2 digits. Day 2 digits.
+3	Part9/previoustaxyear/Amount911	Amount_911	911	numeric	12	Line 911. First previous tax year. Credit to be applied.
+3	Part9/previoustaxyear/Amount912/DateYYYYMMDD_Comb_Top_912	DateYYYYMMDD_Comb_912		text		Date of the second previous tax year. Year 4 digits. Month 2 digits. Day 2 digits.
+3	Part9/previoustaxyear/Amount912	Amount_912	912	numeric	12	Line 912. Second previous tax year. Credit to be applied.
+3	Part9/previoustaxyear/Amount913/DateYYYYMMDD_Comb_Top_913	DateYYYYMMDD_Comb_913		text		Date of the third previous tax year. Year 4 digits. Month 2 digits. Day 2 digits.
+3	Part9/previoustaxyear/Amount913	Amount_913	913	numeric	12	Line 913. Third previous tax year. Credit to be applied.
+3	Part9/AmountW	Amount_W		numeric	12	Amount W. Total carried back. Add lines 911 to 913.
+3		CurrentPage		numeric		
+3		PageCount		numeric		
+4	Part10/Table/Row1	Cell1	700	numeric	12	Line 700. Column AA. Amount of tax credit in respect of the particular property you acquired. Row 1.
+4	Part10/Table/Row1	Cell2	710	numeric	12	Line 710. Column BB. Amount calculated at the tax credit rate at the time the property was acquired on either the proceeds of disposition, if sold in an arm's length transaction, or, in any other case, the fair market value of the property. Row 1.
+4	Part10/Table/Row1	Cell3		numeric	12	Column CC. Lesser of amount AA and amount BB. Row 1.
+4	Part10/Table/Row2	Cell1	700	numeric	12	Line 700. Column AA. Amount of tax credit in respect of the particular property you acquired. Row 2.
+4	Part10/Table/Row2	Cell2	710	numeric	12	Line 710. Column BB. Amount calculated at the tax credit rate at the time the property was acquired on either the proceeds of disposition, if sold in an arm's length transaction, or, in any other case, the fair market value of the property. Row 2.
+4	Part10/Table/Row2	Cell3		numeric	12	Column CC. Lesser of amount AA and amount BB. Row 2.
+4	Part10/Table/Row3	Cell1	700	numeric	12	Line 700. Column AA. Amount of tax credit in respect of the particular property you acquired. Row 3.
+4	Part10/Table/Row3	Cell2	710	numeric	12	Line 710. Column BB. Amount calculated at the tax credit rate at the time the property was acquired on either the proceeds of disposition, if sold in an arm's length transaction, or, in any other case, the fair market value of the property. Row 3.
+4	Part10/Table/Row3	Cell3		numeric	12	Column CC. Lesser of amount AA and amount BB. Row 3.
+4	Part10/Table/Row4	Cell1	700	numeric	12	Line 700. Column AA. Amount of tax credit in respect of the particular property you acquired. Row 4.
+4	Part10/Table/Row4	Cell2	710	numeric	12	Line 710. Column BB. Amount calculated at the tax credit rate at the time the property was acquired on either the proceeds of disposition, if sold in an arm's length transaction, or, in any other case, the fair market value of the property. Row 4.
+4	Part10/Table/Row4	Cell3		numeric	12	Column CC. Lesser of amount AA and amount BB. Row 4.
+4	Part10/Table/Row5	Cell1	700	numeric	12	Line 700. Column AA. Amount of tax credit in respect of the particular property you acquired. Row 5.
+4	Part10/Table/Row5	Cell2	710	numeric	12	Line 710. Column BB. Amount calculated at the tax credit rate at the time the property was acquired on either the proceeds of disposition, if sold in an arm's length transaction, or, in any other case, the fair market value of the property. Row 5.
+4	Part10/Table/Row5	Cell3		numeric	12	Column CC. Lesser of amount AA and amount BB. Row 5.
+4	Part10/SubtotalDD	Amount_DD		numeric	12	Amount DD. Subtotal. Add all amounts from column CC.
+4	Part10/AmountEE	Amount_EE		numeric	12	Amount EE. Corporate partner's share of the excess BC SR&ED tax credit.
+4	Part10/AmountFF	Amount_FF		numeric	12	Amount FF. Total recapture of BC SR&ED tax credit. Amount DD plus amount EE. Enter this amount on line 241 of Schedule 5.
+4	SchA_sf/A1A2	Amount_A1		numeric	12	Amount A1. Current expenditures. Total current expenditures for SR&ED. From line 557 of Form T661.
+4	SchA_sf/A1A2	Amount_A2		numeric	12	Amount A2. Capital expenditures, after December 15, 2024. Total capital expenditures for SR&ED. From line 558 of Form T661.
+4	SchA_sf/B1B2	Amount_B1		numeric	12	Amount B1. Current expenditures. Qualified expenditures you transferred. From line 544 of Form T661.
+4	SchA_sf/B1B2	Amount_B2		numeric	12	Amount B2. Capital expenditures, after December 15, 2024. Qualified expenditures you transferred. From line 546 of Form T661.
+4	SchA_sf/C1C2	Amount_C1		numeric	12	Amount C1. Current expenditures. Government assistance. From lines 513 and 515 of Form T661.
+4	SchA_sf/C1C2	Amount_C2		numeric	12	Amount C2. Capital expenditures, after December 15, 2024. Government assistance. From lines 514 and 516 of Form T661.
+4	SchA_sf/D1D2	Amount_D1		numeric	12	Amount D1. Current expenditures. Subtotal.
+4	SchA_sf/D1D2	Amount_D2		numeric	12	Amount D2. Capital expenditures, after December 15, 2024. Subtotal.
+4	SchA_sf/E1E2	Amount_E1		numeric	12	Amount E1. Current expenditures. Qualified expenditures transferred to you. From line 508 of Form T661.
+4	SchA_sf/E1E2	Amount_E2		numeric	12	Amount E2. Capital expenditures, after December 15, 2024. Qualified expenditures transferred to you. From line 510 of Form T661.
+4	SchA_sf/F1F2	Amount_F1		numeric	12	Amount F1. Current expenditures. Government assistance. Defined in section 97 of the Income Tax Act. British Columbia.
+4	SchA_sf/F1F2	Amount_F2		numeric	12	Amount F2. Capital expenditures, after December 15, 2024. Government assistance. Defined in section 97 of the Income Tax Act. British Columbia.
+4	SchA_sf/G1G2	Amount_G1		numeric	12	Amount G1. Current expenditures. Expenditures incurred in the tax year for SR&ED carried on outside BC.
+4	SchA_sf/G1G2	Amount_G2		numeric	12	Amount G2. Capital expenditures, after December 15, 2024. Expenditures incurred in the tax year for SR&ED carried on outside BC.
+4	SchA_sf/H1H2	Amount_H1		numeric	12	Amount H1. Current expenditures. Expenditures incurred at a time when the corporation had no permanent establishment in BC.
+4	SchA_sf/H1H2	Amount_H2		numeric	12	Amount H2. Capital expenditures, after December 15, 2024. Expenditures incurred at a time when the corporation had no permanent establishment in BC.
+4	SchA_sf/I1	Amount_I1		numeric	12	Amount I1. Current expenditures. Expenditures for SR&ED contract paid or payable to, or for the benefit of a person or partnership that is not a taxable supplier in respect of the expenditure.
+4	SchA_sf/J1	Amount_J1		numeric	12	Amount J1. Current expenditures. Expenditures for third-party payments made to entities outside BC.
+4	SchA_sf/K1	Amount_K1		numeric	12	Amount K1. Current expenditures. Prescribed proxy amount on directly engaged salary and wages where the SR&ED was carried on outside BC.
+4	SchA_sf/L1	Amount_M1		numeric	12	Amount L1. Current expenditures. Prescribed proxy amount on directly engaged salary and wages at a time when the corporation had no permanent establishment in BC.
+4	SchA_sf/M1I2	Amount_M1		numeric	12	Amount M1. Current expenditures. BC qualified expenditures. Enter amount M1 on line 350.
+4	SchA_sf/M1I2	Amount_I2		numeric	12	Amount I2. Capital expenditures, after December 15, 2024. BC qualified expenditures. Enter amount I2 on line 360.
+4		CurrentPage		numeric		
+4		PageCount		numeric		

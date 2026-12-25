@@ -1,0 +1,59 @@
+line	caption
+151	Name of person to contact for more information
+301	Title of production
+304	Title of production (from eligibility certificate if different than line 301) 303 Eligibility certificate number
+306	Actual or anticipated production completion date
+310	Was the production completed in the tax year?
+311	Has a completion certificate been obtained?
+312	Is the production an interprovincial co-production?
+313	Is the production a treaty co-production?
+220	persons, all or part of whose taxable income was exempt from tax under section 27 of the Income Tax Act (British Columbia) or Part I of the federal Income Tax Act?
+222	At any time in the tax year, was all or part of the corporation's taxable income exempt from tax under section 27 of the Income Tax Act (British Columbia) or Part I of the federal Act?
+230	a) a prescribed labour-sponsored venture capital corporation for the purposes of section 127.4 of the federal Act?
+235	b) a small business venture capital corporation registered under section 3 of the Small Business Venture Capital Act?
+240	c) a corporation that has an employee share ownership plan registered under section 2 of the Employee Investment Act?
+245	d) registered as an employee venture capital corporation under section 8 of the Employee Investment Act?
+250	Has the corporation claimed a BC production services tax credit for this production?
+255	owned by the corporation and one or both of an eligible production corporation related to the corporation, and the Creative BC Society?
+405	Cumulative production cost at the end of the tax year (include current and prior year production costs)
+410	Government or non-government assistance that the corporation has not repaid
+420	Qualified BC labour expenditure claimed in all previous tax years
+480	Production cost limit (amount 4B minus line 420)
+505	Salary or wages paid that are directly attributable to the production
+515	BC-based individuals
+516	taxable Canadian corporations (solely owned by a BC-based individual)
+520	other taxable Canadian corporations (for their BC-based employees)
+525	Labour expenditure that would have qualified as a BC labour expenditure transferred under a reimbursement agreement by the corporation, a wholly-owned subsidiary, to the parent corporation that is a taxable Canadian corporation
+530	Total BC labour expenditure for the previous tax year (amount 5E from previous tax year)
+535	Qualified BC labour expenditure claimed in the previous tax year (line 590 from the previous tax year)
+550	BC labour expenditure transferred under a reimbursement agreement by the parent corporation, that is a taxable Canadian corporation, to the corporation, a wholly-owned subsidiary
+590	Qualified BC labour expenditure for the tax year (the lesser of line 480 in Part 4 and amount 5E)
+860	Salary or wages paid to scriptwriters that are directly attributable to the development of script material for the production
+865	BC-based individuals
+870	taxable Canadian corporations (solely owned by a BC-based individual)
+875	other taxable Canadian corporations (for their BC-based employees)
+890	Eligible BC scriptwriting expenditure (line 860 plus amount 6A plus line 885)
+710	DAVE activities include prescribed digital animation or visual effects activities and prescribed digital post-production activities. 7C BC labour expenditure directly attributable to DAVE activities (DAVE BC labour expenditure) for the tax year: Page 4 of 7 Salary or wages paid that are directly attributable to the production's DAVE activities
+715	BC-based individuals
+720	taxable Canadian corporations (solely owned by a BC-based individual)
+725	other taxable Canadian corporations (for their BC-based employees)
+726	Subtotal (total of lines 715 to
+733	DAVE BC labour expenditure for the previous tax years
+735	DAVE BC labour expenditure for the current tax year and previous tax years (amount 7B plus line 733)
+740	All government or non-government assistance that the corporation has not repaid and can be reasonably considered to be attributable to DAVE BC labour expenditure
+745	All DAVE BC labour expenditure claimed in the previous tax years
+750	DAVE BC labour expenditure transferred under a reimbursement agreement by the parent corporation, that is a taxable Canadian corporation, to the corporation, a wholly-owned subsidiary
+755	DAVE BC labour expenditure for the tax year (line 735 minus amount 7C)
+620	Basic tax credit (amount 8A or amount 8B, whichever applies)
+895	All government or non-government assistance that the corporation has not repaid and can be reasonably considered to be attributable to BC scriptwriting expenditure
+900	BC scriptwriting expenditure transferred under a reimbursement agreement by the parent corporation, that is a taxable Canadian corporation, to the corporation, a wholly-owned subsidiary
+905	Scriptwriting tax credit (amount 9C multiplied by 35%)
+690	Qualified BC labour expenditure related to episodes that do not qualify for the regional tax credit (if this is a series intended for television broadcast) (see Note 1)
+700	Total number of principal
+705	Regional tax credit (amount 10E multiplied by 12.5%)
+665	Total number of principal
+670	Distant location regional tax credit (amount 11E multiplied by 6%)
+678	Any assistance for the training program or the BC-based individuals
+685	Film training tax credit (the lesser of amount 12B and amount 12C)
+760	Part 13 - Digital animation, visual effects and post-production tax credit × 16% =
+800	British Columbia film and television tax credit (total of amounts 14A to 14F)

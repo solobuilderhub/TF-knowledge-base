@@ -1,0 +1,462 @@
+                                                                                                                                                                                              Clear Data
+
+                                                                                                                                                                                                Protected B
+                                                                                                                                                                                              when completed
+
+                                                                                                                                                                                                     Code 2601
+
+                         British Columbia Production Services Tax Credit
+                                         (2026 and later tax years)
+
+Corporation's name                                                                   Business number                                 Tax year-end
+
+                                                                                                                                     Year                                                     Month Day
+
+· Use this form to claim the following credits under the Income Tax Act (British Columbia):                                       Do not use this area
+ - production services tax credit (section 82.1), complete Parts 1, 2, 3, 4, 6, and 11
+ - regional production services tax credit (section 82.2), complete Part 7                                                        Code number                                                 423
+ - distant location production services tax credit (section 82.21), complete Part 8
+ - digital animation, visual effects and post-production services tax credit (section 82.3), complete Parts 5 and 9
+ - major production tax credit (section 82.4), complete Part 10
+
+· To claim any of the above credits, include the following with the T2 Corporation Income Tax Return:
+ - accreditation certificate (or a copy)
+ - if claiming the major production tax credit, include a copy of the major production certificate.
+ - a completed copy of this form for each accredited production. We consider each episode in a series to be a production. However, we will accept one
+
+      form for episodes in a series that are accredited productions.
+
+· For tax years ending before August 17, 2024, claim these credits no later than 18 months after the end of the tax year. For tax years ending after
+
+   August 16, 2024 claim these credits no later than 36 months after the end of the tax year.
+
+      Part 1 - Contact information                                                           153 Telephone number
+
+151 Name of person to contact for more information
+
+Part 2 - Identifying the film or video production
+
+301 Title of production                                                              302 Date principal photography               Year                                                        Month Day
+                                                                                           began                                   Year
+                                                                                                                                                                                              Month Day
+304 Title of production (from accreditation certificate if different than line 301)  303 Accreditation certificate
+                                                                                                                                                                                                     No
+                                                                                     number                            PS                                                                            No
+                                                                                                                                                                                                     No
+305 Major production                                306 Actual or anticipated production                                                                                                             No
+                                                                                                                                                                                                     No
+certificate number       MP                         completion date                                                                                                                                  No
+                                                                                                                                                                                                     No
+    Part 3 - Eligibility
+
+At any time in the tax year, was the corporation controlled directly or indirectly in any way by one or more persons, all or part
+of whose taxable income was exempt from tax under section 27 of the Income Tax Act (British Columbia) or Part I of the
+federal Income Tax Act?. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 220 Yes
+
+At any time in the tax year, was all or part of the corporation's taxable income exempt from tax under section 27 of the
+Income Tax Act (British Columbia) or Part I of the federal Act? . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 222 Yes
+At any time in the tax year, was the corporation:
+
+a) a prescribed labour-sponsored venture capital corporation for the purposes of section 127.4 of the federal Act? . . . . . . . . . 230 Yes
+
+b) a small business venture capital corporation registered under section 3 of the Small Business Venture Capital Act? . . . . . . 235 Yes
+
+c) a corporation that has an employee share ownership plan registered under section 2 of the Employee Investment Act?             240 Yes
+
+d) registered as an employee venture capital corporation under section 8 of the Employee Investment Act? . . . . . . . . . . . . . . 245 Yes
+
+Has the corporation claimed a British Columbia film and television tax credit for this production? . . . . . . . . . . . . . . . . . . . . . . . 250 Yes
+
+If you answered yes to any of the above questions, you are not eligible for a British Columbia (BC) production services tax credit.
+
+T1197 E (26)                 (Ce formulaire est disponible en français.)                                             Page 1 of 9
+                                                                                                                                                              Clear Data
+                                                                                                                                          Protected B when completed
+
+Part 4 - Accredited qualified BC labour expenditure
+
+Accredited BC labour expenditure for the tax year includes amounts:
+
+· incurred after the end of final script stage to the end of post-production
+
+· incurred in the tax year or the previous tax year and that was not part of the claimant's accredited BC labour expenditure for the previous tax year
+
+· paid during the tax year or within 60 days of the end of the tax year
+
+· that are directly attributable to the production
+
+· that are for services provided by BC-based individuals and rendered in British Columbia
+
+Corporations that incur their first accredited BC labour expenditure after February 21, 2022 and before October 20, 2025, must notify Creative BC of their
+intent to claim the BC production services tax credit on or before the later of the following:
+
+· 120 days after the corporation first incurs an accredited BC labour expenditure for the production,
+· 30 days after the revocation date of the corporation's eligibility certificate, if applicable, unless the revocation date is after January 17, 2026
+
+If this deadline is not met, the corporation cannot include the accredited BC labour expenditure incurred before the date the corporation gave notice to
+Creative BC in its accredited qualified BC labour expenditure for the tax year.
+Corporations that incur their first accredited BC labour expenditure after October 19, 2025, or had their film and television tax credit eligibility certificate
+revoked after January 17, 2026, do not have to notify Creative BC of their intent to claim the BC production services tax credit
+A BC-based individual is defined as an individual who was resident in British Columbia on December 31 of the year before the end of the tax year
+for which the corporation claims this credit.
+
+An accredited BC labour expenditure does not include amounts paid that are included in a British Columbia interactive digital media tax credit claim.
+Accredited BC labour expenditure for the tax year:
+Salary or wages paid that are directly attributable to the production. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 405
+
+Remuneration directly attributable to the production paid to:
+
+- BC-based individuals . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 420
+
+- taxable Canadian corporations (owned only by a BC-based individual) . . . . . . . . . . . . . . . . 425
+
+- other taxable Canadian corporations (for their BC-based employees) . . . . . . . . . . . . . . . . . 430
+
+- partnerships carrying on business in Canada (for their BC-based members or employees) 432
+
+              Subtotal (total of lines 420, 425, 430, and 432)                                                                                                             4A
+                                                                                                                                        
+Labour expenditure that would have qualified as a BC labour expenditure transferred under a reimbursement agreement
+by the corporation, a wholly owned subsidiary, to the parent corporation that is a taxable Canadian corporation . . . . . . . . . . . 435
+
+Accredited BC labour expenditure for the current tax year (total of line 405, amount 4A, and line 435) . . . . . . . . . . . . . . . . . . . 490
+
+Accredited BC labour expenditure for the previous tax years . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  4B
+
+Accredited BC labour expenditure for the current and previous tax years (line 490 plus amount 4B) . . . . . . . . . . . . . . . . . . . . 505
+
+All government and non-government assistance that the corporation has not repaid and
+can be reasonably considered to be attributable to an accredited BC labour expenditure . . . . 520
+All accredited qualified BC labour expenditures claimed in previous tax years. . . . . . . . . . . . . 525
+
+Accredited BC labour expenditure transferred under a reimbursement agreement
+by the parent corporation, that is a taxable Canadian corporation, to the corporation,
+a wholly owned subsidiary . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 530
+
+              Subtotal (total of lines 520, 525, and 530)                                                                                                                  4C
+
+Accredited qualified BC labour expenditure for the tax year (line 505 minus amount 4C) . . . . . . . . . . . . . . . . . . . . . . . . . 610
+
+T1197 E (26)                                                                                                                                                               Page 2 of 9
+                                                                                                                                                              Clear Data
+                                                                                                                                          Protected B when completed
+
+Part 5 - Accredited qualified BC labour expenditure directly attributable to
+           digital animation, visual effects and post-production activities (DAVE)
+
+DAVE activities include prescribed digital animation or visual effects activities and prescribed digital post-production activities.
+
+Accredited BC labour expenditure directly attributable to DAVE activities for the tax year:
+Salary or wages paid that are directly attributable to the production's DAVE activities . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 406
+
+Remuneration directly attributable to the production's DAVE activities paid to:
+
+- BC-based individuals . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 421
+- taxable Canadian corporations (owned only by a BC-based individual) . . . . . . . . . . . . . . . . 426
+
+- other taxable Canadian corporations (for their BC-based employees) . . . . . . . . . . . . . . . . . 431
+
+- partnerships carrying on business in Canada (for their BC-based members or employees) 433
+
+              Subtotal (total of lines 421, 426, 431, and 433)                                                                                                                        5A
+                                                                                                                                        
+Labour expenditure that would have qualified as a DAVE BC labour expenditure transferred under a reimbursement
+agreement by the corporation, a wholly owned subsidiary, to the parent corporation that is a taxable Canadian corporation 436
+
+Accredited DAVE BC labour expenditure for the current tax year (total of line 406, amount 5A, and line 436) . . . . . . . . . . . . . 491
+
+Accredited DAVE BC labour expenditure for the previous tax years. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                   5B
+
+Accredited DAVE BC labour expenditure for the current and previous tax years (line 491 plus amount 5B) . . . . . . . . . . . . . . . 506
+All government and non-government assistance that the corporation has not repaid and can
+be reasonably considered to be attributable to accredited DAVE BC labour expenditure. . . . . 521
+
+All accredited DAVE qualified BC labour expenditure claimed in previous tax years . . . . . . . . 526
+
+Accredited DAVE BC labour expenditure transferred under a reimbursement agreement
+by the parent corporation, that is a taxable Canadian corporation, to the corporation,
+a wholly owned subsidiary . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 531
+
+              Subtotal (total of lines 521, 526, and 531)                                                                                                                             5C
+
+Accredited qualified BC labour expenditure directly attributable to DAVE activities for the tax year
+(line 506 minus amount 5C) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 592
+
+    Part 6 - Production services tax credit
+
+The basic production services tax credit rate is 28% for productions that start principal photography before January 1, 2025. For episodic productions
+that start principal photography of the first eligible episode before January 1, 2025, the rate will remain at 28% for all eligible episodes in the cycle. For
+productions that start principal photography after December 31, 2024, the production services tax credit rate is 36%.
+
+Productions that start principal photography before January 1, 2025                                                                     × 28% = . . . .                               6A
+(Line 610 from Part 4) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Productions that start principal photography after December 31, 2024                                                                    × 36% = . . . . .                             6B
+(Line 610 from Part 4). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+production services tax credit (amount 6A or amount 6B, whichever applies) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 800
+(enter the amount from line 800 at amount 11A in Part 11)
+
+T1197 E (26)                                                                                                                                                                          Page 3 of 9
+                                                                                                                                                                      Clear Data
+
+                                                                                                                                                                      Protected B when completed
+
+Part 7 - Regional production services tax credit
+
+To be eligible for a regional production services tax credit, principal photography of the production or of each episode for an episodic production must be
+done in British Columbia outside of the designated Vancouver area for a minimum of five days and must be more than 50% of the total number of principal
+photography days in British Columbia. For animated productions that start key animation after June 26, 2015 and before June 1, 2024, claim the regional
+production services tax credit on the accredited qualified BC labour expenditure (AQBCLE) for the tax year prorated by the accredited BC labour expenditure
+(ABCLE) incurred outside the designated Vancouver area over the accredited BC labour expenditure for the tax year. Animated productions that start key
+animation after May 31, 2024 and before January 1, 2025 are not eligible for the regional production services tax credit. Animated productions that
+start key animation after December 31, 2024, can claim the regional production services tax credit if there is a physical office in BC outside the designated
+Vancouver area where BC-based individuals spent at least 50% of their time working on the animated production for the tax year.
+
+Episodic production (complete Worksheet 1 or Worksheet 2, line 815 and line 830)
+
+Accredited qualified BC labour expenditure for regional credit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 815
+(amount from Worksheet 1, line 1, or amount from Worksheet 2, line 2)
+
+Other production
+
+Accredited qualified BC labour expenditure for the tax year . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                         7A
+
+(line 610 from Part 4)
+
+For live action productions:
+
+              Number of principal photography days in BC
+
+              outside the designated Vancouver area        820       =                                                                                            7B
+
+Total number of principal photography days in BC           825
+
+For animated productions that start key animation after June 26, 2015 and before June 1, 2024, or after December 31, 2024:
+
+              ABCLE for the tax year incurred outside the
+
+              designated Vancouver area (see Note 1)       822       =                                                         7C
+
+                        ABCLE for the tax year             827
+
+Prorated accredited qualified BC labour expenditure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                         7D
+                                                                                                                                                                  
+(amount 7A multiplied by amount 7B or amount 7C, whichever applies)
+
+Regional production services tax credit (line 815 or amount 7D multiplied by 6%) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 830
+(enter the amount from line 830 at amount 11B in Part 11)
+
+Note 1: For animated productions that start key animation after December 31, 2024, only include ABCLE for the tax year for BC-based individuals who
+           spent at least 50% of their time rendering services on the animated production in a physical office in BC outside the designated Vancouver area.
+
+Part 8 - Distant location production services tax credit
+
+To be eligible for a distant location production services tax credit, principal photography of the production or of each episode for an episodic production must
+be done in British Columbia in a distant location for a minimum of one day. For animated productions that start key animation after June 26, 2015 and
+before June 1, 2024, claim the distant location production services tax credit on the accredited qualified BC labour expenditure (AQBCLE) for the tax year
+prorated by the accredited BC labour expenditure (ABCLE) incurred in a distant location over the accredited BC labour expenditure for the tax year.
+Animated productions that start key animation after May 31, 2024 and before January 1, 2025 are not eligible for the distant location production
+services tax credit. Animated productions that start key animation after December 31, 2024, can claim the distant location production services tax credit if
+there is a physical office in a distant location where BC-based individuals spent at least 50% of their time working on the animated production for the tax
+year.
+
+Episodic production (complete Worksheet 3 or Worksheet 4, line 835 and line 845)
+
+Accredited qualified BC labour expenditure for distant location credit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 835
+(amount from Worksheet 3, line 3, or amount from Worksheet 4, line 4)
+
+Other production
+
+Accredited qualified BC labour expenditure for the tax year . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                         8A
+
+(line 610 from Part 4)
+
+For live action productions:
+
+Number of principal photography days in a distant location 839       =                                                                                            8B
+
+Total number of principal photography days in BC           841
+
+For animated productions that start key animation after June 26, 2015 and before June 1, 2024, or after December 31, 2024:
+
+              ABCLE for the tax year incurred in a
+
+              distant location (see Note 2)                840       =                                                         8C
+
+                  ABCLE for the tax year                   842
+
+Prorated accredited qualified BC labour expenditure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                         8D
+
+(amount 8A multiplied by amount 8B or amount 8C, whichever applies)
+
+Distant location production services tax credit (line 835 or amount 8D multiplied by 6%) . . . . . . . . . . . . . . . . . . . . . . . . . 845
+(enter the amount from line 845 at amount 11C in Part 11)
+
+Note 2: For animated productions that start key animation after December 31, 2024, only include ABCLE for the tax year for BC-based individuals who
+           spent at least 50% of their time rendering services on the animated production in a physical office in a distant location.
+
+T1197 E (26)                                                                                                                                                          Page 4 of 9
+                                                                                                                                                    Clear Data
+                                                                                                                                Protected B when completed
+
+Part 9 - Digital animation, visual effects and post-production services tax credit
+
+The DAVE production services tax credit rate is 16% for productions that start principal photography after September 30, 2016.
+
+Digital animation, visual effects                                                   × 16% = . . . . . . . . 805
+and post-production services tax credit . . . . . . . . . . . Line 592 from Part 5
+
+(enter the amount from line 805 at amount 11D in Part 11)
+
+    Part 10 - Major production tax credit
+
+A production corporation is eligible for the major production tax credit if the following requirements are met:
+
+· The production corporation is eligible for, and will claim or has already claimed, the production services tax credit
+· If the major production is an episodic production, at least one episode in the cycle of the series is an accredited production that is eligible for the
+
+   production services tax credit
+
+· Principal photography for the major production begins after December 31, 2024
+· The major production was completed in the tax year it is claimed
+· The production corporation has obtained a major production certificate
+· The total accredited BC major production expenditure for the production is greater than $200,000,000
+
+Total accredited BC major production expenditure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 843
+
+Total non BC-based labour expenditure included in line 843 . . . . . . . . . . . . . . . . . . . . . . . . . 844
+
+Accredited qualified BC labour expenditure for the major production tax credit (amount from line 610 from
+each tax year of the major production). . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 846
+
+Major production tax credit (line 846 multiplied by 2%) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 806
+(Enter line 806 at amount 11E in Part 11)
+
+Part 11 - British Columbia production services tax credit
+
+Production services tax credit (line 800 from Part 6) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    11A
+
+Regional production services tax credit (line 830 from Part 7) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         11B
+
+Distant location production services tax credit (line 845 from Part 8) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           11C
+
+Digital animation, visual effects, and post-production services tax credit (line 805 from Part 9) . . . . . . . . . . . . . . . . . . . . . . . . . . . .                          11D
+
+Major production tax credit (line 806 from Part 10) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    11E
+
+British Columbia production services tax credit (total of amounts 11A to 11E) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 850
+
+Enter the amount from line 850 on line 672 of Schedule 5, Tax Calculation Supplementary - Corporations. If you are filing more than one
+T1197, add all line 850 amounts from all of the forms and enter the total on line 672 of Schedule 5.
+
+T1197 E (26)                                                                                                                                                                       Page 5 of 9
+                                                                                                                                                Clear Data
+                                                                                                                            Protected B when completed
+
+Worksheet 1: Regional production services tax credit for live action episodic productions
+
+AQBCLE - Total accredited qualified BC labour expenditure for that episode (see note 1)
+RD - Total number of principal photography days in British Columbia outside the designated Vancouver area for that episode
+TD - Total number of principal photography days in British Columbia for that episode
+
+Episode number  Episode title    Principal   AQBCLE  RD  TD                                                                                                      Prorated AQBCLE
+                               photography
+                                                                                                                            (AQBCLE × RD ÷ TD)
+                                 start date
+                               yyyy/mm/dd
+
+                                                                                                                   Total prorated AQBCLE (see note 2)                       1
+                                                                                                                                  (enter on line 815 in Part 7)  Page 6 of 9
+
+  Note 1: Use this worksheet for all live action episodic productions.
+             Use worksheet 2 for animated episodic productions that start key animation after June 26, 2015 and before June 1, 2024,
+             or after December 31, 2024.
+
+  Note 2: If you need more space, attach more worksheets.
+
+T1197 E (26)
+                                                                                                                                                                                                 Clear Data
+
+                                                                                                                                                         Protected B when completed
+
+Worksheet 2: Regional production services tax credit for animated episodic productions that start key
+                    animation after June 26, 2015 and before June 1, 2024, or after December 31, 2024
+
+  AQBCLE - Total accredited qualified BC labour expenditure for that episode (see note 1)
+  RLE - Accredited BC labour expenditure for the tax year in respect of services rendered in BC outside the designated Vancouver area
+
+           for that episode (see note 2)
+  TLE - Accredited BC labour expenditure for the tax year for that episode
+
+Episode number  Episode title  Key animation  AQBCLE  RLE  TLE                    Prorated AQBCLE
+                                  start date
+                                                                                  (AQBCLE × RLE ÷ TLE)
+                                yyyy/mm/dd
+
+                                              Total prorated AQBCLE (see note 3)                        2
+
+                                              (enter on line 815 in Part 7)
+
+Note 1: Use this worksheet for animated episodic productions that start key animation after June 26, 2015 and before June 1, 2024, or after December 31, 2024.
+
+Note 2: For animated productions that start key animation after December 31, 2024, only include the RLE for the tax year of BC-based individuals who spent at
+           least 50% of their time rendering services on the animated production in a physical office in BC outside the designated Vancouver area.
+
+Note 3: If you need more space, attach more worksheets.
+
+T1197 E (26)                                                                      Page 7 of 9
+                                                                                                                                                                                                 Clear Data
+
+                                                                                                                                                         Protected B when completed
+Worksheet 3: Distant location production services tax credit for live action episodic productions
+
+AQBCLE - Total accredited qualified BC labour expenditure for that episode (see note 1)
+DLD - Total number of principal photography days in British Columbia done in a distant location for that episode
+TD - Total number of principal photography days in British Columbia for that episode
+
+Episode number  Episode title    Principal   AQBCLE                                      Prorated AQBCLE
+                               photography
+                                                     DLD TD (AQBCLE × DLD ÷ TD)
+                                 start date
+                               yyyy/mm/dd
+
+                                             (enter on line 835 in Part 8) Total prorated AQBCLE (see note 2) 3
+
+Note 1: Use this worksheet for all live action episodic productions.
+           Use worksheet 4 for animated episodic productions that start key animation after June 26, 2015 and before June 1, 2024, or after December 31, 2024.
+
+Note 2: If you need more space, attach more worksheets.
+
+T1197 E (26)                                                                                                      Page 8 of 9
+                                                                                                                                                                                                 Clear Data
+
+                                                                                                                                                         Protected B when completed
+Worksheet 4: Distant location production services tax credit for animated episodic productions that start
+
+                    key animation after June 26, 2015 and before June 1, 2024, or after December 31, 2024
+
+  AQBCLE - Total accredited qualified BC labour expenditure for that episode (see note 1)
+  DLLE - Accredited BC labour expenditure for the tax year in respect of services rendered in a distant location for that episode (see note 2)
+  TLE - Accredited BC labour expenditure for the tax year for that episode
+
+Episode number  Episode title                            Key animation  AQBCLE  DLLE  TLE Prorated AQBCLE
+                                                            start date
+                                                                                                (AQBCLE × DLLE ÷ TLE)
+                                                          yyyy/mm/dd
+
+                                                                        Total prorated AQBCLE (see note 3)                                 4
+
+                                                                        (enter on line 835 in Part 8)
+
+Note 1: Use this worksheet for all animated episodic productions that start key animation after June 26, 2015 and before June 1, 2024, or
+           after December 31, 2024.
+
+Note 2: For animated productions that start key animation after December 31, 2024, only include the DLLE for the tax year of BC-based individuals who spent at
+           least 50% of their time rendering services on the animated production in a physical office in a distant location.
+
+Note 3: If you need more space, attach more worksheets.
+
+T1197 E (26)                                                                          See the privacy notice on your T2 return.
+                                                                                                                                  Page 9 of 9
+

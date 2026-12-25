@@ -6,6 +6,9 @@ and filtered to the T2 family and its companions (T661, T106, T1134, T1135, ...)
 
 Each row: `[number, title, last update, page path]`. `captured` is when.
 
+The T666 row was added by hand on 2026-12-25 from the form's own page: the
+filter below had left it out of the capture. The filter now includes it.
+
 `forms/build-status.py` reads it to know what exists, what CRA has archived, and
 whether a copy we hold is older than CRA's last update.
 
@@ -25,7 +28,7 @@ agent-browser eval '(async () => {
     [...tr.cells].map(td => td.textContent.trim().replace(/\s+/g, " "))
       .concat([tr.querySelector("a")?.getAttribute("href") ?? ""]));
   return JSON.stringify({ captured: new Date().toISOString(), source: location.href, total: rows.length,
-    rows: rows.filter(r => /^(T2|T661|T106|T1134|T1135|T1044|T183|T1145|T1146|T1174|T1263|T2054|T2057|T2058|T2002|T5013|RC\d|T1196|T1197|T1131|T1177|T2029|T1296|T217|T1258|T1259)/i.test(r[0])) });
+    rows: rows.filter(r => /^(T2|T661|T106|T1134|T1135|T1044|T183|T1145|T1146|T1174|T1263|T2054|T2057|T2058|T2002|T5013|RC\d|T666|T1196|T1197|T1131|T1177|T2029|T1296|T217|T1258|T1259)/i.test(r[0])) });
 })()' > cra-forms-list.json
 ```
 

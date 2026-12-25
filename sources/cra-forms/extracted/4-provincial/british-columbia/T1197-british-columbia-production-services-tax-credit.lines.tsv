@@ -1,0 +1,45 @@
+line	caption
+151	Name of person to contact for more information
+301	Title of production 302 Date principal photography Year Month Day
+304	Title of production (from accreditation certificate if different than line 301) 303 Accreditation certificate
+305	Major production 306 Actual or anticipated production No
+220	At any time in the tax year, was the corporation controlled directly or indirectly in any way by one or more persons, all or part of whose taxable income was exempt from tax under section 27 of the Income Tax Act (British Columbia) or Part I of the federal Income Tax Act?
+222	At any time in the tax year, was all or part of the corporation's taxable income exempt from tax under section 27 of the Income Tax Act (British Columbia) or Part I of the federal Act?
+230	a) a prescribed labour-sponsored venture capital corporation for the purposes of section 127.4 of the federal Act?
+235	b) a small business venture capital corporation registered under section 3 of the Small Business Venture Capital Act?
+245	d) registered as an employee venture capital corporation under section 8 of the Employee Investment Act?
+250	Has the corporation claimed a British Columbia film and television tax credit for this production?
+405	Salary or wages paid that are directly attributable to the production
+420	BC-based individuals
+425	taxable Canadian corporations (owned only by a BC-based individual)
+430	other taxable Canadian corporations (for their BC-based employees)
+435	Labour expenditure that would have qualified as a BC labour expenditure transferred under a reimbursement agreement by the corporation, a wholly owned subsidiary, to the parent corporation that is a taxable Canadian corporation
+490	Accredited BC labour expenditure for the current tax year (total of line 405, amount 4A, and line 435)
+505	Accredited BC labour expenditure for the current and previous tax years (line 490 plus amount 4B)
+520	All government and non-government assistance that the corporation has not repaid and can be reasonably considered to be attributable to an accredited BC labour expenditure
+525	All accredited qualified BC labour expenditures claimed in previous tax years
+530	Accredited BC labour expenditure transferred under a reimbursement agreement by the parent corporation, that is a taxable Canadian corporation, to the corporation, a wholly owned subsidiary
+610	Accredited qualified BC labour expenditure for the tax year (line 505 minus amount 4C)
+406	Salary or wages paid that are directly attributable to the production's DAVE activities
+421	BC-based individuals
+426	taxable Canadian corporations (owned only by a BC-based individual)
+431	other taxable Canadian corporations (for their BC-based employees)
+491	Accredited DAVE BC labour expenditure for the current tax year (total of line 406, amount 5A, and line 436)
+506	Accredited DAVE BC labour expenditure for the current and previous tax years (line 491 plus amount 5B)
+521	All government and non-government assistance that the corporation has not repaid and can be reasonably considered to be attributable to accredited DAVE BC labour expenditure
+526	All accredited DAVE qualified BC labour expenditure claimed in previous tax years
+531	Accredited DAVE BC labour expenditure transferred under a reimbursement agreement by the parent corporation, that is a taxable Canadian corporation, to the corporation, a wholly owned subsidiary
+592	Accredited qualified BC labour expenditure directly attributable to DAVE activities for the tax year (line 506 minus amount 5C)
+800	production services tax credit (amount 6A or amount 6B, whichever applies)
+815	Accredited qualified BC labour expenditure for regional credit
+825	Total number of principal photography days in BC
+830	Regional production services tax credit (line 815 or amount 7D multiplied by 6%)
+835	Accredited qualified BC labour expenditure for distant location credit
+841	Total number of principal photography days in BC
+845	Distant location production services tax credit (line 835 or amount 8D multiplied by 6%)
+805	Digital animation, visual effects × 16% =
+843	Total accredited BC major production expenditure
+844	Total non BC-based labour expenditure included in line 843
+846	Accredited qualified BC labour expenditure for the major production tax credit (amount from line 610 from each tax year of the major production)
+806	Major production tax credit (line 846 multiplied by 2%)
+850	British Columbia production services tax credit (total of amounts 11A to 11E)

@@ -1,0 +1,308 @@
+                                                                                                                                                                                               Clear Data
+
+                                                                                                                                                                             Protected B
+                                                                                                                                                                                                when completed
+
+                                                                                                                                                                                                       Code 2401
+
+             British Columbia Scientific Research and Experimental Development Tax Credit
+                                                    (2024 and later tax years)
+
+· To claim this tax credit, attach this form to the top of the corporation's T2 Corporation Income Tax Return for the year. This form must be filed within
+
+  18 months of the end of the tax year in which the corporation's scientific research and experimental development (SR&ED) qualified British Columbia (BC)
+  expenditures are incurred. Late-filed tax credit forms will not be processed. Please refer to Part 6 of the Income Tax Act (British Columbia).
+
+· This form is for corporations that have made a SR&ED qualified BC expenditure. A corporation's SR&ED qualified BC expenditure for a tax year is the
+
+  total of its BC qualified expenditures incurred in that year and its eligible repayment for that tax year. A corporation that is a member of a partnership,
+  other than a specified member as defined in subsection 248(1) of the federal Income Tax Act, can use this form to claim its proportionate share of the
+  partnership's BC SR&ED tax credit earned on BC qualified expenditures incurred in the tax year. A specified member includes any limited partner. The
+  credit amount from a partnership is reported at amount a of Part 5 and must not be included in Schedule A.
+
+· Qualified expenditure has the same meaning as subsection 127(9) of the federal Act, except government assistance does not include a BC SR&ED tax
+
+  credit or an investment tax credit under subsection 127(5) or (6) of the federal Act.
+
+· BC qualified expenditures include qualified expenditures incurred in the tax year in respect of SR&ED carried on in BC. The expenditure must have been
+
+  incurred at a time when the corporation or partnership had a permanent establishment in BC. Expenditures incurred by an individual or trust do not qualify.
+  BC qualified expenditures do not include expenditures incurred in the course of earning income if any of the income is exempt income, as defined in
+  subsection 248(1) of the federal Act, or is exempt from tax under Part I of the federal Act.
+
+· A corporation's eligible repayment is the total of all amounts of designated assistance repaid in the tax year by the corporation or deemed repaid under
+
+  subsection 127(10.8) of the federal Act, to the extent each amount is a repayment of designated assistance that reduced an amount of a BC qualified
+  expenditure in the tax year or a previous tax year.
+
+· The refundable tax credit may be claimed only by a qualifying corporation (as defined in section 97 of the Income Tax Act (British Columbia)), that is a
+
+  Canadian-controlled private corporation (CCPC), or for tax years starting after December 15, 2024, that is an eligible Canadian public corporation (as
+  defined in subsection 127(9) of the federal Act). Any refundable credit to which the corporation is entitled will be offset against other income taxes payable
+  (federal and provincial) and a refund may be issued for any remainder. The refundable credit is limited to 10% of the lesser of the corporation's SR&ED
+  qualified BC expenditure for the tax year and its expenditure limit as referred to in paragraph 127(10.1)(c) of the federal Act. If the corporation's expenditure
+  exceeds its expenditure limit, the corporation may be able to claim a non-refundable tax credit.
+
+· A qualifying corporation may claim a non-refundable tax credit to the extent of its BC tax otherwise payable. Any remaining non-refundable tax credit, if not
+
+  deductible in the year earned, may be used to offset BC tax otherwise payable in any of the three previous years and ten subsequent years.
+
+     Freedom of Information and Protection of Privacy Act (FOIPPA)
+
+The personal information on this form is collected for the purpose of administering the Income Tax Act (British Columbia) under the authority of
+paragraph 26(a) of the FOIPPA. Questions about the collection or use of this information can be directed to the Manager, Intergovernmental Relations,
+PO Box 9444 Stn Prov Govt, Victoria BC V8W 9W8. (Telephone: 250-387-3332 or toll-free at 1-877-387-3332 and ask to be redirected).
+Email: ITBTaxQuestions@gov.bc.ca
+
+     Part 1 - Corporate Information           Partnership's identification number (if you are claiming an amount from a partnership)
+
+Corporation's name
+
+Business number                               Tax year  Year                               Month         Day Tax year  Year                                                                    Month Day
+Contact person's name
+                                              start                                                      end
+
+                                              Telephone number                                           Fax number
+
+Part 2 - Eligibility
+
+Was the corporation exempt from tax under section 27 of the Income Tax Act (British Columbia) or Part I of the federal Act? . . . . . . . . . . Yes                                            No
+
+Was the corporation at any time in the year controlled directly or indirectly in any manner whatever by one or more persons, all or part of                                                    No
+whose income was exempt from tax under section 27 of the Income Tax Act (British Columbia) or Part I of the federal Act? . . . . . . . . . . . Yes
+
+Was the corporation at any time in the year:
+
+a) a small business venture capital corporation registered under section 3 of the Small Business Venture Capital Act? . . . . . . . . . . . . . . . Yes                                        No
+
+b) an employee venture capital corporation registered under section 8 of the Employee Investment Act? . . . . . . . . . . . . . . . . . . . . . . . . . . Yes                                  No
+
+If the answer to any of the above questions is "yes," the corporation is not eligible for a tax credit.
+
+    Part 3 - SR&ED qualified BC expenditure
+
+To determine the amount of BC qualified expenditures, complete Schedule A.
+
+Total current BC qualified expenditures in the tax year . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 350
+Total capital BC qualified expenditures in the tax year . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 360
+Eligible repayment made in the tax year . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 370
+SR&ED qualified BC expenditure for the year (add lines 350 to 370) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 380
+
+T666 E (26)                                   (Ce formulaire est disponible en français).                Page 1 of 4
+                                                                                                                                                                                                            Clear Data
+                                                                                                                                                                                         Protected B when completed
+
+Part 4 - Refundable tax credit
+
+Corporation's expenditure limit as referred to in paragraph 127(10.1)(c) of the federal Act . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                        A
+Corporation's SR&ED qualified BC expenditure for the year (from line 380 in Part 3) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                        B
+                                                                                                                                                                                                       C
+                                                Enter the lesser of amount A and amount B . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                      10% D
+                                                Applicable rate . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          E
+
+Refundable tax credit available (amount C multiplied by percentage D) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                    F
+Refundable tax credit claim (enter an amount up to amount E on line 674 of
+Schedule 5, Tax Calculation Supplementary - Corporations) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Part 5 - Non-refundable tax credit for the year
+
+Corporation's SR&ED qualified BC expenditure for the year (from line 380 in Part 3) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                        G
+                                                Applicable rate . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  10% H
+
+Tax credit earned in the year (multiply amount G by percentage H) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                  I
+
+Tax credit allocated from a partnership . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                a             J
+
+Recaptured BC SR&ED tax credit allocated to the corporation from a partnership of which the                                                                                              b             K
+                                                                                                                                                                                                       L
+corporation is a member . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+                                                                                                                                                                                                       M
+                                                                                      Subtotal (amount a minus amount b)                                                                               N
+                                                                                                                                                                                                       O
+(if amount b exceeds amount a, enter nil at amount J, and enter the subtotal as a positive amount on                                                                                                   P
+amount EE in Part 10 of this form)
+
+Refundable tax credit claimed (from amount F in Part 4) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                            c
+
+Tax credit renounced for the current tax year (from amount Q in Part 6) . . . . . . . . . . . . . . . . . . . . . . . d
+
+                                                 Subtotal (amount c plus amount d)
+
+Annual non-refundable tax credit for the year (amount I plus amount J minus amount K) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+   Tax credit balance at the beginning of the tax year (from line 520 in Part 7) . . . . . . . . . . . . . . . . . . . . . e
+   Tax credit transferred on amalgamation or windup of a subsidiary . . . . . . . . . . . . . . . . . . . . . . . . . . . . f
+
+                                                                                             Subtotal (amount e plus amount f)
+
+Total non-refundable tax credit available for deduction (amount L plus amount M) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+BC income tax otherwise payable . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+   BC tax payable from line 240 on Schedule 5 less BC foreign tax credit, BC logging tax credit, BC farmers' food donation tax
+   credit, and BC small business venture capital tax credit.
+
+Non-refundable tax credit claim (enter this amount on line 659 of Schedule 5) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+   Claim the amount that is the lesser of amount N and amount O.
+
+Complete Part 8 if amount P includes amounts carried forward from preceding years at amount e.
+
+Complete Part 9 to carry back any non-refundable tax credit if not deductible in the current year earned.
+If not deductible in the year earned, the non-refundable tax credit can be carried back for 3 tax years and carried forward for 10 years.
+
+Part 6 - Renunciation of tax credit
+
+The corporation hereby renounces, under subsection 100(1) of the Income Tax Act (British Columbia), all entitlement to the BC SR&ED tax credit as follows:
+
+Amount of non-refundable tax credit that the corporation elects to renounce . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                      Q
+
+The amount renounced cannot exceed the total credit earned in the year less the refundable credit claimed in the year (amount I minus amount c from Part 5).
+
+T666 E (26)                                                                                                                                                                                    Page 2 of 4
+                                                                                                                                                          Clear Data
+                                                                                                                                      Protected B when completed
+
+Part 7 - Summary of tax credits available for carryforward or carryback
+
+Tax credit balance at the end of the previous year . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         R
+
+Tax credit expired after 10 years . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 504
+
+Tax credit at the beginning of the year (amount R minus line 504) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 520
+
+Tax credit transferred on amalgamation or windup (from amount f in Part 5) . . . . . . . . . . . . . . . . 530
+Tax credit amount in respect of a partnership (from amount J in Part 5) . . . . . . . . . . . . . . . . . . . . 535
+Tax credit earned in the current year (from amount I in Part 5) . . . . . . . . . . . . . . . . . . . . . . . . . . . 540
+
+                                                                        Subtotal (add lines 530 to 540)                                                                                    S
+
+Tax credit available (line 520 plus amount S) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    T
+                                                                                                                                      
+Tax credit renounced (from amount Q in Part 6) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 580
+Refundable tax credit claimed (from amount F in Part 4) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 610
+Non-refundable tax credit claimed (from amount P in Part 5) . . . . . . . . . . . . . . . . . . . . . . . . . . . . 560
+Non-refundable tax credit carried back to previous years (from amount W in Part 9) . . . . . . . . . . . . . . g
+
+                                   Subtotal (add line 580, line 610, line 560, and amount g)                                                                                               U
+
+Tax credit balance at the end of the year (amount T minus amount U) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 620
+
+    Part 8 - Request for application of tax credit from previous years
+
+The corporation asks that the tax credit for the following year(s) be applied to the tax payable for the current year.
+
+                       Year  Month Day
+
+Year of origin                          Amount to be applied . . . . . . . . . . . . . . . . . . . h
+
+Year of origin                          Amount to be applied . . . . . . . . . . . . . . . . . . . i
+
+Year of origin                          Amount to be applied . . . . . . . . . . . . . . . . . . . j
+
+Year of origin                          Amount to be applied . . . . . . . . . . . . . . . . . . . k
+
+Year of origin                          Amount to be applied . . . . . . . . . . . . . . . . . . . l
+
+Year of origin                          Amount to be applied . . . . . . . . . . . . . . . . . . . m
+
+Year of origin                          Amount to be applied . . . . . . . . . . . . . . . . . . . n
+
+Year of origin                          Amount to be applied . . . . . . . . . . . . . . . . . . . o
+
+Year of origin                          Amount to be applied . . . . . . . . . . . . . . . . . . . p
+
+Year of origin                          Amount to be applied . . . . . . . . . . . . . . . . . . . q
+
+Total to be applied (add amounts h to q) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                       V
+
+Part 9 - Request for carryback of tax credit
+
+The corporation asks that the following tax credit be carried back to:
+
+                             Year  Month Day
+
+1st previous tax year                                                   . . . . . . . . . . . . . . . . . . . . . . . . . . . . Credit to be applied 911
+2nd previous tax year                                                   . . . . . . . . . . . . . . . . . . . . . . . . . . . . Credit to be applied 912
+3rd previous tax year                                                   . . . . . . . . . . . . . . . . . . . . . . . . . . . . Credit to be applied 913
+
+Total carried back (add lines 911 to 913) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      W
+
+T666 E (26)                                                                                                                                                                                Page 3 of 4
+                                                                                                                                                                                       Clear Data
+                                                                                                                                                                   Protected B when completed
+
+Part 10 - Calculating the recapture of tax credits
+
+You will have a recapture of tax credit in a year when all of the following conditions are met:
+
+  - You acquired a particular property and the cost of the property was a BC qualified expenditure in a tax year.
+  - The cost of the particular property was included in computing your tax credit.
+  - You disposed of the particular property or converted it to commercial use after March 31, 2000 (after February 20, 2007, in the case of partnerships), and
+
+      within 10 tax years of the acquisition. This condition is also met if you disposed of or converted to commercial use a property that incorporates the
+      property previously referred to. If, however, you sell the property to a non-arm's length purchaser who continues to use all or substantially all of the
+      property for BC SR&ED, the recapture does not apply.
+
+You will also have a recapture where your share of a partnership's recaptured BC SR&ED tax credit (amount b in Part 5) exceeds the tax credit allocated to
+you by a partnership (amount a in Part 5). Enter the excess amount as a positive amount.
+
+You will report a recapture on the T2 return for the year in which you disposed of the property or converted it to commercial use.
+
+If you have more than one disposition, complete the columns for each disposition to which a recapture applies, using the calculation format below.
+
+Calculation - if you meet all of the above conditions
+
+                                  AA                                                         BB                                                                                 CC
+Amount of tax credit in respect of the particular property
+                                                            Amount calculated at the tax credit rate at the time the                                              Lesser of amount AA and
+                            you acquired                        property was acquired on either the proceeds of                                                            amount BB
+
+                                 700                        disposition (if sold in an arm's length transaction) or, in
+                                                             any other case, the fair market value of the property
+
+                                                                                             710
+
+                                                            Subtotal (add all amounts from column CC)                                                                                                                                        DD
+
+                                                                                                                                                                                                                EE
+Corporate partner's share of the excess BC SR&ED tax credit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Total recapture of BC SR&ED tax credit (amount DD plus EE) (enter this amount on line 241 of Schedule 5) . . . . . . . . . . . . . . . .                                                                                                     FF
+
+Schedule A - Current and capital BC qualified expenditures
+
+                                                                                                                                             Current expenditures                                                                              Capital expenditures
+                                                                                                                                                                                                                                             (after December 15, 2024)
+
+Total current and capital expenditures for SR&ED                                                                                                                  A1                                                                         A2
+
+(from lines 557 and 558 of Form T661) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Add: Qualified expenditures you transferred (from lines 544 and 546 of Form T661) . . . . . . . . . . . . . . +                                                   B1 +                                                                       B2
+
+Government assistance (from lines 513, 514, 515 and 516 of Form T661) . . . . . . . . . . . . . . . . . +                                                         C1 +                                                                       C2
+
+Subtotal . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . =  D1 =                                                                       D2
+
+Deduct: Qualified expenditures transferred to you (from lines 508 and 510 of Form T661) . . . . . . . . . . . . -                                                 E1 -                                                                       E2
+
+(defined in section 97 of the Income Tax Act (British Columbia)) . . . . . . . . . . . . . . . . . . . . . . . . . Government assistance - F1 - F2
+
+Expenditures incurred in the tax year for SR&ED carried on outside BC . . . . . . . . . . . . . . . . . . . -                                                     G1 -                                                                       G2
+
+Expenditures incurred at a time when the corporation had no permanent establishment in BC. . . -                                                                  H1 -                                                                       H2
+
+that is not a taxable supplier in respect of the expenditure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Expenditures for SR&ED contract paid or payable to, or for the benefit of a person or partnership - I1
+
+Expenditures for third-party payments made to entities outside BC . . . . . . . . . . . . . . . . . . . . . . . -                                                 J1
+
+on outside BC . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Prescribed proxy amount on directly engaged salary and wages where the SR&ED was carried - K1
+had no permanent establishment in BC . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Prescribed proxy amount on directly engaged salary and wages at a time when the corporation - L1
+
+BC qualified expenditures . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . =               M1 =                                                                       I2
+
+Enter amount M1 on line 350 and amount I2 on line 360.
+
+                                                                                                                                                                  See the privacy notice on your return.
+
+T666 E (26)                                                                                                                                                                                                                                  Page 4 of 4
+

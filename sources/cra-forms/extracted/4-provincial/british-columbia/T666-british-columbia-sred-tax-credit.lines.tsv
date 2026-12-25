@@ -1,0 +1,15 @@
+line	caption
+350	Total current BC qualified expenditures in the tax year
+360	Total capital BC qualified expenditures in the tax year
+370	Eligible repayment made in the tax year
+380	SR&ED qualified BC expenditure for the year (add lines 350 to 370)
+504	Tax credit expired after 10 years
+520	Tax credit at the beginning of the year (amount R minus line 504)
+530	Tax credit transferred on amalgamation or windup (from amount f in Part 5)
+535	Tax credit amount in respect of a partnership (from amount J in Part 5)
+540	Tax credit earned in the current year (from amount I in Part 5)
+580	Tax credit renounced (from amount Q in Part 6)
+610	Refundable tax credit claimed (from amount F in Part 4)
+560	Non-refundable tax credit claimed (from amount P in Part 5)
+620	Tax credit balance at the end of the year (amount T minus amount U)
+700	disposition (if sold in an arm's length transaction) or, in

@@ -1,0 +1,667 @@
+page	part	field	line	kind	digits	speak
+1	Info_sf	P1_Nm_Inpt		text		Corporation's name.
+1	Info_sf	P1_Bn_Inpt		text		Business number. 9 digits, 2 letters, and 4 digits.
+1	Info_sf/P1_TaxYear	TaxYear		text		Tax year-end date. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Part1/Part1_Section_151	Part1_Section_151_Name_Of_Person_to_Contact	151	text		Line 151. Name of person to contact for more information.
+1	Part1/Part1_Section_153	PhoneNumber_Underlined	153	text		Line 153. Telephone number. 10 digits.
+1	Part2/Part2_Section_301	Part2_Section_301_Title_Of_Production	301	text		Line 301. Title of production.
+1	Part2/Part2_Section_302/Part2_Section_302_Date_Principal_Photography_Began	Part2_Section_302_Date_Principal_Photography_Began_Field	302	text		Line 302. Date principal photography began. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Part2/Part2_Section_304	Part2_Section_304_Title_Of_Production	304	text		Line 304. Title of production. From accreditation certificate if different than line 301.
+1	Part2/Part2_Section_303/Part2_Section_303_Accreditation_Certificate_Number	Part2_Section_303_Accreditation_Certificate_Number_Field	303	text		Line 303. Accreditation certificate number, 5 characters.
+1	Part2/Part2_Section_305/Part2_Section_303_Accreditation_Certificate_Number	Part2_Section_303_Accreditation_Certificate_Number_Field	305	text		Line 305. Major Production certificate number, 5 characters.
+1	Part2/Part2_section_306/P2_Grp1_Ln302_grp	P2_Grp1_Ln302_grp_Field	306	text		Line 306. Actual or anticipated production completion date. Year 4 digits. Month 2 digits. Day 2 digits.
+1	Part3/Part3_Line_220/RadioButtonGroup	Option1	220	check		Line 220. At any time in the tax year, was the corporation controlled directly or indirectly in any way by one or more persons, all or part of whose taxable income was exempt from tax under section 27 of the British Columbia Income Tax Act or Part I of the federal Income Tax Act? Yes.
+1	Part3/Part3_Line_220/RadioButtonGroup	Option2	220	check		Line 220. At any time in the tax year, was the corporation controlled directly or indirectly in any way by one or more persons, all or part of whose taxable income was exempt from tax under section 27 of the British Columbia Income Tax Act or Part I of the federal Income Tax Act? No.
+1	Part3/Part3_Line_222/RadioButtonGroup	Option1	222	check		Line 222. At any time in the tax year, was all or part of the corporation's taxable income exempt from tax under section 27 of the British Columbia Income Tax Act or Part I of the federal Act? Yes.
+1	Part3/Part3_Line_222/RadioButtonGroup	Option2	222	check		Line 222. At any time in the tax year, was all or part of the corporation's taxable income exempt from tax under section 27 of the British Columbia Income Tax Act or Part I of the federal Act? No.
+1	Part3/Part3_Line_230/RadioButtonGroup	Option1	230	check		Line 230. At any time in the tax year, was the corporation a prescribed labour-sponsored venture capital corporation for the purposes of section 127.4 of the federal Act? Yes.
+1	Part3/Part3_Line_230/RadioButtonGroup	Option2	230	check		Line 230. At any time in the tax year, was the corporation a prescribed labour-sponsored venture capital corporation for the purposes of section 127.4 of the federal Act? No.
+1	Part3/Part3_Line_235/RadioButtonGroup	Option1	235	check		Line 235. At any time in the tax year, was the corporation a small business venture capital corporation registered under section 3 of the Small Business Venture Capital Act? Yes.
+1	Part3/Part3_Line_235/RadioButtonGroup	Option2	235	check		Line 235. At any time in the tax year, was the corporation a small business venture capital corporation registered under section 3 of the Small Business Venture Capital Act? No.
+1	Part3/Part3_Line_240/RadioButtonGroup	Option1	240	check		Line 240. At any time in the tax year, was the corporation a corporation that has an employee share ownership plan registered under section 2 of the Employee Investment Act? Yes.
+1	Part3/Part3_Line_240/RadioButtonGroup	Option2	240	check		Line 240. At any time in the tax year, was the corporation a corporation that has an employee share ownership plan registered under section 2 of the Employee Investment Act? No.
+1	Part3/Part3_Line_245/RadioButtonGroup	Option1	245	check		Line 245. At any time in the tax year, was the corporation registered as an employee venture capital corporation under section 8 of the Employee Investment Act? Yes.
+1	Part3/Part3_Line_245/RadioButtonGroup	Option2	245	check		Line 245. At any time in the tax year, was the corporation registered as an employee venture capital corporation under section 8 of the Employee Investment Act? No.
+1	Part3/Part3_Line_250/RadioButtonGroup	Option1	250	check		Line 250. Has the corporation claimed a British Columbia film and television tax credit for this production? Yes.
+1	Part3/Part3_Line_250/RadioButtonGroup	Option2	250	check		Line 250. Has the corporation claimed a British Columbia film and television tax credit for this production? No.
+1	PageNumbers	CurrentPage		numeric		
+1	PageNumbers	PageCount		numeric		
+2	Part4/Part4_Line405	Part4_Amount_A_Field	405	numeric	12	Line 405. Salary or wages paid that are directly attributable to the production.
+2	Part4/Part4_Directly_Attributable_List/Part4_Line420	Part4_Amount_Field	420	numeric	12	Line 420. Remuneration directly attributable to the production paid to BC-based individuals.
+2	Part4/Part4_Directly_Attributable_List/Part4_Line425	Part4_Amount_Field	425	numeric	12	Line 425. Remuneration directly attributable to the production paid to taxable Canadian corporations. Owned only by a BC-based individual.
+2	Part4/Part4_Directly_Attributable_List/Part4_Line430	Part4_Amount_Field	430	numeric	12	Line 430. Remuneration directly attributable to the production paid to other taxable Canadian corporations. For their BC-based employees.
+2	Part4/Part4_Directly_Attributable_List/Part4_Line432	Part4_Amount_Field	432	numeric	12	Line 432. Remuneration directly attributable to the production paid to partnerships carrying on business in Canada. For their BC-based members or employees.
+2	Part4/Part4_Amount4A	Part4_Amount_Field		numeric	12	Amount 4A. Subtotal. Total of lines 420, 425, 430, and 432. Instance 1.
+2	Part4/Part4_Amount4A	Part4_Amount_2_Field		numeric	12	Amount 4A. Instance 2.
+2	Part4/Part4_Line435	Part4_Amount_Field	435	numeric	12	Line 435. Labour expenditure that would have qualified as a BC labour expenditure transferred under a reimbursement agreement by the corporation, a wholly owned subsidiary, to the parent corporation that is a taxable Canadian corporation.
+2	Part4/Part4_Line490	Part4_Amount_Field	490	numeric	12	Line 490. Accredited BC labour expenditure for the current tax year. Total of line 405, amount 4A, and line 435.
+2	Part4/Part4_Amount4B	Part4_Amount_Field		numeric	12	Amount 4B. Accredited BC labour expenditure for the previous tax years.
+2	Part4/Part4_Line505	Part4_Amount_Field	505	numeric	12	Line 505. Accredited BC labour expenditure for the current and previous tax years. Line 490 plus amount 4B.
+2	Part4/Part4_Line520	Part4_Amount_Field	520	numeric	12	Line 520. All government and non-government assistance that the corporation has not repaid and can be reasonably considered to be attributable to an accredited BC labour expenditure.
+2	Part4/Part4_Line525	Part4_Amount_Field	525	numeric	12	Line 525. All accredited qualified BC labour expenditures claimed in previous tax years.
+2	Part4/Part4_Line530	Part4_Amount_Field	530	numeric	12	Line 530. Accredited BC labour expenditure transferred under a reimbursement agreement by the parent corporation, that is a taxable Canadian corporation, to the corporation, a wholly owned subsidiary.
+2	Part4/Part4_Amount4C	Part4_Amount_1_Field		numeric	12	Amount 4C. Subtotal. Total of lines 520, 525, and 530. Instance 1.
+2	Part4/Part4_Amount4C	Part4_Amount_2_Field		numeric	12	Amount 4C. Instance 2.
+2	Part4/Part4_Line610	Part4_Amount_Field	610	numeric	12	Line 610. Accredited qualified BC labour expenditure for the tax year. Line 505 minus amount 4C. Instance 1.
+2	PageNumbers	CurrentPage		numeric		
+2	PageNumbers	PageCount		numeric		
+3	Part5/Part5_Line406	Part5_Amount_Field	406	numeric	12	Line 406. Salary or wages paid that are directly attributable to the production's DAVE activities.
+3	Part5/Part5_Directly_Attributable_List/Part5_Line421	Part5_Amount_h_Field	421	numeric	12	Line 421. Remuneration directly attributable to the production's DAVE activities paid to BC-based individuals.
+3	Part5/Part5_Directly_Attributable_List/Part5_Line426	Part5_Amount_i_Field	426	numeric	12	Line 426. Remuneration directly attributable to the production's DAVE activities paid to taxable Canadian corporations. Owned only by a BC-based individual.
+3	Part5/Part5_Directly_Attributable_List/Part5_Line431	Part5_Amount_j_Field	431	numeric	12	Line 431. Remuneration directly attributable to the production's DAVE activities paid to other taxable Canadian corporations. For their BC-based employees.
+3	Part5/Part5_Directly_Attributable_List/Part5_Line433	Part5_Amount_k_Field	433	numeric	12	Line 433. Remuneration directly attributable to the production's DAVE activities paid to partnerships carrying on business in Canada. For their BC-based members or employees.
+3	Part5/Part5_Amount5A	Part5_Amount_Field		numeric	12	Amount 5A. Subtotal. Total of lines 421, 426, 431, and 433. Instance 1.
+3	Part5/Part5_Amount5A	Part5_Amount_Field2		numeric	12	Amount 5A. Instance 2.
+3	Part5/Part5_Line436	Part5_Amount_Field	436	numeric	12	Line 436. Labour expenditure that would have qualified as a DAVE BC labour expenditure transferred under a reimbursement agreement by the corporation, a wholly owned subsidiary, to the parent corporation that is a taxable Canadian corporation.
+3	Part5/Part5_Line491	Part5_Amount_Field	491	numeric	12	Line 491. Accredited DAVE BC labour expenditure for the current tax year. Total of line 406, amount 5A, and line 436.
+3	Part5/Part5_Amount5B	Part5_Amount_Field		numeric	12	Amount 5B. Accredited DAVE BC labour expenditure for the previous tax years.
+3	Part5/Part5_Line506	Part4_Amount_Field	506	numeric	12	Line 506. Accredited DAVE BC labour expenditure for the current and previous tax years. Line 491 plus amount 5B.
+3	Part5/Part5_Line521	Part5_Amount_Field	521	numeric	12	Line 521. All government and non-government assistance that the corporation has not repaid and can be reasonably considered to be attributable to accredited DAVE BC labour expenditure.
+3	Part5/Part5_Line526	Part5_Amount_Field	526	numeric	12	Line 526. All accredited DAVE qualified BC labour expenditure claimed in previous tax years.
+3	Part5/Part5_Line531	Part5_Amount_Field	531	numeric	12	Line 531. Accredited DAVE BC labour expenditure transferred under a reimbursement agreement by the parent corporation, that is a taxable Canadian corporation, to the corporation, a wholly owned subsidiary.
+3	Part5/Part5_Amount5C	Part5_Amount_Field		numeric	12	Amount 5C. Subtotal. Total of lines 521, 526, and 531. Instance 1.
+3	Part5/Part5_Amount5C	Part5_Amount_Field2		numeric	12	Amount 5C. Instance 2.
+3	Part5/Part5_Line592	Part5_Amount_Field	592	numeric	12	Line 592. Accredited qualified BC labour expenditure directly attributable to DAVE activities for the tax year. Line 506 minus amount 5C. Instance 1.
+3	Part6/Line6A	Part6_Ln610_1_Field	610	numeric	12	Line 610 from Part 4. Instance 2.
+3	Part6/Line6A	Part8_Amount_Z_Field2		numeric	12	Amount 6A. Productions that start principal photography before January 1, 2025. Line 610 from Part 4 multiplied by 28%.
+3	Part6/Line6B	Part6_Ln610_1_Field	610	numeric	12	Line 610 from Part 4. Instance 3.
+3	Part6/Line6B	Part8_Amount_Z_Field2		numeric	12	Amount 6B. Productions that start principal photography after December 31, 2024. Line 610 from Part 4 multiplied by 36%.
+3	Part6/Line800	Part8_Amount_Z_Field2	800	numeric	12	Line 800. production services tax credit. Amount 6A or amount 6B, whichever applies. Enter the amount from line 800 at amount 11A in part 11.
+3	PageNumbers	CurrentPage		numeric		
+3	PageNumbers	PageCount		numeric		
+4	Part7/Part7_Amount_R	Part7_Amount_Field	815	numeric	12	Line 815. Accredited qualified BC labour expenditure for regional credit. Amount from Worksheet 1, line 1, or amount from Worksheet 2, line 2.
+4	Part7/Part7_Amount_o	Part7_Amount_o_Field		numeric	12	Amount 7A. Accredited qualified BC labour expenditure for the tax year. Line 610 from Part 4.
+4	Part7/PQcalculation	Part7_Line_820_Field	820	numeric	4	Line 820. Number of principal photography days in BC outside the designated Vancouver area.
+4	Part7/PQcalculation	Part7_Line_825_Field	825	numeric	4	Line 825. Total number of principal photography days in BC.
+4	Part7/PQcalculation	Part7_amount_p		numeric		Amount 7B. Line 820 divided by line 825.
+4	Part7/afterJune26	Part7_Line_822_Field	822	numeric	12	Line 822. ABCLE for the tax year incurred outside the designated Vancouver area. See note 1.
+4	Part7/afterJune26	Part7_Line_827_Field	827	numeric	12	Line 827. ABCLE for the tax year.
+4	Part7/afterJune26	Part7_amount_q		numeric		Amount 7C. Line 822 divided by line 827.
+4	Part7/Part7_Amount_7D	Part7_Amount_Field		numeric	12	Amount 7D. Prorated accredited qualified BC labour expenditure. Amount 7A multiplied by amount 7B or 7C, whichever applies. Instance 1.
+4	Part7/Part7_Amount_7D	Part7_Amount_Field2		numeric	12	Amount 7D. Instance 2.
+4	Part7/Part7_Line830	Part4_Amount_Field	830	numeric	12	Line 830. Regional production services tax credit. Line 815 or amount 7D multiplied by 6%. Enter the amount from line 830 at amount 11B in Part 11.
+4	Part8/Part8_Amount_U	Part8_Amount_Field	835	numeric	12	Line 835. Accredited qualified BC labour expenditure for distant location credit. Amount from Worksheet 3, line 3, or amount from Worksheet 4, line 4.
+4	Part8/Part8_Amount_r	Part8_Amount_q_Field		numeric	12	Amount 8A. Accredited qualified BC labour expenditure for the tax year. Line 610 from Part 4.
+4	Part8/Part8_Amount_s	Part8_Line_839_Field	839	numeric	4	Line 839. Number of principal photography days in a distant location.
+4	Part8/Part8_Amount_s	Part8_Line_841_Field	841	numeric	4	Line 841. Total number of principal photography days in BC.
+4	Part8/Part8_Amount_s	Part7_amount_s		numeric		Amount 8B. Line 839 divided by Line 841.
+4	Part8/Part8_Amount_8C	Part8_Line_840_Field	840	numeric	12	Line 840. ABCLE for the tax year incurred in a distant location. See note 2.
+4	Part8/Part8_Amount_8C	Part8_Line_842_Field	842	numeric	12	Line 842. ABCLE for the tax year.
+4	Part8/Part8_Amount_8C	Part7_amount_t		numeric		Amount 8C. Line 840 divided by line 842.
+4	Part8/Part8_Amount_8D	Part8_Amount_Field		numeric	12	Amount 8D. Prorated accredited qualified BC labour expenditure. Amount 8A multiplied by amount 8B or amount 8C, whichever applies. Instance 1.
+4	Part8/Part8_Amount_8D	Part8_Amount_V_Field2		numeric	12	Amount 8D. Instance 2.
+4	Part8/Part8_Line845	Part4_Amount_Field	845	numeric	12	Line 845. Distant location production services tax credit. Line 835 or amount 8D multiplied by 6%. Enter the amount from line 845 at amount 11C in Part 11.
+4	PageNumbers	CurrentPage		numeric		
+4	PageNumbers	PageCount		numeric		
+5	Part9/Ln805	Part9_Ln592_Field	592	numeric	12	Line 592 from Part 5.
+5	Part9/Ln805	Part9_Ln805_Field2	805	numeric	12	Line 805. Digital animation, visual effects and post-production services tax credit. Line 592 from Part 5 multiplied by 16%. Enter the amount from line 805 at amount 11D in Part 11.
+5	Part10/Line_843	Part10_Amount_843_Field	843	numeric	12	Line 843. Total Accredited BC major production expenditure.
+5	Part10/Line_844	Part10_Amount_844_Field	844	numeric	12	Line 844. Total non BC-based labour expenditure included in line 843.
+5	Part10/Line846	Part10_Amount_846_Field	846	numeric	12	Line 846. Accredited qualified BC labour expenditure for the major production tax credit. Amount from line 610 from each year of the major production.
+5	Part10/Part10_Line806	Part10_Amount_Field	806	numeric	12	Line 806. Major production tax credit. Line 846 multiplied by 2%. Enter line 806 at amount 11E in Part 11.
+5	Part11/Part10_Amount11A	Part10_Amount_Field		numeric	12	Amount 11A. Production services tax credit. Line 800 from Part 6.
+5	Part11/Part10_Amount11B	Part10_Amount_Field		numeric	12	Amount 11B. Regional production services tax credit. Line 830 from Part 7.
+5	Part11/Part10_Amount11C	Part10_Amount_Field		numeric	12	Amount 11C. Distant location production services tax credit. Line 845 from Part 8.
+5	Part11/Part10_Amount11D	Part10_Amount_Field		numeric	12	Amount 11D. Digital animation, visual effects, and post-production services tax credit. Line 805 from Part 9.
+5	Part11/Part10_Amount11E	Part10_Amount_Field		numeric	12	Amount 11E. Major production tax credit. Line 806 from Part 10.
+5	Part11/Part10_Line850	Part10_Amount_Field	850	numeric	12	Line 850. British Columbia production services tax credit. Total of amounts 11A to 11E. Enter the amount from line 850 on line 672 of Schedule 5, Tax Calculation Supplementary – Corporations. If you are filing more than one T1197, add all line 850 amounts from all of the forms and enter the total on line 672 of Schedule 5.
+5	PageNumbers	CurrentPage		numeric		
+5	PageNumbers	PageCount		numeric		
+6	Table1/Row1	Cell1		text		
+6	Table1/Row1	Cell2		text		
+6	Table1/Row1	Cell3		text		
+6	Table1/Row1	Cell4		numeric	12	
+6	Table1/Row1	Cell5		numeric	4	
+6	Table1/Row1	Cell6		numeric	4	
+6	Table1/Row1	Cell7		numeric	12	
+6	Table1/Row2	Cell1		text		
+6	Table1/Row2	Cell2		text		
+6	Table1/Row2	Cell3		text		
+6	Table1/Row2	Cell4		numeric	12	
+6	Table1/Row2	Cell5		numeric	4	
+6	Table1/Row2	Cell6		numeric	4	
+6	Table1/Row2	Cell7		numeric	12	
+6	Table1/Row3	Cell1		text		
+6	Table1/Row3	Cell2		text		
+6	Table1/Row3	Cell3		text		
+6	Table1/Row3	Cell4		numeric	12	
+6	Table1/Row3	Cell5		numeric	4	
+6	Table1/Row3	Cell6		numeric	4	
+6	Table1/Row3	Cell7		numeric	12	
+6	Table1/Row4	Cell1		text		
+6	Table1/Row4	Cell2		text		
+6	Table1/Row4	Cell3		text		
+6	Table1/Row4	Cell4		numeric	12	
+6	Table1/Row4	Cell5		numeric	4	
+6	Table1/Row4	Cell6		numeric	4	
+6	Table1/Row4	Cell7		numeric	12	
+6	Table1/Row5	Cell1		text		
+6	Table1/Row5	Cell2		text		
+6	Table1/Row5	Cell3		text		
+6	Table1/Row5	Cell4		numeric	12	
+6	Table1/Row5	Cell5		numeric	4	
+6	Table1/Row5	Cell6		numeric	4	
+6	Table1/Row5	Cell7		numeric	12	
+6	Table1/Row6	Cell1		text		
+6	Table1/Row6	Cell2		text		
+6	Table1/Row6	Cell3		text		
+6	Table1/Row6	Cell4		numeric	12	
+6	Table1/Row6	Cell5		numeric	4	
+6	Table1/Row6	Cell6		numeric	4	
+6	Table1/Row6	Cell7		numeric	12	
+6	Table1/Row7	Cell1		text		
+6	Table1/Row7	Cell2		text		
+6	Table1/Row7	Cell3		text		
+6	Table1/Row7	Cell4		numeric	12	
+6	Table1/Row7	Cell5		numeric	4	
+6	Table1/Row7	Cell6		numeric	4	
+6	Table1/Row7	Cell7		numeric	12	
+6	Table1/Row8	Cell1		text		
+6	Table1/Row8	Cell2		text		
+6	Table1/Row8	Cell3		text		
+6	Table1/Row8	Cell4		numeric	12	
+6	Table1/Row8	Cell5		numeric	4	
+6	Table1/Row8	Cell6		numeric	4	
+6	Table1/Row8	Cell7		numeric	12	
+6	Table1/Row9	Cell1		text		
+6	Table1/Row9	Cell2		text		
+6	Table1/Row9	Cell3		text		
+6	Table1/Row9	Cell4		numeric	12	
+6	Table1/Row9	Cell5		numeric	4	
+6	Table1/Row9	Cell6		numeric	4	
+6	Table1/Row9	Cell7		numeric	12	
+6	Table1/Row10	Cell1		text		
+6	Table1/Row10	Cell2		text		
+6	Table1/Row10	Cell3		text		
+6	Table1/Row10	Cell4		numeric	12	
+6	Table1/Row10	Cell5		numeric	4	
+6	Table1/Row10	Cell6		numeric	4	
+6	Table1/Row10	Cell7		numeric	12	
+6	Table1/Row11	Cell1		text		
+6	Table1/Row11	Cell2		text		
+6	Table1/Row11	Cell3		text		
+6	Table1/Row11	Cell4		numeric	12	
+6	Table1/Row11	Cell5		numeric	4	
+6	Table1/Row11	Cell6		numeric	4	
+6	Table1/Row11	Cell7		numeric	12	
+6	Table1/Row12	Cell1		text		
+6	Table1/Row12	Cell2		text		
+6	Table1/Row12	Cell3		text		
+6	Table1/Row12	Cell4		numeric	12	
+6	Table1/Row12	Cell5		numeric	4	
+6	Table1/Row12	Cell6		numeric	4	
+6	Table1/Row12	Cell7		numeric	12	
+6	Table1/Row13	Cell1		text		
+6	Table1/Row13	Cell2		text		
+6	Table1/Row13	Cell3		text		
+6	Table1/Row13	Cell4		numeric	12	
+6	Table1/Row13	Cell5		numeric	4	
+6	Table1/Row13	Cell6		numeric	4	
+6	Table1/Row13	Cell7		numeric	12	
+6	Table1/Row14	Cell1		text		
+6	Table1/Row14	Cell2		text		
+6	Table1/Row14	Cell3		text		
+6	Table1/Row14	Cell4		numeric	12	
+6	Table1/Row14	Cell5		numeric	4	
+6	Table1/Row14	Cell6		numeric	4	
+6	Table1/Row14	Cell7		numeric	12	
+6	Table1/Row15	Cell1		text		
+6	Table1/Row15	Cell2		text		
+6	Table1/Row15	Cell3		text		
+6	Table1/Row15	Cell4		numeric	12	
+6	Table1/Row15	Cell5		numeric	4	
+6	Table1/Row15	Cell6		numeric	4	
+6	Table1/Row15	Cell7		numeric	12	
+6	Table1/Row16	Cell1		text		
+6	Table1/Row16	Cell2		text		
+6	Table1/Row16	Cell3		text		
+6	Table1/Row16	Cell4		numeric	12	
+6	Table1/Row16	Cell5		numeric	4	
+6	Table1/Row16	Cell6		numeric	4	
+6	Table1/Row16	Cell7		numeric	12	
+6	Table1/Row17	Cell1		text		
+6	Table1/Row17	Cell2		text		
+6	Table1/Row17	Cell3		text		
+6	Table1/Row17	Cell4		numeric	12	
+6	Table1/Row17	Cell5		numeric	4	
+6	Table1/Row17	Cell6		numeric	4	
+6	Table1/Row17	Cell7		numeric	12	
+6	Table1/Row18	Cell1		text		
+6	Table1/Row18	Cell2		text		
+6	Table1/Row18	Cell3		text		
+6	Table1/Row18	Cell4		numeric	12	
+6	Table1/Row18	Cell5		numeric	4	
+6	Table1/Row18	Cell6		numeric	4	
+6	Table1/Row18	Cell7		numeric	12	
+6	Table1/Row19	Cell1		text		
+6	Table1/Row19	Cell2		text		
+6	Table1/Row19	Cell3		text		
+6	Table1/Row19	Cell4		numeric	12	
+6	Table1/Row19	Cell5		numeric	4	
+6	Table1/Row19	Cell6		numeric	4	
+6	Table1/Row19	Cell7		numeric	12	
+6	Table1/Row20	Cell1		text		
+6	Table1/Row20	Cell2		text		
+6	Table1/Row20	Cell3		text		
+6	Table1/Row20	Cell4		numeric	12	
+6	Table1/Row20	Cell5		numeric	4	
+6	Table1/Row20	Cell6		numeric	4	
+6	Table1/Row20	Cell7		numeric	12	
+6	Line1	Cell7		numeric	12	Line 1. Total prorated AQBCLE, see note 2. Enter on line 815 in Part 7.
+6	PageNumbers	CurrentPage		numeric		
+6	PageNumbers	PageCount		numeric		
+7	Table1/Row1	Cell1		text		
+7	Table1/Row1	Cell2		text		
+7	Table1/Row1	Cell3		text		
+7	Table1/Row1	Cell4		numeric	12	
+7	Table1/Row1	Cell5		numeric	4	
+7	Table1/Row1	Cell6		numeric	4	
+7	Table1/Row1	Cell7		numeric	12	
+7	Table1/Row2	Cell1		text		
+7	Table1/Row2	Cell2		text		
+7	Table1/Row2	Cell3		text		
+7	Table1/Row2	Cell4		numeric	12	
+7	Table1/Row2	Cell5		numeric	4	
+7	Table1/Row2	Cell6		numeric	4	
+7	Table1/Row2	Cell7		numeric	12	
+7	Table1/Row3	Cell1		text		
+7	Table1/Row3	Cell2		text		
+7	Table1/Row3	Cell3		text		
+7	Table1/Row3	Cell4		numeric	12	
+7	Table1/Row3	Cell5		numeric	4	
+7	Table1/Row3	Cell6		numeric	4	
+7	Table1/Row3	Cell7		numeric	12	
+7	Table1/Row4	Cell1		text		
+7	Table1/Row4	Cell2		text		
+7	Table1/Row4	Cell3		text		
+7	Table1/Row4	Cell4		numeric	12	
+7	Table1/Row4	Cell5		numeric	4	
+7	Table1/Row4	Cell6		numeric	4	
+7	Table1/Row4	Cell7		numeric	12	
+7	Table1/Row5	Cell1		text		
+7	Table1/Row5	Cell2		text		
+7	Table1/Row5	Cell3		text		
+7	Table1/Row5	Cell4		numeric	12	
+7	Table1/Row5	Cell5		numeric	4	
+7	Table1/Row5	Cell6		numeric	4	
+7	Table1/Row5	Cell7		numeric	12	
+7	Table1/Row6	Cell1		text		
+7	Table1/Row6	Cell2		text		
+7	Table1/Row6	Cell3		text		
+7	Table1/Row6	Cell4		numeric	12	
+7	Table1/Row6	Cell5		numeric	4	
+7	Table1/Row6	Cell6		numeric	4	
+7	Table1/Row6	Cell7		numeric	12	
+7	Table1/Row7	Cell1		text		
+7	Table1/Row7	Cell2		text		
+7	Table1/Row7	Cell3		text		
+7	Table1/Row7	Cell4		numeric	12	
+7	Table1/Row7	Cell5		numeric	4	
+7	Table1/Row7	Cell6		numeric	4	
+7	Table1/Row7	Cell7		numeric	12	
+7	Table1/Row8	Cell1		text		
+7	Table1/Row8	Cell2		text		
+7	Table1/Row8	Cell3		text		
+7	Table1/Row8	Cell4		numeric	12	
+7	Table1/Row8	Cell5		numeric	4	
+7	Table1/Row8	Cell6		numeric	4	
+7	Table1/Row8	Cell7		numeric	12	
+7	Table1/Row9	Cell1		text		
+7	Table1/Row9	Cell2		text		
+7	Table1/Row9	Cell3		text		
+7	Table1/Row9	Cell4		numeric	12	
+7	Table1/Row9	Cell5		numeric	4	
+7	Table1/Row9	Cell6		numeric	4	
+7	Table1/Row9	Cell7		numeric	12	
+7	Table1/Row10	Cell1		text		
+7	Table1/Row10	Cell2		text		
+7	Table1/Row10	Cell3		text		
+7	Table1/Row10	Cell4		numeric	12	
+7	Table1/Row10	Cell5		numeric	4	
+7	Table1/Row10	Cell6		numeric	4	
+7	Table1/Row10	Cell7		numeric	12	
+7	Table1/Row11	Cell1		text		
+7	Table1/Row11	Cell2		text		
+7	Table1/Row11	Cell3		text		
+7	Table1/Row11	Cell4		numeric	12	
+7	Table1/Row11	Cell5		numeric	4	
+7	Table1/Row11	Cell6		numeric	4	
+7	Table1/Row11	Cell7		numeric	12	
+7	Table1/Row12	Cell1		text		
+7	Table1/Row12	Cell2		text		
+7	Table1/Row12	Cell3		text		
+7	Table1/Row12	Cell4		numeric	12	
+7	Table1/Row12	Cell5		numeric	4	
+7	Table1/Row12	Cell6		numeric	4	
+7	Table1/Row12	Cell7		numeric	12	
+7	Table1/Row13	Cell1		text		
+7	Table1/Row13	Cell2		text		
+7	Table1/Row13	Cell3		text		
+7	Table1/Row13	Cell4		numeric	12	
+7	Table1/Row13	Cell5		numeric	4	
+7	Table1/Row13	Cell6		numeric	4	
+7	Table1/Row13	Cell7		numeric	12	
+7	Table1/Row14	Cell1		text		
+7	Table1/Row14	Cell2		text		
+7	Table1/Row14	Cell3		text		
+7	Table1/Row14	Cell4		numeric	12	
+7	Table1/Row14	Cell5		numeric	4	
+7	Table1/Row14	Cell6		numeric	4	
+7	Table1/Row14	Cell7		numeric	12	
+7	Table1/Row15	Cell1		text		
+7	Table1/Row15	Cell2		text		
+7	Table1/Row15	Cell3		text		
+7	Table1/Row15	Cell4		numeric	12	
+7	Table1/Row15	Cell5		numeric	4	
+7	Table1/Row15	Cell6		numeric	4	
+7	Table1/Row15	Cell7		numeric	12	
+7	Table1/Row16	Cell1		text		
+7	Table1/Row16	Cell2		text		
+7	Table1/Row16	Cell3		text		
+7	Table1/Row16	Cell4		numeric	12	
+7	Table1/Row16	Cell5		numeric	4	
+7	Table1/Row16	Cell6		numeric	4	
+7	Table1/Row16	Cell7		numeric	12	
+7	Table1/Row17	Cell1		text		
+7	Table1/Row17	Cell2		text		
+7	Table1/Row17	Cell3		text		
+7	Table1/Row17	Cell4		numeric	12	
+7	Table1/Row17	Cell5		numeric	4	
+7	Table1/Row17	Cell6		numeric	4	
+7	Table1/Row17	Cell7		numeric	12	
+7	Table1/Row18	Cell1		text		
+7	Table1/Row18	Cell2		text		
+7	Table1/Row18	Cell3		text		
+7	Table1/Row18	Cell4		numeric	12	
+7	Table1/Row18	Cell5		numeric	4	
+7	Table1/Row18	Cell6		numeric	4	
+7	Table1/Row18	Cell7		numeric	12	
+7	Table1/Row19	Cell1		text		
+7	Table1/Row19	Cell2		text		
+7	Table1/Row19	Cell3		text		
+7	Table1/Row19	Cell4		numeric	12	
+7	Table1/Row19	Cell5		numeric	4	
+7	Table1/Row19	Cell6		numeric	4	
+7	Table1/Row19	Cell7		numeric	12	
+7	Line2	Cell7		numeric	12	Line 2. Total prorated AQBCLE, see note 3. Enter on line 815 in Part 7.
+7	PageNumbers	CurrentPage		numeric		
+7	PageNumbers	PageCount		numeric		
+8	Table1/Row1	Cell1		text		
+8	Table1/Row1	Cell2		text		
+8	Table1/Row1	Cell3		text		
+8	Table1/Row1	Cell4		numeric	12	
+8	Table1/Row1	Cell5		numeric	4	
+8	Table1/Row1	Cell6		numeric	4	
+8	Table1/Row1	Cell7		numeric	12	
+8	Table1/Row2	Cell1		text		
+8	Table1/Row2	Cell2		text		
+8	Table1/Row2	Cell3		text		
+8	Table1/Row2	Cell4		numeric	12	
+8	Table1/Row2	Cell5		numeric	4	
+8	Table1/Row2	Cell6		numeric	4	
+8	Table1/Row2	Cell7		numeric	12	
+8	Table1/Row3	Cell1		text		
+8	Table1/Row3	Cell2		text		
+8	Table1/Row3	Cell3		text		
+8	Table1/Row3	Cell4		numeric	12	
+8	Table1/Row3	Cell5		numeric	4	
+8	Table1/Row3	Cell6		numeric	4	
+8	Table1/Row3	Cell7		numeric	12	
+8	Table1/Row4	Cell1		text		
+8	Table1/Row4	Cell2		text		
+8	Table1/Row4	Cell3		text		
+8	Table1/Row4	Cell4		numeric	12	
+8	Table1/Row4	Cell5		numeric	4	
+8	Table1/Row4	Cell6		numeric	4	
+8	Table1/Row4	Cell7		numeric	12	
+8	Table1/Row5	Cell1		text		
+8	Table1/Row5	Cell2		text		
+8	Table1/Row5	Cell3		text		
+8	Table1/Row5	Cell4		numeric	12	
+8	Table1/Row5	Cell5		numeric	4	
+8	Table1/Row5	Cell6		numeric	4	
+8	Table1/Row5	Cell7		numeric	12	
+8	Table1/Row6	Cell1		text		
+8	Table1/Row6	Cell2		text		
+8	Table1/Row6	Cell3		text		
+8	Table1/Row6	Cell4		numeric	12	
+8	Table1/Row6	Cell5		numeric	4	
+8	Table1/Row6	Cell6		numeric	4	
+8	Table1/Row6	Cell7		numeric	12	
+8	Table1/Row7	Cell1		text		
+8	Table1/Row7	Cell2		text		
+8	Table1/Row7	Cell3		text		
+8	Table1/Row7	Cell4		numeric	12	
+8	Table1/Row7	Cell5		numeric	4	
+8	Table1/Row7	Cell6		numeric	4	
+8	Table1/Row7	Cell7		numeric	12	
+8	Table1/Row8	Cell1		text		
+8	Table1/Row8	Cell2		text		
+8	Table1/Row8	Cell3		text		
+8	Table1/Row8	Cell4		numeric	12	
+8	Table1/Row8	Cell5		numeric	4	
+8	Table1/Row8	Cell6		numeric	4	
+8	Table1/Row8	Cell7		numeric	12	
+8	Table1/Row9	Cell1		text		
+8	Table1/Row9	Cell2		text		
+8	Table1/Row9	Cell3		text		
+8	Table1/Row9	Cell4		numeric	12	
+8	Table1/Row9	Cell5		numeric	4	
+8	Table1/Row9	Cell6		numeric	4	
+8	Table1/Row9	Cell7		numeric	12	
+8	Table1/Row10	Cell1		text		
+8	Table1/Row10	Cell2		text		
+8	Table1/Row10	Cell3		text		
+8	Table1/Row10	Cell4		numeric	12	
+8	Table1/Row10	Cell5		numeric	4	
+8	Table1/Row10	Cell6		numeric	4	
+8	Table1/Row10	Cell7		numeric	12	
+8	Table1/Row11	Cell1		text		
+8	Table1/Row11	Cell2		text		
+8	Table1/Row11	Cell3		text		
+8	Table1/Row11	Cell4		numeric	12	
+8	Table1/Row11	Cell5		numeric	4	
+8	Table1/Row11	Cell6		numeric	4	
+8	Table1/Row11	Cell7		numeric	12	
+8	Table1/Row12	Cell1		text		
+8	Table1/Row12	Cell2		text		
+8	Table1/Row12	Cell3		text		
+8	Table1/Row12	Cell4		numeric	12	
+8	Table1/Row12	Cell5		numeric	4	
+8	Table1/Row12	Cell6		numeric	4	
+8	Table1/Row12	Cell7		numeric	12	
+8	Table1/Row13	Cell1		text		
+8	Table1/Row13	Cell2		text		
+8	Table1/Row13	Cell3		text		
+8	Table1/Row13	Cell4		numeric	12	
+8	Table1/Row13	Cell5		numeric	4	
+8	Table1/Row13	Cell6		numeric	4	
+8	Table1/Row13	Cell7		numeric	12	
+8	Table1/Row14	Cell1		text		
+8	Table1/Row14	Cell2		text		
+8	Table1/Row14	Cell3		text		
+8	Table1/Row14	Cell4		numeric	12	
+8	Table1/Row14	Cell5		numeric	4	
+8	Table1/Row14	Cell6		numeric	4	
+8	Table1/Row14	Cell7		numeric	12	
+8	Table1/Row15	Cell1		text		
+8	Table1/Row15	Cell2		text		
+8	Table1/Row15	Cell3		text		
+8	Table1/Row15	Cell4		numeric	12	
+8	Table1/Row15	Cell5		numeric	4	
+8	Table1/Row15	Cell6		numeric	4	
+8	Table1/Row15	Cell7		numeric	12	
+8	Table1/Row16	Cell1		text		
+8	Table1/Row16	Cell2		text		
+8	Table1/Row16	Cell3		text		
+8	Table1/Row16	Cell4		numeric	12	
+8	Table1/Row16	Cell5		numeric	4	
+8	Table1/Row16	Cell6		numeric	4	
+8	Table1/Row16	Cell7		numeric	12	
+8	Table1/Row17	Cell1		text		
+8	Table1/Row17	Cell2		text		
+8	Table1/Row17	Cell3		text		
+8	Table1/Row17	Cell4		numeric	12	
+8	Table1/Row17	Cell5		numeric	4	
+8	Table1/Row17	Cell6		numeric	4	
+8	Table1/Row17	Cell7		numeric	12	
+8	Table1/Row18	Cell1		text		
+8	Table1/Row18	Cell2		text		
+8	Table1/Row18	Cell3		text		
+8	Table1/Row18	Cell4		numeric	12	
+8	Table1/Row18	Cell5		numeric	4	
+8	Table1/Row18	Cell6		numeric	4	
+8	Table1/Row18	Cell7		numeric	12	
+8	Table1/Row19	Cell1		text		
+8	Table1/Row19	Cell2		text		
+8	Table1/Row19	Cell3		text		
+8	Table1/Row19	Cell4		numeric	12	
+8	Table1/Row19	Cell5		numeric	4	
+8	Table1/Row19	Cell6		numeric	4	
+8	Table1/Row19	Cell7		numeric	12	
+8	Table1/Row20	Cell1		text		
+8	Table1/Row20	Cell2		text		
+8	Table1/Row20	Cell3		text		
+8	Table1/Row20	Cell4		numeric	12	
+8	Table1/Row20	Cell5		numeric	4	
+8	Table1/Row20	Cell6		numeric	4	
+8	Table1/Row20	Cell7		numeric	12	
+8	Line3	Cell7		numeric	12	Line 3. Total prorated AQBCLE, see note 2. Enter on line 835 in Part 8.
+8	PageNumbers	CurrentPage		numeric		
+8	PageNumbers	PageCount		numeric		
+9	Table1/Row1	Cell1		text		
+9	Table1/Row1	Cell2		text		
+9	Table1/Row1	Cell3		text		
+9	Table1/Row1	Cell4		numeric	12	
+9	Table1/Row1	Cell5		numeric	4	
+9	Table1/Row1	Cell6		numeric	4	
+9	Table1/Row1	Cell7		numeric	12	
+9	Table1/Row2	Cell1		text		
+9	Table1/Row2	Cell2		text		
+9	Table1/Row2	Cell3		text		
+9	Table1/Row2	Cell4		numeric	12	
+9	Table1/Row2	Cell5		numeric	4	
+9	Table1/Row2	Cell6		numeric	4	
+9	Table1/Row2	Cell7		numeric	12	
+9	Table1/Row3	Cell1		text		
+9	Table1/Row3	Cell2		text		
+9	Table1/Row3	Cell3		text		
+9	Table1/Row3	Cell4		numeric	12	
+9	Table1/Row3	Cell5		numeric	4	
+9	Table1/Row3	Cell6		numeric	4	
+9	Table1/Row3	Cell7		numeric	12	
+9	Table1/Row4	Cell1		text		
+9	Table1/Row4	Cell2		text		
+9	Table1/Row4	Cell3		text		
+9	Table1/Row4	Cell4		numeric	12	
+9	Table1/Row4	Cell5		numeric	4	
+9	Table1/Row4	Cell6		numeric	4	
+9	Table1/Row4	Cell7		numeric	12	
+9	Table1/Row5	Cell1		text		
+9	Table1/Row5	Cell2		text		
+9	Table1/Row5	Cell3		text		
+9	Table1/Row5	Cell4		numeric	12	
+9	Table1/Row5	Cell5		numeric	4	
+9	Table1/Row5	Cell6		numeric	4	
+9	Table1/Row5	Cell7		numeric	12	
+9	Table1/Row6	Cell1		text		
+9	Table1/Row6	Cell2		text		
+9	Table1/Row6	Cell3		text		
+9	Table1/Row6	Cell4		numeric	12	
+9	Table1/Row6	Cell5		numeric	4	
+9	Table1/Row6	Cell6		numeric	4	
+9	Table1/Row6	Cell7		numeric	12	
+9	Table1/Row7	Cell1		text		
+9	Table1/Row7	Cell2		text		
+9	Table1/Row7	Cell3		text		
+9	Table1/Row7	Cell4		numeric	12	
+9	Table1/Row7	Cell5		numeric	4	
+9	Table1/Row7	Cell6		numeric	4	
+9	Table1/Row7	Cell7		numeric	12	
+9	Table1/Row8	Cell1		text		
+9	Table1/Row8	Cell2		text		
+9	Table1/Row8	Cell3		text		
+9	Table1/Row8	Cell4		numeric	12	
+9	Table1/Row8	Cell5		numeric	4	
+9	Table1/Row8	Cell6		numeric	4	
+9	Table1/Row8	Cell7		numeric	12	
+9	Table1/Row9	Cell1		text		
+9	Table1/Row9	Cell2		text		
+9	Table1/Row9	Cell3		text		
+9	Table1/Row9	Cell4		numeric	12	
+9	Table1/Row9	Cell5		numeric	4	
+9	Table1/Row9	Cell6		numeric	4	
+9	Table1/Row9	Cell7		numeric	12	
+9	Table1/Row10	Cell1		text		
+9	Table1/Row10	Cell2		text		
+9	Table1/Row10	Cell3		text		
+9	Table1/Row10	Cell4		numeric	12	
+9	Table1/Row10	Cell5		numeric	4	
+9	Table1/Row10	Cell6		numeric	4	
+9	Table1/Row10	Cell7		numeric	12	
+9	Table1/Row11	Cell1		text		
+9	Table1/Row11	Cell2		text		
+9	Table1/Row11	Cell3		text		
+9	Table1/Row11	Cell4		numeric	12	
+9	Table1/Row11	Cell5		numeric	4	
+9	Table1/Row11	Cell6		numeric	4	
+9	Table1/Row11	Cell7		numeric	12	
+9	Table1/Row12	Cell1		text		
+9	Table1/Row12	Cell2		text		
+9	Table1/Row12	Cell3		text		
+9	Table1/Row12	Cell4		numeric	12	
+9	Table1/Row12	Cell5		numeric	4	
+9	Table1/Row12	Cell6		numeric	4	
+9	Table1/Row12	Cell7		numeric	12	
+9	Table1/Row13	Cell1		text		
+9	Table1/Row13	Cell2		text		
+9	Table1/Row13	Cell3		text		
+9	Table1/Row13	Cell4		numeric	12	
+9	Table1/Row13	Cell5		numeric	4	
+9	Table1/Row13	Cell6		numeric	4	
+9	Table1/Row13	Cell7		numeric	12	
+9	Table1/Row14	Cell1		text		
+9	Table1/Row14	Cell2		text		
+9	Table1/Row14	Cell3		text		
+9	Table1/Row14	Cell4		numeric	12	
+9	Table1/Row14	Cell5		numeric	4	
+9	Table1/Row14	Cell6		numeric	4	
+9	Table1/Row14	Cell7		numeric	12	
+9	Table1/Row15	Cell1		text		
+9	Table1/Row15	Cell2		text		
+9	Table1/Row15	Cell3		text		
+9	Table1/Row15	Cell4		numeric	12	
+9	Table1/Row15	Cell5		numeric	4	
+9	Table1/Row15	Cell6		numeric	4	
+9	Table1/Row15	Cell7		numeric	12	
+9	Table1/Row16	Cell1		text		
+9	Table1/Row16	Cell2		text		
+9	Table1/Row16	Cell3		text		
+9	Table1/Row16	Cell4		numeric	12	
+9	Table1/Row16	Cell5		numeric	4	
+9	Table1/Row16	Cell6		numeric	4	
+9	Table1/Row16	Cell7		numeric	12	
+9	Table1/Row17	Cell1		text		
+9	Table1/Row17	Cell2		text		
+9	Table1/Row17	Cell3		text		
+9	Table1/Row17	Cell4		numeric	12	
+9	Table1/Row17	Cell5		numeric	4	
+9	Table1/Row17	Cell6		numeric	4	
+9	Table1/Row17	Cell7		numeric	12	
+9	Table1/Row18	Cell1		text		
+9	Table1/Row18	Cell2		text		
+9	Table1/Row18	Cell3		text		
+9	Table1/Row18	Cell4		numeric	12	
+9	Table1/Row18	Cell5		numeric	4	
+9	Table1/Row18	Cell6		numeric	4	
+9	Table1/Row18	Cell7		numeric	12	
+9	Table1/Row19	Cell1		text		
+9	Table1/Row19	Cell2		text		
+9	Table1/Row19	Cell3		text		
+9	Table1/Row19	Cell4		numeric	12	
+9	Table1/Row19	Cell5		numeric	4	
+9	Table1/Row19	Cell6		numeric	4	
+9	Table1/Row19	Cell7		numeric	12	
+9	Line4	Cell7		numeric	12	Line 4. Total prorated AQBCLE, see note 3. Enter on line 835 in Part 8.
+9	PageNumbers	CurrentPage		numeric		
+9	PageNumbers	PageCount		numeric		

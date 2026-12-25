@@ -31,12 +31,16 @@ their extractions can be read together:
 pdf/1-core/                extracted/1-core/                core
 pdf/2-basic-ccpc/          extracted/2-basic-ccpc/          ccpc
 pdf/3-common-additions/    extracted/3-common-additions/    common
-pdf/4-provincial/          extracted/4-provincial/          provincial (CRA-administered)
+pdf/4-provincial/<province>/  extracted/4-provincial/<province>/  provincial (CRA-administered)
 pdf/5-specialized/         extracted/5-specialized/         specialized
 ```
 
-The folder for each bucket is `CATEGORY_DIRS` in
-`sources/cra-forms/tools/formlib.py`. `retired` has none: CRA archived those
+Provincial forms are filed one level deeper, by province (decided 2026-12-25):
+`4-provincial/ontario/`, `4-provincial/british-columbia/` and so on, from the
+registry's `jurisdiction` column.
+
+The folder for each bucket is `CATEGORY_DIRS`, and for each province
+`PROVINCE_DIRS`, in `sources/cra-forms/tools/formlib.py`. `retired` has none: CRA archived those
 forms and none is held. A form whose bucket had no folder would sit at the top
 of `pdf/` and `extracted/`.
 
@@ -87,7 +91,7 @@ Then common, provincial and specialized were reconciled the same way:
 - T2057 and Schedule 19 went from specialized to common.
 - RC312 (common) and RC3133 (specialized) were added.
 
-The sheet's Schedules 10, 63, 65 and 390 stay `retired`, because CRA marks them ARCHIVED. Its T666 (BC SR&ED) has no row, because it is not on CRA's forms list.
+The sheet's Schedules 10, 63, 65 and 390 stay `retired`, because CRA marks them ARCHIVED. Its T666 (BC SR&ED) got a row on 2026-12-25: CRA does publish it, and the catalogue had missed it only because its capture filter left it out. T1196 and T1197 (BC film credits, named on Schedule 5) were added the same day.
 
 Still `proposed`, because the sheet does not list them: T1174, Schedule 37, T2002, and provincial Schedules 320, 343, 345, 392, 426, 504, 517 and 552.
 
@@ -260,8 +264,8 @@ The rule-book adapter (emitting these rules in the AT1 rule-book row schema, so
 
 ## Provincial schedules
 
-All 81 current provincial and territorial schedules CRA administers are held in
-`sources/cra-forms/pdf/4-provincial/` and extracted (lines and fields), alongside Alberta's
+All 84 current provincial and territorial forms CRA administers are held in
+`sources/cra-forms/pdf/4-provincial/<province>/` and extracted (lines and fields), alongside Alberta's
 AT1 and Quebec's CO-17. They are not built in ca-tax: `generate-captions.py`
 emits caption modules only for the core, CCPC and common buckets, so a
 provincial form gets its module the day its registry row is moved.

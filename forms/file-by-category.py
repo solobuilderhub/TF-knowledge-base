@@ -3,9 +3,10 @@
     python forms/file-by-category.py             # move what is out of place
     python forms/file-by-category.py --dry-run   # only say what would move
 
-The bucket comes from registry.tsv, and the folder for each bucket from
-`CATEGORY_DIRS` in sources/cra-forms/tools/formlib.py. A bucket with no folder
-there sits at the top of pdf/ and extracted/. A form's PDF and its extracted
+The bucket and the province come from registry.tsv, and the folder for them from
+`form_folder` in sources/cra-forms/tools/formlib.py: a bucket's folder, and for a
+provincial form its province's folder inside it. A bucket with no folder sits at
+the top of pdf/ and extracted/. A form's PDF and its extracted
 files (.lines.tsv, .fields.tsv, .layout.txt) always end up in the same folder,
 moved with `git mv` when git tracks them so their history follows.
 
@@ -31,7 +32,7 @@ HERE = Path(__file__).resolve().parent
 RESEARCH = HERE.parent
 CRA = RESEARCH / "sources" / "cra-forms"
 sys.path.insert(0, str(CRA / "tools"))
-from formlib import CATEGORY_DIRS, EXTRACT_DIR, PDF_DIR, pdf_files  # noqa: E402
+from formlib import EXTRACT_DIR, PDF_DIR, form_folder, pdf_files  # noqa: E402
 
 SUFFIXES = (".lines.tsv", ".fields.tsv", ".layout.txt")
 
@@ -75,7 +76,7 @@ def main() -> int:
         pdf = next((hits[0] for pat in pdf_patterns(r["form"]) if (hits := pdf_files(pat))), None)
         if pdf is None:
             continue
-        folder = CATEGORY_DIRS.get(r["category"], "")
+        folder = form_folder(r["category"], r["jurisdiction"])
         pending = []
         if pdf.parent != PDF_DIR / folder:
             pending.append((pdf, PDF_DIR / folder / pdf.name))

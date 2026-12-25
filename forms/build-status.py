@@ -9,7 +9,8 @@ stale by being forgotten:
   what was extracted  sources/cra-forms/extracted/[<category>/]<form>.lines.tsv   (pdftotext)
                                                                <form>.fields.tsv  (form template)
 
-CRA forms are filed in category folders (formlib.CATEGORY_DIRS); a PDF or an
+CRA forms are filed in category folders, provincial ones by province inside
+theirs (formlib.form_folder); a PDF or an
 extracted file in the wrong folder is a defect: python file-by-category.py.
   what ca-tax has     src/t2/forms/generated/*.captions.ts, src/t2/forms/*.ts,
                       src/t2/schedules/*.ts (and at1/, co17/ for those returns)
@@ -33,7 +34,7 @@ HERE = Path(__file__).resolve().parent
 RESEARCH = HERE.parent
 CRA = RESEARCH / "sources" / "cra-forms"
 sys.path.insert(0, str(CRA / "tools"))
-from formlib import CATEGORY_DIRS, EXTRACT_DIR, PDF_DIR, extract_path, pdf_files  # noqa: E402  (stdlib only)
+from formlib import EXTRACT_DIR, PDF_DIR, extract_path, form_folder, pdf_files  # noqa: E402  (stdlib only)
 
 # ca-tax sits beside research in the monorepo checkout, or as a sibling repo.
 CA_TAX = next(
@@ -198,7 +199,7 @@ def main() -> int:
                     text_lines = lines_of(extract_path(pdf.stem, ".lines.tsv"), 0)
                     field_lines = lines_of(extract_path(pdf.stem, ".fields.tsv"), "line")
                     filed_in = pdf.parent.relative_to(PDF_DIR).as_posix()
-                    belongs = CATEGORY_DIRS.get(r["category"], ".")
+                    belongs = form_folder(r["category"], r["jurisdiction"]) or "."
                     if filed_in != belongs:
                         shown = lambda d: "pdf/" if d == "." else f"pdf/{d}/"  # noqa: E731
                         defects.append(

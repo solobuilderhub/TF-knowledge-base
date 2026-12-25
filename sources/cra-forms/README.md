@@ -14,7 +14,8 @@ adding or replacing a form are in [`../../forms/README.md`](../../forms/README.m
 pdf/         the primary documents, exactly as CRA publishes them.
              Written only by tools/fetch-form.sh, and never over an existing file.
              Filed by bucket: 1-core/, 2-basic-ccpc/, 3-common-additions/,
-             4-provincial/, 5-specialized/ (../../forms/README.md, "Category folders").
+             4-provincial/<province>/, 5-specialized/
+             (../../forms/README.md, "Category folders").
 extracted/   everything derived from them. Regenerate freely; never hand-edited.
              A form's files sit in the same category folder as its PDF.
                <form>.layout.txt   pdftotext -layout

@@ -36,6 +36,32 @@ CATEGORY_DIRS = {
     # "retired" has no folder: CRA archived those forms and none is held.
 }
 
+#: Province folders inside 4-provincial/, by the registry's jurisdiction code.
+PROVINCE_DIRS = {
+    "BC": "british-columbia",
+    "MB": "manitoba",
+    "NB": "new-brunswick",
+    "NL": "newfoundland-and-labrador",
+    "NS": "nova-scotia",
+    "NT": "northwest-territories",
+    "NU": "nunavut",
+    "ON": "ontario",
+    "PE": "prince-edward-island",
+    "SK": "saskatchewan",
+    "YT": "yukon",
+}
+
+
+def form_folder(category: str, jurisdiction: str) -> str:
+    """The folder a form belongs in, under pdf/ and extracted/, from its registry row.
+
+    A provincial form sits in its province's folder: `4-provincial/ontario`.
+    Empty for a bucket with no folder. A provincial row with a jurisdiction not
+    listed above is an error, not a form quietly filed one level up.
+    """
+    folder = CATEGORY_DIRS.get(category, "")
+    return f"{folder}/{PROVINCE_DIRS[jurisdiction]}" if category == "provincial" else folder
+
 
 def pdf_files(pattern: str = "*.pdf") -> list[Path]:
     """Every PDF held whose file name matches `pattern`, in any category folder."""
